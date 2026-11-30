@@ -86,6 +86,14 @@ Name in English, original on first mention in a page, and a short gloss where a 
 | STJ, STF | Superior Court of Justice (STJ), Federal Supreme Court (STF) |
 | Ministério Público | Public Prosecutor's Office |
 | Defensoria Pública | Public Defender's Office |
+| Lei da Ação Civil Pública (Lei 7.347/1985) | Public Civil Action Law (Law 7,347/1985) |
+| ação civil pública | public civil action |
+| inquérito civil | civil inquiry (inquérito civil) on first use, then civil inquiry |
+| compromisso ou termo de ajustamento de conduta | conduct adjustment agreement |
+| notícia de fato (Ministério Público) | notice of fact |
+| CNMP, Conselho Nacional do Ministério Público | National Council of the Public Prosecutor's Office (CNMP) |
+| ouvidoria | ombudsman's office |
+| legitimados coletivos | collective standing holders |
 | art. 6º, VIII | Article 6, item VIII |
 | § 1º | paragraph 1 |
 | caput | caput (head of the article) only on first use, then caput |
@@ -138,6 +146,8 @@ Statute text quoted on the site is an unofficial translation. Keep article numbe
 | Autores, Referências | Authors, References |
 | Texto integral | Full text |
 | Projeto | Project |
+| Aviso (a faixa e a página do estado da teoria, 29/11/2026) | Notice |
+| Isso já vale na Justiça? | Does this already hold up in court? |
 | Versão 0.11 · em construção | Version 0.11 · under construction |
 | De onde vem | Where it comes from |
 | Em texto literal | In the original text |

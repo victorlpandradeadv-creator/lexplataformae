@@ -1592,3 +1592,38 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
 .caso-fontes[open] > summary { margin-bottom: 0.5rem; }
 .casos-lista .cartao-marca { margin: 0.35rem 0 0; }
 .casos-lista + section { margin-top: 2rem; }
+
+/* Aviso do estado da teoria, 29/11/2026, por ordem do autor. A faixa no alto de cada página, o quadro da página do aviso,
+   o cartão da capa e o botão de compartilhar. A faixa diz o que é e leva à página, sem urgência fingida, e o leitor pode fechá-la. */
+.aviso-faixa { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0.9rem 0 0.2rem; padding: 0.65rem 0.6rem 0.7rem 1rem;
+  border-top: 2px solid var(--rubrica); border-bottom: 1px solid var(--linha); background: color-mix(in srgb, var(--rubrica) 5%, var(--papel)); }
+.aviso-faixa[hidden], .aviso-fechar[hidden], .compartilhar-botao[hidden] { display: none !important; }
+.aviso-faixa p { flex: 1; margin: 0; font-family: var(--serifa); font-size: 1rem; line-height: 1.5; color: var(--tinta); }
+.aviso-rotulo { font-family: var(--serifa); font-variant-caps: all-small-caps; letter-spacing: 0.08em; font-weight: 600; color: var(--rubrica); margin-right: 0.3rem; }
+.aviso-faixa a { color: var(--tinta); font-weight: 600; text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.aviso-faixa a:hover { color: var(--rubrica); }
+.aviso-fechar { flex: none; display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; margin: -0.5rem 0 -0.5rem 0;
+  padding: 0; background: none; border: 0; border-radius: 0; color: var(--tinta-2); cursor: pointer; }
+.aviso-fechar:hover { color: var(--rubrica); }
+.aviso-fechar:focus-visible { outline: 2px solid var(--rubrica); outline-offset: -4px; }
+@media print { .aviso-faixa { display: none !important; } }
+/* O quadro do alto da página do aviso, com o que a teoria é, onde e quando foi defendida e como está nos tribunais. */
+.aviso-ficha { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 1.6rem; margin: 1.4rem 0 0; border-top: 2px solid var(--tinta); }
+@media (max-width: 640px) { .aviso-ficha { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; } .aviso-ficha dd { font-size: 1rem; } }
+.aviso-autoria { margin: 0.8rem 0 2.4rem; font-family: var(--serifa); font-size: 1rem; }
+.aviso-autoria a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.aviso-ficha > div { padding: 0.65rem 0 0.7rem; border-bottom: 1px solid var(--linha); }
+.aviso-ficha dt { font-family: var(--f-dado); font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tinta-2); }
+.aviso-ficha dd { margin: 0.2rem 0 0; font-family: var(--serifa); font-size: 1.1rem; line-height: 1.4; color: var(--tinta); }
+.aviso-ficha .destaque dd { color: var(--rubrica); font-weight: 600; }
+.aviso-ficha a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+/* O cartão da capa, logo depois das portas. */
+.aviso-capa { max-width: 46rem; margin: 0 auto 4rem; padding: 1.5rem 1.6rem 1.3rem; }
+.aviso-capa .aviso-rotulo { display: block; margin: 0 0 0.3rem; font-size: 1.05rem; }
+.aviso-capa h2 { font-size: clamp(1.5rem, 3.2vw, 2.05rem); font-weight: 500; line-height: 1.18; margin: 0 0 0.7rem; }
+.aviso-capa h2 a { color: var(--tinta); text-decoration: none; }
+.aviso-capa h2 a:hover { color: var(--rubrica); }
+.aviso-capa > p.em-modo { font-family: var(--serifa); font-size: 1.12rem; line-height: 1.55; margin: 0 0 0.9rem; }
+/* O botão de compartilhar, no fim da página do aviso. Sem script, ele não aparece. */
+.compartilhar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 2.2rem 0 0.6rem; }
+.compartilhar-status { font-family: var(--f-dado); font-size: 0.8rem; color: var(--tinta-2); }

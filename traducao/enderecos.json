@@ -109,5 +109,6 @@
  "loja": "store",
  "reclamacao": "complaint",
  "casos": "cases",
- "impressora-hp": "hp-printer"
+ "impressora-hp": "hp-printer",
+ "aviso": "notice"
 }

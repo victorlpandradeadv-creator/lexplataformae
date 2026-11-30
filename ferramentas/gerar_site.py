@@ -23,7 +23,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.22"
+VERSAO = "0.23"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -46,6 +46,7 @@ VERSOES = [
     ("0.20", "24/11/2026", "Cada referência da web, na lista da tese e nas fontes dos casos, passa a trazer o link da cópia arquivada no Internet Archive, a mais próxima da data de acesso, e as páginas que ainda não tinham cópia foram arquivadas."),
     ("0.21", "24/11/2026", "Segunda grande adição posterior à defesa. A página Se a plataforma vai embora, quanto tempo ela deve dar? traz a autometria, a régua das escolhas do fornecedor, com a vinculação contratual e a vinculação material do encerramento, e as marcas de acréscimo passam a ser só a data, com a explicação ao passar o mouse."),
     ("0.22", "25/11/2026", "Entra a seção Casos comentados, notícias sobre plataformas lidas pelo direito brasileiro, com o fato confirmado separado da versão que circula. O primeiro caso é o da impressora da HP que recusa cartuchos depois de atualizada."),
+    ("0.23", "29/11/2026", "Terceira grande adição posterior à defesa. A página Isso já vale na Justiça? diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Uma faixa de aviso leva a ela de todas as páginas."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
@@ -612,7 +613,9 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     # Rodapé com Como reclamar ao lado de Sobre o autor, sem o PDF, que fica na Ciência. Revisão de leitor aprovada em 13/11/2026.
     reclamar = f'<a href="{prefixo}como-reclamar/">Como reclamar</a>' if COMO_RECLAMAR and caminho != "como-reclamar/" else ""
     autor = "" if caminho == "autor/" else f'<a href="{prefixo}autor/">Sobre</a>'
-    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, autor) if x)}</p>' if (reclamar or autor) else ""
+    # O aviso do estado da teoria fica também no rodapé, para continuar ao alcance de quem fechou a faixa. 29/11/2026.
+    aviso = f'<a href="{prefixo}aviso/">Aviso</a>' if AVISO and caminho not in ("aviso/", "404.html") else ""
+    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, aviso, autor) if x)}</p>' if (reclamar or aviso or autor) else ""
     return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -652,6 +655,7 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     <a class="integral ciencia" href="{prefixo}tese/">Texto integral</a>
     <button type="button" class="tema" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
   </header>
+  {faixa_aviso(prefixo, caminho)}
   <div class="legenda-desnudo" role="note"><p>{esc(legenda)}</p><label for="arq-tudo"><input type="checkbox" id="arq-tudo"> Mostrar toda a arquitetura</label></div>
   <main id="conteudo-principal" tabindex="-1">
 {corpo}
@@ -1290,6 +1294,10 @@ def gerar_problemas():
             if fid == "acesso" and SAIDA_RESP:
                 extra = (f'<li><a href="../saida-responsavel/"><span class="parte-titulo">{esc(SAIDA_RESP["titulo"])}</span>'
                          f'<span class="parte-resumo">{esc(primeira_frase(SAIDA_RESP["abertura"][0]))}</span></a></li>')
+            # O aviso do estado da teoria fecha a família de provar e reclamar. 29/11/2026.
+            if fid == "comum" and AVISO:
+                extra = (f'<li><a href="../aviso/"><span class="parte-titulo">{esc(AVISO["titulo"])}</span>'
+                         f'<span class="parte-resumo">{esc(primeira_frase(AVISO["faixa"].get(0, AVISO["abertura"][0])))}</span></a></li>')
             frase = f'<div class="familia-frase">{ext_html("inicio", "porta-" + fid, "../")}</div>'
             grupos.append(f'<h2 class="rotulo-ext" id="porta-{fid}">{esc(nome)}</h2>{frase}<ul class="partes problemas-lista">{"".join(item(x) for x in lista)}{extra}</ul>')
     resto = [p for p in PROBLEMAS.values() if p["slug"] not in vistos]
@@ -1482,6 +1490,213 @@ for _id, _l in (SAIDA_RESP or {}).get("leis", {}).items():
                                {"tipo": "planalto", "texto": [_l["texto"]], "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm", "data": "24/11/2026", "artigo": _num})
 
 
+# Aviso do estado da teoria. Terceira grande adição posterior à defesa, publicada em 29/11/2026 por ordem do autor, que mandou
+# desenvolver uma página sobre o estado da aplicação do regime do OIC e pôr no site uma chamada para ela. Texto em conteudo/aviso.md.
+# A página diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos
+# de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Por ordem do autor, é a única
+# página da Informação e da Doutrina que fala da tese na prosa. A faixa que chama para ela vai ao alto de todas as páginas.
+DATA_AVISO = "29 de novembro de 2026"
+DATA_AVISO_CURTA = "29/11/2026"
+# O valor que fica no navegador de quem fecha a faixa. Quando o aviso mudar, trocar a data, para a faixa voltar a quem já a fechou.
+VERSAO_AVISO = "2026-11-29"
+
+
+def carregar_aviso():
+    """Lê conteudo/aviso.md. O formato é o de alem-do-consumo.md, com os blocos ficha, faixa, faixa-link, capa e capa-titulo,
+    a linha `fonte: título | endereço` por seção e o cabeçalho de lei `diploma|rótulo|endereço|nome da fonte`, que guarda as linhas."""
+    arq = RAIZ / "conteudo" / "aviso.md"
+    if not arq.exists():
+        return None
+    blocos_por_modo = ("faixa", "faixa-link", "capa", "capa-titulo")
+    dados = {"titulo": "", "abertura": [], "ficha": [], "autoria": "", "secoes": [], "leis": {}, **{b: {} for b in blocos_por_modo}}
+    bloco, atual, lei_id = None, None, None
+    for linha in arq.read_text(encoding="utf-8").splitlines():
+        if linha.startswith("## "):
+            bloco, atual = linha[3:].strip(), None
+            continue
+        if linha.startswith("### "):
+            nome, _, resto = linha[4:].strip().partition(" ")
+            if bloco == "leis":
+                lei_id = nome
+                dados["leis"][lei_id] = {"diploma": "", "rotulo": "", "fonte": "", "nome_fonte": "", "linhas": []}
+            elif nome in ("titulo", "abertura", "ficha", "autoria") + blocos_por_modo:
+                atual = nome
+            else:
+                modos, _, pergunta = resto.partition(" ")
+                atual = {"campo": nome, "modos": [int(m) for m in modos.split(",")], "pergunta": pergunta.strip(),
+                         "paragrafos": [], "citacoes": [], "impacto": [], "lei": [], "fontes": []}
+                dados["secoes"].append(atual)
+            continue
+        if not linha.strip() or bloco is None:
+            continue
+        if bloco == "leis" and lei_id:
+            l = dados["leis"][lei_id]
+            if not l["diploma"]:
+                l["diploma"], l["rotulo"], l["fonte"], l["nome_fonte"] = [x.strip() for x in (linha.split("|") + ["", "", ""])[:4]]
+            else:
+                l["linhas"].append(linha.strip())
+            continue
+        if bloco != "aviso":
+            continue
+        if atual == "titulo":
+            dados["titulo"] = (dados["titulo"] + " " + linha.strip()).strip()
+        elif atual == "abertura":
+            dados["abertura"].append(linha.strip())
+        elif atual == "ficha":
+            rotulo, _, valor = linha.partition("|")
+            dados["ficha"].append((rotulo.strip(), valor.strip()))
+        elif atual == "autoria":
+            dados["autoria"] = linha.strip()
+        elif atual in blocos_por_modo:
+            modo, _, texto = linha.strip().partition(" ")
+            dados[atual][int(modo)] = texto.strip()
+        elif isinstance(atual, dict):
+            m = re.match(r"^>(!?) (.+?) \((p\. [\d\-]+)\)\s*$", linha)
+            if m:
+                atual["impacto" if m.group(1) else "citacoes"].append({"texto": m.group(2), "ref": m.group(3)})
+            elif linha.startswith("lei:"):
+                atual["lei"] += [x.strip() for x in linha[4:].split(",") if x.strip()]
+            elif linha.startswith("fonte:"):
+                t, _, u = linha[6:].partition("|")
+                atual["fontes"].append((t.strip(), u.strip()))
+            else:
+                atual["paragrafos"].append(linha.strip())
+    return dados
+
+
+AVISO = carregar_aviso()
+# Os artigos do aviso entram também no rodapé de lei das páginas que os citam e na Legislação, com a data da cópia do Planalto.
+# A transcrição da tese, quando existe, continua tendo preferência no rodapé (art. 26 do CDC). 29/11/2026.
+_CURTO_AVISO = {"Código de Defesa": "CDC", "Constituição": "Constituição", "Lei da Ação Civil Pública": "Lei nº 7.347/1985", "Decreto nº 2.181": "Decreto nº 2.181/1997"}
+for _id, _l in (AVISO or {}).get("leis", {}).items():
+    _curto = next((c for k, c in _CURTO_AVISO.items() if _l["diploma"].startswith(k)), None)
+    _m = re.match(r"arts?\.\s*(\d+)", _l["rotulo"])
+    if _curto and _m:
+        LEIS_EXTRAS.setdefault((_curto, int(_m.group(1))), {"tipo": "planalto", "texto": list(_l["linhas"]), "fonte": _l["fonte"],
+                                                            "data": DATA_AVISO_CURTA, "artigo": _m.group(1), "parcial": "[...]" in " ".join(_l["linhas"])})
+
+
+def faixa_aviso(prefixo, caminho):
+    """A chamada para o aviso, no alto de todas as páginas, salvo a do próprio aviso e a de erro. Acréscimo de 29/11/2026, por ordem do autor.
+    O leitor pode fechá-la, e a escolha fica no navegador (lexp-aviso), com a data do aviso. Sem script, a faixa fica à vista e o botão de
+    fechar não aparece. Nada aqui imita urgência. A faixa diz o que é e leva à página."""
+    A = AVISO
+    if not A or not A["faixa"] or caminho in ("aviso/", "404.html"):
+        return ""
+
+    def parte(m, classes):
+        return (f'<span class="em-modo {classes}">{esc(A["faixa"].get(m, ""))} '
+                f'<a href="{prefixo}aviso/">{esc(A["faixa-link"].get(m, A["titulo"]))}</a></span>')
+    return (f'<aside class="aviso-faixa" id="aviso-faixa" data-versao="{VERSAO_AVISO}" aria-label="Aviso" '
+            f'data-arq="aviso · acréscimo posterior, de {DATA_AVISO_CURTA}">'
+            f'<p><span class="aviso-rotulo">Aviso</span> {parte(0, "modo-0")}{parte(1, "modo-1 modo-2")}</p>'
+            '<button type="button" class="aviso-fechar" hidden aria-label="Fechar o aviso" title="Fechar o aviso">'
+            '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" '
+            'stroke-width="1.8" stroke-linecap="round"/></svg></button></aside>'
+            "<script>try{var a=document.getElementById('aviso-faixa');if(a&&localStorage.getItem('lexp-aviso')===a.getAttribute('data-versao'))a.hidden=true}catch(e){}</script>")
+
+
+def capa_aviso():
+    """O cartão do aviso na capa, logo depois das portas, nos três modos. Acréscimo de 29/11/2026."""
+    A = AVISO
+    if not A or not A["capa"]:
+        return ""
+    return (f'<section class="aviso-capa item-moldura" aria-labelledby="aviso-capa-titulo" data-arq="aviso · acréscimo posterior, de {DATA_AVISO_CURTA}">'
+            '<p class="aviso-rotulo">Aviso</p>'
+            f'<h2 id="aviso-capa-titulo"><a href="aviso/"><span class="em-modo modo-0">{esc(A["capa-titulo"].get(0, A["titulo"]))}</span>'
+            f'<span class="em-modo modo-1 modo-2">{esc(A["capa-titulo"].get(1, A["titulo"]))}</span></a></h2>'
+            f'<p class="em-modo modo-0">{esc(A["capa"].get(0, ""))}</p><p class="em-modo modo-1 modo-2">{esc(A["capa"].get(1, ""))}</p>'
+            '<p class="porta-mais"><a href="aviso/">Ler o aviso inteiro</a></p></section>')
+
+
+def gerar_aviso():
+    A = AVISO
+    if not A:
+        return
+    prefixo = "../"
+    # O esquema de cada seção e quantos parágrafos vêm antes dele.
+    esquemas_aviso = {"entra": ("i7-aviso-quatro", 2), "requisitos": ("d1-portao", 5)}
+    curtos = {"Código de Defesa": "do CDC", "Lei da Ação Civil Pública": "da Lei da Ação Civil Pública", "Constituição": "da Constituição",
+              "Decreto nº 2.181": "do Decreto nº 2.181/1997", "Resolução CNMP": "da Resolução CNMP nº 174/2017"}
+
+    def leis_html(ids):
+        partes = []
+        for i in ids:
+            l = A["leis"].get(i)
+            if not l:
+                continue
+            nome = next((v for k, v in curtos.items() if l["diploma"].startswith(k)), "do " + l["diploma"])
+            verbo = "dizem os" if l["rotulo"].startswith("arts.") else "diz o"
+            virgula = "," if "," in l["rotulo"] else ""
+            fonte = esc(l["nome_fonte"]) if l["nome_fonte"] else "site do Planalto"
+            partes.append(f'<details class="lei-texto"><summary>O que {verbo} {esc(l["rotulo"])}{virgula} {esc(nome)}</summary>'
+                          + "".join(f"<p>{esc(t)}</p>" for t in l["linhas"])
+                          + f'<p class="fonte-lei">{esc(l["diploma"])}, no <a href="{esc(l["fonte"])}" rel="noopener">{fonte}</a>, em {DATA_AVISO}.'
+                          '<span class="ciencia"> Acréscimo posterior, fora da tese.</span></p></details>')
+        return "".join(partes)
+
+    def secao(x):
+        modos = " ".join(f"modo-{m}" for m in x["modos"])
+        if 1 in x["modos"] and 2 not in x["modos"]:
+            modos += " modo-2"
+        nota = x["campo"] == "nota"
+        extra = ' nota-autor" data-arq="acréscimo posterior · fora do texto da tese de 2026' if nota else ""
+        rot = f'<p class="sobrelinha">Nota do autor · {DATA_AVISO}</p>' if nota else ""
+        pars = [f"<p>{esc(t)}</p>" for t in x["paragrafos"]]
+        if x["campo"] in esquemas_aviso:
+            ident, depois = esquemas_aviso[x["campo"]]
+            pars.insert(min(depois, len(pars)), esquemas.esquema(ident, prefixo, esc, pg, expansao))
+        impacto = "".join(f'<aside class="caixa-citacao"><blockquote class="citacao impacto"><p>{esc(q["texto"])}{pg(q["ref"], prefixo, q["texto"])}</p></blockquote></aside>'
+                          for q in x["impacto"])
+        fontes = ""
+        if x["fontes"]:
+            fontes = (f'<details class="caso-fontes"><summary>Fontes desta parte ({len(x["fontes"])})</summary><ul class="siga-fontes">' + "".join(
+                f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a>{(" · " + link_copia(u)) if link_copia(u) else ""}</li>' for t, u in x["fontes"])
+                + "</ul></details>")
+        gavetas = leis_html(x["lei"])
+        if gavetas and x["modos"] == [0]:
+            gavetas = "<!--sem-lei-->" + gavetas + "<!--/sem-lei-->"
+        return (f'<section class="ext em-modo {modos} aviso-{x["campo"]}{extra}">{rot}<h2 class="pergunta-secao" id="{x["campo"]}">{esc(x["pergunta"])}</h2>'
+                + "".join(pars) + impacto + gavetas + fontes + expansao(x["citacoes"], prefixo) + "</section>")
+
+    def valor(v):
+        m = re.fullmatch(r"\[(.+?)\]\((.+?)\)", v)
+        return f'<a href="{prefixo}{esc(m.group(2))}">{esc(m.group(1))}</a>' if m else esc(v)
+    ficha = (f'<dl class="aviso-ficha" data-arq="estado da teoria · acréscimo posterior, de {DATA_AVISO_CURTA}">'
+             + "".join(f'<div{" class=" + chr(34) + "destaque" + chr(34) if r == "Nos tribunais" else ""}><dt>{esc(r)}</dt><dd>{valor(v)}</dd></div>'
+                       for r, v in A["ficha"]) + "</dl>"
+             + (f'<p class="aviso-autoria">{valor(A["autoria"])}</p>' if A["autoria"] else ""))
+    compartilhar = ('<p class="compartilhar"><button type="button" class="botao compartilhar-botao" hidden>Compartilhar esta página</button>'
+                    '<span class="compartilhar-status" role="status" aria-live="polite"></span></p>')
+    # As saídas do leigo valem em todos os modos. As da Doutrina e da Ciência ficam escondidas na Informação.
+    leigo = [(COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")]
+    if "muita-gente" in PROBLEMAS:
+        leigo.append((PROBLEMAS["muita-gente"]["titulo"], f"{prefixo}problemas/muita-gente/"))
+    leigo.append(("Qual é o seu problema?", f"{prefixo}problemas/"))
+    if ALEM:
+        leigo.append(("Quando não é relação de consumo, a lei continua protegendo?", f"{prefixo}alem-do-consumo/"))
+    tecnico = [("Tutela coletiva sob auditabilidade aberta", f"{prefixo}plataformas/tutela-coletiva/"),
+               ("As onze situações, com dever, prova e consequência", f"{prefixo}roteiro/"), ("Legislação citada, em texto integral", f"{prefixo}legislacao/")]
+    saidas = ('<nav class="ext saidas" aria-label="Para onde seguir?"><p class="rotulo-ext">Para onde seguir?</p><ul class="partes-curtas">'
+              + "".join(f'<li><a href="{h}">{esc(r)}</a></li>' for r, h in leigo)
+              + "".join(f'<li class="interno"><a href="{h}">{esc(r)}</a></li>' for r, h in tecnico) + "</ul></nav>")
+    corpo = (f'<article class="folha alem-pagina aviso-pagina">'
+             f'<p class="sobrelinha-ext"><a href="{prefixo}problemas/#porta-comum">Provar e reclamar</a> · <a href="{prefixo}como-reclamar/">Como reclamar</a> · '
+             + marca_acrescimo(DATA_AVISO_CURTA, f"Página acrescentada em {DATA_AVISO}.") + '</p>'
+             f'<header class="folha-cabeca ext-cabeca"><h1>{esc(A["titulo"])}</h1></header>'
+             f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in A["abertura"]) + '</section>'
+             + ficha + "".join(secao(x) for x in A["secoes"]) + compartilhar + saidas + "</article>")
+    jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": A["titulo"], "inLanguage": "pt-BR", "url": f"{BASE}/aviso/",
+              "dateModified": "2026-11-29", "isBasedOn": BASE + "/#tese", "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
+    destino = SAIDA / "aviso"
+    destino.mkdir(parents=True, exist_ok=True)
+    (destino / "index.html").write_text(
+        pagina(f'{A["titulo"]} · O estado da teoria, a tutela coletiva, o Procon e o Ministério Público · Lex Plataformae',
+               "A teoria é nova e os tribunais ainda não a aplicam plenamente. Quando o caso entra, por que agir junto e o que o Procon e o Ministério Público podem fazer.",
+               corpo, prefixo, "aviso/", jsonld, camada="mista", imagem="aviso"),
+        encoding="utf-8")
+
+
 # Ampliações ligadas. Cada acréscimo posterior à tese aparece nas páginas que tratam do mesmo assunto, e não só na própria página.
 # Revisão integral de 24/11/2026, por ordem do autor, depois de ele não achar a autometria no vocabulário.
 # Na Informação o link leva o título leigo da página. Na Doutrina e na Ciência leva o nome e uma frase.
@@ -1500,6 +1715,13 @@ AMPLIACOES = [
      "paginas": ["problemas/sair/", "problemas/historia-perdida/", "caminho/a-lei/", "direitos/j/", "roteiro/j/", "doutrina/propriedade-intelectual/",
                  "doutrina/remedios/", "doutrina/ordem-constitucional/", "doutrina/ordem-constitucional/2/", "doutrina/lei-da-plataforma/",
                  "doutrina/equivalencia/", "doutrina/"]},
+    # Aviso do estado da teoria, de 29/11/2026, nas páginas sobre reclamar, provar e agir em nome de todos.
+    {"id": "aviso", "href": "aviso/", "ancora": "", "data": "29/11/2026", "explica": "Acréscimo posterior, de 29 de novembro de 2026.",
+     "leigo": "Isso já vale na Justiça?",
+     "nome": "Estado da teoria",
+     "frase": "O regime é recém-defendido e ainda não tem aplicação plena nos tribunais, com os requisitos de incidência e a via coletiva pelo Ministério Público e pelo Procon.",
+     "paginas": ["como-reclamar/", "problemas/muita-gente/", "problemas/prova/", "problemas/reclamacao-some/", "direitos/", "direitos/k/",
+                 "roteiro/", "plataformas/tutela-coletiva/", "conceitos/oic/", "doutrina/prova/", "doutrina/remedios/"]},
     # Casos comentados, desde 25/11/2026. Cada caso aparece nas páginas do mesmo assunto.
     {"id": "caso-impressora-hp", "href": "casos/impressora-hp/", "ancora": "", "data": "25/11/2026", "explica": "Caso comentado em 25 de novembro de 2026.",
      "leigo": "Comprei a impressora. Quem decide que cartucho ela aceita?",
@@ -1512,7 +1734,7 @@ AMPLIACOES = [
 
 
 def ampliacoes_da_pagina(caminho, prefixo):
-    itens = [a for a in AMPLIACOES if caminho in a["paginas"] and (a["id"] != "oifg" or ALEM) and (a["id"] != "autometria" or SAIDA_RESP)
+    itens = [a for a in AMPLIACOES if caminho in a["paginas"] and (a["id"] != "oifg" or ALEM) and (a["id"] != "autometria" or SAIDA_RESP) and (a["id"] != "aviso" or AVISO)
              and (not a["id"].startswith("caso-") or any(a["href"] == f'casos/{c["meta"]["slug"]}/' for c in CASOS))]
     if not itens:
         return ""
@@ -2573,6 +2795,8 @@ def gerar_inicio():
     </div>
 
     {portas_perda}
+
+    {capa_aviso()}
 
     {figura("inicio", "", destaque=True)}
 
@@ -4036,6 +4260,13 @@ LEIS_ABNT = {
 ORDEM_LEIS = ["CDC", "Constituição", "Código Civil", "CPC", "Lei nº 13.709/2018", "Lei nº 14.852/2024", "Lei nº 15.211/2025",
               "Decreto nº 12.622/2025", "Lei nº 9.279/1996", "Lei nº 9.610/1998", "Lei nº 9.609/1998"]
 NOME_LEI = {curto: (nome, oficial) for curto, nome, oficial in LEIS_ABNT.values()}
+# Leis que só os acréscimos usam, logo depois do Código de Processo Civil na Legislação. O aviso de 29/11/2026 traz a Lei da Ação
+# Civil Pública e o decreto que organiza o Sistema Nacional de Defesa do Consumidor, copiados do Planalto pelo navegador.
+for _curto, _nome, _oficial in (("Decreto nº 2.181/1997", "Decreto do Sistema Nacional de Defesa do Consumidor", "Decreto nº 2.181, de 20 de março de 1997"),
+                                ("Lei nº 7.347/1985", "Lei da Ação Civil Pública", "Lei nº 7.347, de 24 de julho de 1985")):
+    if any(k[0] == _curto for k in LEIS_EXTRAS) and _curto not in ORDEM_LEIS:
+        NOME_LEI[_curto] = (_nome, _oficial)
+        ORDEM_LEIS.insert(ORDEM_LEIS.index("CPC") + 1, _curto)
 # Notas que transcrevem um dispositivo sem trazer o número do artigo no próprio trecho.
 ARTIGO_DA_NOTA = {"484": 5, "710": 54}
 # Notas que transcrevem um artigo sem constar do inventário, porque o trecho não começa por "Art.". A 488 traz o caput do art. 1º do CDC.
@@ -4152,6 +4383,11 @@ def com_lei(corpo, prefixo):
     usados = set()
     salta = ("script", "style", "a", "sup", "title", "h1", "h2", "h3", "figcaption")
     for i, pedaco in enumerate(pedacos):
+        # Trecho entre <!--sem-lei--> e <!--/sem-lei--> fica sem nota de lei. Serve às gavetas da Informação no aviso de 29/11/2026,
+        # que já mostram o texto da lei e ficam escondidas na Doutrina, onde a nota deixaria a numeração com um buraco.
+        if pedaco in ("<!--sem-lei-->", "<!--/sem-lei-->"):
+            fora = max(0, fora + (1 if pedaco == "<!--sem-lei-->" else -1))
+            continue
         if pedaco.startswith("<"):
             m = re.match(r"<(/?)([a-zA-Z0-9]+)", pedaco)
             if m and m.group(2).lower() in salta and not pedaco.endswith("/>"):
@@ -4241,6 +4477,7 @@ def gerar_legislacao():
         itens = []
         for n in numeros:
             e = dados.get((curto, n), {"tese": [], "planalto": None})
+            parcial = False
             faixa = e["planalto"] and " a " in e["planalto"]["artigo"]
             n_txt = str(n)
             rotulo = f"arts. {e['planalto']['artigo']}" if faixa else f"art. {n_txt}{'º' if isinstance(n, int) and n < 10 else ''}"
@@ -4253,13 +4490,16 @@ def gerar_legislacao():
             elif (curto, n) in LEIS_EXTRAS:
                 x = LEIS_EXTRAS[(curto, n)]
                 linhas, fonte, data = x["texto"], x["fonte"], x["data"]
+                # Os artigos do aviso de 29/11/2026 vêm só com a parte que o site usa, com [...] no lugar do resto.
+                parcial = x.get("parcial", False)
             else:
                 linhas, fonte, data = [], None, None
             linhas = [l for l in linhas if _linha_viva(l)]
             textos = ""
             if linhas:
+                nota_parte = SO_CITADOS.get((curto, n)) or ("Só a parte do artigo que o site usa." if parcial else "")
                 textos = (f'<blockquote class="lei-texto planalto">{"".join(f"<p>{esc(l)}</p>" for l in linhas)}</blockquote>'
-                          + (f'<p class="lei-fonte">{esc(SO_CITADOS[(curto, n)])}</p>' if (curto, n) in SO_CITADOS else "")
+                          + (f'<p class="lei-fonte">{esc(nota_parte)}</p>' if nota_parte else "")
                           + f'<p class="lei-fonte acrescimo">Texto em vigor no <a href="{esc(fonte)}" rel="noopener">site do Planalto</a>, consultado em {data}.</p>')
             notas_tese = sorted({(t["nota"], t["pagina"], t["slug"]) for t in e["tese"]}, key=lambda x: int(x[0]))
             if notas_tese:
@@ -5089,7 +5329,7 @@ def gerar_auxiliares():
         "User-agent: *\nAllow: /\n\n"
         + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/"] if SAIDA_RESP else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
+    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/"] if SAIDA_RESP else []) + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -5134,6 +5374,8 @@ def gerar_auxiliares():
         linhas.append(f"- [{ALEM['titulo']}]({BASE}/alem-do-consumo/): o Objeto Imaterial de Fruição Governada (OIFG), gênero civil de que o OIC é a espécie consumerista, para quem depende de uma plataforma sem ser consumidor. Acréscimo de 15/11/2026.")
     if SAIDA_RESP:
         linhas.append(f"- [{SAIDA_RESP['titulo']}]({BASE}/saida-responsavel/): a autometria, critério pelo qual os deveres do fornecedor se medem pelas escolhas que ele mesmo fez, com a régua da vinculação contratual e a da vinculação material no encerramento do serviço. Acréscimo de 24/11/2026.")
+    if AVISO:
+        linhas.append(f"- [{AVISO['titulo']}]({BASE}/aviso/): o estado da teoria, tese de doutorado em Direito defendida na UNESP em 30/03/2026 e ainda não aplicada plenamente pelos tribunais, com os requisitos de incidência do OIC, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon. Acréscimo de 29/11/2026.")
     if CASOS_CAPA:
         linhas.append(f"- [Casos comentados]({BASE}/casos/): notícias sobre plataformas e aparelhos conectados, com o fato confirmado separado da versão que circula e a leitura pelo direito brasileiro. Seção de 25/11/2026.")
         linhas += [f"  - [{c['titulo']}]({BASE}/casos/{c['meta']['slug']}/): {c['meta'].get('resumo', '')} Caso de {_data_curta(c['meta']['data'])}." for c in CASOS]
@@ -5451,6 +5693,7 @@ def main():
     gerar_como_reclamar()
     gerar_alem_do_consumo()
     gerar_saida_responsavel()
+    gerar_aviso()
     gerar_casos()
     gerar_siga()
     gerar_epigrafes()

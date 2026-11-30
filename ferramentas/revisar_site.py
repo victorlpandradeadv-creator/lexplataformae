@@ -100,7 +100,8 @@ for f in sorted(glob.glob(RAIZ + "/**/*.html", recursive=True)):
         # 4. Menção à tese na prosa da Informação e da Doutrina
         if not cita and not corpus and re.search(r"\btese\b", t, re.I):
             if visivel_em(classes, 0) or visivel_em(classes, 1):
-                if not any(x in rel for x in ("autor/", "404")):
+                # A página do aviso diz na prosa que a teoria é tese de doutorado, por ordem do autor de 29/11/2026.
+                if not any(x in rel for x in ("autor/", "404", "aviso/", "en/notice/")):
                     achados["tese na prosa da Informação ou da Doutrina"].append((rel, t.strip()[:110]))
         # 5. Lex Plataformae na prosa da Informação e da Doutrina
         if not cita and not corpus and "Lex Plataformae" in t and "topo-nome" not in classes:

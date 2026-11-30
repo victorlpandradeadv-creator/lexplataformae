@@ -492,3 +492,46 @@ document.addEventListener('click', function (ev) {
   window.addEventListener('resize', agenda);
   document.addEventListener('click', function () { setTimeout(ajusta, 60); });
 })();
+
+/* Aviso do estado da teoria, 29/11/2026, por ordem do autor. A faixa do alto some quando o leitor a fecha, e a escolha fica
+   no navegador (lexp-aviso) com a data do aviso, para a faixa voltar se o aviso mudar. O botão de compartilhar usa o
+   compartilhamento do aparelho e, sem ele, copia o endereço da página. Sem script, a faixa fica à vista e os botões não aparecem. */
+(function () {
+  var EN = (document.documentElement.lang || '').indexOf('en') === 0;
+  var faixa = document.getElementById('aviso-faixa');
+  var fechar = faixa ? faixa.querySelector('.aviso-fechar') : null;
+  if (fechar) {
+    fechar.hidden = false;
+    fechar.addEventListener('click', function () {
+      faixa.hidden = true;
+      try { localStorage.setItem('lexp-aviso', faixa.getAttribute('data-versao') || '1'); } catch (e) {}
+    });
+  }
+  function reserva(texto) {
+    var t = document.createElement('textarea');
+    t.value = texto; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    t.remove();
+  }
+  document.querySelectorAll('.compartilhar-botao').forEach(function (botao) {
+    var status = botao.parentNode.querySelector('.compartilhar-status');
+    var canonico = document.querySelector('link[rel="canonical"]');
+    var url = canonico ? canonico.href : location.href;
+    botao.hidden = false;
+    botao.addEventListener('click', function () {
+      if (navigator.share) {
+        navigator.share({ title: document.title, url: url }).catch(function () {});
+        return;
+      }
+      var feito = function () {
+        if (!status) return;
+        status.textContent = EN ? 'Link copied.' : 'Endereço copiado.';
+        setTimeout(function () { status.textContent = ''; }, 2600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(feito, function () { reserva(url); feito(); });
+      } else { reserva(url); feito(); }
+    });
+  });
+})();

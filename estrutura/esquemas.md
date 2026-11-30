@@ -685,3 +685,40 @@ Cada conjunto cumpre função própria, e nenhum autor é objeto de exegese (p. 
 > Para descrever esse pano de fundo sem convertê-lo em mera impressão sociológica, são mobilizados três conjuntos conceituais, cada qual com sua própria função. (p. 83)
 > O segundo conjunto reconstrói a economia política das plataformas como arranjo de extração, pedágio e dependência, no qual infraestruturas digitais funcionam como territórios privados de administração de mercado, coordenação de oferta e captura de valor distribuído. (p. 84)
 > Esse plano semiótico, porém, não funciona no vazio. Ele é governado. (p. 262)
+
+## i7-aviso-quatro
+
+### molde
+arvore
+
+### modo
+todos
+
+### lugar
+Aviso, Isso já vale na Justiça?, na Informação, dentro de Quando o seu caso entra nessa proteção?. Chamado por gerar_aviso, sem o campo pagina. Acréscimo de 29/11/2026, por ordem do autor.
+
+### titulo
+As quatro perguntas valem juntas
+
+### perguntas
+- O que foi prometido dá para identificar? | A utilidade vendida, e não slogans nem listas de enfeite | p. 428
+- A compra abriu um lugar que dura? | Uma posição que precisa continuar existindo para a coisa servir | p. 428
+- A plataforma governa esse lugar? | Regras internas, escolhas sobre o que aparece e punições | p. 428
+- Dá para piorar sem sumir? | O acesso continua, mas o que você tinha é rebaixado ou esvaziado | p. 429
+
+### sim
+- O caso entra nessa proteção | A reclamação pode pedir o que este site explica, sozinha ou junto com a de outras pessoas | p. 429
+
+### nao
+- A lei continua protegendo você | O caso segue pelas regras gerais do consumidor, como numa cobrança indevida, num defeito pontual ou num anúncio enganoso isolado | p. 433-435
+
+### nota
+Isso é uma triagem, e não uma sentença. O que decide é encontrar os quatro ao mesmo tempo, e não a impressão de que a tecnologia está no meio (p. 429)
+
+### ancoras
+> A pergunta relevante não é se houve um “conteúdo” disponível em algum momento, mas qual utilidade foi economicamente ofertada em termos de funcionalidades e significações que, no regime do OIC, constituem o adquirido. (p. 428)
+> Em consumo contínuo, a aquisição inaugura uma posição no ecossistema e não uma entrega exaurida em um instante. (p. 428)
+> O filtro aqui é decisivo, pois não basta a presença de mediação técnica em sentido trivial. Importa a existência de critérios internos e de mecanismos executivos que conformam estruturalmente a experiência de fruição e distribuem consequências ao consumidor. (p. 428)
+> Trata-se de delimitar a zona em que a fruição continua existindo formalmente, mas é rebaixada, esvaziada ou reconfigurada (p. 429)
+> A incidência não se decide por intuição tecnológica nem por deferência automática ao contrato, mas pela presença cumulativa de elementos verificáveis do regime (p. 429)
+> O quinto limite é o caso em que o núcleo do conflito é outro, como vício pontual clássico, cobrança indevida, publicidade enganosa localizada ou inadimplemento específico de oferta. Nessas hipóteses, a dogmática consumerista comum tende a resolver o litígio sem ganho real em mobilizar o OIC. (p. 435)
