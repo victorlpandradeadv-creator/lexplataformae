@@ -111,6 +111,42 @@ def tabela_html(tabela, pagina, marca=None):
 _MARCA = re.compile(r'<span class="pg-marca"[^>]*>[^<]*</span>')
 
 
+def juntar_tabelas(anterior, seguinte):
+    """Junta à tabela anterior a continuação dela na página seguinte, quando o cabeçalho se repete.
+    Devolve None quando as duas tabelas não são o mesmo quadro."""
+    marca = _MARCA.match(seguinte)
+    marca_html = marca.group(0) if marca else ""
+    corpo = seguinte[marca.end():] if marca else seguinte
+    linhas_a = re.findall(r"<tr>(.*?)</tr>", anterior, re.S)
+    linhas_b = re.findall(r"<tr>(.*?)</tr>", corpo, re.S)
+    if not linhas_a or not linhas_b or linhas_a[0] != linhas_b[0]:
+        return None
+    celulas = lambda linha: re.findall(r"<(t[hd])>(.*?)</\1>", linha, re.S)
+    novas = linhas_b[1:]
+    if novas:
+        cont = celulas(novas[0])
+        ultima = celulas(linhas_a[-1])
+        if cont and len(cont) == len(ultima) and not cont[0][1].strip() and len(linhas_a) > 1:
+            # A primeira linha da página nova continua a última da página anterior, célula a célula.
+            juntas = []
+            for (tag, antes), (_, depois) in zip(ultima, cont):
+                if depois.strip():
+                    meio = (" " + marca_html + " ") if marca_html else " "
+                    antes = antes.rstrip() + meio + depois.lstrip()
+                    marca_html = ""
+                juntas.append(f"<{tag}>{antes}</{tag}>")
+            linhas_a[-1] = "".join(juntas)
+            novas = novas[1:]
+    if marca_html and novas:
+        # Sem linha partida, a marca abre a primeira célula da página nova.
+        novas[0] = re.sub(r"^<(t[hd])>", lambda m: f"<{m.group(1)}>{marca_html} ", novas[0], count=1)
+        marca_html = ""
+    if marca_html:
+        return None
+    prefixo = anterior[:anterior.find("<table>")]
+    return prefixo + "<table>" + "".join(f"<tr>{l}</tr>" for l in linhas_a + novas) + "</table>"
+
+
 # Começo de entrada da lista de referências, com o sobrenome ou o nome da entidade em caixa alta.
 # Na virada de página a entrada nova não tem linha vazia antes dela, e sem isso colava na anterior (22/11/2026).
 INICIO_ENTRADA = re.compile(r"^\s*(?:<strong>)?[A-Z0-9ÁÉÍÓÚÂÊÔÃÕÇÜ][A-Z0-9ÁÉÍÓÚÂÊÔÃÕÇÜ'’&\-\. ]*?[A-Z0-9ÁÉÍÓÚÂÊÔÃÕÇÜ…\.](?:</strong>)?[,.]")
@@ -338,6 +374,19 @@ def main():
                 novos[-1]["html"] = re.sub(r"\s+(</em>)?$", r"\1", novos[-1]["html"]) + b["html"]
             else:
                 novos.append(b)
+        sec["blocos"] = novos
+    # Quadro que atravessa a virada de página fica numa tabela só, como o parágrafo, com a marca da página no meio.
+    # O PDF repete o cabeçalho na página nova e começa pela linha que continua a última da página anterior,
+    # com a primeira célula vazia. Revisão de legibilidade de 02/12/2026, no quadro das p. 599-600.
+    for sec in secoes:
+        novos = []
+        for b in sec["blocos"]:
+            if novos and b["tipo"] == "tabela" and novos[-1]["tipo"] == "tabela":
+                juntada = juntar_tabelas(novos[-1]["html"], b["html"])
+                if juntada:
+                    novos[-1]["html"] = juntada
+                    continue
+            novos.append(b)
         sec["blocos"] = novos
     SAIDA.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
     total_notas = sum(len(s["notas"]) for s in secoes)

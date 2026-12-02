@@ -37,7 +37,11 @@ button.botao:focus-visible { outline: 2px solid var(--acento); outline-offset: 3
 .conceitos-aqui a { font-family: var(--f-display); font-size: 0.9rem; }
 .sumario ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; }
 .sumario li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: baseline; padding-top: 0.5rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--linha); }
-.sumario li a { display: grid; grid-template-columns: 4.6rem minmax(0, 1fr); gap: 0.5rem; color: var(--tinta); text-decoration: none; }
+/* O número e o título correm lado a lado em caixa flexível, e não em grade. Fora da Ciência o número some, e na grade o título
+   caía na coluna estreita do número, com as palavras partidas. Revisão de legibilidade de 02/12/2026. */
+.sumario li a { display: flex; align-items: baseline; gap: 0.5rem; color: var(--tinta); text-decoration: none; }
+.sumario li a .num { flex: 0 0 auto; min-width: 4.6rem; }
+.sumario li a .tit { flex: 1 1 0; min-width: 0; }
 .sumario li a:hover .tit { text-decoration: underline; }
 .sumario .num, .sumario .pag { font-family: var(--f-dado); font-size: 0.8rem; color: var(--tinta-2); font-variant-numeric: tabular-nums; }
 .sumario .nivel-0 .tit { font-family: var(--f-display); font-weight: 700; }
@@ -45,7 +49,7 @@ button.botao:focus-visible { outline: 2px solid var(--acento); outline-offset: 3
 a.pg { text-decoration: none; color: var(--tinta-2); }
 a.pg:hover { color: var(--acento); border-color: var(--acento); }
 .folha-cabeca h1 strong { font-weight: inherit; }
-@media (max-width: 640px) { .sumario li a { grid-template-columns: 3.6rem minmax(0, 1fr); } .citacao-longa { margin-left: 1rem; } .notas ol { padding-left: 2.4rem; } }
+@media (max-width: 640px) { .sumario li a .num { min-width: 3.6rem; } .citacao-longa { margin-left: 1rem; } .notas ol { padding-left: 2.4rem; } }
 
 /* Alvos de toque. Mínimo de 24px pela WCAG 2.2 (2.5.8), e 44px em telas de toque. */
 .topo-marca, .topo nav a, .trilha a, .voltar, .chave, .vizinhos a, .ler-pdf a, .gemeos a, .campo-gemeo a { display: inline-flex; align-items: center; min-height: 32px; }
@@ -1215,7 +1219,7 @@ body:not(:has(#nivel-2:checked)) .rodape > * { justify-self: auto; }
 :is(.folha) :is(.direitos-indice ol, ul.lista-simples, ol.lista-simples) > li { margin: 0; padding: 0; border: 0; }
 :is(.folha) :is(.direitos-indice ol, ul.lista-simples, ol.lista-simples) > li > a,
 :is(.folha, main) :is(p.ver-reclamar, p.ver-ideia, p.ver-direitos, p.ver-nove, p.ler-pdf) > a {
-  display: block; position: relative; height: 100%; box-sizing: border-box;
+  display: block; position: relative; box-sizing: border-box;
   padding: .85rem 2.75rem .85rem 1rem; border: 1px solid var(--linha); border-radius: 8px;
   background: var(--folha); color: var(--tinta); text-decoration: none; font-weight: 600;
   transition: border-color .15s, background .15s; }
@@ -1227,6 +1231,11 @@ body:not(:has(#nivel-2:checked)) .rodape > * { justify-self: auto; }
   border-color: var(--rubrica); background: color-mix(in srgb, var(--rubrica) 6%, var(--folha)); outline: none; }
 .direitos-indice ol > li > a::before { counter-increment: faixa; content: counter(faixa) ". "; color: var(--tinta-2); font-weight: 400; }
 :is(p.ver-reclamar, p.ver-ideia, p.ver-direitos, p.ver-nove, p.ler-pdf) { margin: .75rem 0 0; }
+/* A altura cheia vale só para a faixa que ocupa um item de grade, para os itens da linha terem a mesma altura. No parágrafo,
+   ela esticava a faixa e a fazia passar por cima do que vem depois, como no Método. Revisão de legibilidade de 02/12/2026. */
+:is(.folha) :is(.direitos-indice ol, ul.lista-simples, ol.lista-simples) > li > a { height: 100%; }
+p.ler-pdf + p.ler-pdf { margin-top: .5rem; }
+.ler-pdf .faixa-pag { margin-left: .5rem; font-family: var(--f-dado); font-size: .8rem; font-weight: 400; color: var(--tinta-2); white-space: nowrap; }
 /* Etiquetas para nomes de autores e termos na Ciência. */
 :is(.termos-lista, .autores-lista, .conceitos-lista) { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
 :is(.termos-lista, .autores-lista, .conceitos-lista) > li { margin: 0; }
@@ -1396,6 +1405,8 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
   .esq-tabela, .esq-tabela tbody, .esq-tabela tr, .esq-tabela th, .esq-tabela td { display: block; width: auto; }
   .esq-tabela tr { border-top: 1px solid var(--traco); padding: 0.5rem 0; }
   .esq-tabela th, .esq-tabela td { border: 0; padding: 0.25rem 0; }
+  /* A situação ocupa a linha inteira. Os 22% da tabela larga deixavam o título numa tira estreita. 02/12/2026. */
+  .esq-tabela tbody th { width: auto; }
   .esq-tabela td::before { content: attr(data-rotulo); display: block; font-size: 0.78rem; color: var(--tinta-2); }
 }
 /* No esquema, o trecho já citado na página não se repete como aviso. Se todos já foram citados, o bloco some. */
@@ -1430,6 +1441,12 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 }
 @media (max-width: 379px) {
   .menu-modo > ul:first-child { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 0.5rem; }
+}
+/* Desde a entrada de Casos, em 25/11/2026, a Informação tem seis itens, que só cabem numa linha a partir de 426px. Abaixo
+   disso o último item ficava cortado na borda, e os seis passam a duas linhas de três. A Doutrina continua correndo de lado.
+   Revisão de legibilidade de 02/12/2026. */
+@media (max-width: 425px) {
+  body:not(.aberto) .menu-modo > ul:first-child { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 0.5rem; }
 }
 
 /* 15/11/2026, negativo parcial no tema escuro. Revogado em 17/11/2026, porque as peças novas já nascem com a versão escura
@@ -1640,3 +1657,38 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
   .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) > p { margin: 0 0 0.75rem; min-height: 0; }
   .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) > .porta-mais { margin: 0.5rem 0 0; padding-top: 0; }
 }
+
+/* Revisão de legibilidade de 02/12/2026, pela crítica do autor ao sumário do texto integral. Medida em todas as páginas, nos três
+   modos e em três larguras, por ferramentas/medir_leitura.py. */
+/* O número de seção não se parte nem encolhe. No celular a regra que deixa toda peça encolher partia 6.2.4.1.1, e na trilha e nas
+   seções vizinhas o número encolhido passava por cima do título. */
+:is(.num, .num-secao) { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 700px) { .folha :is(.num, .num-secao) { min-width: auto; } }
+/* Célula de tabela não parte palavra. Se a tabela não couber, ela corre de lado na própria caixa. */
+.folha :is(th, td), .folha :is(th, td) * { overflow-wrap: normal; }
+/* Chamada de nota e de lei nunca abaixo de 11px, o mínimo de leitura do site (27/10/2026). */
+:is(.nota-ref, .lei-ref) a { font-size: max(0.75em, 11px); }
+/* No celular a faixa de versão e o controle da arquitetura não cabem lado a lado, e o controle cobria a versão. Ele desce para
+   a linha de baixo, dentro da mesma faixa. */
+@media (max-width: 479px) {
+  body.desnudo .faixa { padding-bottom: 2.35rem; }
+  body.desnudo .legenda-desnudo { top: 1.75rem; right: auto; left: 0; padding: 0; }
+}
+/* A tabela que corre de lado guarda dentro dela a marca de página escondida, que sem isso escapava da caixa e alargava a
+   página no celular. */
+.tabela-tese, .esq-tabela-rolagem { position: relative; }
+@media (max-width: 700px) { .folha table { position: relative; } }
+/* Nas seções vizinhas e na trilha, o número fica na primeira linha do título, e não no meio dele, com folga entre a seta,
+   o número e o título. */
+.vizinhos a, .trilha a { align-items: baseline; }
+.vizinhos a { column-gap: 0.35em; }
+/* O menu que corre de lado no celular não espreme os itens. Cada um guarda a sua largura numa linha só, com folga que
+   separa um item do outro, e o que não cabe segue de lado com o dedo, como decidido em 17/11/2026. */
+@media (min-width: 380px) and (max-width: 560px) {
+  body.aberto .menu-modo > ul:first-child { column-gap: 1rem; }
+  body.aberto .menu-modo > ul:first-child > li { flex-shrink: 0; white-space: nowrap; }
+}
+/* Item da lista de faixas que traz alguma coisa depois da faixa, como a data do caso em casos/. A faixa de altura cheia empurrava
+   a data para fora do item, e a data de um caso ficava escondida debaixo do cartão seguinte. A faixa cresce só o que sobra. */
+:is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) > li:has(> a + *) { display: flex; flex-direction: column; }
+:is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) > li:has(> a + *) > a { height: auto; flex: 1 1 auto; }

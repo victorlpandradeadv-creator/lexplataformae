@@ -4040,16 +4040,18 @@ def gerar_metodo():
     for n in METODO:
         sec = POR_NUMERO[n]
         primeiro = next(iter(paragrafos(sec)), None)
+        # Cada link é uma faixa própria, com as páginas dentro da faixa da seção. Com os dois links e as páginas soltas no mesmo
+        # parágrafo, as faixas passavam por cima do item seguinte. Revisão de legibilidade de 02/12/2026.
         ligacao = ""
         if n in METODO_LIGACOES:
             rotulo, caminho = METODO_LIGACOES[n]
-            ligacao = f' · <a href="{prefixo}{caminho}">{esc(rotulo)} no site</a>'
+            ligacao = f'<p class="ler-pdf"><a href="{prefixo}{caminho}">{esc(rotulo)} no site</a></p>'
         nivel = n.count(".")
         itens.append(
             f'<li class="parte-metodo nivel-{nivel}" id="m{n.replace(".", "-")}">'
             f'<h3><span class="num">{esc(n)}</span> {esc(sec["titulo"])}</h3>'
             + (citado(primeiro, sec, prefixo) if primeiro else "")
-            + f'<p class="ler-pdf"><a href="{prefixo}tese/{sec["slug"]}/">Ler a seção</a> · p. {sec["pagina_inicio"]} a {sec["pagina_fim"]}{ligacao}</p></li>')
+            + f'<p class="ler-pdf"><a href="{prefixo}tese/{sec["slug"]}/">Ler a seção <span class="faixa-pag">p. {sec["pagina_inicio"]} a {sec["pagina_fim"]}</span></a></p>{ligacao}</li>')
     corpo = (
         '<article class="folha leitura metodo">'
         f'<header class="folha-cabeca"><p class="sobrelinha">Capítulo 2 da tese · p. {cap["pagina_inicio"]} a {POR_NUMERO["2.7"]["pagina_fim"]}</p><h1>Método</h1>'
