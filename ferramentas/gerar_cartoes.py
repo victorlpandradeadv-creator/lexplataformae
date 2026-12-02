@@ -97,6 +97,14 @@ def cartoes():
         t = titulo_arquivo(arq)
         if t:
             lista.append((ident, t, rotulo))
+    # Casos comentados, desde 02/12/2026. A capa da seção e um cartão por caso, com o título de cada arquivo de conteudo/casos/.
+    if titulo_arquivo("casos-comentados.md"):
+        lista.append(("casos", titulo_arquivo("casos-comentados.md"), "Notícias lidas pelo direito do consumidor"))
+    for arq in sorted((RAIZ / "conteudo" / "casos").glob("*.md")) if (RAIZ / "conteudo" / "casos").exists() else []:
+        slug = re.search(r"^slug:\s*(\S+)", arq.read_text(encoding="utf-8"), re.M)
+        titulo = titulo_arquivo(f"casos/{arq.name}")
+        if slug and titulo:
+            lista.append((f"casos-{slug.group(1)}", titulo, "Casos comentados"))
     lista.append(("autor", "Quem está por trás desta teoria?", "Victor L. P. Andrade"))
     return lista
 

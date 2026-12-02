@@ -1,5 +1,5 @@
 {
-  "sobre": "Textos oficiais da página Como reclamar, acréscimo posterior à tese, por ordem do autor de 05/11/2026 (item 4 do plano da adequação das camadas). Os dispositivos foram copiados do site do Planalto pelo navegador em 08/11/2026, porque a ferramenta de busca de páginas recebe acesso negado. As regras do Consumidor.gov.br foram lidas nas páginas oficiais na mesma data. Não passam pelo script das citações, que só confere a tese.",
+  "sobre": "Textos oficiais da página Como reclamar, acréscimo posterior à tese, por ordem do autor de 05/11/2026 (item 4 do plano da adequação das camadas). Os dispositivos foram copiados do site do Planalto pelo navegador em 08/11/2026, porque a ferramenta de busca de páginas recebe acesso negado. As regras do Consumidor.gov.br foram lidas nas páginas oficiais na mesma data. Não passam pelo script das citações, que só confere a tese. Em 02/12/2026, por ordem do autor, entraram o canal de denúncias do ECA Digital da ANPD, o Disque 100 e o art. 241-B do Estatuto da Criança e do Adolescente, lidos e copiados pelo navegador na mesma data, para a seção sobre risco a crianças e adolescentes.",
   "acesso": "2026-11-08",
   "dispositivos": [
     {
@@ -71,6 +71,13 @@
       "rotulo": "art. 54 da Lei nº 9.099/1995",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
       "texto": "Art. 54. O acesso ao Juizado Especial independerá, em primeiro grau de jurisdição, do pagamento de custas, taxas ou despesas."
+    },
+    {
+      "id": "eca-241b",
+      "lei": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+      "rotulo": "art. 241-B do Estatuto da Criança e do Adolescente",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+      "texto": "Art. 241-B. Adquirir, possuir, armazenar ou solicitar, por qualquer meio, fotografia, vídeo ou outra forma de registro que contenha violência sexual contra criança ou adolescente: Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa. [...] § 2º Não há crime se a posse ou o armazenamento tem a finalidade de comunicar às autoridades competentes a ocorrência das condutas descritas nos arts. 240, 241, 241-A e 241-C desta Lei, quando a comunicação for feita por: I – agente público no exercício de suas funções; II – membro de entidade, legalmente constituída, que inclua, entre suas finalidades institucionais, o recebimento, o processamento e o encaminhamento de notícia dos crimes referidos neste parágrafo; III – representante legal e funcionários responsáveis de provedor de acesso ou serviço prestado por meio de rede de computadores, até o recebimento do material relativo à notícia feita à autoridade policial, ao Ministério Público ou ao Poder Judiciário."
     }
   ],
   "servicos": [
@@ -88,6 +95,57 @@
         "A empresa tem até 10 dias para responder. Depois, o consumidor tem até 20 dias para avaliar a resposta.",
         "O serviço não substitui o Procon, a Defensoria, o Ministério Público nem os Juizados, que continuam disponíveis."
       ]
+    },
+    {
+      "id": "anpd-eca",
+      "nome": "canal de denúncias do ECA Digital",
+      "fontes": [
+        "https://www.gov.br/anpd/pt-br/assuntos/eca-digital/denuncias-eca-digital",
+        "https://www.gov.br/pt-br/servicos/abrir-requerimento-relacionado-ao-eca-digital"
+      ],
+      "fontes_nomes": [
+        [
+          "da",
+          "ANPD"
+        ],
+        [
+          "do",
+          "serviço no gov.br"
+        ]
+      ],
+      "regras": [
+        "Recebe de qualquer pessoa denúncias de descumprimento do Estatuto Digital da Criança e do Adolescente, como a ausência ou a deficiência de mecanismos de aferição ou verificação de idade.",
+        "Crimes não são tratados pela ANPD. Vão às autoridades policiais e podem ir também à própria plataforma, ao Disque 100 ou à Comunica PF.",
+        "Antes da denúncia, a reclamação sobre violação de direitos de crianças e adolescentes, ou o pedido de retirada de conteúdo, vai à própria empresa.",
+        "A denúncia é feita no Sistema de Requerimentos, com login gov.br, e precisa identificar a empresa pelo nome ou razão social, pelo site e por um e-mail.",
+        "As denúncias são analisadas em conjunto e, em regra, não recebem resposta individual. Situações graves que atinjam muitas pessoas podem ser tratadas uma a uma.",
+        "A denúncia pode ser anônima, desde que traga elementos que comprovem o que se alega, e o conteúdo dela pode ser compartilhado com o representante legal da empresa."
+      ]
+    },
+    {
+      "id": "disque-100",
+      "nome": "Disque 100",
+      "fontes": [
+        "https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos",
+        "https://www.gov.br/anpd/pt-br/assuntos/eca-digital/denuncias-eca-digital"
+      ],
+      "fontes_nomes": [
+        [
+          "do",
+          "serviço no gov.br"
+        ],
+        [
+          "da",
+          "ANPD"
+        ]
+      ],
+      "regras": [
+        "Serviço do Ministério dos Direitos Humanos e da Cidadania que recebe, analisa e encaminha aos órgãos de proteção e responsabilização denúncias de violações de direitos de crianças e adolescentes, entre outros grupos.",
+        "Funciona todos os dias, 24 horas, inclusive sábados, domingos e feriados. A ligação para o número 100 é gratuita, de qualquer telefone fixo ou celular.",
+        "Também atende pelo WhatsApp, no número +55 61 9 9611-0100, e por chat no site, com videochamada em Libras.",
+        "Qualquer pessoa pode denunciar, seja vítima ou não. Para acompanhar a denúncia, basta ligar e informar o número de protocolo."
+      ]
     }
-  ]
+  ],
+  "ampliado": "2026-12-02"
 }

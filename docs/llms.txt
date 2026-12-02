@@ -66,6 +66,8 @@ A primeira vista do site conta a tese inteira a partir da compra de uma skin, em
 - [Trabalho por aplicativo, e a regra mudou. Tenho o que pedir?](https://lexplataformae.com.br/problemas/trabalho-por-app/)
 - [Vendo numa plataforma. A lei do consumidor me protege?](https://lexplataformae.com.br/problemas/vendo-na-plataforma/)
 - [Aconteceu com muita gente. Dá para resolver de uma vez?](https://lexplataformae.com.br/problemas/muita-gente/)
+- [Confiei em quem o aplicativo me mostrou, e não era quem parecia. A plataforma responde?](https://lexplataformae.com.br/problemas/perfil-falso/)
+- [Meu filho ou minha filha entrou num serviço só para adultos. O que a lei diz?](https://lexplataformae.com.br/problemas/servico-adulto/)
 
 ## Conceitos
 
@@ -86,6 +88,7 @@ Acréscimos feitos depois da defesa, marcados e datados no site. Não estão no 
 - [Se a plataforma vai embora, quanto tempo ela deve dar?](https://lexplataformae.com.br/saida-responsavel/): a autometria, critério pelo qual os deveres do fornecedor se medem pelas escolhas que ele mesmo fez, com a régua da vinculação contratual e a da vinculação material no encerramento do serviço. Acréscimo de 24/11/2026.
 - [Isso já vale na Justiça?](https://lexplataformae.com.br/aviso/): o estado da teoria, tese de doutorado em Direito defendida na UNESP em 30/03/2026, aprovada por unanimidade, com distinção e recomendação de publicação, e ainda não aplicada plenamente pelos tribunais, com os requisitos de incidência do OIC, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon. Acréscimo de 29/11/2026.
 - [Casos comentados](https://lexplataformae.com.br/casos/): notícias sobre plataformas e aparelhos conectados, com o fato confirmado separado da versão que circula e a leitura pelo direito brasileiro. Seção de 25/11/2026.
+  - [O aplicativo diz que só entra adulto. Quem confere a idade de quem está lá?](https://lexplataformae.com.br/casos/grindr-idade/): O Grindr confere a idade no Brasil desde 2026, uma vez por conta. O que a empresa diz que faz, o que fica em aberto e o que a lei exige. Caso de 02/12/2026.
   - [Comprei a impressora. Quem decide que cartucho ela aceita?](https://lexplataformae.com.br/casos/impressora-hp/): A HP atualiza impressoras para recusar cartuchos que antes funcionavam. O que aconteceu, o que a versão das redes troca e o que a lei brasileira diz. Caso de 25/11/2026.
 - [Onde reclamar quando a plataforma não resolve?](https://lexplataformae.com.br/como-reclamar/): Procon, consumidor.gov.br, Juizado e prazos, com o texto das leis. Acréscimo de 08/11/2026.
 - [Qual destas é a sua história?](https://lexplataformae.com.br/siga/): caminhos por objeto de cada família de plataforma, com casos documentados depois da tese. Acréscimo de 17/11/2026.

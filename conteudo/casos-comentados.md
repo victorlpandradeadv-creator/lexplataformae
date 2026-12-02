@@ -2,7 +2,7 @@
 
 Seção de notícias comentadas, criada em 25/11/2026 por ordem do autor, que mandou rascunhar a seção e montar a primeira edição. Acréscimo posterior à tese. Cada caso fica num arquivo próprio em `conteudo/casos/`, e esta página guarda só a capa da seção.
 
-Formato. O mesmo de `alem-do-consumo.md`. `### <campo> <modos> <pergunta>`, com os modos em que a seção aparece (0 Informação, 1 Doutrina, 2 Ciência, separados por vírgula). Trechos `> texto (p. n)` à vista só na Ciência. Nos arquivos de caso, `fonte: título | endereço` lista as fontes do bloco, à vista em todos os modos, porque não são texto da tese, e o bloco `## meta` traz `data`, `slug` e `resumo`.
+Formato. O mesmo de `alem-do-consumo.md`. `### <campo> <modos> <pergunta>`, com os modos em que a seção aparece (0 Informação, 1 Doutrina, 2 Ciência, separados por vírgula). Trechos `> texto (p. n)` à vista só na Ciência. Nos arquivos de caso, `fonte: título | endereço` lista as fontes do bloco, à vista em todos os modos, porque não são texto da tese, e o bloco `## meta` traz `data`, `slug`, `resumo` e, desde 02/12/2026, `problemas`, com os problemas do mesmo assunto que a página oferece como saída.
 
 Regras. As mesmas dos problemas e dos caminhos Siga. Na Informação, segunda pessoa, nada de dois pontos, ponto e vírgula ou travessão, nenhuma menção a tese ou autor, nenhuma frase acima de 37 palavras e nenhuma promessa de resultado. O fato afirma só o que as fontes confirmam. O comentário não acusa além do que as decisões dizem. A Doutrina afirma a doutrina sem atribuí-la à tese. Rascunho do Claude de 25/11/2026, à espera da revisão do autor.
 

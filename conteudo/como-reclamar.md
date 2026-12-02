@@ -1,6 +1,6 @@
 # Como reclamar
 
-Página da Informação com os caminhos de reclamação fora da plataforma. Acréscimo posterior, de 08/11/2026, por ordem do autor de 05/11/2026 (item 4 do plano da adequação das camadas). As regras dos canais e os prazos vêm da lei e dos sites oficiais, em `estrutura/canais-reclamacao.json`, e cada seção diz quais dispositivos mostra em `lei`. Onde o texto toca o que a tese diz, o trecho vem com a página, como no resto do site. Rascunho do Claude, à espera da revisão final do autor.
+Página da Informação com os caminhos de reclamação fora da plataforma. Acréscimo posterior, de 08/11/2026, por ordem do autor de 05/11/2026 (item 4 do plano da adequação das camadas). As regras dos canais e os prazos vêm da lei e dos sites oficiais, em `estrutura/canais-reclamacao.json`, e cada seção diz quais dispositivos mostra em `lei`. Onde o texto toca o que a tese diz, o trecho vem com a página, como no resto do site. Rascunho do Claude, à espera da revisão final do autor. A seção crianca, sobre risco a crianças e adolescentes, é de 02/12/2026, por ordem do autor, com os canais lidos nas páginas oficiais pelo navegador.
 
 Regras. As mesmas da Informação. Segunda pessoa, nada de dois pontos, ponto e vírgula ou travessão, nenhuma menção a tese ou autor no texto, nenhum imperativo e nenhuma frase acima de 37 palavras. Nenhum caminho é garantia de resultado.
 
@@ -77,6 +77,20 @@ Quando o mesmo problema atinge muita gente porque nasce do próprio desenho do s
 > Em ambientes de plataforma, a fonte lesiva pode residir no próprio desenho do regime de fornecimento, de modo que a unidade do problema não decorre primariamente da repetição empírica de episódios, mas da permanência de uma estrutura única, reiterável e funcionalmente expansiva de produção de perda, opacidade e assimetria. (p. 774)
 
 lei: cdc-5, cdc-82
+
+### crianca Quando há risco para uma criança ou um adolescente, a quem recorrer?
+
+Quando o problema é a forma como o serviço protege crianças e adolescentes, como uma conferência de idade fraca ou ausente, a denúncia pode ir à Agência Nacional de Proteção de Dados. Ela é a autoridade que fiscaliza o Estatuto Digital da Criança e do Adolescente.
+
+> “Art. 1º Este Decreto [...] designa a Agência Nacional de Proteção de Dados - ANPD como autoridade administrativa autônoma [...]. (p. 547)
+
+Antes, a reclamação vai à própria empresa. A ANPD junta as denúncias para planejar a fiscalização e, em regra, não responde caso a caso, salvo situações graves que atingem muita gente.
+
+Se há crime, como abuso, exploração ou aliciamento de criança ou adolescente, o caminho é outro. O caso vai à polícia e pode ir também ao Disque 100, que é gratuito, funciona dia e noite e encaminha a denúncia aos órgãos de proteção.
+
+Imagem íntima de criança ou adolescente não se guarda nem se repassa, nem como prova. Guardar já é crime, e quem encontra uma imagem assim leva o caso às autoridades sem copiar o arquivo.
+
+lei: anpd-eca, disque-100, eca-241b
 
 ### guardar O que levar em qualquer caminho?
 

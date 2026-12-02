@@ -23,7 +23,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.23"
+VERSAO = "0.24"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -47,6 +47,7 @@ VERSOES = [
     ("0.21", "24/11/2026", "Segunda grande adição posterior à defesa. A página Se a plataforma vai embora, quanto tempo ela deve dar? traz a autometria, a régua das escolhas do fornecedor, com a vinculação contratual e a vinculação material do encerramento, e as marcas de acréscimo passam a ser só a data, com a explicação ao passar o mouse."),
     ("0.22", "25/11/2026", "Entra a seção Casos comentados, notícias sobre plataformas lidas pelo direito brasileiro, com o fato confirmado separado da versão que circula. O primeiro caso é o da impressora da HP que recusa cartuchos depois de atualizada."),
     ("0.23", "29/11/2026", "Terceira grande adição posterior à defesa. A página Isso já vale na Justiça? diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Uma faixa de aviso leva a ela de todas as páginas."),
+    ("0.24", "02/12/2026", "Entra a porta Confiei no que a plataforma me mostrou, com dois problemas novos, o perfil enganoso e a criança num serviço só para adultos. O segundo caso comentado trata da conferência de idade num aplicativo de encontros, e a Legislação e a página Como reclamar ganham o Estatuto Digital e os canais de proteção de crianças e adolescentes."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
@@ -1152,7 +1153,7 @@ def carregar_como_reclamar():
     if not arq.exists() or not canais_arq.exists():
         return {}
     canais = json.loads(canais_arq.read_text(encoding="utf-8"))
-    d = {"titulo": "", "abertura": [], "secoes": [], "acesso": canais["acesso"],
+    d = {"titulo": "", "abertura": [], "secoes": [], "acesso": canais["acesso"], "ampliado": canais.get("ampliado"),
          "leis": {x["id"]: x for x in canais["dispositivos"]}, "servicos": {x["id"]: x for x in canais["servicos"]}}
     atual = None
     for linha in arq.read_text(encoding="utf-8").splitlines():
@@ -1258,12 +1259,20 @@ def lista_problemas(slugs, prefixo, classe="partes-curtas"):
 FAMILIAS_PROBLEMAS = [
     ("Perdi o acesso", ["conta-bloqueada", "presente-retirado", "jogo-encerrado"]),
     ("O que comprei mudou", ["item-alterado", "servico-piorou", "so-licenca", "exclusivo-voltou", "moeda", "promessa", "programa-no-aparelho"]),
-    ("Fui empurrado a pagar", ["sorteio", "pressa", "regras-escondidas", "crianca", "loja-virtual"]),
+    ("Fui empurrado a pagar", ["sorteio", "pressa", "regras-escondidas", "crianca"]),
     ("Quero sair e levar o que é meu", ["sair", "historia-perdida"]),
     ("A plataforma decide sobre mim sem explicar", ["rede-social", "assistente", "trabalho-por-app", "vendo-na-plataforma"]),
+    # Porta acrescentada em 02/12/2026, por ordem do autor, para os sinais de confiança que a plataforma produz e diz conferir.
+    # A loja virtual veio de Fui empurrado a pagar, porque o problema dela é a vitrine em que se confia.
+    ("Confiei no que a plataforma me mostrou", ["perfil-falso", "servico-adulto", "loja-virtual"]),
     ("Provar e reclamar", ["prova", "reclamacao-some", "muita-gente"]),
 ]
-FAMILIA_ID = ["acesso", "mudou", "empurrado", "sair", "decide", "comum"]
+FAMILIA_ID = ["acesso", "mudou", "empurrado", "sair", "decide", "confiei", "comum"]
+# Problemas escritos depois da adequação das camadas. A página leva a marca de acréscimo na sobrelinha.
+PROBLEMAS_ACRESCIMO = {
+    "perfil-falso": ("02/12/2026", "Acréscimo posterior, de 2 de dezembro de 2026."),
+    "servico-adulto": ("02/12/2026", "Acréscimo posterior, de 2 de dezembro de 2026."),
+}
 
 
 def familia_do_problema(p):
@@ -1350,7 +1359,8 @@ def gerar_problemas():
         outros = (f'<section class="ext outros-problemas"><p class="rotulo-ext">Outros problemas parecidos</p>{lista_problemas(p["relacionados"], prefixo)}'
                   f'<p class="ver-direitos"><a href="{prefixo}problemas/">Todos os problemas</a></p></section>') if p["relacionados"] else ""
         corpo = (f'<article class="folha problema-pagina">'
-                 f'<p class="sobrelinha-ext"><a href="{prefixo}direitos/">Seus direitos</a> · <a href="{prefixo}problemas/">Por problema</a></p>'
+                 f'<p class="sobrelinha-ext"><a href="{prefixo}direitos/">Seus direitos</a> · <a href="{prefixo}problemas/">Por problema</a>'
+                 + (" · " + marca_acrescimo(*PROBLEMAS_ACRESCIMO[p["slug"]]) if p["slug"] in PROBLEMAS_ACRESCIMO else "") + '</p>'
                  f'<header class="folha-cabeca ext-cabeca"><h1>{esc(p["titulo"])}</h1></header>'
                  f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in p["abertura"]) + expansao(p["citacoes"], prefixo) + "</section>"
                  + proprio + "".join(blocos) + direitos + (no_percurso if partes else "") + cuidado_html(prefixo) + outros
@@ -1377,6 +1387,10 @@ def gerar_como_reclamar():
     prefixo = "../"
     ano, mes, dia = C["acesso"].split("-")
     data = f'{int(dia)} de {MESES[int(mes) - 1]} de {ano}'
+    amplia = ""
+    if C.get("ampliado"):
+        a2, m2, d2 = C["ampliado"].split("-")
+        amplia = f' e ampliada em {int(d2)} de {MESES[int(m2) - 1]} de {a2}'
 
     def fontes_html(ids):
         partes = []
@@ -1387,9 +1401,12 @@ def gerar_como_reclamar():
                               f'<p class="fonte-lei">{esc(l["lei"])}, no <a href="{l["fonte"]}">site do Planalto</a></p></details>')
             else:
                 v = C["servicos"][i]
+                # Desde 02/12/2026 cada serviço pode nomear as próprias fontes, com a preposição, em fontes_nomes.
+                nomes = v.get("fontes_nomes") or [["do", v["nome"]], ["do", "Ministério da Justiça"]]
                 partes.append(f'<details class="lei-texto"><summary>As regras do {esc(v["nome"])}</summary><ul>'
                               + "".join(f"<li>{esc(r)}</li>" for r in v["regras"]) + "</ul>"
-                              + f'<p class="fonte-lei">Nas páginas oficiais do <a href="{v["fontes"][0]}">{esc(v["nome"])}</a> e do <a href="{v["fontes"][1]}">Ministério da Justiça</a></p></details>')
+                              + '<p class="fonte-lei">Nas páginas oficiais ' + " e ".join(
+                                  f'{prep} <a href="{u}">{esc(n)}</a>' for (prep, n), u in zip(nomes, v["fontes"])) + '</p></details>')
         return "".join(partes)
 
     secoes = "".join(
@@ -1400,13 +1417,13 @@ def gerar_como_reclamar():
              f'<p class="sobrelinha-ext"><a href="{prefixo}direitos/">Seus direitos</a> · <a href="{prefixo}problemas/">Por problema</a></p>'
              f'<header class="folha-cabeca ext-cabeca"><h1>{esc(C["titulo"])}</h1></header>'
              f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in C["abertura"])
-             + f'<p class="nota-acrescimo">Informação acrescentada em {data}, a partir da lei e dos canais oficiais.'
+             + f'<p class="nota-acrescimo">Informação acrescentada em {data}{amplia}, a partir da lei e dos canais oficiais.'
              + '<span class="ciencia"> É acréscimo posterior à tese, que não trata dos canais de reclamação.</span></p></section>'
              + secoes
              + saidas_html([("Qual é o seu problema?", f"{prefixo}problemas/"), ("Seus direitos", f"{prefixo}direitos/"), ("Siga a skin desde a compra", f"{prefixo}caminho/")])
              + "</article>")
     jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": C["titulo"], "inLanguage": "pt-BR", "url": f"{BASE}/como-reclamar/",
-              "dateModified": C["acesso"], "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
+              "dateModified": C.get("ampliado") or C["acesso"], "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
     destino = SAIDA / "como-reclamar"
     destino.mkdir(parents=True, exist_ok=True)
     (destino / "index.html").write_text(
@@ -1576,6 +1593,13 @@ for _id, _l in (AVISO or {}).get("leis", {}).items():
     if _curto and _m:
         LEIS_EXTRAS.setdefault((_curto, int(_m.group(1))), {"tipo": "planalto", "texto": list(_l["linhas"]), "fonte": _l["fonte"],
                                                             "data": DATA_AVISO_CURTA, "artigo": _m.group(1), "parcial": "[...]" in " ".join(_l["linhas"])})
+# Artigos que os acréscimos usam e que não vieram por uma página com bloco de lei próprio, como o caso comentado do aplicativo
+# de encontros, de 02/12/2026. Texto do Planalto copiado pelo navegador, em estrutura/leis-planalto-acrescimos.json, com a data da cópia.
+_ACRESCIMOS_LEI = RAIZ / "estrutura" / "leis-planalto-acrescimos.json"
+if _ACRESCIMOS_LEI.exists():
+    for _a in json.loads(_ACRESCIMOS_LEI.read_text(encoding="utf-8"))["artigos"]:
+        LEIS_EXTRAS.setdefault((_a["lei"], int(_a["artigo"]) if _a["artigo"].isdigit() else _a["artigo"]),
+                               {"tipo": "planalto", "texto": list(_a["texto"]), "fonte": _a["fonte"], "data": _a["data"], "artigo": _a["artigo"]})
 
 
 def faixa_aviso(prefixo, caminho):
@@ -1732,6 +1756,13 @@ AMPLIACOES = [
      "paginas": ["problemas/programa-no-aparelho/", "problemas/servico-piorou/", "problemas/regras-escondidas/", "doutrina/equivalencia/",
                  "doutrina/ilicito/", "conceitos/equivalencia-de-valor-funcional/", "conceitos/teleologia-abusiva/",
                  "conceitos/ilicito-de-arquitetura/", "doutrina/propriedade-intelectual/"]},
+    {"id": "caso-grindr-idade", "href": "casos/grindr-idade/", "ancora": "", "data": "02/12/2026", "explica": "Caso comentado em 2 de dezembro de 2026.",
+     "leigo": "O aplicativo diz que só entra adulto. Quem confere a idade de quem está lá?",
+     "nome": "Caso comentado, a conferência de idade no aplicativo de encontros",
+     "frase": "A confiança produzida pelo desenho, a frequência da conferência como escolha de arquitetura e o risco que o fornecedor organiza.",
+     "paginas": ["problemas/perfil-falso/", "problemas/servico-adulto/", "problemas/crianca/", "problemas/loja-virtual/",
+                 "plataformas/administracao-de-confianca/", "plataformas/infraestrutura-e-intermediacao/", "doutrina/vulnerabilidade/",
+                 "doutrina/prova/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/"]},
 ]
 
 
@@ -1952,10 +1983,12 @@ def gerar_casos():
                  f'<header class="folha-cabeca ext-cabeca"><h1>{esc(c["titulo"])}</h1></header>'
                  f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in c["abertura"]) + '</section>'
                  + "".join(_secao_caso(x, prefixo) for x in c["secoes"])
-                 + saidas_html([(COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/"),
-                                ("O serviço exige um programa que roda no meu aparelho. Posso questionar?", f"{prefixo}problemas/programa-no-aparelho/"),
-                                ("O serviço piorou, e o preço continua o mesmo. Posso reclamar?", f"{prefixo}problemas/servico-piorou/"),
-                                ("Todos os problemas", f"{prefixo}problemas/")])
+                 # Os problemas do mesmo assunto vêm do campo problemas do bloco meta de cada caso, desde 02/12/2026.
+                 + saidas_html([(COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")]
+                               + [(PROBLEMAS[s]["titulo"], f"{prefixo}problemas/{s}/")
+                                  for s in (x.strip() for x in c["meta"].get("problemas", "programa-no-aparelho, servico-piorou").split(","))
+                                  if s in PROBLEMAS]
+                               + [("Todos os problemas", f"{prefixo}problemas/")])
                  + saidas_html(outros, "Outros casos")
                  + "</article>")
         desc = c["meta"].get("resumo") or c["abertura"][0]
@@ -2742,7 +2775,7 @@ def gerar_inicio():
                 f'<p class="porta-mais"><a href="problemas/#porta-{fid}">{"Ver os " + str(n) + " casos" if n > 1 else "Ver o caso"}</a></p></article>')
     portas_perda = (f'<section class="portas portas-perda-secao" aria-labelledby="perda-titulo">'
                     f'<h2 class="portas-titulo" id="perda-titulo"><span class="em-modo modo-0">Comece pelo que aconteceu</span><span class="em-modo modo-1">Os conflitos, pela perda</span><span class="em-modo modo-2">Os casos, agrupados pela perda</span></h2>'
-                    f'<div class="portas-grade grade-perda">{"".join(porta_perda(i) for i in range(6))}</div></section>')
+                    f'<div class="portas-grade grade-perda">{"".join(porta_perda(i) for i in range(len(FAMILIAS_PROBLEMAS)))}</div></section>')
     def chamada(campo_, modo):
         return (f'<span class="em-modo {modo}">' + "".join(f'<span class="chamada-linha">{esc(f)}</span> ' for f in re.split(r"(?<=[.!?])\s+", ext_texto("inicio", campo_))).strip() + '</span>')
     # A capa da Informação mostra o problema antes das portas, em quatro passos. Por ordem do autor de 17/11/2026,

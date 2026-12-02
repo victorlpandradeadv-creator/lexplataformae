@@ -2277,5 +2277,104 @@
   "natureza": "protegida",
   "arquivo": "20260222053632",
   "distancia_dias": -7
+ },
+ {
+  "url": "https://help.grindr.com/hc/en-us/articles/47133656615827-Age-Assurance-on-Grindr",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "termos",
+  "arquivo": "20260223225339",
+  "distancia_dias": -282
+ },
+ {
+  "url": "https://www.grindr.com/blog/keeping-minors-off-grindr",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20261014043723",
+  "distancia_dias": -49
+ },
+ {
+  "url": "https://www.grindr.com/blog/our-commitment-to-addressing-online-harms",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20260711113150",
+  "distancia_dias": -144
+ },
+ {
+  "url": "https://olhardigital.com.br/2026/02/20/internet-e-redes-sociais/grindr-tera-verificacao-de-idade-para-usuarios-no-brasil/",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20260325103840",
+  "distancia_dias": -252
+ },
+ {
+  "url": "https://www.acessa.com/noticias/2026/02/311114-grindr-comeca-a-exigir-verificacao-de-idade-para-usuarios-no-brasil.html",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20260617191723",
+  "distancia_dias": -168
+ },
+ {
+  "url": "https://canaltech.com.br/apps/grindr-exigira-confirmacao-de-idade-no-brasil-em-breve-veja-como-vai-funcionar/",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20260404065338",
+  "distancia_dias": -242
+ },
+ {
+  "url": "https://canaltech.com.br/apps/tinder-vai-exigir-verificacao-facial-para-novos-cadastros-entenda/",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20251208115542",
+  "distancia_dias": -359
+ },
+ {
+  "url": "https://www.uber.com/pt-BR/blog/selfies-aumentar-seguranca/",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "protegida",
+  "arquivo": "20220117051458",
+  "distancia_dias": -1780
+ },
+ {
+  "url": "https://help.grindr.com/hc/en-us/articles/1500005257961-Accessing-your-personal-data",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "termos",
+  "arquivo": "20261125022027",
+  "distancia_dias": -7
+ },
+ {
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/eca-digital/mecanismos-confiaveis-de-afericao-de-idade-orientacoes-preliminares.pdf",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "oficial",
+  "arquivo": "20261118100036",
+  "distancia_dias": -14
+ },
+ {
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/eca-digital/denuncias-eca-digital",
+  "acesso": "2026-12-02",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/grindr-idade.md",
+  "natureza": "oficial",
+  "arquivo": "20261109044258",
+  "distancia_dias": -23
  }
 ]

@@ -1,6 +1,6 @@
 # Por problema
 
-Páginas da Informação para quem chega com um problema concreto. São o centro da camada desde a adequação das camadas de 05/11/2026. Cada página responde ao que a pessoa vive e diz se é o caso dela, o que guardar, o que pedir, a quem recorrer e onde a proteção para. Escritas entre 03/11 e 09/11/2026, as de 09/11 por escritores em esforço médio, à espera da revisão final do autor.
+Páginas da Informação para quem chega com um problema concreto. São o centro da camada desde a adequação das camadas de 05/11/2026. Cada página responde ao que a pessoa vive e diz se é o caso dela, o que guardar, o que pedir, a quem recorrer e onde a proteção para. Escritas entre 03/11 e 09/11/2026, as de 09/11 por escritores em esforço médio, à espera da revisão final do autor. As páginas perfil-falso e servico-adulto são acréscimo posterior, de 02/12/2026, por ordem do autor, para a porta Confiei no que a plataforma me mostrou, e levam a marca de acréscimo pela lista `PROBLEMAS_ACRESCIMO` do gerador.
 
 Formato. Cada página começa com `## <slug>`, com `### titulo`, `### abertura` (duas frases, com os trechos que condensa), os campos `### caso`, `### guardar`, `### pedir`, `### quem` e `### limite`, cada um com a sua pergunta no próprio cabeçalho, como em `### guardar Que telas valem a pena guardar?`, e `### percurso` (as partes que contam mais), `### direitos` (as letras de Seus direitos) e `### relacionados`. Os trechos com > ficam logo depois do parágrafo que sustentam e só aparecem na Ciência. O campo quem leva sozinho à página Como reclamar.
 
@@ -1649,7 +1649,7 @@ b, c, h
 
 ### relacionados
 
-sorteio, pressa, moeda, conta-bloqueada
+servico-adulto, sorteio, pressa, moeda, conta-bloqueada
 
 ## assistente
 
@@ -2153,3 +2153,178 @@ h, i, g, e
 ### relacionados
 
 reclamacao-some, conta-bloqueada, prova
+
+## perfil-falso
+
+### titulo
+
+Confiei em quem o aplicativo me mostrou, e não era quem parecia. A plataforma responde?
+
+### abertura
+
+Num aplicativo de encontros, numa rede ou numa loja virtual, você decide em quem confiar pelo que a plataforma mostra, como a foto, a idade, o selo de verificado ou a nota. Quando a plataforma escolhe esses sinais e diz que os confere, a confiança que eles criam faz parte do serviço, e a falha deles não pode ficar só com você.
+
+> O usuário não consome apenas acesso, utilidade, conteúdo ou desempenho. Consome um ambiente que se apresenta como inteligível, assistivo, responsivo e, em alguma medida, digno de crédito prático. Essa confiança não precisa assumir a forma solene de garantia expressa para produzir efeitos jurídicos relevantes. (p. 781)
+> O CDC protege também a confiança despertada pelo modo de organização do serviço, pelas funcionalidades colocadas à disposição do mercado e pelas expectativas legítimas criadas em torno da adequação do sistema. (p. 615)
+> O risco da frustração do sistema de pagamento e verificação não pode ser suportado exclusivamente pelo consumidor. (p. 616)
+
+### caso Como saber se a confiança veio do próprio aplicativo?
+
+Você não tem como conferir sozinho se a foto é da pessoa, se a idade é verdadeira ou se a nota foi merecida. Quem pode conferir é a plataforma, que guarda os cadastros, as conferências e as denúncias, e é por isso que o sinal dela pesa.
+
+> A vulnerabilidade semiótica descreve, nesse plano, uma perda estrutural de capacidade de verificação, e não um defeito de atenção do consumidor. (p. 281)
+
+Confiar nesses sinais não é ingenuidade. Quando o aplicativo anuncia que confere a idade ou a identidade e mostra o resultado como um selo ou como uma regra de entrada, a confiança foi produzida por ele, pelo desenho que ele escolheu.
+
+> Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
+> A vulnerabilidade não decorre de ingenuidade privada, mas da ausência de demarcação comunicacional robusta entre o que era admitido, tolerado, oficial ou proibido. (p. 612)
+
+O sinal de alerta aparece quando a conferência anunciada não confere o que parece. Ela pode acontecer uma vez só e valer para sempre, pode não comparar a pessoa conferida com as fotos do perfil, ou as denúncias podem não levar a lugar nenhum.
+
+> Do mesmo modo, segurança não deve ser lida como mera prudência individual, mas como autoproteção em ambiente no qual a assimetria informacional é regra e no qual a própria plataforma define o padrão do que conta como conduta segura, risco aceitável e resposta a incidentes. Em termos jurídicos, isso desloca o centro do problema para a configuração do risco pelo fornecedor, por desenho de fluxos, políticas internas, padrões de autenticação e rotinas de verificação e contestação. (p. 384)
+
+### guardar Que registros ajudam a mostrar o que o aplicativo mostrava?
+
+Vale guardar o perfil como ele aparecia, com a foto, a idade, o selo e a data, e as telas em que o aplicativo promete conferir quem está ali. As regras e as páginas de ajuda sobre verificação também contam, porque mostram o que foi prometido.
+
+> Não basta examinar o produto final adquirido ou o conteúdo individual removido, priorizado ou ocultado. É necessário reconstruir a arquitetura da experiência. Isso inclui, conforme o caso, a forma de apresentação das ofertas, a distinção entre resultados orgânicos e pagos, o papel de avaliações e reputações, a integração entre visibilidade e logística, os sinais de confiabilidade fornecidos pela interface, o contexto de aparição do conteúdo, os critérios de moderação relevantes e os mecanismos pelos quais a plataforma induz percepção de mercado, de consenso ou de prioridade. (p. 763)
+
+Também ajudam a conversa, as denúncias que você fez, com data e protocolo, e cada resposta da empresa. O resto, como os dados do cadastro e o que a conferência apurou, fica com a plataforma, e quando a dúvida depende desses registros a lei pode pôr nela o dever de mostrá-los.
+
+> Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
+
+Imagem íntima de criança ou adolescente é diferente. Ela não se guarda nem se repassa, nem como prova, porque guardar já é crime, e o caminho é levar o caso às autoridades.
+
+### pedir O que se pode pedir de quem mostrou o sinal?
+
+Dá para pedir que a empresa explique o que a conferência de fato confere, com que frequência e o que acontece com as denúncias. Ela não precisa abrir os sistemas, mas precisa tornar compreensível o critério que separa o perfil conferido do resto.
+
+> A auditabilidade aberta exige verificabilidade institucional mínima sobre os critérios relevantes de apresentação, priorização, moderação, reputação e circulação, sem que isso implique abertura irrestrita de sistemas internos. (p. 764)
+
+Quando a falha do sinal causou prejuízo, como um golpe ou uma exposição, cabe discutir se o serviço ofereceu a segurança que se podia esperar dele. A conversa não para em quem enganou você, porque o risco que a plataforma conhece e organiza pode entrar na conta dela.
+
+> Quando o fornecedor já conhece a fragilidade do ecossistema transacional, não pode tratar seus efeitos como se fossem culpa residual do consumidor ou acidente totalmente exógeno à atividade. O risco passa a integrar o círculo profissional da própria operação econômica. (p. 611)
+> A distinção é importante porque o CDC já separa, em sua arquitetura, a tutela da segurança e a tutela da adequação. Se o núcleo do problema estiver na fruição rebaixada, a lente principal será a do vício. Se estiver na produção de risco ou dano intolerável em dimensão pessoal, a hipótese se desloca para a lógica do defeito. (p. 676)
+
+Se o problema se repete com muita gente, o pedido pode mirar a correção do próprio desenho, para que a conferência passe a conferir de verdade.
+
+### quem A quem levar a reclamação?
+
+O primeiro endereço é a própria plataforma, pelo canal de denúncia e pelo atendimento, por escrito e com as telas salvas. Se ela não resolver, o Procon, o Consumidor.gov.br e o Juizado continuam ao seu alcance.
+
+> A plataforma não apenas participa de um ambiente regulatório fluido, pois ela própria o desenha, organiza suas portas de entrada, define critérios de permanência, estrutura sistemas de denúncia, moderação e reputação, administra fluxos de prova e executa sanções imediatas por meios técnicos e contratuais articulados. (p. 366)
+
+Se houve golpe, ameaça ou outro crime, o caso também vai à polícia. Se a pessoa do outro lado podia ser criança ou adolescente, há canais próprios para isso, como o Disque 100.
+
+Quando a mesma falha atinge todo mundo que usa o aplicativo, a resposta pode ser coletiva, pelos órgãos de defesa do consumidor e pelo Ministério Público.
+
+> A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
+
+### limite Quando a plataforma não responde pelo perfil enganoso?
+
+A plataforma não garante a honestidade de cada pessoa que usa o serviço. Moderar e conferir dentro de um critério razoável não vira ilícito só porque alguém conseguiu enganar o sistema.
+
+> No consumo por plataformas, a opacidade e a linguagem técnica facilitam tanto a retórica do “não é possível saber” quanto a retórica do “isso é obviamente abusivo”, e é por isso que a categoria precisa bloquear esse curto-circuito ao impor critérios verificáveis. Esses critérios também precisam carregar uma borda negativa inequívoca, uma vez que a categoria não se ativa por preferências de interface, desconfortos ordinários de uso ou simples atualização funcional, e não transforma o exercício regular de curadoria ou moderação, por si só, em ilícito. (p. 421)
+
+A pergunta é se o sinal que a plataforma mostrou e disse conferir era conferível, se havia meios razoáveis de fazer melhor e se ela agiu quando foi avisada. Um golpe que nasceu fora do aplicativo, sem nenhum sinal dele, tende a ficar com as regras comuns.
+
+> Torna-se necessário examinar, em chave de OIC, se houve informação adequada sobre a natureza da intermediação, se a distinção entre prioridade orgânica e prioridade patrocinada foi materialmente inteligível, se a reputação exibida era funcionalmente verificável, se a opacidade dos critérios comprometeu comparabilidade relevante e se a própria interface produziu enganosidade, obscurecimento ou assimetria estrutural incompatível com o regime consumerista. (p. 764)
+> O quinto limite é o caso em que o núcleo do conflito é outro, como vício pontual clássico, cobrança indevida, publicidade enganosa localizada ou inadimplemento específico de oferta. Nessas hipóteses, a dogmática consumerista comum tende a resolver o litígio sem ganho real em mobilizar o OIC. (p. 435)
+
+### percurso
+
+o-desenho, a-lei, a-resposta
+
+### direitos
+
+b, d, h, i
+
+### relacionados
+
+servico-adulto, loja-virtual, prova, muita-gente
+
+## servico-adulto
+
+### titulo
+
+Meu filho ou minha filha entrou num serviço só para adultos. O que a lei diz?
+
+### abertura
+
+Aplicativos de encontros, sites de apostas e outros serviços só para maiores de 18 anos dizem que não aceitam menores, mas crianças e adolescentes conseguem entrar. Para o que é impróprio ou proibido a menores de 18 anos, a lei exige desde março de 2026 medidas eficazes para barrar a entrada, sem aceitar só a palavra de quem se cadastra.
+
+> O Estatuto Digital da Criança e do Adolescente reforça esse diagnóstico ao explicitar, em outra frente normativa, que o ambiente digital não é neutro e que os fornecedores estão sujeitos a deveres positivos de prevenção, proteção, informação e segurança. (p. 545)
+> O recorte por menores funciona, assim, como gatilho institucional para tornar visíveis assimetrias de compreensão e de capacidade de contestação em ambientes governados por arquitetura. (p. 494)
+
+### caso Como saber se o serviço tinha o dever de barrar a entrada?
+
+A regra mais dura vale para o que é impróprio ou proibido a menores, como a pornografia e o que outra lei já proíbe a eles, como as apostas. Nesses serviços, a lei pede conferência confiável da idade a cada acesso e não aceita a idade apenas declarada.
+
+Se um aplicativo de encontros que se declara só para adultos entra nessa regra é uma questão ainda em aberto. Mas ele não fica fora da lei, que também alcança os serviços que crianças e adolescentes provavelmente acessam, mesmo sem ser feitos para eles.
+
+A lei descreve esse acesso provável pela atração que o serviço exerce sobre esse público, pela facilidade de entrar e pelo risco que ele oferece, sobretudo quando foi feito para interação entre usuários. Esses serviços precisam prevenir, desde o desenho, o contato de crianças e adolescentes com exploração e abuso sexual.
+
+> O Estatuto Digital da Criança e do Adolescente reforça esse diagnóstico ao explicitar, em outra frente normativa, que o ambiente digital não é neutro e que os fornecedores estão sujeitos a deveres positivos de prevenção, proteção, informação e segurança. O próprio conteúdo material do melhor interesse da criança e do adolescente, nesse contexto, já abrange privacidade, segurança, saúde mental e física, acesso à informação, liberdade de participação na sociedade e bem-estar. (p. 545)
+
+Nesses casos, a empresa precisa de mecanismos próprios para impedir o acesso indevido, sem depender só da loja de aplicativos ou do sistema do celular. E todos na cadeia respondem juntos pela proteção integral, de modo que o dever de um não apaga o do outro.
+
+### guardar Que registros ajudam a família?
+
+Vale anotar o nome do serviço, desde quando ele estava no aparelho e como foi a entrada, se pediu só a data de nascimento, uma selfie ou um documento. As telas das regras de idade e das promessas de segurança também ajudam, porque mostram o que o serviço dizia fazer.
+
+> A primeira fonte de lastro são trilhas de interface e fluxo decisório: capturas de tela datadas, gravações de tela, telas de compra, aceite, upgrade, confirmação, mensagens sobre raridade, equivalência, tempo restante, desconto, evento ou alteração. O relevante aí não é a memória subjetiva do usuário, mas a arquitetura efetivamente apresentada. (p. 607)
+
+Conversas que mostram risco ou abuso pedem outro cuidado. Imagem íntima de criança ou adolescente não se guarda nem se repassa, nem como prova, e o caso vai às autoridades, que podem pedir os registros à empresa.
+
+Os registros que mais pesam, como a conferência feita, as denúncias recebidas e o histórico da conta, ficam com a empresa. A família não precisa reconstruí-los sozinha.
+
+> Nesses cenários, exigir prova exaustiva da parte vulnerável como se as condições de produção do litígio fossem simétricas significa, na prática, premiar o controle privado da obscuridade. (p. 735)
+
+### pedir O que a família pode exigir do serviço?
+
+A família pode pedir que a conta seja encerrada e que a empresa explique como a entrada aconteceu, o que a conferência de idade confere e o que foi feito com as denúncias. Os dados coletados para conferir a idade só podem servir para isso, e a lei proíbe usá-los para qualquer outro fim.
+
+> A auditabilidade aberta exige verificabilidade institucional mínima sobre os critérios relevantes de apresentação, priorização, moderação, reputação e circulação, sem que isso implique abertura irrestrita de sistemas internos. (p. 764)
+
+Se houve dano, a criança e a família podem ser protegidas como consumidoras, mesmo sem ter contratado nada, porque a lei do consumidor equipara ao consumidor todas as vítimas de um serviço defeituoso. O dano não precisa ser só de dinheiro.
+
+> O CDC já oferece gramática suficiente para reconhecer que a lesão pode atingir qualidade de vida, confiança e integridade prática da experiência de consumo, e não apenas o bolso em sentido estreito. (p. 539)
+> A distinção é importante porque o CDC já separa, em sua arquitetura, a tutela da segurança e a tutela da adequação. Se o núcleo do problema estiver na fruição rebaixada, a lente principal será a do vício. Se estiver na produção de risco ou dano intolerável em dimensão pessoal, a hipótese se desloca para a lógica do defeito. (p. 676)
+
+Quando o problema está na porta de entrada, ele atinge todas as crianças que passam por ela. Por isso a correção pode valer para todas, por ação coletiva ou pela fiscalização pública.
+
+> A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
+
+### quem A quem a família pode recorrer?
+
+O primeiro endereço é a própria empresa, por escrito e com protocolo, pedindo o encerramento da conta e a explicação de como a entrada aconteceu. Quem oferece esses serviços no Brasil precisa manter aqui um representante legal com poderes para receber citações.
+
+> O estatuto impõe deveres concretos de retirada de conteúdo violador de direitos e exige representante legal no país com poderes para receber citações, enquanto o decreto regulamentador designa autoridade administrativa, prevê ordens de bloqueio e aciona inclusive a camada infraestrutural técnica do ambiente digital por meio de articulação com Anatel e CGI.br. (p. 547)
+
+Se o serviço não confere a idade direito, a denúncia pode ir à Agência Nacional de Proteção de Dados, que fiscaliza o Estatuto Digital. Ela usa as denúncias para planejar a fiscalização e, em regra, não responde a cada caso.
+
+> “Art. 1º Este Decreto [...] designa a Agência Nacional de Proteção de Dados - ANPD como autoridade administrativa autônoma [...]. (p. 547)
+
+Se há abuso, exploração ou ameaça, o caso vai à polícia e ao Disque 100, que é gratuito e funciona dia e noite.
+
+### limite Até onde vai o dever do serviço?
+
+Nenhuma conferência é perfeita, e a lei não pede o impossível. Ela pede medidas eficazes e proporcionais ao risco, e a pergunta é se o serviço fez o que estava ao seu alcance, considerando o que ele oferece e para quem.
+
+A lei também não tira o papel da família. Pais e responsáveis continuam tendo de agir para impedir a exposição, e o controle dos pais no celular e na loja de aplicativos ajuda, mas o dever da família não apaga o da empresa.
+
+> O enquadramento setorial ajuda a ver o mercado; não basta para controlar a governança. (p. 548)
+
+A responsabilidade penal de quem cometeu um crime segue regras próprias e não é tratada aqui.
+
+### percurso
+
+a-lei, o-desenho
+
+### direitos
+
+b, h, i
+
+### relacionados
+
+crianca, perfil-falso, prova, muita-gente

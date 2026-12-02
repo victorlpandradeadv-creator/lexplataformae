@@ -1815,6 +1815,38 @@ Gerada com o gerador de imagens do Canva pelo Claude, em 17/11/2026, a partir do
 
 publicada
 
+## porta-confiei
+
+### pagina
+
+Página inicial, cartão Confiei no que a plataforma me mostrou, no alto, na largura do cartão. Decorativa, sem legenda e com texto alternativo vazio no site. Porta acrescentada em 02/12/2026, por ordem do autor.
+
+### formato
+
+4 x 3
+
+### prioridade
+
+A
+
+### ideia
+
+À porta de um café, uma pessoa segura um cartão de perfil com foto e selo de verificado e olha para quem acabou de chegar, que não se parece com a foto. No balcão, em tracejado, a câmera e a lupa da conferência que o cartão promete.
+
+> Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
+
+### alt
+
+Uma pessoa segura um cartão de perfil com selo de verificado diante de alguém que não se parece com a foto.
+
+### producao
+
+Ilustração editorial em gravura a nanquim, traço fino e hachura discreta, sobre papel creme (#faf6ef), com fundo opaco. Uma só cor além do preto, o azul Klein chapado (#002fa7). O azul marca só o selo de verificado no cartão, e nada mais. Estruturas escondidas em linhas tracejadas cinza (#615953). Nenhuma letra, número, logotipo, marca, interface real ou personagem conhecido. Telas mostram só ícones e linhas. Pessoas comuns, de idades e corpos variados, sem rosto detalhado. Formato 4:3, 1200 por 900 pixels, muito espaço livre, nada colado às bordas. Arquivo WebP de até 250 KB. Siga o traço das imagens de referência anexas, familia-produtividade-gig-economy.webp e parte-o-desenho.webp. Cena. Uma pessoa adulta, à porta de um café, segura na mão um cartão de perfil com uma foto e um selo de verificado. Diante dela está alguém de aparência bem diferente da foto do cartão. A pessoa olha do cartão para quem chegou. No balcão do café, em linhas tracejadas, uma câmera e uma lupa voltadas para o cartão, como a conferência que deveria ter acontecido. Versão escura desenhada na mesma geometria, sobre o papel escuro do site, com o traço claro e o mesmo azul. Evitar. Crianças, beijo, cama, cena romântica, aplicativo reconhecível, polícia. A armadura do site não aparece.
+
+### estado
+
+encomendada
+
 ## porta-comum
 
 ### pagina

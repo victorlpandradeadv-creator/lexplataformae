@@ -54,6 +54,12 @@ O alcance caiu, a regra do aplicativo mudou ou a loja puniu sem dizer por quê. 
 > A alteração de regra, o rebaixamento de alcance ou a suspensão sequer se transformam em objeto verificável e disputável no próprio sistema. (p. 381)
 > O que decide é a estrutura real da sujeição, não a aparência contratual de horizontalidade. (p. 780)
 
+### porta-confiei
+
+O perfil, o selo de verificado, a nota ou a ordem da vitrine fizeram você confiar, e o que estava do outro lado não era o que parecia.
+
+> Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
+
 ### porta-comum
 
 Seja qual for a porta, chega a hora de provar o que aconteceu e de reclamar onde a resposta conta.

@@ -1847,6 +1847,17 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
 /* O botão de compartilhar, no fim da página do aviso. Sem script, ele não aparece. */
 .compartilhar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 2.2rem 0 0.6rem; }
 .compartilhar-status { font-family: var(--f-dado); font-size: 0.8rem; color: var(--tinta-2); }
+/* Sétima porta da capa, desde 02/12/2026. Com sete portas em três colunas, a última, Provar e reclamar, fica sozinha na
+   terceira linha. Ela ocupa a linha inteira, com a gravura menor à esquerda e o texto correndo à direita, para a linha não ficar
+   com dois vãos. No celular as portas já são uma coluna só, e nada muda. */
+@media (min-width: 901px) {
+  .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) { grid-column: 1 / -1; display: block; }
+  .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1)::after { content: ""; display: block; clear: both; }
+  .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) > figure { float: left; width: min(17rem, 32%); margin: 0 1.75rem 0.25rem 0; }
+  .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) > h3 { margin: 0.15rem 0 0.75rem; }
+  .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) > p { margin: 0 0 0.75rem; min-height: 0; }
+  .portas-grade.grade-perda > .porta-perda:last-child:nth-child(3n+1) > .porta-mais { margin: 0.5rem 0 0; padding-top: 0; }
+}
 
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */

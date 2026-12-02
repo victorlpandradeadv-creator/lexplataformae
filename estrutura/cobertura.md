@@ -40,7 +40,7 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 3.2.6 | Regimes de valor, produção de sentido e economia da atenção nas plataformas | 247 a 259 | 22 | 3 | Fundamentos (Seções do capítulo 3) |
 | 4 | Semiótica e governança de fruição no consumo imaterial contínuo | 261 a 264 | 5 | 0 | Fundamentos (Abertura do capítulo 4) |
 | 4.1 | Semiótica, espetáculo e simulacro nas economias de atenção | 264 a 266 | 0 | 0 | Fundamentos (Seções do capítulo 4) |
-| 4.1.1 | Sistemas de signos e a produção de sentido em plataformas digitais | 266 a 281 | 4 | 2 | Fundamentos (Seções do capítulo 4) |
+| 4.1.1 | Sistemas de signos e a produção de sentido em plataformas digitais | 266 a 281 | 5 | 2 | Fundamentos (Seções do capítulo 4) |
 | 4.1.2 | A sociedade do espetáculo e a gamificação da vida cotidiana | 281 a 295 | 6 | 0 | Fundamentos (Seções do capítulo 4) |
 | 4.1.3 | O simulacro e o valor dos bens digitais | 295 a 313 | 17 | 0 | Fundamentos (Seções do capítulo 4) |
 | 4.1.4 | Promessa curada, raridade e captura de valor | 313 a 320 | 21 | 6 | Fichas (Antecipação hipercuratorial); Fundamentos (Seções do capítulo 4) |
@@ -49,16 +49,16 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 4.2.1 | Arquitetura de escolha e dominação informacional | 334 a 347 | 10 | 1 | Fundamentos (Seções do capítulo 4) |
 | 4.2.2 | Poder econômico privado e ordem constitucional | 347 a 351 | 5 | 0 | Fundamentos (Seções do capítulo 4) |
 | 4.2.3 | Psicopolítica, autoexploração e cativeiro identitário | 351 a 363 | 12 | 0 | Fundamentos (Seções do capítulo 4) |
-| 4.2.4 | Regras privadas, enforcement e a governança da plataforma | 363 a 379 | 21 | 7 | Fichas (Lex Plataformae); Fundamentos (Seções do capítulo 4) |
-| 4.2.5 | O consumidor-cidadão sob a Lex Plataformae | 379 a 386 | 10 | 4 | Fichas (Lex Plataformae); Fundamentos (Seções do capítulo 4) |
+| 4.2.4 | Regras privadas, enforcement e a governança da plataforma | 363 a 379 | 22 | 7 | Fichas (Lex Plataformae); Fundamentos (Seções do capítulo 4) |
+| 4.2.5 | O consumidor-cidadão sob a Lex Plataformae | 379 a 386 | 11 | 4 | Fichas (Lex Plataformae); Fundamentos (Seções do capítulo 4) |
 | 4.2.6 | A vulnerabilidade semiótica e a exigência de critérios operacionais e institucionais | 386 a 389 | 0 | 0 | Fichas (Vulnerabilidade semiótica); Fundamentos (Seções do capítulo 4) |
 | 5 | Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae | 391 a 394 | 3 | 1 | Dogmática (Abertura do capítulo 5); Dogmática (Dispositivos citados) |
 | 5.1 | Dos conceitos estruturantes do regime jurídico do Objeto Imaterial de Consumo | 394 a 395 | 3 | 10 | Dogmática (Seções do capítulo 5); Atlas (Três leituras da tese) |
 | 5.1.1 | Da vulnerabilidade semiótica como conceito operativo | 395 a 407 | 37 | 4 | Fichas (Vulnerabilidade semiótica); Dogmática (Seções do capítulo 5) |
 | 5.1.2 | Do Objeto Imaterial de Consumo como conceito-infraestrutura | 407 a 411 | 20 | 6 | Fichas (Feixe de fruição governada, Objeto Imaterial de Consumo (OIC)); Dogmática (Seções do capítulo 5); Dogmática (Dispositivos citados) |
-| 5.1.2.1 | Da relevância normativa do OIC e sua inserção na disciplina do consumo | 411 a 423 | 1 | 1 | Dogmática (Seções do capítulo 5); Dogmática (Dispositivos citados) |
+| 5.1.2.1 | Da relevância normativa do OIC e sua inserção na disciplina do consumo | 411 a 423 | 2 | 1 | Dogmática (Seções do capítulo 5); Dogmática (Dispositivos citados) |
 | 5.1.2.2 | Da qualificação funcional do OIC e sua coerência sistemática ao CDC | 423 a 427 | 9 | 2 | Dogmática (Seções do capítulo 5); Dogmática (Dispositivos citados) |
-| 5.1.2.3 | Dos critérios de reconhecimento do OIC e dos limites de aplicação da categoria | 427 a 435 | 50 | 32 | Fichas (Feixe de fruição governada); Dogmática (Seções do capítulo 5); Dogmática (Dispositivos citados); Roteiro (O portão de entrada) |
+| 5.1.2.3 | Dos critérios de reconhecimento do OIC e dos limites de aplicação da categoria | 427 a 435 | 51 | 32 | Fichas (Feixe de fruição governada); Dogmática (Seções do capítulo 5); Dogmática (Dispositivos citados); Roteiro (O portão de entrada) |
 | 5.1.2.4 | Da fruição continuada e a utilidade da dicotomia produto-serviço no CDC | 435 a 444 | 6 | 1 | Fichas (Feixe de fruição governada); Dogmática (Seções do capítulo 5) |
 | 5.1.3 | Da teleologia abusiva e o ilícito de arquitetura em plataformas | 444 a 456 | 32 | 12 | Fichas (Ilícito de arquitetura, Teleologia abusiva); Dogmática (Seções do capítulo 5) |
 | 5.1.4 | Da integridade pessoal, identidade simbólica e cidadania digital | 456 a 469 | 8 | 2 | Fichas (Integridade pessoal); Dogmática (Seções do capítulo 5) |
@@ -66,15 +66,15 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 5.2 | Dos modelos de negócios de base digital e tipologia preliminar de Objetos Imateriais de Consumo | 482 a 484 | 1 | 1 | Dogmática (Seções do capítulo 5) |
 | 5.2.1 | Dos games-as-a-service, marketplaces e outros ecossistemas de OIC | 485 a 488 | 6 | 3 | Dogmática (Seções do capítulo 5) |
 | 5.2.2 | Das categorias de objetos imateriais de consumo em plataformas de jogos | 488 a 492 | 12 | 8 | Dogmática (Seções do capítulo 5); Laboratório (O laboratório de origem) |
-| 5.2.3 | Do Marco Legal dos Jogos Eletrônicos e enquadramento preliminar | 493 a 496 | 9 | 1 | Dogmática (Seções do capítulo 5) |
+| 5.2.3 | Do Marco Legal dos Jogos Eletrônicos e enquadramento preliminar | 493 a 496 | 10 | 1 | Dogmática (Seções do capítulo 5) |
 | 5.2.4 | Do locus ilustrativo à formulação de parâmetros gerais: o desnudamento arquitetural da Lex Plataformae | 497 a 499 | 1 | 4 | Fichas (Lex Plataformae); Dogmática (Seções do capítulo 5); Laboratório (O laboratório de origem) |
 | 6 | Da tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil | 501 a 502 | 1 | 1 | Dogmática (Abertura do capítulo 6) |
 | 6.1 | Da ordem econômica, da proteção do consumidor, e dos poderes de plataforma | 502 a 504 | 1 | 1 | Dogmática (Seções do capítulo 6) |
 | 6.1.1 | Da matriz constitucional: a defesa do consumidor sob a ordem econômica brasileira | 504 a 512 | 2 | 6 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.1.2 | Da eficácia horizontal dos direitos fundamentais e a relevância pública dos poderes da Lex Plataformae | 512 a 520 | 2 | 4 | Fichas (Lex Plataformae); Dogmática (Seções do capítulo 6) |
 | 6.1.2.1 | Das fronteiras físicas da soberania: o Vanguard como caso de estudo | 520 a 534 | 24 | 7 | Dogmática (Seções do capítulo 6); Laboratório (O laboratório de origem) |
-| 6.1.3 | Da integridade pessoal, identidade simbólica e continuidade biográfica como bens jurídicos de referência | 534 a 543 | 26 | 14 | Fichas (Integridade pessoal); Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
-| 6.1.4 | Da regulação setorial e o Marco Legal dos Jogos Eletrônicos | 543 a 548 | 19 | 2 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
+| 6.1.3 | Da integridade pessoal, identidade simbólica e continuidade biográfica como bens jurídicos de referência | 534 a 543 | 27 | 14 | Fichas (Integridade pessoal); Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
+| 6.1.4 | Da regulação setorial e o Marco Legal dos Jogos Eletrônicos | 543 a 548 | 24 | 2 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.2 | Do CDC como infraestrutura normativa do regime do OIC | 549 a 550 | 2 | 3 | Dogmática (Seções do capítulo 6) |
 | 6.2.1 | Do produto, serviço e vulnerabilidade fática sob o CDC | 550 a 557 | 1 | 3 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.2.1.1 | Da dicotomia produto-serviço, contratos cativos de longa duração e o fornecimento contínuo de OICs | 557 a 564 | 5 | 4 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
@@ -84,8 +84,8 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 6.2.4.1 | Da abstenção ao uso da terminologia “vulnerabilidade digital” | 584 a 590 | 3 | 4 | Dogmática (Seções do capítulo 6) |
 | 6.2.4.1.1 | Da revisão crítica da literatura recente | 590 a 601 | 1 | 3 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.2.4.2 | Da linguagem, código e consentimento viciado por sentido | 601 a 605 | 7 | 7 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
-| 6.2.4.3 | Da operacionalização da vulnerabilidade semiótica em OICs | 605 a 609 | 24 | 3 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
-| 6.2.4.3.1 | O caso dos presentes irregulares | 609 a 618 | 44 | 9 | Dogmática (Seções do capítulo 6); Laboratório (O laboratório de origem) |
+| 6.2.4.3 | Da operacionalização da vulnerabilidade semiótica em OICs | 605 a 609 | 25 | 3 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
+| 6.2.4.3.1 | O caso dos presentes irregulares | 609 a 618 | 48 | 9 | Dogmática (Seções do capítulo 6); Laboratório (O laboratório de origem) |
 | 6.2.4.4 | Da informação excessiva às práticas de transparência performática: dever de informar e adequação informativa | 618 a 623 | 3 | 4 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.2.4.5 | Da publicidade enganosa por arquitetura semiótica | 623 a 629 | 3 | 6 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.2.5 | Da informação, publicidade e práticas abusivas em contextos sob antecipação hipercuratorial | 629 a 634 | 11 | 6 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
@@ -96,7 +96,7 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 6.4 | Da teleologia abusiva e ilícito de arquitetura em serviços digitais contínuos | 663 a 665 | 15 | 8 | Fichas (Ilícito de arquitetura, Teleologia abusiva); Dogmática (Seções do capítulo 6) |
 | 6.4.1 | Do ilícito de teleologia abusiva: vício de concepção e prática abusiva | 665 a 669 | 11 | 8 | Fichas (Ilícito de arquitetura, Teleologia abusiva); Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
 | 6.4.2 | Das técnicas de captura por escassez, risco e dependência | 669 a 674 | 23 | 1 | Dogmática (Seções do capítulo 6) |
-| 6.4.3 | Do enquadramento em vícios de qualidade, cláusulas e práticas abusivas | 674 a 679 | 7 | 9 | Dogmática (Seções do capítulo 6) |
+| 6.4.3 | Do enquadramento em vícios de qualidade, cláusulas e práticas abusivas | 674 a 679 | 9 | 9 | Dogmática (Seções do capítulo 6) |
 | 6.5 | Da função social da propriedade intelectual à governança semiótica dos objetos imateriais de consumo | 679 a 681 | 1 | 3 | Fichas (Função social da propriedade intelectual); Dogmática (Seções do capítulo 6) |
 | 6.5.1 | Dos direitos de propriedade intelectual enquanto infraestrutura de governança semiótica | 681 a 695 | 1 | 3 | Dogmática (Seções do capítulo 6) |
 | 6.5.2 | Da tensão entre exclusividade, proteção do consumidor e integridade dos OICs | 695 a 703 | 5 | 2 | Dogmática (Seções do capítulo 6); Dogmática (Dispositivos citados) |
@@ -111,7 +111,7 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 7.1.1.5 | Dos parâmetros de auditabilidade aberta para controle sem abertura indiscriminada de código | 726 a 729 | 7 | 12 | Fichas (Auditabilidade aberta); Roteiro (Bloco e do enquadramento); Roteiro (Parâmetros) |
 | 7.1.1.6 | Dos parâmetros de equivalência de valor funcional como núcleo de fruição em ambiente mutável | 729 a 731 | 19 | 17 | Fichas (Equivalência de valor funcional); Roteiro (Bloco f do enquadramento); Roteiro (Parâmetros) |
 | 7.1.1.7 | Dos parâmetros de teleologia abusiva e o ilícito de arquitetura enquanto conduta | 731 a 734 | 15 | 15 | Fichas (Ilícito de arquitetura, Teleologia abusiva); Roteiro (Bloco h do enquadramento); Roteiro (Parâmetros) |
-| 7.1.1.8 | Dos parâmetros de prova e distribuição dinâmica do ônus em ambiente de opacidade estrutural | 734 a 737 | 14 | 10 | Roteiro (Bloco i do enquadramento); Roteiro (Parâmetros) |
+| 7.1.1.8 | Dos parâmetros de prova e distribuição dinâmica do ônus em ambiente de opacidade estrutural | 734 a 737 | 16 | 10 | Roteiro (Bloco i do enquadramento); Roteiro (Parâmetros) |
 | 7.1.1.9 | Dos parâmetros de compatibilização entre o CDC e os direitos de propriedade intelectual à luz da primazia da função social e dos limites constitucionais brasileiros | 737 a 739 | 0 | 14 | Fichas (Função social da propriedade intelectual); Roteiro (Bloco j do enquadramento); Roteiro (Parâmetros) |
 | 7.1.1.10 | Dos parâmetros para remédios adequados à primazia da recomposição funcional e correção de regime | 739 a 742 | 6 | 19 | Fichas (Recomposição funcional e correção de regime); Roteiro (Bloco k do enquadramento); Roteiro (Parâmetros) |
 | 7.1.2 | Da qualificação jurídica e deveres de fornecimento do OIC | 742 a 748 | 109 | 37 | Fichas (Ilícito de arquitetura); Dogmática (Dispositivos citados); Roteiro (Os onze blocos de enquadramento) |
@@ -119,12 +119,12 @@ As colunas Informação e Doutrina contam os trechos literais que os textos de c
 | 7.1.4 | Da cidadania digital e limites ao poder privado de plataforma | 752 a 755 | 2 | 13 | Fichas (Integridade pessoal); Roteiro (Cidadania digital e limites) |
 | 7.2 | Dos modelos típicos de plataforma e incidência do OIC | 755 a 757 | 10 | 8 | Laboratório (A sequência de cada família) |
 | 7.2.1 | Dos OICs de funcionalidade cognitiva e regime de informação | 757 a 760 | 44 | 17 | Laboratório (Família de plataforma) |
-| 7.2.2 | Dos OICs de infraestrutura e intermediação | 760 a 765 | 50 | 17 | Laboratório (Família de plataforma) |
+| 7.2.2 | Dos OICs de infraestrutura e intermediação | 760 a 765 | 54 | 17 | Laboratório (Família de plataforma) |
 | 7.2.3 | Dos OICs de produtividade sob a gig economy | 765 a 769 | 47 | 17 | Laboratório (Família de plataforma) |
 | 7.2.4 | Da concorrência sob a Lex Plataformae | 769 a 773 | 7 | 12 | Laboratório (Desdobramento da tipologia) |
-| 7.2.5 | Da tutela coletiva sob auditabilidade aberta | 773 a 777 | 20 | 12 | Fichas (Auditabilidade aberta); Laboratório (Desdobramento da tipologia) |
+| 7.2.5 | Da tutela coletiva sob auditabilidade aberta | 773 a 777 | 22 | 12 | Fichas (Auditabilidade aberta); Laboratório (Desdobramento da tipologia) |
 | 7.2.6 | Do finalismo aprofundado e o consumidor equiparado em ecossistemas de plataforma | 777 a 780 | 20 | 10 | Dogmática (Dispositivos citados); Laboratório (Desdobramento da tipologia) |
-| 7.2.7 | Da administração de confiança à neutralização de conflitos por arquitetura | 780 a 783 | 48 | 12 | Laboratório (Família de plataforma) |
+| 7.2.7 | Da administração de confiança à neutralização de conflitos por arquitetura | 780 a 783 | 51 | 12 | Laboratório (Família de plataforma) |
 | 7.2.7.1 | Da governança sobre rumores em antecipação hipercuratorial | 783 a 787 | 16 | 10 | Laboratório (Subcaso da administração de confiança) |
 | 7.3 | Dos padrões recorrentes de fricção, prova e recomposição | 787 a 789 | 2 | 6 | Fichas (Recomposição funcional e correção de regime); Laboratório (O que as famílias mostram) |
 | 8 | Conclusão | 791 a 802 | 25 | 5 | Fichas (Ilícito de arquitetura, Recomposição funcional e correção de regime); Atlas (Três leituras da tese) |

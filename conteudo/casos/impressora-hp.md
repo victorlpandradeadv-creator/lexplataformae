@@ -7,6 +7,7 @@ Primeiro caso comentado, de 25/11/2026, por ordem do autor. Motivado por um víd
 data: 2026-11-25
 slug: impressora-hp
 resumo: A HP atualiza impressoras para recusar cartuchos que antes funcionavam. O que aconteceu, o que a versão das redes troca e o que a lei brasileira diz.
+problemas: programa-no-aparelho, servico-piorou
 
 ## pagina
 
