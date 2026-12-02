@@ -1,6 +1,6 @@
 # Aviso
 
-Página do aviso sobre o estado da aplicação do regime do OIC, publicada em 29/11/2026 por ordem do autor, que mandou desenvolvê-la e pôr no site uma chamada para ela. Terceira grande adição posterior à defesa. A página diz com clareza que a teoria é uma tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica em linguagem simples os requisitos de incidência e a preferência pela tutela coletiva, e mostra o papel das denúncias ao Ministério Público e ao Procon. Por ordem do autor, é a única página da Informação e da Doutrina que fala da tese na prosa.
+Página do aviso sobre o estado da aplicação do regime do OIC. Terceira grande adição posterior à defesa, publicada em 29/11/2026 por ordem do autor, que mandou desenvolvê-la e pôr no site uma chamada para ela. A página diz com clareza que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica em linguagem simples os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel das denúncias ao Ministério Público e ao Procon. Por ordem do autor, é a única página da Informação e da Doutrina que fala da tese. Revista em 02/12/2026, também por ordem dele, que achou o estado da teoria repetido tantas vezes que começou a parecer shade. Desde então a abertura responde uma vez só que a teoria ainda não vale por inteiro na Justiça, porque é nova, o quadro logo abaixo diz que ela é tese de doutorado, e o resto da página, a faixa e o cartão da capa falam do que já vale e do que a pessoa pode fazer. Não repetir o estado da teoria em outro lugar.
 
 O que vem da tese. Os critérios de incidência e os limites de exclusão (5.1.2.3, p. 427-435), a sequência decisória (7.1, p. 715), a tutela coletiva (7.2.5, p. 773-777) e as fontes de prova (6.2.4.3, p. 607-611). O que é acréscimo. A situação da teoria nos tribunais, a descrição de cada instituição e os dispositivos que a tese não cita, copiados do site do Planalto pelo navegador em 29/11/2026, além da Resolução CNMP nº 174/2017, lida no texto compilado em 29/11/2026.
 
@@ -14,17 +14,15 @@ Isso já vale na Justiça?
 
 ### abertura
 
-Ainda não por inteiro. O que este site explica é uma forma nova de ler a lei do consumidor, defendida como tese de doutorado em Direito em 2026, e os tribunais ainda não a aplicam plenamente.
+Ainda não por inteiro, porque a teoria que este site explica é nova.
 
-Mas ela não começa do zero, porque se apoia em direitos que já valem para todo mundo. E, quando a perda vem do jeito como a plataforma foi montada, a resposta que alcança a fonte do problema é a coletiva, que o Procon e o Ministério Público podem dar em nome de todos.
+Mas ela não começa do zero, e o caminho até os tribunais passa por você. Quando a perda vem do jeito como a plataforma foi montada, a resposta que alcança a fonte do problema é a coletiva, que o Procon e o Ministério Público podem dar em nome de todos.
 
 ### ficha
 
 O que é | Uma tese de doutorado em Direito
 Onde | Universidade Estadual Paulista (UNESP), em Franca
 Defendida em | 30 de março de 2026
-Nos tribunais | Ainda não é aplicada plenamente
-Em que se apoia | No Código de Defesa do Consumidor, que já está em vigor
 Apoio | Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)
 
 ### autoria
@@ -33,8 +31,8 @@ Apoio | Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)
 
 ### faixa
 
-0 Esta teoria é nova e os tribunais ainda não a aplicam plenamente. Por isso a sua reclamação conta.
-1 O regime do OIC é doutrina recém-defendida e ainda não tem aplicação plena nos tribunais.
+0 Esta teoria é recém-defendida, e a sua reclamação ajuda a levá-la aos tribunais.
+1 O regime do OIC é doutrina recém-defendida, e a via coletiva ajuda a levá-lo aos tribunais.
 
 ### faixa-link
 
@@ -44,18 +42,16 @@ Apoio | Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)
 ### capa-titulo
 
 0 Isso já vale na Justiça?
-1 Estado da teoria
+1 Estado da teoria e tutela coletiva
 
 ### capa
 
-0 Esta teoria é nova e os tribunais ainda não a aplicam plenamente. Quando a perda vem do jeito como o serviço foi montado, a reclamação que fala por todos é a que alcança a fonte, e o Procon e o Ministério Público podem levá-la adiante.
-1 O regime do OIC é doutrina recém-defendida e ainda não tem aplicação plena nos tribunais. A página reúne os requisitos de incidência, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon.
+0 Quando a perda vem do jeito como o serviço foi montado, a reclamação que fala por todos é a que alcança a fonte. O Procon e o Ministério Público podem levá-la adiante.
+1 A página reúne os requisitos de incidência do regime do OIC, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon.
 
-### estado 0 Em que pé está essa proteção?
+### estado 0 O que já vale hoje?
 
-A teoria foi defendida em 30 de março de 2026, num doutorado em Direito da UNESP, em Franca. Ela é nova, e os tribunais ainda não a aplicam plenamente, o que quer dizer que um juiz pode aceitá-la, aceitá-la em parte ou recusá-la.
-
-O que ela não faz é inventar direito novo. Ela lê o Código de Defesa do Consumidor, que já vale para todo mundo, e mostra como ele se aplica ao que se compra e se usa numa plataforma.
+A teoria não inventa direito novo. Ela lê o Código de Defesa do Consumidor, que já vale para todo mundo, e mostra como ele se aplica ao que se compra e se usa numa plataforma.
 
 Por isso a sua reclamação não precisa esperar. Ela se apoia nos direitos que a lei do consumidor já garante, e a teoria ajuda a explicar o que aconteceu e a organizar a prova.
 
@@ -171,11 +167,9 @@ Quem conhece alguém que perdeu alguma coisa numa plataforma pode mandar esta p�
 > Quando o regime privado de fornecimento compromete essas condições em escala arquitetural, a resposta jurídica precisa ser igualmente capaz de alcançar a arquitetura. Caso contrário, o sistema apenas contabiliza danos enquanto a opacidade continua produzindo-os em silêncio. (p. 777)
 > O problema, nesse cenário, é da arquitetura do fornecimento, e não apenas da sorte infeliz de um usuário específico. (p. 775)
 
-### regime 1 Qual é o estado do regime do OIC?
+### regime 1 Como o regime opera dentro do CDC?
 
-O Objeto Imaterial de Consumo (OIC) é categoria doutrinária nova, proposta em tese de doutorado em Direito defendida na UNESP em 30 de março de 2026. Os tribunais ainda não a aplicam plenamente.
-
-A categoria não inaugura microssistema nem inventa direito novo para o digital. Ela parte do produto imaterial do art. 3º, § 1º, do CDC e organiza em sequência controlável a qualificação do objeto, a prova e a consequência.
+O Objeto Imaterial de Consumo (OIC) não inaugura microssistema nem inventa direito novo para o digital. A categoria parte do produto imaterial do art. 3º, § 1º, do CDC e organiza em sequência controlável a qualificação do objeto, a prova e a consequência.
 
 Daí a estratégia. O pedido se funda nos dispositivos do CDC, e a categoria entra como critério de qualificação e de triagem, uma linguagem de prova que não depende de o julgador adotar o nome.
 
@@ -306,9 +300,9 @@ Esta página é acréscimo posterior à defesa, de 29 de novembro de 2026. O tex
 
 A tese não desenvolve o papel do Ministério Público nem o do Procon. Fala de legitimados coletivos, órgãos administrativos de proteção e estruturas de regulação e fiscalização, e faz da auditabilidade aberta a condição de efetividade da atuação deles (p. 776).
 
-São acréscimo a descrição de cada instituição, os dispositivos que a tese não cita e a Resolução CNMP nº 174/2017. A constatação de que os tribunais ainda não aplicam plenamente o regime também é posterior.
+São acréscimo a descrição de cada instituição, os dispositivos que a tese não cita, a Resolução CNMP nº 174/2017 e o estado da teoria, descrito na abertura.
 
-A conclusão sobre a tutela coletiva é forte, mas metodologicamente contida. O quadro de enquadramento não mecaniza a decisão, e cada caso continua dependendo da prova e de quem julga.
+A conclusão sobre a tutela coletiva é forte, mas metodologicamente contida, e o quadro de enquadramento não mecaniza a decisão.
 
 > O resultado é uma conclusão institucional forte, mas metodologicamente contida. (p. 777)
 > Esse quadro não pretende mecanizar a decisão nem reduzir a complexidade do ambiente a fórmula rígida. (p. 748)

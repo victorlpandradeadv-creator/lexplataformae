@@ -71,6 +71,10 @@ def blocos(arq):
             if pagina and campo not in IGNORAR and pergunta.strip().endswith("?"):
                 saida.setdefault(pagina, {}).setdefault(campo, []).append(pergunta.strip())
             continue
+        # O bloco leis guarda o texto dos dispositivos, copiado do Planalto, e as linhas fonte guardam referências.
+        # Nenhum dos dois é texto do site para o leitor. Correção de 02/12/2026.
+        if pagina == "leis" or linha.startswith("fonte:"):
+            continue
         if pagina and campo and campo not in IGNORAR and linha.strip() and not linha.startswith((">", "lei:")):
             saida.setdefault(pagina, {}).setdefault(campo, []).append(linha.strip())
     return saida

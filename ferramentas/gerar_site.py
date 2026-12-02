@@ -1295,9 +1295,10 @@ def gerar_problemas():
                 extra = (f'<li><a href="../saida-responsavel/"><span class="parte-titulo">{esc(SAIDA_RESP["titulo"])}</span>'
                          f'<span class="parte-resumo">{esc(primeira_frase(SAIDA_RESP["abertura"][0]))}</span></a></li>')
             # O aviso do estado da teoria fecha a família de provar e reclamar. 29/11/2026.
+            # O resumo vem do cartão da capa, e não da faixa, que já está no alto desta mesma página. 02/12/2026.
             if fid == "comum" and AVISO:
                 extra = (f'<li><a href="../aviso/"><span class="parte-titulo">{esc(AVISO["titulo"])}</span>'
-                         f'<span class="parte-resumo">{esc(primeira_frase(AVISO["faixa"].get(0, AVISO["abertura"][0])))}</span></a></li>')
+                         f'<span class="parte-resumo">{esc(primeira_frase(AVISO["capa"].get(0, AVISO["abertura"][0])))}</span></a></li>')
             frase = f'<div class="familia-frase">{ext_html("inicio", "porta-" + fid, "../")}</div>'
             grupos.append(f'<h2 class="rotulo-ext" id="porta-{fid}">{esc(nome)}</h2>{frase}<ul class="partes problemas-lista">{"".join(item(x) for x in lista)}{extra}</ul>')
     resto = [p for p in PROBLEMAS.values() if p["slug"] not in vistos]
@@ -1663,7 +1664,7 @@ def gerar_aviso():
         m = re.fullmatch(r"\[(.+?)\]\((.+?)\)", v)
         return f'<a href="{prefixo}{esc(m.group(2))}">{esc(m.group(1))}</a>' if m else esc(v)
     ficha = (f'<dl class="aviso-ficha" data-arq="estado da teoria · acréscimo posterior, de {DATA_AVISO_CURTA}">'
-             + "".join(f'<div{" class=" + chr(34) + "destaque" + chr(34) if r == "Nos tribunais" else ""}><dt>{esc(r)}</dt><dd>{valor(v)}</dd></div>'
+             + "".join(f'<div><dt>{esc(r)}</dt><dd>{valor(v)}</dd></div>'
                        for r, v in A["ficha"]) + "</dl>"
              + (f'<p class="aviso-autoria">{valor(A["autoria"])}</p>' if A["autoria"] else ""))
     compartilhar = ('<p class="compartilhar"><button type="button" class="botao compartilhar-botao" hidden>Compartilhar esta página</button>'
@@ -1692,7 +1693,7 @@ def gerar_aviso():
     destino.mkdir(parents=True, exist_ok=True)
     (destino / "index.html").write_text(
         pagina(f'{A["titulo"]} · O estado da teoria, a tutela coletiva, o Procon e o Ministério Público · Lex Plataformae',
-               "A teoria é nova e os tribunais ainda não a aplicam plenamente. Quando o caso entra, por que agir junto e o que o Procon e o Ministério Público podem fazer.",
+               "Em que pé está a teoria, quando o caso entra, por que reclamar junto funciona melhor e o que o Procon e o Ministério Público podem fazer.",
                corpo, prefixo, "aviso/", jsonld, camada="mista", imagem="aviso"),
         encoding="utf-8")
 
@@ -1718,8 +1719,8 @@ AMPLIACOES = [
     # Aviso do estado da teoria, de 29/11/2026, nas páginas sobre reclamar, provar e agir em nome de todos.
     {"id": "aviso", "href": "aviso/", "ancora": "", "data": "29/11/2026", "explica": "Acréscimo posterior, de 29 de novembro de 2026.",
      "leigo": "Isso já vale na Justiça?",
-     "nome": "Estado da teoria",
-     "frase": "O regime é recém-defendido e ainda não tem aplicação plena nos tribunais, com os requisitos de incidência e a via coletiva pelo Ministério Público e pelo Procon.",
+     "nome": "Estado da teoria e tutela coletiva",
+     "frase": "A página reúne os requisitos de incidência, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon.",
      "paginas": ["como-reclamar/", "problemas/muita-gente/", "problemas/prova/", "problemas/reclamacao-some/", "direitos/", "direitos/k/",
                  "roteiro/", "plataformas/tutela-coletiva/", "conceitos/oic/", "doutrina/prova/", "doutrina/remedios/"]},
     # Casos comentados, desde 25/11/2026. Cada caso aparece nas páginas do mesmo assunto.
