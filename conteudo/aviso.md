@@ -1,6 +1,6 @@
 # Aviso
 
-Página do aviso sobre o estado da aplicação do regime do OIC. Terceira grande adição posterior à defesa, publicada em 29/11/2026 por ordem do autor, que mandou desenvolvê-la e pôr no site uma chamada para ela. A página diz com clareza que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica em linguagem simples os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel das denúncias ao Ministério Público e ao Procon. Por ordem do autor, é a única página da Informação e da Doutrina que fala da tese. Revista em 02/12/2026, também por ordem dele, que achou o estado da teoria repetido tantas vezes que começou a parecer shade. Desde então a abertura responde uma vez só que a teoria ainda não vale por inteiro na Justiça, porque é nova, o quadro logo abaixo diz que ela é tese de doutorado, e o resto da página, a faixa e o cartão da capa falam do que já vale e do que a pessoa pode fazer. Não repetir o estado da teoria em outro lugar.
+Página do aviso sobre o estado da aplicação do regime do OIC. Terceira grande adição posterior à defesa, publicada em 29/11/2026 por ordem do autor, que mandou desenvolvê-la e pôr no site uma chamada para ela. A página diz com clareza que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica em linguagem simples os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel das denúncias ao Ministério Público e ao Procon. Por ordem do autor, é a única página da Informação e da Doutrina que fala da tese. Revista em 02/12/2026, também por ordem dele, que achou o estado da teoria repetido tantas vezes que começou a parecer shade. Desde então a abertura responde uma vez só que a teoria ainda não vale por inteiro na Justiça, porque é nova, o quadro logo abaixo diz que ela é tese de doutorado, e o resto da página, a faixa e o cartão da capa falam do que já vale e do que a pessoa pode fazer. Não repetir o estado da teoria em outro lugar. Em 02/12/2026, por ordem do autor, o quadro ganhou o resultado da banca, que está na ata da defesa assinada por todos os membros e não no PDF da tese. O terceiro campo da linha é a etiqueta da Ciência.
 
 O que vem da tese. Os critérios de incidência e os limites de exclusão (5.1.2.3, p. 427-435), a sequência decisória (7.1, p. 715), a tutela coletiva (7.2.5, p. 773-777) e as fontes de prova (6.2.4.3, p. 607-611). O que é acréscimo. A situação da teoria nos tribunais, a descrição de cada instituição e os dispositivos que a tese não cita, copiados do site do Planalto pelo navegador em 29/11/2026, além da Resolução CNMP nº 174/2017, lida no texto compilado em 29/11/2026.
 
@@ -24,6 +24,7 @@ O que é | Uma tese de doutorado em Direito
 Onde | Universidade Estadual Paulista (UNESP), em Franca
 Defendida em | 30 de março de 2026
 Apoio | Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)
+Resultado | Aprovada por unanimidade, com distinção e recomendação de publicação | resultado da banca · ata da defesa · acréscimo de 02/12/2026
 
 ### autoria
 
@@ -300,7 +301,7 @@ Esta página é acréscimo posterior à defesa, de 29 de novembro de 2026. O tex
 
 A tese não desenvolve o papel do Ministério Público nem o do Procon. Fala de legitimados coletivos, órgãos administrativos de proteção e estruturas de regulação e fiscalização, e faz da auditabilidade aberta a condição de efetividade da atuação deles (p. 776).
 
-São acréscimo a descrição de cada instituição, os dispositivos que a tese não cita, a Resolução CNMP nº 174/2017 e o estado da teoria, descrito na abertura.
+São acréscimo a descrição de cada instituição, os dispositivos que a tese não cita, a Resolução CNMP nº 174/2017 e o estado da teoria, descrito na abertura. O resultado da banca, no quadro do alto da página, vem da ata da defesa, assinada por todos os membros da banca, e foi acrescentado em 2 de dezembro de 2026.
 
 A conclusão sobre a tutela coletiva é forte, mas metodologicamente contida, e o quadro de enquadramento não mecaniza a decisão.
 

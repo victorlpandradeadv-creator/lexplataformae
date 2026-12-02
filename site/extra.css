@@ -1615,7 +1615,9 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
 .aviso-ficha > div { padding: 0.65rem 0 0.7rem; border-bottom: 1px solid var(--linha); }
 .aviso-ficha dt { font-family: var(--f-dado); font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tinta-2); }
 .aviso-ficha dd { margin: 0.2rem 0 0; font-family: var(--serifa); font-size: 1.1rem; line-height: 1.4; color: var(--tinta); }
-/* 02/12/2026. O quadro tem quatro itens, em duas linhas de dois, no computador e no celular. */
+/* 02/12/2026. O quadro corre em duas colunas, no computador e no celular. Quando sobra um item na última linha, ele ocupa a linha inteira,
+   e é ali que fica o resultado da banca. */
+.aviso-ficha > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .aviso-ficha a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
 /* O cartão da capa, logo depois das portas. */
 .aviso-capa { max-width: 46rem; margin: 0 auto 4rem; padding: 1.5rem 1.6rem 1.3rem; }

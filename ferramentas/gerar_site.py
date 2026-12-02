@@ -1544,8 +1544,9 @@ def carregar_aviso():
         elif atual == "abertura":
             dados["abertura"].append(linha.strip())
         elif atual == "ficha":
-            rotulo, _, valor = linha.partition("|")
-            dados["ficha"].append((rotulo.strip(), valor.strip()))
+            # Rótulo e valor por barra vertical. Um terceiro campo, opcional, vira a etiqueta da Ciência daquela linha. 02/12/2026.
+            partes = [p.strip() for p in linha.split("|")]
+            dados["ficha"].append((partes[0], partes[1] if len(partes) > 1 else "", partes[2] if len(partes) > 2 else ""))
         elif atual == "autoria":
             dados["autoria"] = linha.strip()
         elif atual in blocos_por_modo:
@@ -1664,8 +1665,8 @@ def gerar_aviso():
         m = re.fullmatch(r"\[(.+?)\]\((.+?)\)", v)
         return f'<a href="{prefixo}{esc(m.group(2))}">{esc(m.group(1))}</a>' if m else esc(v)
     ficha = (f'<dl class="aviso-ficha" data-arq="estado da teoria · acréscimo posterior, de {DATA_AVISO_CURTA}">'
-             + "".join(f'<div><dt>{esc(r)}</dt><dd>{valor(v)}</dd></div>'
-                       for r, v in A["ficha"]) + "</dl>"
+             + "".join(f'<div{(" data-arq=" + chr(34) + esc(arq) + chr(34)) if arq else ""}><dt>{esc(r)}</dt><dd>{valor(v)}</dd></div>'
+                       for r, v, arq in A["ficha"]) + "</dl>"
              + (f'<p class="aviso-autoria">{valor(A["autoria"])}</p>' if A["autoria"] else ""))
     compartilhar = ('<p class="compartilhar"><button type="button" class="botao compartilhar-botao" hidden>Compartilhar esta página</button>'
                     '<span class="compartilhar-status" role="status" aria-live="polite"></span></p>')
@@ -5338,7 +5339,8 @@ def gerar_auxiliares():
         "# Lex Plataformae",
         "",
         "> Atlas do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae, a partir da tese de doutorado "
-        "de Victor Luiz Pereira de Andrade (Victor L. P. Andrade), UNESP, Franca, 2026. Toda citação do site é transcrição literal "
+        "de Victor Luiz Pereira de Andrade (Victor L. P. Andrade), UNESP, Franca, 2026. A tese foi aprovada por unanimidade, com distinção e "
+        "recomendação de publicação, conforme a ata da defesa, de 30/03/2026. Toda citação do site é transcrição literal "
         "da tese, com a página indicada. Acréscimos posteriores à tese são marcados e datados. Pesquisa realizada com apoio da CAPES, Código de Financiamento 001.",
         "",
         "Os nove conceitos se articulam no regime do OIC. Nas palavras da tese, " + "“" + (lambda q: q["texto"] if q else "")(next((q for q in (campo(EIXO, "Como integra os demais") or {"citacoes": []})["citacoes"] if q["ref"] == "p. 719"), None)) + "” (p. 719)",
@@ -5376,7 +5378,7 @@ def gerar_auxiliares():
     if SAIDA_RESP:
         linhas.append(f"- [{SAIDA_RESP['titulo']}]({BASE}/saida-responsavel/): a autometria, critério pelo qual os deveres do fornecedor se medem pelas escolhas que ele mesmo fez, com a régua da vinculação contratual e a da vinculação material no encerramento do serviço. Acréscimo de 24/11/2026.")
     if AVISO:
-        linhas.append(f"- [{AVISO['titulo']}]({BASE}/aviso/): o estado da teoria, tese de doutorado em Direito defendida na UNESP em 30/03/2026 e ainda não aplicada plenamente pelos tribunais, com os requisitos de incidência do OIC, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon. Acréscimo de 29/11/2026.")
+        linhas.append(f"- [{AVISO['titulo']}]({BASE}/aviso/): o estado da teoria, tese de doutorado em Direito defendida na UNESP em 30/03/2026, aprovada por unanimidade, com distinção e recomendação de publicação, e ainda não aplicada plenamente pelos tribunais, com os requisitos de incidência do OIC, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon. Acréscimo de 29/11/2026.")
     if CASOS_CAPA:
         linhas.append(f"- [Casos comentados]({BASE}/casos/): notícias sobre plataformas e aparelhos conectados, com o fato confirmado separado da versão que circula e a leitura pelo direito brasileiro. Seção de 25/11/2026.")
         linhas += [f"  - [{c['titulo']}]({BASE}/casos/{c['meta']['slug']}/): {c['meta'].get('resumo', '')} Caso de {_data_curta(c['meta']['data'])}." for c in CASOS]
