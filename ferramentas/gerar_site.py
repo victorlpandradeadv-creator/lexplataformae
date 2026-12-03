@@ -17,6 +17,7 @@ from pathlib import Path
 
 import disposicao
 import esquemas
+import simbolo
 import solidos
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -322,13 +323,24 @@ DEGRAUS = ("Informação", "Doutrina", "Ciência")
 NIVEL_MINIMO = {"mista": 0, "externa": 0, "interna": 1, "ciencia": 2}
 
 
-def chave_mestra(nivel):
+def selo_autor(prefixo, caminho):
+    """O símbolo do autor no canto esquerdo da faixa do Modo, em todas as páginas, levando à página Sobre.
+    O nome não aparece no selo nem no rótulo, porque o nome do autor fica por último, na página Sobre.
+    Na própria página Sobre o selo fica sem link. Acréscimo de 03/12/2026, por ordem do autor."""
+    if caminho == "autor/":
+        return f'<span class="selo-autor">{simbolo.svg(24)}</span>'
+    return f'<a class="selo-autor" href="{prefixo}autor/" aria-label="Sobre o autor" title="Sobre o autor">{simbolo.svg(24)}</a>'
+
+
+def chave_mestra(nivel, prefixo="", caminho=""):
     radios = "".join(
         f'<input type="radio" name="nivel" id="nivel-{i}" value="{i}"{" checked" if i == nivel else ""}>'
         f'<label for="nivel-{i}">{nome}</label>'
         for i, nome in enumerate(DEGRAUS))
-    return (f'<div class="chave-mestra" role="radiogroup" aria-labelledby="chave-nome">'
-            f'<span class="chave-nome" id="chave-nome">Modo</span><span class="degraus">{radios}</span></div>')
+    # O seletor continua sendo o grupo de opções. O selo do autor fica ao lado dele, dentro da mesma faixa, e recolhe com ela.
+    return (f'<div class="chave-mestra">{selo_autor(prefixo, caminho)}'
+            f'<div class="seletor-modo" role="radiogroup" aria-labelledby="chave-nome">'
+            f'<span class="chave-nome" id="chave-nome">Modo</span><span class="degraus">{radios}</span></div></div>')
 
 
 # O menu de cada modo. Rascunho de 27/10/2026, a pedido do autor, que critica depois.
@@ -546,6 +558,29 @@ def publicar_pdf_tese(destino):
     doc.save(destino, garbage=4, deflate=True, deflate_images=False, deflate_fonts=True, clean=True)
 
 
+def texto_autoral(caminho):
+    """As páginas que se leem como texto assinado e recebem o sinal de fim. Os capítulos da Doutrina, cada caso comentado
+    e as páginas das ampliações. O capítulo em duas partes só leva o sinal no fim da segunda. As partes do Caminho já
+    fecham com a fermata e ficam como estão."""
+    m = re.fullmatch(r"doutrina/([\w-]+)/(2/)?", caminho)
+    if m:
+        return bool(m.group(2)) or m.group(1) not in CURSO_EM_DUAS
+    return bool(re.fullmatch(r"casos/[\w-]+/", caminho)) or caminho in ("alem-do-consumo/", "saida-responsavel/")
+
+
+def com_sinal_de_fim(corpo, caminho, prefixo):
+    """O símbolo do autor fecha o texto, como o sinal de fim das revistas, e leva à página Sobre. Acréscimo de 03/12/2026,
+    por ordem do autor. Fica antes das saídas, ou no fim do artigo quando a página não tem saídas."""
+    if not texto_autoral(caminho):
+        return corpo
+    sinal = (f'<div class="sinal-fim"><a href="{prefixo}autor/" aria-label="Sobre o autor" title="Sobre o autor">'
+             f'{simbolo.svg(26)}</a></div>')
+    i = corpo.find('<nav class="ext saidas"')
+    if i < 0:
+        i = corpo.rfind("</article>")
+    return corpo[:i] + sinal + corpo[i:] if i >= 0 else corpo + sinal
+
+
 def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="interna", superficie=None, imagem=None, lei=True, irmas=None, meta_extra=""):
     """Monta a página.
 
@@ -554,6 +589,8 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     camada 'ciencia' é página do expert, que só existe em Ciência. Escolher outro modo leva à superfície.
     camada 'externa' não tem arquitetura própria a mostrar.
     """
+    # O sinal de fim dos textos autorais, de 03/12/2026. Entra logo depois do texto, antes do Leia também e das saídas.
+    corpo = com_sinal_de_fim(corpo, caminho, prefixo)
     # Ampliações ligadas, de 24/11/2026. Entram antes das saídas da página, ou no fim do artigo.
     _amp = ampliacoes_da_pagina(caminho, prefixo)
     if _amp:
@@ -639,13 +676,16 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(titulo)}">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{prefixo}favicon.ico" sizes="32x32">
+<link rel="icon" href="{prefixo}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{prefixo}apple-touch-icon.png">
 <link rel="stylesheet" href="{prefixo}assets/estilo.css?v={VERSAO_ASSETS}">
 <link rel="alternate" type="application/json" href="{prefixo}dados/atlas.json" title="Dados do Atlas">
 {ld}
 </head>
 <body class="{'aberto' if interna else ''}{' desnudo' if minimo > 1 else ''}" data-camada="{camada}" data-minimo="{minimo}" data-superficie="{esc(sup)}">
 <a class="pular-conteudo" href="#conteudo-principal">Ir para o conteúdo</a>
-{chave_mestra(minimo)}
+{chave_mestra(minimo, prefixo, caminho)}
 {lembrar}
 <div class="moldura">
   <div class="faixa arq" data-arq="versão · a versão em vigor, que a citação sugerida repete">
@@ -2796,6 +2836,7 @@ def gerar_inicio():
     nomes_discretos = " · ".join(f'<a href="conceitos/{c["id"]}/">{nome_html(c)}</a>' for c in [EIXO] + ([gemeo] if gemeo else []) + independentes)
     corpo = f"""
     <section class="cena cena-titulo" aria-labelledby="titulo">
+      <a class="emblema-autor em-modo modo-2" href="autor/" aria-label="Sobre o autor" title="Sobre o autor">{simbolo.svg(56)}</a>
       <h1 class="chamada" id="titulo">{chamada("chamada", "modo-0")}{chamada("chamada-doutrina", "modo-1")}{chamada("chamada-ciencia", "modo-2")}</h1>
       <div class="acolhimento em-modo modo-0">{ext_html("inicio", "acolhimento", "")}</div>
       <div class="acolhimento em-modo modo-1">{ext_html("inicio", "abertura-doutrina", "")}</div>
@@ -5370,6 +5411,10 @@ img { max-width: 100%; }
 def gerar_auxiliares():
     (SAIDA / "CNAME").write_text("lexplataformae.com.br\n", encoding="utf-8")
     (SAIDA / ".nojekyll").write_text("", encoding="utf-8")
+    # O favicon e o ícone de tela inicial, com o símbolo do autor, na raiz do site. Saem de ferramentas/simbolo.py. 03/12/2026.
+    for nome in ("favicon.ico", "favicon.svg", "apple-touch-icon.png"):
+        if (RAIZ / "site" / "simbolo" / nome).exists():
+            shutil.copy(RAIZ / "site" / "simbolo" / nome, SAIDA / nome)
     (SAIDA / "robots.txt").write_text(
         "# O conteúdo deste site é para ser lido por pessoas, buscadores e modelos de IA.\n"
         "User-agent: *\nAllow: /\n\n"
@@ -5580,7 +5625,10 @@ def gerar_autor():
     prefixo = "../"
     corpo = (
         '<article class="folha autor-pagina">'
-        '<header class="folha-cabeca ext-cabeca"><p class="sobrelinha-ext">Sobre</p><h1 class="so-leitor">Victor L. P. Andrade</h1></header>'
+        # O símbolo do autor abre a coluna de texto, logo acima do parágrafo que traz o nome. Quem chega pelo selo encontra
+        # aqui o desenho ao lado do nome. Vem depois do título, e a disposição o desce para a coluna. Acréscimo de 03/12/2026.
+        '<header class="folha-cabeca ext-cabeca"><p class="sobrelinha-ext">Sobre</p><h1 class="so-leitor">Victor L. P. Andrade</h1>'
+        f'{simbolo.svg(56, "simbolo-autor", "Símbolo do autor")}</header>'
         # Texto do autor, de 25/11/2026.
         '<section class="ext"><p>O conteúdo deste site se deriva da tese de doutorado em Direito apresentada pelo <b>Dr. Victor L. P. Andrade</b> '
         'ao Programa de Pós-graduação em Direito da Universidade Estadual Paulista (UNESP), Faculdade de Ciências Humanas e Sociais, '

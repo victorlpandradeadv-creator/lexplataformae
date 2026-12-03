@@ -1692,3 +1692,29 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
    a data para fora do item, e a data de um caso ficava escondida debaixo do cartão seguinte. A faixa cresce só o que sobra. */
 :is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) > li:has(> a + *) { display: flex; flex-direction: column; }
 :is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) > li:has(> a + *) > a { height: auto; flex: 1 1 auto; }
+
+/* O símbolo do autor, a pirâmide vista de cima. Acréscimo de 03/12/2026, por ordem do autor.
+   O selo fica no canto esquerdo da faixa do Modo, como o nome do projeto no canto esquerdo do alto, e recolhe com a faixa.
+   Leva à página Sobre, sem mostrar o nome, que continua por último. Na capa da Informação o símbolo não aparece, porque
+   ali o protagonista é o problema de quem chega. Na capa da Ciência ele cresce, acima da pergunta da pesquisa. */
+.seletor-modo { display: inline-flex; align-items: center; gap: inherit; min-width: 0; }
+.selo-autor { display: inline-grid; place-items: center; flex: none; min-width: 2rem; min-height: 2rem; color: var(--tinta); opacity: 0.72; text-decoration: none; transition: opacity 0.2s, color 0.2s; }
+.selo-autor svg, .sinal-fim svg, .emblema-autor svg, .simbolo-autor { display: block; }
+a.selo-autor:hover, a.selo-autor:focus-visible { opacity: 1; color: var(--rubrica); }
+a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-visible { outline: 2px solid var(--rubrica); outline-offset: 3px; }
+@media (min-width: 641px) { .chave-mestra { justify-content: space-between; } .selo-autor { min-width: 24px; } }
+@media (max-width: 480px) { .selo-autor { min-width: 2.25rem; min-height: 2.75rem; } .selo-autor svg { width: 22px; height: 22px; } }
+@media (max-width: 359px) { .selo-autor { display: none; } }
+/* O sinal de fim dos textos assinados, como a fermata do Caminho, mas na cor do texto. */
+.sinal-fim { display: flex; justify-content: center; margin: 2.6rem 0 0.4rem; }
+.sinal-fim a { display: inline-grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; color: var(--tinta); opacity: 0.78; text-decoration: none; transition: opacity 0.2s, color 0.2s; }
+.sinal-fim a:hover, .sinal-fim a:focus-visible { opacity: 1; color: var(--rubrica); }
+/* Na capa da Ciência, acima da pergunta. */
+.emblema-autor { display: inline-grid; place-items: center; align-self: center; margin: 0 auto 1.6rem; padding: 0.35rem; color: var(--tinta); text-decoration: none; transition: color 0.2s; }
+.emblema-autor:hover { color: var(--rubrica); }
+@media (max-width: 560px) { .emblema-autor svg { width: 44px; height: 44px; } .emblema-autor { margin-bottom: 1.1rem; } }
+/* Na página Sobre, no alto da coluna de texto, logo acima do parágrafo que traz o nome. */
+.autor-pagina .simbolo-autor { color: var(--tinta); margin: 0; }
+@media (max-width: 560px) { .autor-pagina .simbolo-autor { width: 44px; height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .selo-autor, .sinal-fim a, .emblema-autor { transition: none; } }
+@media print { .sinal-fim a, .emblema-autor { color: #000; opacity: 1; } }

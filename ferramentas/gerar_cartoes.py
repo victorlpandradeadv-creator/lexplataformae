@@ -5,6 +5,7 @@ Uso
 
 Cada cartão traz a pergunta ou a chamada da página, como está em conteudo/camada-externa.md
 e em conteudo/percurso.md, e o nome da ideia ou a parte do percurso quando houver. Nenhum cartão traz o nome do autor, salvo o da página do autor.
+Desde 03/12/2026, por ordem do autor, cada cartão traz no canto de cima o símbolo do autor, a pirâmide vista de cima, sem o nome.
 O gerador do site copia os cartões para docs/assets/cartoes/ e declara cada um nas metatags.
 Rodar de novo sempre que os textos da superfície mudarem.
 """
@@ -14,6 +15,8 @@ import re
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
+
+import simbolo
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "site" / "cartoes"
@@ -141,7 +144,9 @@ def pagina(frase, rotulo, en=False):
 @font-face {{ font-family: "Newsreader"; font-style: italic; font-weight: 200 800; src: url({f}/newsreader-latin-opsz-italic.woff2) format("woff2"); }}
 @font-face {{ font-family: "IBM Plex Mono"; font-weight: 500; src: url({f}/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); }}
 html, body {{ margin: 0; width: 1200px; height: 630px; }}
+body {{ position: relative; }}
 body {{ box-sizing: border-box; padding: 64px 72px; background: {INFO["papel"]}; color: {INFO["tinta"]}; display: grid; grid-template-rows: auto 1fr auto; font-family: "Archivo", sans-serif; }}
+.simbolo {{ position: absolute; top: 58px; right: 72px; width: 50px; height: 50px; color: {INFO["tinta"]}; }}
 .marca {{ display: inline-flex; flex-direction: column; align-items: center; justify-self: start; line-height: 1.05; font-stretch: 112%; font-weight: 700; font-size: 26px; }}
 .marca small {{ font-size: 0.5em; font-weight: 400; letter-spacing: 0.04em; }}
 .frase {{ align-self: center; font-stretch: 108%; font-weight: 800; font-size: 72px; line-height: 1.08; letter-spacing: -0.01em; max-width: 980px; text-wrap: balance; margin: 0; }}
@@ -153,6 +158,7 @@ body {{ box-sizing: border-box; padding: 64px 72px; background: {INFO["papel"]};
 .chave i::after {{ content: ""; position: absolute; top: 4px; right: 4px; width: 18px; height: 18px; border-radius: 50%; background: {INFO["papel"]}; }}
 </style></head><body>
 <div class="marca"><small>{"Project" if en else "Projeto"}</small>Lex Plataformae</div>
+{simbolo.svg(50, "simbolo")}
 <p class="frase" id="frase">{html.escape(frase)}</p>
 <div class="pe"><span class="rotulo">{html.escape(rotulo)}</span><span class="url chave"><i></i>lexplataformae.com.br</span></div>
 </body></html>"""
