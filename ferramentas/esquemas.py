@@ -85,8 +85,13 @@ def _arvore(p, prefixo, esc, pg):
         partes.append(f'<div class="esq-q" style="grid-row:{linha}">'
                       + _caixa(q, prefixo, esc, pg, "pergunta").replace('<span class="esq-nome">', f'<span class="esq-nome"><span class="esq-num">{k + 1}.</span> ', 1)
                       + '</div>')
-        partes.append(f'<div class="esq-lado" style="grid-row:{linha}" aria-hidden="true"><span>não<span class="so-estreito">, vá à última caixa</span></span></div>')
+        # O primeiro e o último não marcam as pontas da barra que junta os nãos. 03/12/2026.
+        pontas = (" primeiro" if k == 0 else "") + (" ultimo" if k == n - 1 else "")
+        partes.append(f'<div class="esq-lado{pontas}" style="grid-row:{linha}" aria-hidden="true"><span>não<span class="so-estreito">, vá à última caixa</span></span></div>')
         partes.append(f'<div class="esq-desce" style="grid-row:{linha + 1}" aria-hidden="true"><span>sim</span></div>')
+        if k < n - 1:
+            # O trecho da barra no vão entre duas perguntas.
+            partes.append(f'<div class="esq-via" style="grid-row:{linha + 1}" aria-hidden="true"></div>')
     partes.append(f'<div class="esq-sim-caixa" style="grid-row:{2 * n + 1}">{_caixa(sim, prefixo, esc, pg, "destaque")}</div>')
     partes.append(f'<div class="esq-nao-caixa" style="grid-row:1 / {2 * n}">{_caixa(nao, prefixo, esc, pg, "saida")}</div>')
     leitor = (f'<p class="so-leitor">Responda às {NUMERAIS.get(n, n)} perguntas em ordem. Com sim em todas, {esc(_minuscula(sim.get("nome", "")))}. '

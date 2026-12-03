@@ -1103,9 +1103,10 @@ ul.problemas-lista { grid-template-columns: repeat(auto-fill, minmax(min(100%, 2
 /* Árvore. Perguntas na primeira coluna, o não à direita, o sim descendo até a caixa de destaque. */
 .esq-arvore { display: grid; grid-template-columns: minmax(0, 1fr) 4.5rem minmax(0, 16rem); column-gap: 0; }
 .esq-arvore .esq-q, .esq-arvore .esq-desce, .esq-arvore .esq-sim-caixa { grid-column: 1; }
-.esq-arvore .esq-lado { grid-column: 2; align-self: center; height: 1px; background: var(--traco); margin-right: 6px; }
-.esq-arvore .esq-lado::after { content: ""; position: absolute; right: -6px; top: -4px; border: 4.5px solid transparent; border-left: 6px solid var(--traco); }
-.esq-arvore .esq-lado span { position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); }
+/* 03/12/2026. O não ocupa a altura da linha da pergunta e desenha o traço no meio dela, com o rótulo logo acima. */
+.esq-arvore .esq-lado { grid-column: 2; }
+.esq-arvore .esq-lado::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--traco); }
+.esq-arvore .esq-lado span { position: absolute; bottom: calc(50% + 4px); left: 50%; transform: translateX(-50%); }
 .esq-arvore .esq-nao-caixa { grid-column: 3; display: flex; }
 .esq-arvore .esq-nao-caixa .esq-caixa { flex: 1; }
 .esq-arvore .esq-desce { height: 1.9rem; }
@@ -1137,9 +1138,11 @@ ul.problemas-lista { grid-template-columns: repeat(auto-fill, minmax(min(100%, 2
 @media (max-width: 600px) {
   .esquema { padding: 1rem 0.85rem 0.85rem; }
   .esq-arvore { grid-template-columns: minmax(0, 1fr); }
-  .esq-arvore .esq-lado { grid-column: 1; height: auto; background: none; margin: 0.25rem 0 0; text-align: right; }
-  .esq-arvore .esq-lado::after { display: none; }
+  /* O rótulo do não tem altura fixa de uma linha, para o traço do sim subir até a pergunta passando ao lado dele. 03/12/2026. */
+  .esq-arvore .esq-lado { grid-column: 1; margin: 0.25rem 0 0; text-align: right; line-height: 1.25rem; white-space: nowrap; }
+  .esq-arvore .esq-lado::before, .esq-arvore .esq-lado::after, .esq-arvore .esq-via { display: none; }
   .esq-arvore .esq-lado span { position: static; transform: none; }
+  .esq-arvore .esq-desce::before { top: -1.5rem; }
   .esq-arvore .esq-q, .esq-arvore .esq-lado, .esq-arvore .esq-desce, .esq-arvore .esq-sim-caixa, .esq-arvore .esq-nao-caixa { grid-row: auto !important; }
   .esq-arvore .esq-nao-caixa { grid-column: 1; margin-top: 1rem; }
   .esq-portao, .esq-saidas, .esq-colunas { grid-template-columns: minmax(0, 1fr); }
@@ -1305,11 +1308,16 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 /* Esquemas, lote 2 e revisão dos pilotos. 15/11/2026, por ordem do autor. Nenhuma caixa fica com vão vazio dentro.
    Caixas só esticam quando o vizinho tem o mesmo conteúdo. Onde a altura varia, a caixa fica do tamanho do texto. */
 .esq-arvore .esq-nao-caixa { position: relative; align-items: center; padding-left: 1rem; }
-.esq-arvore .esq-nao-caixa::before { content: ""; position: absolute; left: 0; top: 1.4rem; bottom: 1.4rem; border-left: 1px solid var(--traco); }
 .esq-arvore .esq-nao-caixa .esq-caixa { flex: 1 1 auto; align-self: center; }
 .esq-arvore .esq-nao-caixa::after { content: ""; position: absolute; left: 0; top: 50%; width: 1rem; border-top: 1px solid var(--traco); }
-.esq-arvore .esq-lado { margin-right: 0; }
-.esq-arvore .esq-lado::after { display: none; }
+/* A barra que junta os nãos, 03/12/2026. Ela ia de 1,4rem do alto a 1,4rem do pé da coluna e sobrava acima do primeiro não
+   e abaixo do último. Agora cada não desenha o seu trecho na borda direita da coluna do meio, e entre duas perguntas o trecho
+   vem de .esq-via. A barra começa no primeiro não, termina no último, e a ligação com a caixa no meio dela cai sempre dentro. */
+.esq-arvore .esq-lado::after, .esq-arvore .esq-via::before { content: ""; position: absolute; right: 0; top: 0; bottom: 0; border-right: 1px solid var(--traco); }
+.esq-arvore .esq-lado.primeiro::after { top: 50%; }
+.esq-arvore .esq-lado.ultimo::after { bottom: 50%; }
+.esq-arvore .esq-lado.primeiro.ultimo::after { content: none; }
+.esq-arvore .esq-via { grid-column: 2; position: relative; }
 .esq-colunas { align-items: start; }
 .esq-colunas > .esq-caixa, .esq-ponte > .esq-caixa { align-self: start; }
 .esq-ponte { align-self: start; }
@@ -1319,21 +1327,40 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 .esq-etapas { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; counter-reset: none; }
 .esq-etapa { position: relative; display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0.75rem; align-items: start; margin: 0; }
 .esq-etapa-num { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--tese-linha); color: var(--tese-texto); font-size: 0.9rem; font-weight: 600; }
-.esq-etapa + .esq-etapa::before { content: ""; position: absolute; left: 1rem; top: -1.6rem; height: 1.6rem; border-left: 1px solid var(--traco); }
+/* O traço sai de baixo do número e chega ao número seguinte. Até 03/12/2026 ele ficava só no vão entre as caixas. */
+.esq-etapa:not(:last-child)::before { content: ""; position: absolute; left: 1rem; top: 2rem; bottom: -1.6rem; border-left: 1px solid var(--traco); }
 .esq-etapa .esq-caixa ul { columns: 2; column-gap: 1.5rem; }
 .esq-etapa .esq-caixa li { break-inside: avoid; }
 
 /* Grade */
 .esq-grade { display: grid; grid-template-columns: repeat(var(--esq-cols, 3), minmax(0, 1fr)); gap: 0.75rem; }
 
-/* Constelação. O centro fica no meio, os satélites dos dois lados, com um traço até o centro. */
-.esq-constelacao { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 0 2rem; align-items: center; }
-.esq-sats { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+/* Constelação. O centro fica no meio e os satélites dos dois lados.
+   03/12/2026. O traço de cada satélite parava no vão, na altura do próprio satélite, e só tocava o centro por acaso.
+   Agora cada lado é uma chave. Cada satélite leva um traço até a espinha, no meio do vão, a espinha vai do meio do
+   primeiro satélite ao meio do último, e um traço só liga a espinha ao centro. A coluna dos satélites e o centro ficam
+   centrados na mesma linha da grade, e por isso o meio da coluna é o meio do centro e cai sempre dentro da espinha. */
+.esq-constelacao { --esq-vao: 2rem; --esq-entre: 0.6rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 0 var(--esq-vao); align-items: center; }
+.esq-sats { position: relative; list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esq-entre); }
 .esq-sats > li { position: relative; margin: 0; display: flex; }
 .esq-sats > li .esq-caixa { flex: 1; }
-.esq-sats.esq > li::after, .esq-sats.dir > li::before { content: ""; position: absolute; top: 50%; width: 2rem; border-top: 1px dashed var(--traco); }
+.esq-sats > li::before, .esq-sats > li::after, .esq-sats::after { content: ""; position: absolute; border: 0 dashed var(--traco); }
+/* O traço de cada satélite até a espinha */
 .esq-sats.esq > li::after { left: 100%; }
 .esq-sats.dir > li::before { right: 100%; }
+.esq-sats.esq > li::after, .esq-sats.dir > li::before { top: 50%; width: calc(var(--esq-vao) / 2); border-top-width: 1px; }
+/* A espinha, um trecho por satélite, que cobre também metade do vão entre dois satélites */
+.esq-sats.esq > li::before { left: calc(100% + var(--esq-vao) / 2); }
+.esq-sats.dir > li::after { right: calc(100% + var(--esq-vao) / 2); }
+.esq-sats.esq > li::before, .esq-sats.dir > li::after { top: calc(var(--esq-entre) / -2); bottom: calc(var(--esq-entre) / -2); border-left-width: 1px; }
+.esq-sats.esq > li:first-child::before, .esq-sats.dir > li:first-child::after { top: 50%; }
+.esq-sats.esq > li:last-child::before, .esq-sats.dir > li:last-child::after { bottom: 50%; }
+.esq-sats.esq > li:only-child::before, .esq-sats.dir > li:only-child::after { content: none; }
+/* A ligação da espinha ao centro */
+.esq-sats.esq::after { left: calc(100% + var(--esq-vao) / 2); }
+.esq-sats.dir::after { right: calc(100% + var(--esq-vao) / 2); }
+.esq-sats::after { top: 50%; width: calc(var(--esq-vao) / 2); border-top-width: 1px; }
+.esq-sats:empty::after { content: none; }
 .esq-centro .esq-caixa { text-align: center; }
 
 /* Camadas */
@@ -1357,9 +1384,14 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 .esq-lig-cab, .esq-lig-linha { display: grid; grid-template-columns: minmax(0, 13rem) 2rem minmax(0, 1fr); align-items: center; }
 .esq-lig-cab span:last-child { grid-column: 3; }
 .esq-lig-cab span { font-size: 0.8rem; color: var(--tinta-2); }
-.esq-lig-seta { height: 1px; background: var(--traco); position: relative; margin-right: 4px; }
-.esq-lig-seta::after { content: ""; position: absolute; right: -6px; top: -4px; border: 4.5px solid transparent; border-left: 6px solid var(--traco); }
-.esq-chips { list-style: none; margin: 0; padding: 0 0 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+/* 03/12/2026. Quando as respostas quebravam em duas linhas, a seta ficava no meio e apontava para o vão entre elas.
+   Agora a linha se alinha pela primeira linha de texto. A seta tem a letra e a entrelinha das respostas, desenha o traço
+   no meio dessa linha e encosta a ponta na primeira resposta, que começa na borda da coluna. */
+.esq-lig-linha { align-items: first baseline; }
+.esq-lig-seta { position: relative; font-size: 0.88rem; line-height: 1.3; background: linear-gradient(var(--traco), var(--traco)) no-repeat left center / calc(100% - 5px) 1px; }
+.esq-lig-seta::before { content: "\200b"; }
+.esq-lig-seta::after { content: ""; position: absolute; right: 0; top: calc(50% - 4.5px); border: 4.5px solid transparent; border-left: 6px solid var(--traco); border-right: 0; }
+.esq-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .esq-chip { margin: 0; padding: 0.35rem 0.65rem; border: 1px solid var(--traco); border-radius: 999px; font-size: 0.88rem; line-height: 1.3; color: var(--tinta-2); }
 .esq-chip.destaque { border-color: var(--tese-linha); color: var(--tinta); background: color-mix(in srgb, var(--tese-linha) 9%, var(--folha)); }
 
@@ -1390,13 +1422,17 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 .esq-tabela tbody th { font-weight: 600; width: 22%; }
 .esq-tabela tbody th a { color: var(--tinta); text-decoration-color: var(--rubrica); }
 
-@media (max-width: 760px) {
+/* A árvore guarda as três colunas, e com elas a barra do não, até 600px. Entre 601 e 760px a barra sumia e os nãos
+   terminavam no vazio. 03/12/2026. */
+@media (max-width: 600px) {
   .esq-arvore .esq-nao-caixa { padding-left: 0; }
-  .esq-arvore .esq-nao-caixa::before, .esq-arvore .esq-nao-caixa::after { display: none; }
+  .esq-arvore .esq-nao-caixa::after { display: none; }
+}
+@media (max-width: 760px) {
   .esq-grade, .esq-trilhas, .esq-portas-lista { grid-template-columns: minmax(0, 1fr); }
   .esq-constelacao { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
   .esq-constelacao .esq-centro { order: -1; }
-  .esq-sats > li::before, .esq-sats > li::after { display: none; }
+  .esq-sats > li::before, .esq-sats > li::after, .esq-sats::after { display: none; }
   .esq-faixa, .esq-cmp-cab, .esq-cmp-linha, .esq-lig-cab, .esq-lig-linha { grid-template-columns: minmax(0, 1fr); }
   .esq-cmp-cab, .esq-lig-cab, .esq-lig-seta, .esq-leque { display: none; }
   .esq-chips { padding: 0.4rem 0 0; }
