@@ -2,7 +2,7 @@
 
 Caminhos da Informação que acompanham um objeto do começo ao fim, como Siga a skin, um por família de plataforma. Acréscimo de 17/11/2026, por ordem do autor. Cada caminho se sustenta sozinho e explica o fundamento com o exemplo do próprio leitor, sem depender de outro caminho.
 
-Formato. `## <slug>`, com `### historia` (a frase em primeira pessoa do mapa Qual destas é a sua história?, de 17/11/2026), `### titulo`, `### chamada` (a pergunta do alto), `### abertura`, sete `### parte <n> <pergunta>` e um `### caso <pergunta>` com o caso documentado depois da tese. Trechos `> texto (p. n)` ficam à vista só na Ciência. No caso, `fonte: título | endereço` lista as reportagens e notas, com data de consulta 17/11/2026, à vista em todos os modos, porque não são texto da tese.
+Formato. `## <slug>`, com `### historia` (a frase em primeira pessoa do mapa Qual destas é a sua história?, de 17/11/2026), `### titulo`, `### data` (opcional, a data do acréscimo, que vale 17/11/2026 quando falta), `### chamada` (a pergunta do alto), `### abertura`, sete `### parte <n> <pergunta>` e um `### caso <pergunta>` com o caso documentado depois da tese. Trechos `> texto (p. n)` ficam à vista só na Ciência. No caso, `fonte: título | endereço` lista as reportagens e notas, com data de consulta 17/11/2026, ou 02/12/2026 no caminho do selo, acrescentado em 03/12/2026 com as fontes do segundo caso comentado, à vista em todos os modos, porque não são texto da tese.
 
 Regras. As mesmas de Seus direitos e dos problemas. Segunda pessoa, nada de dois pontos, ponto e vírgula ou travessão, nenhuma menção a tese ou autor no texto, nenhuma frase acima de 37 palavras. Pedir não é garantia de conseguir. O caso documentado afirma só o que as fontes confirmam. Rascunho do Claude de 17/11/2026, à espera da revisão do autor.
 
@@ -434,6 +434,112 @@ No Cade, a investigação sobre a exclusividade do iFood com restaurantes termin
 fonte: Rota Jurídica, TJ de Goiás garante reintegração de comerciante ao iFood | https://www.rotajuridica.com.br/?p=166694
 fonte: Tecnoblog, iFood está proibido de fechar exclusividade com grandes redes, decide Cade (2023) | https://tecnoblog.net/noticias/ifood-esta-proibido-de-fechar-exclusividade-com-grandes-redes-decide-cade/
 fonte: Canaltech, iFood firma acordo após Cade proibir exclusividade com redes de restaurantes (2023) | https://canaltech.com.br/mercado/ifood-firma-acordo-apos-cade-proibir-exclusividade-com-redes-de-restaurantes-239432/
+
+## selo
+
+### historia
+
+Confiei no perfil verificado e veio outra pessoa
+
+### titulo
+
+Siga o selo
+
+### data
+
+03/12/2026
+
+### chamada
+
+Você confiou num perfil com selo de verificado. Quem conferiu?
+
+### abertura
+
+Num aplicativo de encontros, numa rede social ou numa loja virtual, você escolheu em quem confiar pelo que a tela mostrava, a foto, a idade, o selo e a nota.
+
+Do outro lado estava outra pessoa, de outra idade ou com outra intenção, e a plataforma disse que não tinha nada com isso.
+
+### parte 1 O que o selo prometia?
+
+O selo de verificado, a regra de que só entra adulto e a nota ao lado do nome dizem a mesma coisa. Alguém conferiu antes de você, e por isso você pode confiar.
+
+Esses sinais não aparecem por acaso. A plataforma escolhe quais mostrar, como mostrar e o que faz para que continuem verdadeiros, e a confiança que eles criam faz parte do que ela oferece.
+
+> Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
+> O usuário não consome apenas acesso, utilidade, conteúdo ou desempenho. Consome um ambiente que se apresenta como inteligível, assistivo, responsivo e, em alguma medida, digno de crédito prático. Essa confiança não precisa assumir a forma solene de garantia expressa para produzir efeitos jurídicos relevantes. (p. 781)
+
+### parte 2 Quem decide o que parece confiável?
+
+A plataforma decide quem aparece primeiro, que perfil ganha destaque, que loja parece séria e que nota fica à vista. Ela também decide o que fazer com as denúncias e quem continua lá dentro.
+
+Por isso a confiança que você deposita num perfil passa antes pela vitrine que ela montou. Você escolhe entre o que a plataforma deixou parecer confiável.
+
+> A plataforma define o que se destaca, o que se esconde, o que parece mais confiável, o que adquire aparência de consenso, o que surge como comparável e o que se torna praticamente invisível. (p. 763)
+> A plataforma não apenas participa de um ambiente regulatório fluido, pois ela própria o desenha, organiza suas portas de entrada, define critérios de permanência, estrutura sistemas de denúncia, moderação e reputação, administra fluxos de prova e executa sanções imediatas por meios técnicos e contratuais articulados. (p. 366)
+
+### parte 3 Você podia ter conferido sozinho?
+
+Não podia. Você não tem como saber se a foto é da pessoa, se a idade é verdadeira ou se a nota foi merecida, e quem guarda os cadastros, as conferências e as denúncias é a plataforma.
+
+Confiar nesses sinais não foi ingenuidade nem descuido. Foi a reação esperada diante de um sinal que a própria plataforma criou e disse ter conferido.
+
+> A vulnerabilidade semiótica descreve, nesse plano, uma perda estrutural de capacidade de verificação, e não um defeito de atenção do consumidor. (p. 281)
+> A vulnerabilidade não decorre de ingenuidade privada, mas da ausência de demarcação comunicacional robusta entre o que era admitido, tolerado, oficial ou proibido. (p. 612)
+
+### parte 4 Conferir uma vez basta?
+
+Depende do que a plataforma promete. Uma conferência feita uma vez mostra quem estava diante da câmera naquele dia, e não quem usa a conta depois, num celular emprestado ou numa conta passada adiante.
+
+Conferir de novo de tempos em tempos, ou comparar a pessoa conferida com as fotos do perfil, são caminhos possíveis. Quanto conferir e quando repetir é escolha de desenho, e o desenho é da plataforma.
+
+> Do mesmo modo, segurança não deve ser lida como mera prudência individual, mas como autoproteção em ambiente no qual a assimetria informacional é regra e no qual a própria plataforma define o padrão do que conta como conduta segura, risco aceitável e resposta a incidentes. Em termos jurídicos, isso desloca o centro do problema para a configuração do risco pelo fornecedor, por desenho de fluxos, políticas internas, padrões de autenticação e rotinas de verificação e contestação. (p. 384)
+> A adequação não se resume ao desempenho imediato, como sabor, conservação ou aparência; inclui segurança e qualidade ao longo do tempo, de modo que o produto não cause danos à integridade física, psíquica ou patrimonial do consumidor. (p. 140)
+
+### parte 5 E quando dá errado, de quem é o problema?
+
+A plataforma não garante a honestidade de cada pessoa que usa o serviço. Mas, quando ela cria o sinal, diz que confere e conhece o risco de fraude, a falha do sinal não pode ficar só com você.
+
+A conversa não para em quem enganou você. Quando o serviço não oferece a segurança que se podia esperar dele, a lei do consumidor trata isso como defeito e protege também quem foi atingido sem ter contratado nada.
+
+> Quando o fornecedor já conhece a fragilidade do ecossistema transacional, não pode tratar seus efeitos como se fossem culpa residual do consumidor ou acidente totalmente exógeno à atividade. O risco passa a integrar o círculo profissional da própria operação econômica. (p. 611)
+> A distinção é importante porque o CDC já separa, em sua arquitetura, a tutela da segurança e a tutela da adequação. Se o núcleo do problema estiver na fruição rebaixada, a lente principal será a do vício. Se estiver na produção de risco ou dano intolerável em dimensão pessoal, a hipótese se desloca para a lógica do defeito. (p. 676)
+
+### parte 6 Isso afeta só você?
+
+Não afeta. A conferência é a mesma para todo mundo que entra, e a falha dela se repete a cada conta que passa pela mesma porta.
+
+Por isso o que aconteceu com você costuma mostrar um problema de desenho, e não um acidente isolado. A sua reclamação ajuda a mostrar o padrão, e a correção pode valer para todos.
+
+> A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
+
+### parte 7 O que você pode exigir?
+
+Você pode pedir que a plataforma explique o que o selo confere, com que frequência a conferência se repete e o que acontece com as denúncias. Ela não precisa abrir os sistemas, mas precisa tornar o critério compreensível.
+
+Guarde o perfil como ele aparecia, com o selo e a data, e as telas em que a plataforma promete conferir. Os registros da conferência ficam com ela, e quando a dúvida depende deles a lei pode pôr nela o dever de mostrá-los.
+
+Se houve dano, cabe pedir reparação, e se a falha atinge muita gente, a correção do próprio desenho, pelo Procon, pelo Ministério Público ou por ação coletiva. Pedir não garante conseguir, mas mostra onde está o problema.
+
+Se houve golpe ou ameaça, o caso também vai à polícia. Se havia risco para uma criança ou um adolescente, há canais próprios, como o Disque 100.
+
+> A auditabilidade aberta exige verificabilidade institucional mínima sobre os critérios relevantes de apresentação, priorização, moderação, reputação e circulação, sem que isso implique abertura irrestrita de sistemas internos. (p. 764)
+> Nesses cenários, exigir prova exaustiva da parte vulnerável como se as condições de produção do litígio fossem simétricas significa, na prática, premiar o controle privado da obscuridade. (p. 735)
+
+### caso Isso já aconteceu?
+
+Em 2026, com o Estatuto Digital da Criança e do Adolescente, o Grindr, aplicativo de encontros declarado só para maiores de 18 anos, passou a exigir no Brasil uma conferência de idade por selfie em vídeo.
+
+Segundo a empresa, a conferência é feita uma vez por conta, e pode ser pedida de novo quando denúncias ou sistemas de segurança indicam sinais de uso por menor. A empresa também diz que não usa reconhecimento facial nem comparação biométrica, de modo que o rosto conferido não é ligado às fotos do perfil.
+
+Outros aplicativos fazem diferente. No Brasil, o Tinder passou a exigir dos novos usuários uma selfie em vídeo comparada às fotos do perfil. A Uber pede aos motoristas, em momentos aleatórios, uma selfie conferida com a foto da conta.
+
+A lei brasileira exige conferência confiável da idade a cada acesso para o que é impróprio ou proibido a menores de 18 anos. Se um aplicativo de encontros entra nessa regra ainda é questão em aberto.
+
+fonte: Grindr, Age Assurance on Grindr, página de ajuda | https://help.grindr.com/hc/en-us/articles/47133656615827-Age-Assurance-on-Grindr
+fonte: Olhar Digital, Grindr terá verificação de idade para usuários no Brasil (2026) | https://olhardigital.com.br/2026/02/20/internet-e-redes-sociais/grindr-tera-verificacao-de-idade-para-usuarios-no-brasil/
+fonte: Canaltech, Tinder vai exigir verificação facial para novos cadastros (2025) | https://canaltech.com.br/apps/tinder-vai-exigir-verificacao-facial-para-novos-cadastros-entenda/
+fonte: Uber, Selfies para aumentar a segurança de motoristas parceiros e usuários (2017) | https://www.uber.com/pt-BR/blog/selfies-aumentar-seguranca/
+fonte: Lei nº 15.211/2025, Estatuto Digital da Criança e do Adolescente, no site do Planalto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
 
 ## reclamacao
 

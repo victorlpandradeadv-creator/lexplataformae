@@ -23,7 +23,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.24"
+VERSAO = "0.25"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -48,6 +48,7 @@ VERSOES = [
     ("0.22", "25/11/2026", "Entra a seção Casos comentados, notícias sobre plataformas lidas pelo direito brasileiro, com o fato confirmado separado da versão que circula. O primeiro caso é o da impressora da HP que recusa cartuchos depois de atualizada."),
     ("0.23", "29/11/2026", "Terceira grande adição posterior à defesa. A página Isso já vale na Justiça? diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Uma faixa de aviso leva a ela de todas as páginas."),
     ("0.24", "02/12/2026", "Entra a porta Confiei no que a plataforma me mostrou, com dois problemas novos, o perfil enganoso e a criança num serviço só para adultos. O segundo caso comentado trata da conferência de idade num aplicativo de encontros, e a Legislação e a página Como reclamar ganham o Estatuto Digital e os canais de proteção de crianças e adolescentes."),
+    ("0.25", "03/12/2026", "Entra a história Siga o selo, sobre o perfil com selo de verificado que não era quem dizia ser, e a porta Confiei no que a plataforma me mostrou ganha a sua gravura."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
@@ -1253,8 +1254,9 @@ def lista_problemas(slugs, prefixo, classe="partes-curtas"):
     return (f'<ul class="{classe}">' + "".join(f'<li><a href="{prefixo}problemas/{s}/">{esc(PROBLEMAS[s]["titulo"])}</a></li>' for s in slugs) + "</ul>")
 
 
-# Os 24 problemas em cinco famílias, pela revisão de leitor aprovada pelo autor em 13/11/2026.
-# As cinco portas da capa, pela perda que a pessoa viveu, e a saída comum de provar e reclamar.
+# Os problemas em famílias, pela revisão de leitor aprovada pelo autor em 13/11/2026. Eram 24 em cinco famílias, e desde
+# 02/12/2026 são 26 em sete, com a porta Confiei no que a plataforma me mostrou.
+# As portas da capa, pela perda que a pessoa viveu, e a saída comum de provar e reclamar.
 # Mapeamento de 15/11/2026, por ordem do autor, que revê o agrupamento de 13/11/2026. O id de cada família é a âncora em problemas/.
 FAMILIAS_PROBLEMAS = [
     ("Perdi o acesso", ["conta-bloqueada", "presente-retirado", "jogo-encerrado"]),
@@ -1762,7 +1764,7 @@ AMPLIACOES = [
      "frase": "A confiança produzida pelo desenho, a frequência da conferência como escolha de arquitetura e o risco que o fornecedor organiza.",
      "paginas": ["problemas/perfil-falso/", "problemas/servico-adulto/", "problemas/crianca/", "problemas/loja-virtual/",
                  "plataformas/administracao-de-confianca/", "plataformas/infraestrutura-e-intermediacao/", "doutrina/vulnerabilidade/",
-                 "doutrina/prova/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/"]},
+                 "doutrina/prova/", "doutrina/remedios/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "siga/selo/"]},
 ]
 
 
@@ -2039,7 +2041,7 @@ def carregar_siga():
     dados, cam, atual = {}, None, None
     for linha in arq.read_text(encoding="utf-8").splitlines():
         if linha.startswith("## "):
-            cam = {"slug": linha[3:].strip(), "historia": "", "titulo": "", "chamada": "", "abertura": [], "partes": [], "caso": None}
+            cam = {"slug": linha[3:].strip(), "historia": "", "titulo": "", "data": "", "chamada": "", "abertura": [], "partes": [], "caso": None}
             dados[cam["slug"]] = cam
             atual = None
             continue
@@ -2047,7 +2049,7 @@ def carregar_siga():
             continue
         if linha.startswith("### "):
             nome, _, resto = linha[4:].strip().partition(" ")
-            if nome in ("historia", "titulo", "chamada", "abertura"):
+            if nome in ("historia", "titulo", "data", "chamada", "abertura"):
                 atual = nome
             elif nome == "parte":
                 n, _, pergunta = resto.partition(" ")
@@ -2059,7 +2061,7 @@ def carregar_siga():
             continue
         if not linha.strip():
             continue
-        if atual in ("historia", "titulo", "chamada"):
+        if atual in ("historia", "titulo", "data", "chamada"):
             cam[atual] = (cam[atual] + " " + linha.strip()).strip()
         elif atual == "abertura":
             cam["abertura"].append(linha.strip())
@@ -2076,14 +2078,18 @@ def carregar_siga():
 
 
 SIGA = carregar_siga()
-SIGA_DA_FAMILIA = {"funcionalidade-cognitiva": ["assistente"], "infraestrutura-e-intermediacao": ["comunidade", "pedido", "loja"],
-                   "produtividade-gig-economy": ["corrida", "loja"], "administracao-de-confianca": ["reclamacao"]}
+# O caminho do selo, de 03/12/2026, acompanha a porta Confiei no que a plataforma me mostrou e entra nas duas famílias que tratam
+# dos sinais de confiança, a da intermediação (p. 763-764) e a da administração de confiança (p. 781).
+SIGA_DA_FAMILIA = {"funcionalidade-cognitiva": ["assistente"], "infraestrutura-e-intermediacao": ["comunidade", "pedido", "loja", "selo"],
+                   "produtividade-gig-economy": ["corrida", "loja"], "administracao-de-confianca": ["selo", "reclamacao"]}
 
 
 # Mapa dos caminhos Siga. Um centro com uma seta para cada caminho, para o leitor ver que pode seguir um deles.
 # Pedido do autor de 17/11/2026. O desenho fica no SVG, e cada caminho é um link de verdade, legível sem script.
 # Abaixo de 54 rem de largura o mapa vira uma coluna, com o centro no alto e uma seta para cada caminho.
 HISTORIA_SKIN = ("Comprei uma skin e ela deixou de ser o que era", "caminho/a-compra/")
+# A descrição do índice conta as histórias por extenso, para não envelhecer quando entra um caminho novo. 03/12/2026.
+EXTENSO_HISTORIAS = {7: "Sete", 8: "Oito", 9: "Nove", 10: "Dez", 11: "Onze", 12: "Doze"}
 
 
 def historias_siga():
@@ -2143,6 +2149,9 @@ def gerar_siga():
     caminhos = [(t, h, "") for t, h in historias_siga()]
     for c in SIGA.values():
         prefixo = "../../"
+        # A data do acréscimo vem do próprio caminho. Os seis primeiros são de 17/11/2026, e o do selo, de 03/12/2026.
+        data_br = c.get("data") or "17/11/2026"
+        data_iso = "-".join(reversed(data_br.split("/")))
         partes = "".join(
             f'<section class="ext siga-parte" id="parte-{x["n"]}"><h2 class="pergunta-secao"><span class="parte-num">{x["n"]}</span> {esc(x["pergunta"])}</h2>'
             + "".join(f"<p>{esc(t)}</p>" for t in x["paragrafos"]) + expansao(x["citacoes"], prefixo) + "</section>"
@@ -2151,7 +2160,7 @@ def gerar_siga():
         if c["caso"]:
             k = c["caso"]
             caso = (f'<section class="ext siga-caso" id="caso" data-arq="acréscimo posterior · caso documentado depois da tese">'
-                    f'<p class="sobrelinha">Caso documentado · acréscimo de 17/11/2026</p><h2 class="pergunta-secao">{esc(k["pergunta"])}</h2>'
+                    f'<p class="sobrelinha">Caso documentado · acréscimo de {data_br}</p><h2 class="pergunta-secao">{esc(k["pergunta"])}</h2>'
                     + "".join(f"<p>{esc(t)}</p>" for t in k["paragrafos"])
                     + ('<p class="siga-fontes-rotulo"><b>Fontes</b></p><ul class="siga-fontes">' + "".join(
                         f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a>{(" · " + link_copia(u)) if link_copia(u) else ""}</li>' for t, u in k["fontes"]) + "</ul>" if k["fontes"] else "")
@@ -2167,7 +2176,7 @@ def gerar_siga():
                  + saidas_html(outros, "Outras histórias")
                  + "</article>")
         jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": c["chamada"], "inLanguage": "pt-BR",
-                  "url": f'{BASE}/siga/{c["slug"]}/', "dateModified": "2026-11-17", "isBasedOn": BASE + "/#tese"}
+                  "url": f'{BASE}/siga/{c["slug"]}/', "dateModified": data_iso, "isBasedOn": BASE + "/#tese"}
         destino = SAIDA / "siga" / c["slug"]
         destino.mkdir(parents=True, exist_ok=True)
         desc = (c["abertura"][0] if c["abertura"] else c["chamada"])
@@ -2183,7 +2192,7 @@ def gerar_siga():
     destino = SAIDA / "siga"
     destino.mkdir(parents=True, exist_ok=True)
     (destino / "index.html").write_text(
-        pagina("Qual destas é a sua história? · Lex Plataformae", "Sete histórias, da skin à loja no aplicativo, sobre o que uma plataforma pode tirar de você e o que você pode exigir.",
+        pagina("Qual destas é a sua história? · Lex Plataformae", f"{EXTENSO_HISTORIAS.get(len(caminhos), str(len(caminhos)))} histórias, da skin ao perfil verificado, sobre o que uma plataforma pode tirar de você e o que você pode exigir.",
                corpo, prefixo, "siga/", None, camada="mista", imagem="siga"), encoding="utf-8")
 
 
@@ -5420,7 +5429,7 @@ def gerar_auxiliares():
     if COMO_RECLAMAR:
         linhas.append(f"- [{COMO_RECLAMAR['titulo']}]({BASE}/como-reclamar/): Procon, consumidor.gov.br, Juizado e prazos, com o texto das leis. Acréscimo de 08/11/2026.")
     if SIGA:
-        linhas.append(f"- [Qual destas é a sua história?]({BASE}/siga/): caminhos por objeto de cada família de plataforma, com casos documentados depois da tese. Acréscimo de 17/11/2026.")
+        linhas.append(f"- [Qual destas é a sua história?]({BASE}/siga/): caminhos por objeto de cada família de plataforma, com casos documentados depois da tese. Acréscimo de 17/11/2026, com o caminho do selo de verificado acrescentado em 03/12/2026.")
     linhas += ["", "## Conceitos complementares e instrumentais", "", f"- [Conceitos por área]({BASE}/instrumentos/): índice dos termos do percurso, com links para as explicações em contexto. Instrumentos e categorias jurídicas por área, derivados e vocabulário do objeto em grupos próprios."]
     linhas += ["", "## Conceitos derivados", "", "Dez conceitos que a tese nomeia ao lado dos nove, cada um com página própria na voz do site. Os trechos literais que os sustentam ficam à vista no modo Ciência."]
     linhas += [f"- [{t}]({BASE}/{caminho_derivado(t)})" for t in sorted(DERIVADOS)]

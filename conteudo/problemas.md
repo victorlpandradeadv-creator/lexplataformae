@@ -1818,7 +1818,7 @@ b, c, d, i
 
 ### relacionados
 
-promessa, regras-escondidas, vendo-na-plataforma
+perfil-falso, promessa, regras-escondidas, vendo-na-plataforma
 
 ## rede-social
 

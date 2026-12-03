@@ -72,9 +72,10 @@ Você pagou com dinheiro, com tempo ou com atenção, numa loja, num aplicativo,
 
 ### passo-manda
 
-A venda acabou, mas o poder da empresa continuou. Ela segue escrevendo as regras, atualizando o serviço e decidindo o que você vê, o que você pode usar e quem fica.
+A venda acabou, mas o poder da empresa continuou. Ela segue escrevendo as regras, atualizando o serviço e decidindo o que você vê, o que parece confiável, o que você pode usar e quem fica.
 
 > [...] a Lex Plataformae designa um tipo de ordenação privada centrada em uma plataforma enquanto núcleo institucional que define regras, visibilidades, sanções e regimes de prova por meio de arquitetura e atualização contínuas (p. 27)
+> A plataforma define o que se destaca, o que se esconde, o que parece mais confiável, o que adquire aparência de consenso, o que surge como comparável e o que se torna praticamente invisível. (p. 763)
 
 ### passo-mudou
 
