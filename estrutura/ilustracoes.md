@@ -1831,21 +1831,25 @@ A
 
 ### ideia
 
-À porta de um café, uma pessoa segura um cartão de perfil com foto e selo de verificado e olha para quem acabou de chegar, que não se parece com a foto. No balcão, em tracejado, a câmera e a lupa da conferência que o cartão promete.
+À porta de um café, uma pessoa olha do celular para quem acabou de chegar. Do celular sai o cartão do perfil, com foto e selo de verificado, e quem chegou não se parece com a foto. Acima do cartão, em tracejado, a câmera e a lupa da conferência que o selo promete.
 
 > Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
 
 ### alt
 
-Uma pessoa segura um cartão de perfil com selo de verificado diante de alguém que não se parece com a foto.
+Uma pessoa olha do perfil verificado no celular para alguém que acabou de chegar e não se parece com a foto.
 
 ### producao
 
-Ilustração editorial em gravura a nanquim, traço fino e hachura discreta, sobre papel creme (#faf6ef), com fundo opaco. Uma só cor além do preto, o azul Klein chapado (#002fa7). O azul marca só o selo de verificado no cartão, e nada mais. Estruturas escondidas em linhas tracejadas cinza (#615953). Nenhuma letra, número, logotipo, marca, interface real ou personagem conhecido. Telas mostram só ícones e linhas. Pessoas comuns, de idades e corpos variados, sem rosto detalhado. Formato 4:3, 1200 por 900 pixels, muito espaço livre, nada colado às bordas. Arquivo WebP de até 250 KB. Siga o traço das imagens de referência anexas, familia-produtividade-gig-economy.webp e parte-o-desenho.webp. Cena. Duas pessoas adultas à porta de um café, de frente uma para a outra. A da esquerda, vestida como cliente, de mochila, segura na mão um cartão de perfil com uma foto e um selo de verificado. A foto do cartão mostra alguém jovem, de cabelo curto e sem óculos. Quem acabou de chegar, à direita, é visivelmente outra pessoa, mais velha, de cabelo comprido e óculos. A da esquerda olha do cartão para quem chegou, com a mão um pouco recuada. No balcão do café, ao fundo, em linhas tracejadas, uma câmera e uma lupa voltadas para o cartão, como a conferência que deveria ter acontecido. Ninguém de avental ou uniforme, para nenhuma das duas parecer funcionária do café. Versão escura desenhada na mesma geometria, sobre o papel escuro do site, com o traço claro e o mesmo azul. Evitar. Crianças, beijo, cama, cena romântica, aplicativo reconhecível, polícia. A armadura do site não aparece.
+Pedido feito ao ChatGPT em dois prompts, um para a versão clara e outro para a escura, guardados na íntegra em `estrutura/pedidos-ilustracoes/porta-confiei.md`. Cada prompt exige a leitura de pelo menos dez gravuras do site antes do desenho, com prova de leitura. Cena. Calçada em frente a um café, de dia. À esquerda, a mulher de cabelo cacheado das outras portas, de mochila, olha do celular para quem chegou, com a mão livre recuada. Do celular sai, ampliado, o cartão do perfil, com a foto de uma pessoa adulta jovem de cabelo curto e escuro e o selo de verificado em azul. À direita, quem chegou, mais velha, de cabelo grisalho e comprido e óculos redondos, acena. Acima do cartão, em tracejado cinza, a câmera e a lupa da conferência, ligadas ao selo por uma linha tracejada. A diferença entre a foto e quem chegou está na forma, para sobreviver à inversão de tons. A versão escura guarda o tom real do cabelo nas duas cabeças, para não trocar as idades.
+
+### procedencia
+
+Gerada pelo autor no ChatGPT a partir dos dois prompts de `estrutura/pedidos-ilustracoes/porta-confiei.md` e entregue na conversa em 03/12/2026, nas duas versões, em 1448 por 1086 pixels. A escura foi feita pelo ChatGPT sobre a clara e guarda a mesma geometria, conferida pelo Claude borda a borda. Reduzida pelo Claude a 1200 por 900, em WebP de 138 KB a clara e 165 KB a escura. Como nas outras portas, a escura recebe na exibição o filtro do negativo parcial. Conferida pelo Claude contra o critério de aceite e publicada em 03/12/2026. A foto do cartão saiu com um rapaz e quem chegou saiu mulher, diferença de gênero que o pedido não trazia, apontada ao autor.
 
 ### estado
 
-encomendada
+publicada
 
 ## porta-comum
 
