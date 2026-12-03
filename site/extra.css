@@ -1735,3 +1735,50 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .problemas-pagina .familia > .familia-frase > p { margin: 0; font-size: clamp(1.0625rem, 0.95rem + 0.45vw, 1.1875rem); line-height: 1.5; }
 .problemas-pagina .familia > ul.problemas-lista { margin-top: 0; border-top: 0; }
 .problemas-pagina ul.problemas-lista .parte-titulo { font-size: clamp(1.125rem, 1rem + 0.5vw, 1.25rem); line-height: 1.28; }
+
+/* Hierarquia de tipos do site inteiro. Revisão de 03/12/2026, por ordem do autor, que pediu o site facilmente legível e
+   coerente com a página de problemas, porque a hierarquia faz parte da leitura. A medição mostrou que, em quase toda
+   página de leitura, o título de seção tinha 18px e o texto 19px, de modo que o título ficava menor que o texto, e que
+   várias seções usavam como título uma etiqueta de 12px em letra de máquina (Resumo, Sumário, As onze situações, A lei
+   citada nesta página). A abertura de várias páginas também ficava abaixo do texto. A escala passa a ser uma só.
+   Título da página, título de seção, rótulo das listas de saída, subtítulo, abertura, texto, resumo e etiqueta, cada um
+   acima do seguinte. O título de seção vem na Newsreader, como os títulos das páginas, das portas e das famílias. O
+   subtítulo fica na Archivo, acima do texto pelo peso e pelo corpo. Revoga o corpo de 1,125 rem dos subtítulos de
+   28/10/2026, que ficava abaixo do texto de 1,1875 rem, decidido em 05/11/2026. */
+:root {
+  --t-secao: clamp(1.375rem, 1.1rem + 1vw, 1.75rem);
+  --t-rotulo: clamp(1.1875rem, 1.05rem + 0.5vw, 1.375rem);
+  --t-sub: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  --t-abertura: clamp(1.125rem, 1rem + 0.55vw, 1.3125rem);
+}
+/* Título de seção. */
+.folha :is(h2.pergunta-secao, h2.rotulo-ext, .bloco > h2, .bloco-roteiro > h2, .instrumentos-area > h2, .direitos-indice > h2, .capitulo-fund > h2),
+.folha section.direitos > .rotulo-ext,
+.pagina-vocabulario .secao > h2, .pagina-inicio .secao > h2 {
+  font-family: var(--serifa); font-weight: 500; font-stretch: normal; font-size: var(--t-secao); line-height: 1.2;
+  letter-spacing: normal; text-transform: none; color: var(--tinta); }
+.pagina-inicio :is(.secao, .capa-doutrina) > h2 { font-family: var(--serifa); font-weight: 500; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; }
+/* O título do vocabulário vinha no corpo de título de seção da capa antiga e ficava quase do tamanho dos títulos de seção
+   da própria página. Passa ao corpo dos títulos de página. */
+.pagina-vocabulario h1.campo-titulo { font-size: clamp(1.8rem, 4.6vw, 2.9rem); line-height: 1.12; }
+.folha .pergunta-secao .parte-num { font-size: 0.72em; vertical-align: 0.12em; }
+/* Rótulo das listas de saída e dos apêndices da página. Fica entre o título de seção e o subtítulo, acima dos cartões. */
+.folha :is(nav.ext, aside.ext, .no-percurso, .outros-problemas, .direitos-curtos) > .rotulo-ext,
+.folha :is(.leis-pagina, .notas) > h2, .folha .secoes-cap > h3, main .leis-pagina > h2, .folha nav.outros > h2 {
+  font-family: var(--serifa); font-weight: 500; font-stretch: normal; font-size: var(--t-rotulo); line-height: 1.25;
+  letter-spacing: normal; text-transform: none; }
+.folha :is(nav.ext, aside.ext, .no-percurso, .outros-problemas, .direitos-curtos) > .rotulo-ext, .folha :is(.notas > h2, .secoes-cap > h3, nav.outros > h2) { color: var(--tinta); }
+/* Subtítulo. */
+.folha h3.rotulo-ext, .folha .eixo h3, .folha .parte-metodo h3, .folha .dispositivos .lei h3, .folha .lente h3 { font-size: var(--t-sub); line-height: 1.3; }
+/* Nas lentes de Objeto e instrumentos, Instrumentos no caminho e Autores são rótulos de dado repetidos em cada cartão.
+   Vinham em 18px e peso 700 na cor do texto, mais pesados que o título colorido do cartão. Passam a rótulo discreto. */
+.folha .lente .rotulo-dado { font-family: var(--f-display); font-size: 0.9375rem; font-weight: 600; line-height: 1.3; color: var(--tinta-2); margin: 0.35rem 0 0; }
+/* Toda faixa clicável tem a letra e o corpo do texto em volta. As faixas de Nas situações vinham na letra de dado, em 12,8px,
+   a lista Os outros oito nomes do celular em 14,4px e as faixas de Seus direitos no fim das partes do caminho em 15,2px. */
+:is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) > li,
+:is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) > li > a,
+.folha :is(p.ver-reclamar, p.ver-ideia, p.ver-direitos, p.ver-nove, p.ler-pdf),
+.folha :is(p.ver-reclamar, p.ver-ideia, p.ver-direitos, p.ver-nove, p.ler-pdf) > a {
+  font-family: var(--f-display); font-size: inherit; letter-spacing: normal; }
+/* Abertura. Fica acima do texto, porque é a primeira coisa que a página diz. A linha de dados do autor citado fica como está. */
+.folha :is(.folha-lema, .abertura-pagina:not(.dados-autor), .abertura-problema > p) { font-size: var(--t-abertura); line-height: 1.5; }
