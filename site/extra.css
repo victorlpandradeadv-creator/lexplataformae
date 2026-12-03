@@ -9,10 +9,9 @@ button.botao:focus-visible { outline: 2px solid var(--acento); outline-offset: 3
 .sobre p { margin: 0; }
 
 /* Corpus da tese */
-.leitura { max-width: 760px; }
 .leitura .texto p { margin: 0 0 1rem; max-width: var(--medida); }
 .leitura .texto { font-size: 1.1rem; line-height: 1.62; }
-.citacao-longa { margin: 0 0 1rem 2rem; font-size: 0.98rem; line-height: 1.5; color: var(--tinta); max-width: 58ch; }
+.citacao-longa { margin: 0 0 1rem 2rem; font-size: 0.98rem; line-height: 1.5; color: var(--tinta); }
 .pg-marca {
   display: inline-block; font-family: var(--f-dado); font-size: 0.75rem; font-weight: 500; font-style: normal;
   color: var(--tinta-2); border: 1px solid var(--linha); border-radius: 3px; padding: 0 0.35em; margin: 0 0.3em;
@@ -64,7 +63,7 @@ a.pg:hover { color: var(--acento); border-color: var(--acento); }
 
 /* Roteiro */
 .roteiro .bloco-roteiro { display: grid; gap: 0.75rem; padding-top: 1.25rem; border-top: 1px solid var(--linha); scroll-margin-top: 4rem; }
-.roteiro .bloco-roteiro h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; line-height: 1.3; margin: 0; text-wrap: balance; }
+.roteiro .bloco-roteiro h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; line-height: 1.3; margin: 0; }
 .roteiro .letra { font-family: var(--f-dado); font-weight: 500; color: var(--tinta-2); }
 .roteiro .partes { margin: 0; display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 0.75rem 1.25rem; }
 .roteiro .partes dt { font-family: var(--f-dado); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tinta-2); padding-top: 0.25rem; }
@@ -118,7 +117,7 @@ mark.destaque:target { outline: 2px solid var(--acento); outline-offset: 2px; }
 /* Fundamentos e Método */
 .capitulo-fund { display: grid; gap: 1.25rem; padding-top: 1.5rem; border-top: 1px solid var(--linha); scroll-margin-top: 4rem; }
 .capitulo-fund > .sobrelinha { margin: 0; }
-.capitulo-fund > h2 { font-family: var(--f-display); font-weight: 750; font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.3; margin: 0; text-wrap: balance; }
+.capitulo-fund > h2 { font-family: var(--f-display); font-weight: 750; font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.3; margin: 0; }
 .capitulo-fund > h2 a { color: var(--tinta); text-decoration: none; }
 .capitulo-fund > h2 a:hover { text-decoration: underline; }
 .abertura-cap, .fecho-cap, .eixos { display: grid; gap: 1rem; }
@@ -216,8 +215,8 @@ body { padding-bottom: 6.5rem; }
 .convite-botao { cursor: pointer; }
 
 /* Superfície */
-.chamada { font-family: var(--f-display); font-stretch: 112%; font-weight: 800; font-size: clamp(2.1rem, 6.4vw, 4rem); line-height: 1.05; letter-spacing: -0.01em; margin: 0; max-width: 17ch; text-wrap: balance; }
-.lema { display: grid; gap: 0.75rem; max-width: 46ch; }
+.chamada { font-family: var(--f-display); font-stretch: 112%; font-weight: 800; font-size: clamp(2.1rem, 6.4vw, 4rem); line-height: 1.05; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.lema { display: grid; gap: 0.75rem; }
 .lema p { margin: 0; }
 .problema { display: grid; gap: 0.75rem; max-width: var(--medida); padding-bottom: 2.5rem; }
 .problema p { margin: 0; font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.55; }
@@ -233,7 +232,7 @@ body { padding-bottom: 6.5rem; }
 .cartao-eixo .cartao-frase { font-size: 1.15rem; }
 .convite { display: grid; gap: 1rem; justify-items: start; padding-block: 1rem 3rem; max-width: var(--medida); }
 .convite p { margin: 0; font-size: 1.15rem; line-height: 1.55; }
-.ext-cabeca h1 { font-stretch: 108%; font-weight: 780; font-size: clamp(1.8rem, 4.6vw, 2.9rem); max-width: 22ch; }
+.ext-cabeca h1 { font-stretch: 108%; font-weight: 780; font-size: clamp(1.8rem, 4.6vw, 2.9rem); }
 .sobrelinha-ext { font-family: var(--f-dado); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-2); margin: 0; }
 .sobrelinha-ext a { color: var(--tinta-2); }
 .ext { display: grid; gap: 0.75rem; max-width: var(--medida); }
@@ -249,7 +248,7 @@ body { padding-bottom: 6.5rem; }
 body.desnudo .expansao { padding-left: 1rem; border-left: 2px solid var(--desnudo); }
 .expansao .citacao { margin: 0; }
 .arquitetura { display: grid; gap: 1.75rem; padding-top: 1.75rem; border-top: 1px solid var(--linha); }
-.titulo-interno { font-family: var(--f-display); font-stretch: 108%; font-weight: 760; font-size: clamp(1.4rem, 3.2vw, 2rem); line-height: 1.15; margin: 0; text-wrap: balance; }
+.titulo-interno { font-family: var(--f-display); font-stretch: 108%; font-weight: 760; font-size: clamp(1.4rem, 3.2vw, 2rem); line-height: 1.15; margin: 0; }
 .referencia { font-size: 0.98rem !important; color: var(--tinta-2); }
 .acoes { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; font-family: var(--f-display); }
 .assinatura { font-family: var(--f-display); font-size: 1rem; color: var(--tinta) !important; }
@@ -275,7 +274,7 @@ body:not(:has(#nivel-0:checked)) .arquitetura { margin-top: 1rem; }
 /* Percurso da skin. A superfície conta a tese inteira a partir de uma compra comum. */
 .percurso-mapa { display: grid; gap: 1.25rem; padding-block: 1rem 2.5rem; }
 .percurso-mapa > p { margin: 0; }
-.partes { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--linha); max-width: 820px; }
+.partes { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--linha); }
 :is(ol, ul).partes > li { border-bottom: 1px solid var(--linha); }
 :is(ol, ul).partes > li > a { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); column-gap: 0.75rem; row-gap: 0.2rem; padding: 0.95rem 0.25rem; text-decoration: none; color: var(--tinta); }
 :is(ol, ul).partes > li > a:hover .parte-titulo { color: var(--acento); }
@@ -309,7 +308,7 @@ body:not(:has(#nivel-0:checked)) .arquitetura { margin-top: 1rem; }
 .ilustracao.prevista { display: grid; place-content: center; padding: 1.5rem; background: var(--folha); border-radius: var(--raio); }
 .ilustracao.prevista.formato-16x9 { aspect-ratio: 16 / 9; }
 .ilustracao.prevista.formato-4x3 { aspect-ratio: 4 / 3; }
-.ilustracao.prevista p { margin: 0; max-width: 52ch; font-family: var(--f-dado); font-size: 0.8rem; line-height: 1.5; color: var(--tinta-2); text-align: center; }
+.ilustracao.prevista p { margin: 0; font-family: var(--f-dado); font-size: 0.8rem; line-height: 1.5; color: var(--tinta-2); text-align: center; }
 @media (max-width: 640px) { .ilustracao.prevista { aspect-ratio: auto; min-height: 12rem; } }
 
 /* Versão 0.7. Cores por modo, tese em azul Klein e áreas em filetes. Proposta aprovada pelo autor em 27/10/2026. */
@@ -506,10 +505,9 @@ h2.direito-titulo { font-size: 1.5rem; }
 .problema-pagina .direitos { margin-top: 0.5rem; }
 
 /* Página inicial. O título quebra depois de cada frase, e o texto ganha uma medida mais larga. Orientação do autor de 27/10/2026. */
-.pagina-inicio { --medida: 78ch; display: contents; }
+.pagina-inicio { display: contents; }
 .pagina-inicio .chamada { max-width: none; text-wrap: wrap; font-size: clamp(1.35rem, 6.1vw, 4rem); }
 .chamada-linha { display: block; }
-.pagina-inicio .lema { max-width: 64ch; }
 
 /* A chave Modo fica menor, no canto direito, com fundo translúcido. Orientação do autor de 27/10/2026. */
 body { padding-bottom: 4.5rem; }
@@ -699,7 +697,6 @@ body:has(#nivel-0:checked) .esconde-0, body:has(#nivel-1:checked) .esconde-1, bo
 /* Rodapé. O nome de quem assina fica do outro lado, em vez de um texto solto à esquerda. */
 @media (min-width: 900px) {
   .rodape { grid-template-columns: minmax(0, 1fr) auto; column-gap: 3rem; align-items: start; }
-  .rodape-estudo p { max-width: 46rem; }
   .assinatura { grid-column: 2; grid-row: 1; }
 }
 
@@ -874,7 +871,7 @@ h2, h3 { font-family: var(--serifa); font-stretch: 100%; }
 .fermata { display: flex; justify-content: center; color: var(--rubrica); margin: 2.6rem 0 0.6rem; }
 
 /* Capa. A história desce em telas. */
-.pagina-inicio .cena { min-height: 72vh; display: flex; flex-direction: column; justify-content: center; max-width: 46rem; margin-inline: auto; padding-block: 3rem; }
+.pagina-inicio .cena { min-height: 72vh; display: flex; flex-direction: column; justify-content: center; padding-block: 3rem; }
 .pagina-inicio .cena-titulo { min-height: 82vh; max-width: none; align-items: flex-start; }
 .pagina-inicio .cena-titulo .chamada { font-size: clamp(2.6rem, 8vw, 5.6rem); line-height: 1.02; font-weight: 400; }
 .pagina-inicio .cena-titulo .chamada .chamada-linha:last-child { font-style: italic; color: var(--rubrica); }
@@ -888,7 +885,7 @@ h2, h3 { font-family: var(--serifa); font-stretch: 100%; }
 
 /* As portas. */
 .portas { margin: 2rem 0 4rem; }
-.portas-texto { max-width: 46rem; margin: 0 auto 3rem; }
+.portas-texto { margin: 0 0 3rem; }
 .portas-texto > p { font-family: var(--serifa); font-size: clamp(1.15rem, 2vw, 1.35rem); line-height: 1.55; }
 .portas-grade { display: grid; gap: 1.6rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
 .porta { padding: 1.6rem 1.5rem 1.3rem; display: flex; flex-direction: column; gap: 0.6rem; }
@@ -898,7 +895,7 @@ h2, h3 { font-family: var(--serifa); font-stretch: 100%; }
 .porta .partes-curtas { margin: 0.2rem 0; }
 .porta-mais { margin-top: auto; font-size: 0.95rem; }
 .porta-mais a { color: var(--rubrica); }
-.nomes-discretos { max-width: 46rem; margin: 0 auto 4rem; text-align: center; }
+.nomes-discretos { margin: 0 0 4rem; text-align: center; }
 .nomes-discretos h2 { font-size: 1rem; font-variant-caps: all-small-caps; letter-spacing: 0.1em; color: var(--rubrica); font-weight: 600; }
 .nomes-discretos p { font-family: var(--serifa); font-size: 1.1rem; line-height: 1.9; }
 .nomes-discretos p a { color: var(--tinta); }
@@ -953,7 +950,6 @@ body:has(#nivel-1:checked) .pagina-inicio .desce { display: none; }
 .folha-texto :is(p, li) { overflow-wrap: break-word; }
 .folha-texto .ext p, .par-curso > p { line-height: 1.65; }
 .folha-texto :is(.ext, .bloco-curso) p + p { margin-top: 1em; }
-.folha-cabeca h1 { max-width: 28ch; }
 .folha-abertura h1 { max-width: none; }
 .vizinhos { gap: 1rem 2rem; line-height: 1.5; }
 .vizinhos a { padding-block: 0.5rem; }
@@ -969,17 +965,18 @@ body:has(#nivel-1:checked) .pagina-inicio .desce { display: none; }
 /* A arte respira fora dos parágrafos e mantém a sua composição inteira. */
 .ilustracao:not(.prevista) { padding-block: 0.75rem 1.25rem; }
 .ilustracao img { object-fit: contain; border-radius: 0; }
-.ilustracao figcaption { max-width: 65ch; font-size: 0.875rem; line-height: 1.55; }
+.ilustracao figcaption { font-size: 0.875rem; line-height: 1.55; }
 .pagina-inicio > .ilustracao { max-width: 60rem; margin: 0 auto 2rem; }
 .percurso-parte .ilustracao:not(.prevista) { max-width: var(--coluna-leitura); }
 .rodape { margin-top: 2rem; padding-bottom: 6rem; }
 
 @media (min-width: 900px) {
   .folha-corpo { grid-template-columns: minmax(0, var(--coluna-leitura)) minmax(13.5rem, 1fr); }
+  /* Sem coluna lateral, o texto ocupa a moldura inteira, que é a régua da página. Revisão de 03/12/2026. */
   .folha-corpo.sem-lateral > .folha-texto,
   body:has(#nivel-0:checked) .sem-lateral-0 > .folha-texto,
   body:has(#nivel-1:checked) .sem-lateral-1 > .folha-texto,
-  body:has(#nivel-2:checked) .sem-lateral-2 > .folha-texto { margin-inline: auto; }
+  body:has(#nivel-2:checked) .sem-lateral-2 > .folha-texto { max-width: none; }
 }
 @media (max-width: 899px) {
   .folha-corpo { gap: 1.5rem; }
@@ -1006,7 +1003,7 @@ body:has(#nivel-1:checked) .pagina-inicio .desce { display: none; }
 }
 
 /* Citação sugerida no rodapé da Ciência e histórico de versões. 10/11/2026. */
-.rodape-citar { margin: 0 0 1.25rem; max-width: 46rem; }
+.rodape-citar { margin: 0 0 1.25rem; }
 .rodape-citar .rotulo-citar { font-family: var(--f-display); font-weight: 700; font-size: 0.875rem; margin: 0 0 0.25rem; }
 .rodape-citar .citar-pagina { font-size: 0.875rem; overflow-wrap: anywhere; user-select: all; }
 .faixa a { color: inherit; }
@@ -1033,9 +1030,6 @@ body:has(#nivel-1:checked) .pagina-inicio .desce { display: none; }
 
 ins.correcao{text-decoration:underline dotted;text-underline-offset:.2em;background:none}
 
-/* Quebras dos textos curtos, 11/11/2026. */
-.curto { text-wrap: balance !important; }
-
 /* Listas de links em faixas clicáveis, por ordem do autor de 11/11/2026. Cada item é uma faixa inteira, com borda fina,
    seta à direita e a borda na rubrica sob o mouse e no foco. O sublinhado sai das listas. */
 :is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista) {
@@ -1060,7 +1054,6 @@ ul.problemas-lista { grid-template-columns: repeat(auto-fill, minmax(min(100%, 2
 /* Na coluna lateral, os links perdem o sublinhado e ganham a rubrica no mouse. */
 .lateral-bloco a { text-decoration: none; }
 .lateral-bloco a:is(:hover, :focus-visible) { color: var(--rubrica); }
-.titulo-frase { text-wrap: balance; }
 
 /* Conceitos de outros campos em faixas, por ordem do autor de 11/11/2026. O nome do conceito vem na cor da área, e a pergunta
    que ele responde vem embaixo. A faixa inteira leva à explicação no caminho. */
@@ -1165,14 +1158,13 @@ ul.problemas-lista { grid-template-columns: repeat(auto-fill, minmax(min(100%, 2
 .pagina-inicio .atalhos-capa { justify-content: center; }
 .pagina-inicio > .ilustracao { max-width: 60rem; margin-inline: auto; }
 .pagina-inicio > .ilustracao figcaption { text-align: center; }
-.pagina-inicio .cena:not(.cena-titulo), .portas-texto, .nomes-discretos { width: min(100%, 46rem); margin-inline: auto; }
 .portas-titulo { text-align: center; }
 .portas-grade { align-items: stretch; }
 .porta > p:not(.porta-rotulo):not(.porta-mais) { min-height: 3em; }
 .porta .partes-curtas { display: grid; gap: 0.6rem; margin: 0.4rem 0 0; }
 .porta .partes-curtas li { margin: 0; display: flex; }
 .porta .partes-curtas a { flex: 1; min-height: 4.4rem; display: flex; align-items: center; box-sizing: border-box; }
-.inicio-fecho { display: block; width: min(100%, 46rem); margin-inline: auto; text-align: center; }
+.inicio-fecho { display: block; text-align: center; }
 .inicio-fecho > .convite { justify-items: center; max-width: none; }
 .inicio-fecho > .secao { text-align: left; }
 body:has(.pagina-inicio) .rodape { text-align: center; }
@@ -1181,8 +1173,6 @@ body:not(:has(#nivel-2:checked)) .rodape > * { justify-self: auto; }
 .portas .porta ul.partes-curtas > li > a { min-height: 4.4rem; display: flex; align-items: center; box-sizing: border-box; }
 .pagina-inicio > figure.ilustracao > figcaption { text-align: center; justify-content: center; }
 .pagina-inicio .cena-titulo { min-height: clamp(18rem, 46svh, 30rem); }
-/* As faixas clicáveis quebram com equilíbrio, sem corte por frase. 12/11/2026. */
-:is(ul.partes-curtas, ul.problemas-lista, .outros ul, .indice-roteiro ul, ul.lugares) a { text-wrap: balance; }
 /* Portas em subgrade. Cada linha, do rótulo à saída, tem a mesma altura nas três, e as faixas se alinham entre elas. */
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 761px) {
@@ -1197,7 +1187,7 @@ body:not(:has(#nivel-2:checked)) .rodape > * { justify-self: auto; }
    com a mesma altura. O oitavo cartão leva aos conceitos de outros campos. 12/11/2026. */
 .pagina-vocabulario .campo { border: 0; background: none; padding: 0; box-shadow: none; }
 .pagina-vocabulario .campo::before, .pagina-vocabulario .campo::after { display: none; }
-.pagina-vocabulario .campo-texto { columns: auto; display: grid; grid-template-columns: minmax(0, 46rem); gap: 0.75rem 3rem; }
+.pagina-vocabulario .campo-texto { columns: auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem 3rem; }
 @media (min-width: 900px) {
   .pagina-vocabulario .campo-texto:has(> p + p) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pagina-vocabulario .grade-conceitos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
@@ -1296,7 +1286,7 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 @media (max-width:900px){.grade-perda{grid-template-columns:1fr}}
 .porta-perda .porta-mais{margin-top:auto}
 .chamada{text-wrap:balance}
-.cena-caso{text-align:center;font-family:var(--serifa);font-weight:500;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:5rem auto 1.5rem;max-width:40rem;text-wrap:balance}
+.cena-caso{text-align:center;font-family:var(--serifa);font-weight:500;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:5rem auto 1.5rem}
 /* As seis portas pela perda têm três peças (título, frase, saída) e ficam fora da subgrade de oito linhas. 15/11/2026. */
 .portas-grade.grade-perda { grid-template-rows: none; row-gap: 1.5rem; }
 .portas-grade.grade-perda > .porta-perda { grid-row: auto; display: flex; flex-direction: column; gap: 0.75rem; }
@@ -1452,13 +1442,13 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 .esq-faixa-corpo, .esq-faixa-corpo .esq-texto { line-height: 1.4; font-size: 0.9rem; }
 .esq-faixa-corpo .esq-texto { display: block; }
 .esq-trilhas { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
-/* Por onde seguir tem duas portas desde 15/11/2026, centradas no eixo da capa. */
-@media (min-width: 761px) { .portas:not(.portas-perda-secao) .portas-grade { grid-template-columns: repeat(2, minmax(0, 24rem)); justify-content: center; } }
+/* Por onde seguir tem duas portas desde 15/11/2026. Desde 03/12/2026 elas dividem a moldura ao meio, sem largura própria. */
+@media (min-width: 761px) { .portas:not(.portas-perda-secao) .portas-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Revisão estética de 15/11/2026, segunda parte. */
 /* Página de problemas. Título e frase de cada família, a faixa de reclamar e o aviso ocupam a largura toda. */
 .problemas-pagina > :is(h2, .familia-frase, .ver-reclamar, .nota-cuidado, .duvida) { grid-column: 1 / -1; }
-.familia-frase > p { margin: 0 0 0.9rem; max-width: 46rem; color: var(--tinta-2); }
+.familia-frase > p { margin: 0 0 0.9rem; color: var(--tinta-2); }
 /* O título da página nunca aparece como link sublinhado, nem quando é o próprio link da Doutrina. */
 .folha-cabeca h1 a { color: inherit; text-decoration: none; }
 /* Na Ciência a legenda vira uma linha ao lado da faixa de versão, e o título não desce. A explicação fica para leitor de tela
@@ -1514,7 +1504,7 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 
 /* 17/11/2026, por ordem do autor. Acolhimento logo abaixo da pergunta da capa, no eixo central, e a linha das situações
    em cada porta, só a partir da Doutrina. */
-.cena-titulo .acolhimento { max-width: 38rem; margin: 1.25rem auto 0; text-align: center; }
+.cena-titulo .acolhimento { margin: 1.25rem auto 0; text-align: center; }
 .cena-titulo .acolhimento > p { font-family: var(--f-display); font-size: 1.25rem; line-height: 1.5; color: var(--tinta); margin: 0; }
 @media (max-width: 560px) { .cena-titulo .acolhimento > p { font-size: 1.0625rem; } }
 .porta-situacoes { font-size: 0.85rem; color: var(--tinta-2); margin: 0.5rem 0 0; }
@@ -1534,7 +1524,8 @@ figcaption .aviso-ia { display: block; margin-top: .3rem; font-family: var(--f-t
 
 /* Revisão estética de 17/11/2026, por ordem do autor. Ilustrações maiores e centradas, vinhetas visíveis, nada de palavra solta no fim do parágrafo. */
 p, li, dd, figcaption { text-wrap: pretty; }
-h1, h2, h3, .acolhimento p, .chamada, .porta p, .passo-capa p { text-wrap: balance; }
+h1, h2, h3, h4 { text-wrap: pretty; }
+.chamada { text-wrap: balance; }
 figure.il, figure.ilustracao { width: 100%; margin-inline: auto; text-align: center; }
 figure.il .il-quadro { max-width: 100%; margin-inline: auto; }
 figure.il svg.il-svg { width: 100%; height: auto; max-height: 62vh; display: block; margin-inline: auto; }
@@ -1582,9 +1573,9 @@ a.mapa-centro:hover, a.mapa-centro:focus-visible { background: var(--rubrica); c
   .mapa-no { position: static; transform: none; width: 100%; }
   .mapa-no a { flex-direction: column; }
 }
-.convite-jurista { max-width: 46rem; margin: 1rem auto 0; padding-top: 2rem; border-top: 1px solid var(--linha); text-align: center; }
+.convite-jurista { margin: 1rem auto 0; padding-top: 2rem; border-top: 1px solid var(--linha); text-align: center; }
 .convite-jurista h2 { font-family: var(--f-texto); font-size: 1.6rem; margin: .2rem 0 .6rem; }
-.convite-jurista > p:not(.porta-rotulo) { color: var(--tinta-2); margin: 0 auto 1rem; max-width: 38rem; }
+.convite-jurista > p:not(.porta-rotulo) { color: var(--tinta-2); margin: 0 auto 1rem; }
 .convite-jurista .partes-curtas { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .5rem; text-align: left; }
 .siga-indice .mapa-siga { --larg: min(74rem, 100vw - 3rem); width: var(--larg); margin-inline: calc((100% - var(--larg)) / 2); }
 .convite-jurista h2 { font-weight: 500; }
@@ -1673,7 +1664,7 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
 .aviso-ficha > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .aviso-ficha a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
 /* O cartão da capa, logo depois das portas. */
-.aviso-capa { max-width: 46rem; margin: 0 auto 4rem; padding: 1.5rem 1.6rem 1.3rem; }
+.aviso-capa { margin: 0 auto 4rem; padding: 1.5rem 1.6rem 1.3rem; }
 .aviso-capa .aviso-rotulo { display: block; margin: 0 0 0.3rem; font-size: 1.05rem; }
 .aviso-capa h2 { font-size: clamp(1.5rem, 3.2vw, 2.05rem); font-weight: 500; line-height: 1.18; margin: 0 0 0.7rem; }
 .aviso-capa h2 a { color: var(--tinta); text-decoration: none; }
@@ -1765,7 +1756,7 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .problemas-pagina > .folha-cabeca + .familia { margin-top: 0.5rem; }
 .problemas-pagina .familia > h2.rotulo-ext {
   margin: 0 0 0.6rem; font-family: var(--serifa); font-weight: 500; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.125rem);
-  line-height: 1.15; letter-spacing: normal; color: var(--tinta); text-wrap: balance; scroll-margin-top: 5rem; }
+  line-height: 1.15; letter-spacing: normal; color: var(--tinta); scroll-margin-top: 5rem; }
 .problemas-pagina .familia > h2.rotulo-ext::before { content: ""; display: block; width: 2.5rem; height: 2px; background: var(--rubrica); margin-bottom: 0.9rem; }
 .problemas-pagina .familia > .familia-frase { margin: 0 0 1.25rem; }
 .problemas-pagina .familia > .familia-frase > p { margin: 0; font-size: clamp(1.0625rem, 0.95rem + 0.45vw, 1.1875rem); line-height: 1.5; }
@@ -1818,3 +1809,14 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
   font-family: var(--f-display); font-size: inherit; letter-spacing: normal; }
 /* Abertura. Fica acima do texto, porque é a primeira coisa que a página diz. A linha de dados do autor citado fica como está. */
 .folha :is(.folha-lema, .abertura-pagina:not(.dados-autor), .abertura-problema > p) { font-size: var(--t-abertura); line-height: 1.5; }
+
+/* A régua do texto. Revisão de 03/12/2026, por ordem do autor, que achou o site cheio de linhas puladas sem sentido e de
+   espaço vazio deixado por margens individuais. A régua é a moldura da página e as colunas que a grade tira dela, a coluna
+   de texto, a lateral e as colunas dos cartões. Nenhum trecho de texto tem largura própria. Saíram a medida de 28ch dos
+   títulos das páginas, as medidas de 46rem e 38rem da capa, da frase das famílias de problemas, do convite ao jurista, do
+   aviso e dos nomes, a medida de 66ch dos parágrafos fora da folha, a de 65ch das legendas, o equilíbrio de linhas dos
+   títulos e das faixas e a coluna de 43rem centrada nas páginas sem lateral. As quebras dos textos curtos ficam com a régua
+   do site/atlas.js. A lista de faixas ocupa a coluna em quantas colunas de pelo menos 26rem couberem. Na coluna de leitura
+   fica uma por linha. Na moldura inteira, duas lado a lado, com a mesma altura. */
+:is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista),
+:is(.folha) :is(.direitos-indice ol, ul.lista-simples, ol.lista-simples) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }

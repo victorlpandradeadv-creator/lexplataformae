@@ -394,103 +394,402 @@ document.addEventListener('click', function (ev) {
   pinta();
 })();
 
-/* Quebras dos textos curtos. Em texto de até duas ou três linhas, cada frase que cabe inteira numa linha começa
-   numa linha própria, e o que sobra se distribui sem palavra solta na última linha. Parágrafos longos ficam como estão.
-   Revisão de quebras de 11/11/2026. */
+/* A régua do texto. Revisão de 03/12/2026, por ordem do autor, que achou o site cheio de linhas puladas sem sentido e de
+   espaço vazio deixado por margens individuais. O texto ocupa a coluna que a grade da página dá a ele, e os textos que se
+   leem de uma vez, como títulos, faixas, cartões, aberturas, legendas, citações curtas e caixas dos esquemas, recebem aqui
+   as suas quebras, medidas palavra por palavra na página desenhada.
+   1. Nunca há linha a mais. A quebra se escolhe entre as que usam o menor número de linhas que a coluna permite.
+   2. Entre elas, ganha a quebra no fim de frase, depois a quebra depois de vírgula e a quebra antes de conjunção, e perde
+      a linha que termina em artigo, preposição, conjunção curta, possessivo ou pronome átono, que pedem a palavra seguinte.
+      Perde também a linha que termina no meio de uma frase depois de outra frase terminar no meio dela.
+   3. No texto alinhado à esquerda, as linhas chegam o mais perto possível da borda, sem que a última fique curta demais,
+      salvo quando ela é uma frase inteira. No texto centrado, as linhas ficam do mesmo tamanho.
+   4. No texto de três linhas ou mais, que já se lê como parágrafo, o fim de frase e a vírgula pesam menos que o
+      preenchimento, para a borda direita não ficar serrilhada.
+   5. Nos cartões lado a lado, o título que cabe em menos linhas acompanha o vizinho quando há quebra natural para isso e
+      a fileira não cresce.
+   A conta das linhas precisa bater com o desenho do navegador antes da quebra e depois dela. Se não bate, o texto fica
+   como estava. O parágrafo corrido fica com a quebra do navegador. Sem script, o texto corre normal. Substitui a revisão
+   de quebras de 11/11/2026, que punha cada frase numa linha e equilibrava as linhas encolhendo o bloco. */
 (function () {
-  var MAX = 240;
-  var QUEBRA_EM = 'h1, h2, h3, h4, .abertura-pagina, .porta > p:not(.porta-mais):not(.porta-rotulo), .cartao p, .cartao-conceito p, figcaption, .esq-titulo, .cena > p, .portas-texto > p, .resumo-ext';
-  var ABREV = /(?:\b(?:p|pp|art|arts|n|nº|cf|ex|Jr|Sr|Sra|Dr|Dra|v|vol|ed|No|Nos|e\.g|i\.e|etc))$/i;
-  function linhas(el) {
-    var tops = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), no;
-    while ((no = w.nextNode())) {
-      if (!no.nodeValue.trim() || !no.parentElement.getClientRects().length) continue;
-      var cs = getComputedStyle(no.parentElement);
-      if (cs.visibility === 'hidden' || cs.position === 'absolute') continue;
-      var r = document.createRange(); r.selectNodeContents(no);
+  var MAX_CARACTERES = 320, MAX_LINHAS = 8;
+  var FORA = 'script, style, pre, code, svg, table, .tese-texto, .chave-mestra, nav.trilha, .chamada, .balao-ref, .so-leitor, .lista-referencias';
+  // O texto corrido da coluna de leitura. Parágrafo, item e definição ali dentro quebram como o navegador quiser.
+  var CORRIDO = '.folha-texto, .leitura, .texto, .ext, .bloco, .par-curso, blockquote, .didatico';
+  // Peças que, mesmo dentro da coluna de leitura, se leem de uma vez.
+  var PECAS = 'a, button, summary, nav, blockquote.citacao, figure, .cartao, .porta, .lateral, .mapa-siga, .quadro';
+  var EN = (document.documentElement.lang || '').indexOf('en') === 0;
+  function conjunto(t) { var s = {}; t.split(' ').forEach(function (p) { s[p] = 1; }); return s; }
+  // Palavras que pedem a seguinte e não fecham linha. Artigo, preposição curta, conjunção curta, pronome átono, possessivo e
+  // determinante. As médias, como conjunção longa e advérbio de negação, pesam menos.
+  var FRACAS = conjunto(EN ? 'a an the of to in on at by for from with and or nor but as into onto than my your his her its our their this these those each every no'
+    : 'o a os as um uma uns umas de da do das dos em na no nas nos num numa nuns numas por pelo pela pelos pelas para pra com sem sob ao aos à às e ou que se nem mas me te lhe lhes meu minha meus minhas seu sua seus suas nosso nossa nossos nossas teu tua este esta estes estas esse essa esses essas aquele aquela aqueles aquelas cada todo toda todos todas outro outra outros outras qualquer algum alguma alguns algumas nenhum nenhuma muito muita muitos muitas');
+  var MEDIAS = conjunto(EN ? 'because when where while although if not whether that which who'
+    : 'porque pois quando como onde enquanto embora caso conforme sobre entre até desde após contra durante não também quem cujo cuja');
+  var LIGAM = conjunto(EN ? 'and or but that which who whose when where while because if as so than nor'
+    : 'e ou mas que porque quando como se enquanto embora onde nem pois conforme quanto');
+  var ABRE = conjunto(EN ? 'the a an of to in on at by for from with into'
+    : 'o a os as um uma de da do das dos em na no nas nos num numa para por pelo pela pelos pelas com sem sobre entre até ao aos à às');
+  var ABREV = /^(?:p|pp|art|arts|n|nº|inc|incs|cf|ex|jr|sr|sra|dr|dra|v|vol|ed|no|nos|al|e\.g|i\.e|etc|§|§§)\.?$/i;
+  var SEPARA = { '·': 1, '•': 1, '|': 1 };
+
+  function limpo(p) { return p.toLowerCase().replace(/^[^\p{L}\p{N}§]+|[^\p{L}\p{N}]+$/gu, ''); }
+  // Quanto custa quebrar a linha entre a palavra de antes e a de depois. Negativo é quebra natural.
+  function pena(antes, depois) {
+    var a = limpo(antes), b = limpo(depois), v = 0;
+    var semFecho = antes.replace(/["”’»)\]]+$/, '');
+    var frase = /[.?!…]$/.test(semFecho) && !ABREV.test(semFecho) && !/^\d+\.$/.test(semFecho) && /^["“‘«(¿¡]?[\p{Lu}\d]/u.test(depois);
+    var virgula = /[,;:]$/.test(semFecho);
+    if (frase) v -= 0.22;
+    else if (virgula) v -= 0.1;
+    else if (/\)$/.test(antes)) v -= 0.04;
+    if (SEPARA[antes]) v -= 0.14;
+    if (SEPARA[depois]) v += 0.6;
+    if (!frase && !virgula && !/[)”"’»]$/.test(antes)) { if (FRACAS[a]) v += 0.4; else if (MEDIAS[a]) v += 0.15; }
+    if (ABREV.test(antes) && !frase) v += 0.6;
+    if (!frase && !virgula && /^\d+(?:[.,]\d+)*$/.test(a) && /^(?:%|mil|milhões|milhão|bilhões|reais|anos|dias|meses|horas|percent)$/i.test(b)) v += 0.3;
+    if (LIGAM[b] && !frase) v -= 0.05;
+    else if (ABRE[b] && !frase && !virgula) v -= 0.02;
+    return { v: v, frase: frase, forte: frase || virgula || !!SEPARA[antes] };
+  }
+  function custoLinha(L, W, ultima, N, centro, alvo, depoisDeFrase) {
+    if (centro) { var d = (L - alvo) / W; return d * d * 2; }
+    if (!ultima) { var s = (W - L) / W; return s * s; }
+    // A última linha não fica curta demais, salvo quando é uma frase inteira, como em E agora?
+    if (N === 1 || depoisDeFrase) return 0;
+    // Em duas linhas, a segunda tem pelo menos metade da largura, para não sobrar palavra solta embaixo.
+    var r = L / W, minimo = N === 2 ? 0.5 : 0.3;
+    return r < minimo ? (minimo - r) * (minimo - r) * 10 : 0;
+  }
+  // As quebras de menor custo com exatamente N linhas. Com soFortes, só valem fim de frase, vírgula e separador.
+  // No texto de três linhas ou mais, que já se lê como parágrafo, o fim de frase e a vírgula pesam menos que o
+  // preenchimento, para a borda direita não ficar serrilhada. A multa da palavra que pede a seguinte continua inteira.
+  function escolher(m, W, N, soFortes) {
+    var n = m.esp.length, INF = 1e9, k, i, j;
+    var peso = N <= 2 ? 1 : N === 3 ? 0.5 : 0.2;
+    var custoQuebra = function (e) { return e.v < 0 ? e.v * peso : e.v; };
+    var ini = function (x) { return x === 0 ? m.x0 : m.esp[x - 1].dir; };
+    var fim = function (x) { return x === n + 1 ? m.x1 : m.esp[x - 1].esq; };
+    var alvo = (m.x1 - m.x0) / N;
+    // Fins de frase acumulados, para saber se uma linha guarda um fim de frase no meio.
+    var frases = [0];
+    for (j = 0; j < n; j++) frases.push(frases[j] + (m.esp[j].frase ? 1 : 0));
+    var melhor = [], de = [];
+    for (k = 0; k <= N; k++) { melhor.push([]); de.push([]); for (j = 0; j <= n + 1; j++) { melhor[k].push(INF); de[k].push(-1); } }
+    melhor[0][0] = 0;
+    for (k = 1; k <= N; k++) {
+      for (j = 1; j <= n + 1; j++) {
+        if ((k === N) !== (j === n + 1)) continue;
+        if (j <= n && soFortes && !m.esp[j - 1].forte) continue;
+        for (i = j - 1; i >= 0; i--) {
+          var L = fim(j) - ini(i);
+          if (L > W + 0.02) break;
+          if (melhor[k - 1][i] >= INF) continue;
+          var c = melhor[k - 1][i] + custoLinha(L, W, j === n + 1, N, m.centro, alvo, i > 0 && m.esp[i - 1].frase) + (j <= n ? custoQuebra(m.esp[j - 1]) : 0);
+          if (soFortes && !m.centro && L < W * 0.25) c += 1;
+          // Linha que termina no meio de uma frase depois de outra frase terminar no meio dela parte as duas frases.
+          if (N <= 3 && j <= n && !m.esp[j - 1].frase && frases[j - 1] - frases[i] > 0) c += 0.35 * peso;
+          if (c < melhor[k][j]) { melhor[k][j] = c; de[k][j] = i; }
+        }
+      }
+    }
+    if (melhor[N][n + 1] >= INF) return null;
+    var cortes = [], x = n + 1;
+    for (k = N; k > 0; k--) { x = de[k][x]; if (x > 0) cortes.unshift(x - 1); }
+    return { cortes: cortes, custo: melhor[N][n + 1] };
+  }
+  function minimoDeLinhas(m, W) {
+    var n = m.esp.length, linhas = 1, comeco = m.x0;
+    if ((n ? m.esp[0].esq : m.x1) - comeco > W + 0.02) return 0;
+    for (var j = 0; j < n; j++) {
+      var proximoFim = j + 1 < n ? m.esp[j + 1].esq : m.x1;
+      if (proximoFim - comeco > W + 0.02) { linhas++; comeco = m.esp[j].dir; if (proximoFim - comeco > W + 0.02) return 0; }
+    }
+    return linhas;
+  }
+
+  var displayDe = new Map();
+  function display(el) { if (!displayDe.has(el)) displayDe.set(el, getComputedStyle(el).display); return displayDe.get(el); }
+  function emLinha(el) { var d = display(el); return d === 'none' || d === 'contents' || d.indexOf('inline') === 0; }
+  function visivel(no) { return no.parentElement && no.parentElement.getClientRects().length > 0; }
+  // Os nós de texto da única sequência de conteúdo em linha do bloco. Bloco com dois trechos de texto separados por um
+  // filho em bloco, com bloco dentro de peça em linha ou com quebra de linha escrita no texto fica com a quebra do navegador.
+  function trecho(el) {
+    var trechos = [], atual = null, n, i;
+    for (n = el.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 8) continue;
+      if (n.nodeType === 1 && !emLinha(n)) { atual = null; continue; }
+      if (n.nodeType === 1 && n.tagName === 'BR' && !n.classList.contains('qf')) return null;
+      if (!atual) { atual = []; trechos.push(atual); }
+      atual.push(n);
+    }
+    var nos = [], achados = 0;
+    for (i = 0; i < trechos.length; i++) {
+      var deste = [];
+      for (var k = 0; k < trechos[i].length; k++) {
+        n = trechos[i][k];
+        if (n.nodeType === 3) { deste.push(n); continue; }
+        if (display(n) === 'none') continue;
+        var dentro = n.querySelectorAll('*');
+        for (var d = 0; d < dentro.length; d++) {
+          if (!emLinha(dentro[d]) || (dentro[d].tagName === 'BR' && !dentro[d].classList.contains('qf'))) return null;
+        }
+        var w = document.createTreeWalker(n, NodeFilter.SHOW_TEXT), t;
+        while ((t = w.nextNode())) deste.push(t);
+      }
+      if (deste.some(function (x) { return x.nodeValue.trim() && visivel(x); })) { achados++; nos = deste; }
+    }
+    return achados === 1 ? nos : null;
+  }
+  function linhas(c) {
+    var tops = [], r = document.createRange(), nos = trecho(c.el) || [];
+    nos.forEach(function (no) {
+      if (!no.nodeValue.trim() || !visivel(no)) return;
+      r.selectNodeContents(no);
       Array.prototype.forEach.call(r.getClientRects(), function (x) {
         if (x.width < 1) return;
-        if (!tops.some(function (t) { return Math.abs(t - x.top) < x.height * 0.5; })) tops.push(x.top);
+        var meio = x.top + x.height / 2;
+        if (!tops.some(function (t) { return Math.abs(t - meio) < x.height * 0.5; })) tops.push(meio);
       });
-    }
+    });
     return tops.length;
   }
   function limpa(el) {
-    el.querySelectorAll('br.qf').forEach(function (b) { b.remove(); });
-    el.normalize();
-    el.classList.remove('curto');
+    var brs = el.querySelectorAll('br.qf');
+    if (!brs.length) return;
+    brs.forEach(function (b) { var pai = b.parentNode; b.remove(); pai.normalize(); });
   }
-  function quebra(el) {
-    var n = 0, w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nos = [], t;
-    while ((t = w.nextNode())) nos.push(t);
-    nos.forEach(function (no) {
-      var re = /([.?!])(\s+)(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ“"(¿¡])/g, m, s = no.nodeValue, cortes = [];
-      while ((m = re.exec(s))) { if (!ABREV.test(s.slice(0, m.index))) cortes.push(m.index + 1); }
-      for (var i = cortes.length - 1; i >= 0; i--) {
-        var resto = no.splitText(cortes[i]);
-        var br = document.createElement('br'); br.className = 'qf';
-        resto.parentNode.insertBefore(br, resto); n++;
+  function blocoDe(el, raiz) {
+    for (var n = el; n && n !== raiz; n = n.parentElement) if (!emLinha(n)) return n;
+    return null;
+  }
+  // O cartão em que o título mora, quando o cartão é item de uma grade de duas colunas ou mais.
+  var TITULOS = 'h2, h3, h4, .parte-titulo, .esq-nome, .termo-pergunta, .termo-nome, .cartao b, :is(ul, ol) > li > a';
+  function cartaoDe(el) {
+    if (!el.matches(TITULOS)) return null;
+    var n = el.closest('li, article, .esq-caixa, .lente');
+    if (!n || !n.parentElement || display(n.parentElement).indexOf('grid') < 0) return null;
+    var colunas = getComputedStyle(n.parentElement).gridTemplateColumns.split(' ').filter(function (x) { return /px$/.test(x); }).length;
+    return colunas >= 2 ? n : null;
+  }
+
+  function candidatos(raiz) {
+    displayDe = new Map();
+    var vistos = new Set(), lista = [];
+    var w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (t) {
+        if (!t.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        var p = t.parentElement;
+        if (!p || p.closest(FORA)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
       }
     });
-    return n;
+    var t;
+    while ((t = w.nextNode())) {
+      if (!visivel(t)) continue;
+      var b = blocoDe(t.parentElement, raiz);
+      if (!b) continue;
+      var dB = display(b);
+      if ((dB.indexOf('flex') >= 0 || dB.indexOf('grid') >= 0) && t.parentNode === b) {
+        // No contêiner flexível ou de grade, cada trecho de texto solto vira um item anônimo, e a quebra escrita ali viraria
+        // outro item. O trecho passa a morar num span, que é o mesmo item com nome, e a quebra fica dentro dele. O contêiner
+        // não entra na lista dos vistos, porque pode ter outro trecho solto mais adiante, como o título depois da seta.
+        var de = t, ate = t;
+        while (de.previousSibling && de.previousSibling.nodeType === 3) de = de.previousSibling;
+        while (ate.nextSibling && ate.nextSibling.nodeType === 3) ate = ate.nextSibling;
+        var envolto = document.createElement('span');
+        envolto.className = 'qf-trecho';
+        b.insertBefore(envolto, de);
+        for (var x = de; x;) { var seguinte = x.nextSibling; envolto.appendChild(x); if (x === ate) break; x = seguinte; }
+        b = envolto;
+      } else if (dB.indexOf('flex') >= 0 || dB.indexOf('grid') >= 0) continue;
+      if (vistos.has(b)) continue;
+      vistos.add(b);
+      var cs = getComputedStyle(b);
+      if (cs.position === 'absolute' || cs.position === 'fixed') continue;
+      if (b.matches('p, li, dd') && !b.matches('.abertura-pagina, .rotulo-ext') && b.closest(CORRIDO) && !b.closest(PECAS)) continue;
+      var nos = trecho(b);
+      if (!nos) continue;
+      var texto = nos.filter(visivel).map(function (x) { return x.nodeValue; }).join('').replace(/\s+/g, ' ').trim();
+      if (texto.length > MAX_CARACTERES || texto.indexOf(' ') < 0) continue;
+      // A largura exata da caixa de conteúdo. A largura inteira do clientWidth arredonda e deixa caber o que não cabe.
+      var W = b.getBoundingClientRect().width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth);
+      if (W < 40) continue;
+      lista.push({ el: b, W: W, centro: cs.textAlign === 'center', indent: parseFloat(cs.textIndent) || 0, cartao: cartaoDe(b) });
+    }
+    return lista;
   }
-  /* Frase única que ocupa duas linhas. Se houver vírgula em que a quebra deixa cada parte numa linha só, a quebra vai para
-     a vírgula mais equilibrada, para a linha não terminar num artigo ou numa preposição solta. 11/11/2026. */
-  function virgula(el) {
-    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nos = [], t, melhor = null;
-    while ((t = w.nextNode())) nos.push(t);
-    var total = (el.textContent || '').length, corrido = 0;
-    nos.forEach(function (no) {
-      var re = /,\s+/g, m;
-      while ((m = re.exec(no.nodeValue))) {
-        var pos = corrido + m.index + 1, desequilibrio = Math.abs(total / 2 - pos);
-        if (pos < 12 || total - pos < 12) continue;
-        if (!melhor || desequilibrio < melhor.d) melhor = { no: no, i: m.index + 1, d: desequilibrio };
+
+  // Os pedaços do texto, palavra e espaço, com o nó e a posição. Espaço dentro de peça que não se parte não é quebra.
+  function pedacos(c) {
+    var el = c.el, toks = [], parte = new Map();
+    function inteiro(p) {
+      if (parte.has(p)) return parte.get(p);
+      var v = false;
+      for (var q = p; q && q !== el; q = q.parentElement) {
+        var s = getComputedStyle(q);
+        if (s.display.indexOf('inline-') === 0 || s.whiteSpace === 'nowrap' || s.whiteSpace === 'pre' || s.position === 'absolute' || s.position === 'fixed') { v = true; break; }
       }
-      corrido += no.nodeValue.length;
+      parte.set(p, v);
+      return v;
+    }
+    (trecho(el) || []).forEach(function (no) {
+      if (!no.nodeValue || !visivel(no)) return;
+      var preso = inteiro(no.parentElement), re = /\S+|\s+/g, x;
+      while ((x = re.exec(no.nodeValue))) {
+        toks.push({ no: no, ini: x.index, fim: x.index + x[0].length, txt: x[0], espaco: /^\s/.test(x[0]), quebra: !preso });
+      }
     });
-    if (!melhor) return false;
-    var resto = melhor.no.splitText(melhor.i);
-    var br = document.createElement('br'); br.className = 'qf';
-    resto.parentNode.insertBefore(br, resto);
-    if (linhas(el) === 2) return true;
-    limpa(el);
-    return false;
+    c.toks = toks;
   }
+  // O conteúdo depois do texto, como a seta das caixas do mapa, ocupa a última linha.
+  function larguraDepois(el) {
+    var s = getComputedStyle(el, '::after');
+    if (!s.content || s.content === 'none' || s.content === 'normal' || s.display === 'none' || s.position === 'absolute' || s.position === 'fixed' || s.float !== 'none') return 0;
+    var m = /^"((?:[^"\\]|\\.)*)"$/.exec(s.content);
+    if (!m || !m[1]) return 0;
+    var sp = document.createElement('span');
+    sp.textContent = m[1].replace(/\\(.)/g, '$1');
+    ['fontFamily', 'fontSize', 'fontWeight', 'fontStyle', 'fontStretch', 'letterSpacing', 'paddingLeft', 'paddingRight'].forEach(function (k) { sp.style[k] = s[k]; });
+    sp.style.position = 'absolute'; sp.style.visibility = 'hidden'; sp.style.whiteSpace = 'pre';
+    el.appendChild(sp);
+    var w = sp.getBoundingClientRect().width + (parseFloat(s.marginLeft) || 0) + (parseFloat(s.marginRight) || 0);
+    sp.remove();
+    return w;
+  }
+  function medir(c, rg) {
+    var el = c.el, toks = c.toks, caixa = el.getBoundingClientRect(), cs = getComputedStyle(el);
+    var esquerda = caixa.left + parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft) + c.indent;
+    var x1 = -Infinity, primeiro = Infinity;
+    toks.forEach(function (tk) {
+      rg.setStart(tk.no, tk.ini); rg.setEnd(tk.no, tk.fim);
+      var rs = rg.getClientRects();
+      tk.largura = 0;
+      if (!rs.length) return;
+      var q = rs[rs.length - 1];
+      if (!tk.espaco) { x1 = Math.max(x1, q.right); primeiro = Math.min(primeiro, rs[0].left); return; }
+      tk.esq = q.left; tk.dir = q.right; tk.largura = q.width;
+    });
+    // As palavras e os vãos entre elas. Pedaços de palavra em nós vizinhos, sem espaço no meio, são a mesma palavra.
+    // O vão desenhado é a quebra possível, e as palavras em volta dão o custo dela.
+    var palavras = [], vaos = [], atual = null, vao = null;
+    toks.forEach(function (tk) {
+      if (!tk.espaco) {
+        if (atual !== null && vao === null) { atual += tk.txt; return; }
+        if (atual !== null) { palavras.push(atual); vaos.push(vao); }
+        atual = tk.txt; vao = null;
+        return;
+      }
+      if (atual === null) return;
+      if (vao === null) vao = [];
+      vao.push(tk);
+    });
+    if (atual !== null) palavras.push(atual);
+    var esp = [];
+    vaos.forEach(function (v, i) {
+      var visto = v.filter(function (tk) { return tk.largura > 0.5; });
+      if (visto.length !== 1 || !visto[0].quebra) return;
+      var tk = visto[0], p = pena(palavras[i], palavras[i + 1]);
+      esp.push({ tk: tk, esq: tk.esq, dir: tk.dir, antes: palavras[i], depois: palavras[i + 1], v: p.v, frase: p.frase, forte: p.forte });
+    });
+    c.m = { x0: Math.min(esquerda, primeiro), x1: x1 + (c.seta || 0), esp: esp, centro: c.centro };
+  }
+  // A quebra entra antes do espaço, que fica no começo da linha seguinte e some ali.
+  function aplicar(c, cortes) {
+    for (var i = cortes.length - 1; i >= 0; i--) {
+      var tk = c.m.esp[cortes[i]].tk;
+      var resto = tk.no.splitText(tk.ini);
+      var br = document.createElement('br'); br.className = 'qf';
+      resto.parentNode.insertBefore(br, resto);
+    }
+  }
+
   function ajusta() {
-    var raiz = document.querySelector('main') || document.body;
-    /* Só títulos, aberturas, legendas e textos de cartão. O texto corrido e as faixas clicáveis correm normais, para a
-       coluna não ficar serrilhada. Revisão de disposição de 12/11/2026. */
-    Array.prototype.forEach.call(raiz.querySelectorAll(QUEBRA_EM), function (el) {
-      if (!el.offsetParent || el.closest('.tese-texto, pre, code, svg, .modo, nav.trilha')) return;
-      var d = getComputedStyle(el).display;
-      if (d.indexOf('inline') === 0 || d === 'none' || d === 'contents') return;
-      if (el.querySelector('br:not(.qf)')) return;
-      var filhos = el.querySelectorAll('*');
-      for (var i = 0; i < filhos.length; i++) {
-        var fd = getComputedStyle(filhos[i]).display;
-        if (fd !== 'none' && fd.indexOf('inline') !== 0 && fd !== 'contents') return;
-      }
-      // Peça com página, aviso, nota ou código dentro não recebe quebra por frase, porque a etiqueta desloca a linha. 12/11/2026.
-      var etq = el.querySelectorAll('.pg, .aviso-ia, sup, code, .lei-ref, .ref');
-      for (var j = 0; j < etq.length; j++) { if (etq[j].getClientRects().length) { limpa(el); return; } }
-      limpa(el);
-      var txt = (el.textContent || '').trim();
-      if (txt.length > MAX) return;
-      var antes = linhas(el);
-      if (antes < 2) return;
-      var frases = quebra(el);
-      if (frases > 0 && frases <= 2 && linhas(el) === frases + 1) return;
-      limpa(el);
-      if (antes === 2 && virgula(el)) return;
-      el.classList.add('curto');
+    var t0 = performance.now();
+    // A página inteira, com a faixa do aviso e o rodapé. O seletor de modo fica de fora.
+    var raiz = document.body;
+    raiz.querySelectorAll('br.qf').forEach(function (b) { var pai = b.parentNode; b.remove(); if (pai) pai.normalize(); });
+    var lista = candidatos(raiz);
+    // Primeiro todas as leituras, depois todas as escritas, para a página ser desenhada poucas vezes.
+    lista.forEach(function (c) { c.antes = linhas(c); });
+    lista = lista.filter(function (c) { return (c.antes >= 2 && c.antes <= MAX_LINHAS) || (c.antes === 1 && c.cartao); });
+    lista.forEach(function (c) { try { pedacos(c); c.seta = larguraDepois(c.el); } catch (e) { c.toks = []; } });
+    var rg = document.createRange();
+    // Nada pode ficar sem quebra de linha se uma medida falhar, e por isso a volta ao normal vem no finally.
+    var estilos = lista.map(function (c) { var s = c.el.style.whiteSpace; c.el.style.whiteSpace = 'nowrap'; return s; });
+    try {
+      lista.forEach(function (c) { try { medir(c, rg); } catch (e) { c.m = null; } });
+    } finally {
+      lista.forEach(function (c, i) { c.el.style.whiteSpace = estilos[i]; });
+    }
+    lista = lista.filter(function (c) { return c.m; });
+    var diario = window.reguaDiario ? [] : null, feitos = [];
+    lista.forEach(function (c) {
+      if (c.antes < 2) return;
+      if (!isFinite(c.m.x1) || !c.m.esp.length) { if (diario) diario.push([c.el, 'sem medida']); return; }
+      // A conta precisa bater com o desenho do navegador. Se não bate, o texto fica como está.
+      var minimo = minimoDeLinhas(c.m, c.W);
+      if (minimo !== c.antes) { if (diario) diario.push([c.el, 'conta ' + minimo + ' x ' + c.antes]); return; }
+      var e = escolher(c.m, c.W, c.antes, false);
+      if (!e || !e.cortes.length) { if (diario) diario.push([c.el, 'sem escolha']); return; }
+      try { aplicar(c, e.cortes); feitos.push(c); } catch (erro) { limpa(c.el); }
+    });
+    feitos.forEach(function (c) { c.conferido = linhas(c); });
+    feitos.forEach(function (c) { if (c.conferido !== c.antes) { limpa(c.el); if (diario) diario.push([c.el, 'conferência ' + c.conferido + ' x ' + c.antes]); } });
+    harmoniza(lista);
+    if (diario) { diario.tempo = performance.now() - t0; diario.n = lista.length; window.reguaDiario = diario; }
+  }
+
+  // Títulos de cartões lado a lado, na mesma fileira da mesma grade, com o mesmo papel no cartão.
+  function harmoniza(lista) {
+    var grupos = new Map();
+    lista.forEach(function (c) {
+      if (!c.cartao || !isFinite(c.m.x1)) return;
+      var grade = c.cartao.parentElement;
+      var topo = Math.round(c.cartao.getBoundingClientRect().top);
+      var chave = topo + '|' + c.el.tagName + '.' + Array.prototype.join.call(c.el.classList, '.');
+      if (!grupos.has(grade)) grupos.set(grade, new Map());
+      var g = grupos.get(grade);
+      if (!g.has(chave)) g.set(chave, []);
+      g.get(chave).push(c);
+    });
+    grupos.forEach(function (porFileira, grade) {
+      porFileira.forEach(function (itens) {
+        if (itens.length < 2) return;
+        var alvo = Math.max.apply(null, itens.map(linhas));
+        itens.forEach(function (c) {
+          var agora = linhas(c);
+          if (agora >= alvo) return;
+          var e = escolher(c.m, c.W, alvo, true);
+          if (!e || e.cortes.length !== alvo - 1) return;
+          var altura = grade.getBoundingClientRect().height;
+          limpa(c.el);
+          aplicar(c, e.cortes);
+          if (linhas(c) !== alvo || grade.getBoundingClientRect().height > altura + 0.5) {
+            limpa(c.el);
+            var de = agora > 1 ? escolher(c.m, c.W, agora, false) : null;
+            if (de && de.cortes.length) { aplicar(c, de.cortes); if (linhas(c) !== agora) limpa(c.el); }
+          }
+        });
+      });
     });
   }
-  var espera;
-  function agenda() { clearTimeout(espera); espera = setTimeout(ajusta, 120); }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajusta); else ajusta();
-  window.addEventListener('resize', agenda);
-  document.addEventListener('click', function () { setTimeout(ajusta, 60); });
+
+  // Se alguma coisa falhar, o texto fica com a quebra do navegador, que é o que a página tem sem script.
+  function seguro() {
+    try { ajusta(); } catch (e) { document.querySelectorAll('br.qf').forEach(function (b) { var pai = b.parentNode; b.remove(); if (pai) pai.normalize(); }); }
+  }
+  var espera, largura = window.innerWidth;
+  function agenda(ms) { clearTimeout(espera); espera = setTimeout(seguro, ms); }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(seguro); else seguro();
+  window.addEventListener('resize', function () { if (window.innerWidth !== largura) { largura = window.innerWidth; agenda(150); } });
+  document.addEventListener('change', function () { agenda(60); });
+  document.addEventListener('toggle', function () { agenda(60); }, true);
+  // Na impressão a largura muda, e as quebras medidas para a tela saem antes e voltam depois.
+  window.addEventListener('beforeprint', function () { clearTimeout(espera); document.querySelectorAll('br.qf').forEach(function (b) { var pai = b.parentNode; b.remove(); if (pai) pai.normalize(); }); });
+  window.addEventListener('afterprint', function () { agenda(60); });
+  // O clique que muda o desenho da página, como abrir um índice, trocar o modo ou fechar o aviso, refaz as quebras.
+  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('summary, label, button, input')) agenda(80); });
 })();
 
 /* Aviso do estado da teoria, 29/11/2026, por ordem do autor. A faixa do alto some quando o leitor a fecha, e a escolha fica

@@ -23,7 +23,7 @@
     --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
     --f-texto: "Newsreader", "Iowan Old Style", Georgia, serif;
     --f-dado: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-    --medida: 66ch;
+    --medida: 100%;
     --raio: 4px;
   }
   @media (prefers-color-scheme: dark) {
@@ -80,8 +80,8 @@
     font-family: var(--f-display); font-stretch: 125%; font-weight: 800; text-transform: uppercase;
     font-size: clamp(2rem, 8.6vw, 5.5rem); line-height: 0.92; letter-spacing: -0.01em; margin: 0; text-wrap: balance;
   }
-  .lema { font-size: clamp(1.15rem, 2.4vw, 1.45rem); margin: 0; max-width: 40ch; }
-  .frase { margin: 0; max-width: 46ch; font-size: clamp(1.25rem, 2.8vw, 1.75rem); line-height: 1.35; font-style: italic; }
+  .lema { font-size: clamp(1.15rem, 2.4vw, 1.45rem); margin: 0; }
+  .frase { margin: 0; font-size: clamp(1.25rem, 2.8vw, 1.75rem); line-height: 1.35; font-style: italic; }
   .frase .pg { font-style: normal; }
 
   /* Âncora de página */
@@ -163,7 +163,7 @@
     font-family: var(--f-display); font-weight: 650; font-size: 0.95rem; color: var(--folha); background: var(--tinta);
     border-radius: var(--raio); padding: 0.6rem 1rem; text-decoration: none; display: inline-block;
   }
-  .aviso { font-size: 0.9rem; color: var(--tinta-2); margin: 0; max-width: 60ch; }
+  .aviso { font-size: 0.9rem; color: var(--tinta-2); margin: 0; }
 
   /* Folha do conceito */
   .folha { padding-block: 1.5rem 3rem; display: grid; gap: 2rem; max-width: 820px; }
@@ -198,7 +198,7 @@
   .vizinhos { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-family: var(--f-display); font-size: 0.95rem; border-top: 1px solid var(--linha); padding-top: 1rem; }
 
   .rodape { border-top: 1px solid var(--linha); padding-block: 1.5rem 2.5rem; display: grid; gap: 0.5rem; font-size: 0.9rem; color: var(--tinta-2); }
-  .rodape p { margin: 0; max-width: 80ch; }
+  .rodape p { margin: 0; }
 
   /* Desnudamento arquitetural (5.2.4). Mostra como a página é feita e de onde vem cada afirmação. */
   /* A arquitetura da Ciência fica em site/extra.css. Aqui só a etiqueta e a legenda. */
