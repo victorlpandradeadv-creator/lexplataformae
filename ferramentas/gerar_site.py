@@ -1351,7 +1351,10 @@ def gerar_problemas():
                 extra = (f'<li><a href="../aviso/"><span class="parte-titulo">{esc(AVISO["titulo"])}</span>'
                          f'<span class="parte-resumo">{esc(primeira_frase(AVISO["capa"].get(0, AVISO["abertura"][0])))}</span></a></li>')
             frase = f'<div class="familia-frase">{ext_html("inicio", "porta-" + fid, "../")}</div>'
-            grupos.append(f'<h2 class="rotulo-ext" id="porta-{fid}">{esc(nome)}</h2>{frase}<ul class="partes problemas-lista">{"".join(item(x) for x in lista)}{extra}</ul>')
+            # Cada família é uma seção, para o título, a frase e os cartões ficarem juntos e o espaço maior separar uma
+            # família da outra. Revisão da hierarquia de tipos, por crítica do autor de 03/12/2026.
+            grupos.append(f'<section class="familia"><h2 class="rotulo-ext" id="porta-{fid}">{esc(nome)}</h2>{frase}'
+                          f'<ul class="partes problemas-lista">{"".join(item(x) for x in lista)}{extra}</ul></section>')
     resto = [p for p in PROBLEMAS.values() if p["slug"] not in vistos]
     if resto:
         raise SystemExit("Problema sem família em FAMILIAS_PROBLEMAS: " + ", ".join(p["slug"] for p in resto))

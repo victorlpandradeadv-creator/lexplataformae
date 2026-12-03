@@ -1718,3 +1718,20 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 @media (max-width: 560px) { .autor-pagina .simbolo-autor { width: 44px; height: 44px; } }
 @media (prefers-reduced-motion: reduce) { .selo-autor, .sinal-fim a, .emblema-autor { transition: none; } }
 @media print { .sinal-fim a, .emblema-autor { color: #000; opacity: 1; } }
+
+/* Página de problemas, hierarquia de tipos. Crítica do autor de 03/12/2026, que achou tudo do mesmo tamanho.
+   O título de cada família tinha 18px, menos que o título dos cartões dentro dela, e a frase e os resumos ficavam
+   entre 16 e 17px. Agora o nome da família vem na serifa dos títulos, acima do tamanho das portas da capa, com o
+   filete da rubrica em cima. A frase abre a família como abertura, e os cartões vêm logo abaixo. O espaço maior fica
+   entre uma família e outra, e não entre o título, a frase e os cartões da mesma família. O filete cinza em cima da lista
+   saiu, porque dobrava a borda dos cartões. */
+.problemas-pagina > .familia { grid-column: 1 / -1; margin-top: 2.25rem; }
+.problemas-pagina > .folha-cabeca + .familia { margin-top: 0.5rem; }
+.problemas-pagina .familia > h2.rotulo-ext {
+  margin: 0 0 0.6rem; font-family: var(--serifa); font-weight: 500; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.125rem);
+  line-height: 1.15; letter-spacing: normal; color: var(--tinta); text-wrap: balance; scroll-margin-top: 5rem; }
+.problemas-pagina .familia > h2.rotulo-ext::before { content: ""; display: block; width: 2.5rem; height: 2px; background: var(--rubrica); margin-bottom: 0.9rem; }
+.problemas-pagina .familia > .familia-frase { margin: 0 0 1.25rem; }
+.problemas-pagina .familia > .familia-frase > p { margin: 0; font-size: clamp(1.0625rem, 0.95rem + 0.45vw, 1.1875rem); line-height: 1.5; }
+.problemas-pagina .familia > ul.problemas-lista { margin-top: 0; border-top: 0; }
+.problemas-pagina ul.problemas-lista .parte-titulo { font-size: clamp(1.125rem, 1rem + 0.5vw, 1.25rem); line-height: 1.28; }
