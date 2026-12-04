@@ -2039,6 +2039,21 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 :is(.folha, .portas, .capa-doutrina) :is(ul.partes-curtas, .outros ul, .indice-roteiro ul, ul.lugares, ul.problemas-lista),
 :is(.folha) :is(.direitos-indice ol, ul.lista-simples, ol.lista-simples) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
 
+/* Aconteceu comigo, 04/12/2026, por ordem do autor. O primeiro item do menu da Informação ficou mais longo que Problemas.
+   Para os seis itens continuarem numa linha só, nenhum rótulo se parte, e entre 561 e 639px a folga entre eles diminui.
+   Abaixo de 480px os seis caem em duas linhas de três, como antes caíam abaixo de 426px. Cada coluna da grade tem a largura
+   do seu rótulo mais longo, e as colunas se espalham pela linha, para nenhum rótulo quebrar mesmo a 360px. A Doutrina e a
+   Ciência não mudam. */
+@media (max-width: 639px) {
+  body:not(.aberto) .menu-modo > ul:first-child > li { white-space: nowrap; }
+}
+@media (min-width: 561px) and (max-width: 639px) {
+  body:not(.aberto) .menu-modo > ul:first-child { flex-wrap: nowrap; justify-content: space-between; column-gap: 0.5rem; }
+}
+@media (max-width: 479px) {
+  body:not(.aberto) .menu-modo > ul:first-child { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 0 0.5rem; }
+}
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

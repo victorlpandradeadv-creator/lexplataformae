@@ -2376,5 +2376,12 @@
   "natureza": "oficial",
   "arquivo": "20261109044258",
   "distancia_dias": -23
+ },
+ {
+  "url": "http://hdl.handle.net/11449/216223",
+  "acesso": "2026-12-04",
+  "origem": "acrescimo",
+  "referencia": "CORRECOES_REFS em ferramentas/gerar_site.py, dissertação do autor no repositório da UNESP (correção de 04/12/2026)",
+  "natureza": "protegida"
  }
 ]

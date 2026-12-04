@@ -24,7 +24,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.25"
+VERSAO = "0.26"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -50,6 +50,7 @@ VERSOES = [
     ("0.23", "29/11/2026", "Terceira grande adição posterior à defesa. A página Isso já vale na Justiça? diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Uma faixa de aviso leva a ela de todas as páginas."),
     ("0.24", "02/12/2026", "Entra a porta Confiei no que a plataforma me mostrou, com dois problemas novos, o perfil enganoso e a criança num serviço só para adultos. O segundo caso comentado trata da conferência de idade num aplicativo de encontros, e a Legislação e a página Como reclamar ganham o Estatuto Digital e os canais de proteção de crianças e adolescentes."),
     ("0.25", "03/12/2026", "Entra a história Siga o selo, sobre o perfil com selo de verificado que não era quem dizia ser, e a porta Confiei no que a plataforma me mostrou ganha a sua gravura."),
+    ("0.26", "04/12/2026", "Na Informação, a lista dos problemas passa a se chamar Aconteceu comigo. A lista de referências passa a trazer a dissertação de mestrado do autor, que é a obra que a tese cita, e a versão inglesa traduz o texto das leis da página de Legislação."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
@@ -345,8 +346,10 @@ def chave_mestra(nivel, prefixo="", caminho=""):
 
 # O menu de cada modo. Rascunho de 27/10/2026, a pedido do autor, que critica depois.
 # Cada item tem o endereço e os modos em que aparece. Em Ciência os itens dos outros modos aparecem numa segunda linha.
+# Desde 04/12/2026, por ordem do autor, a Informação chama a lista dos problemas de Aconteceu comigo. A Doutrina e a segunda
+# linha da Ciência continuam com Problemas, porque o leitor delas não é quem viveu o problema.
 MENU = [
-    ("Problemas", "problemas/", (0, 1)),
+    ("Aconteceu comigo", "problemas/", (0,)), ("Problemas", "problemas/", (1,)),
     ("Direitos", "direitos/", (0,)), ("Situações", "roteiro/", (1,)),
     ("Caminho", "caminho/", (0,)), ("Doutrina", "doutrina/", (1,)),
     ("Vocabulário", "conceitos/", (0, 1)), ("Plataformas", "plataformas/", (0, 1)), ("Legislação", "legislacao/", (1,)),
@@ -4661,8 +4664,23 @@ def _chave_titulo(t):
 
 
 # Erros de dado da lista de referências da tese, corrigidos no site com marca datada. Crítica de 09/11/2026.
-CORRECOES_REFS = [("WARREN, Samuel D.; BRANDEIS, Louis D.", "[201-?]", "1890")]
-DATA_CORRECOES_REFS = "09/11/2026"
+# Cada correção diz onde a entrada começa, o trecho errado, o certo, a data e a nota. Em anos_citados ficam os anos que o
+# texto da tese usa nas citações e que a entrada corrigida não traz mais, para a citação continuar achando a entrada.
+# 04/12/2026, por ordem do autor. A tese cita Andrade, 2021, que é a dissertação de mestrado depositada no repositório da
+# UNESP em 2021, e a lista trazia o livro que saiu dela, de 2022. A entrada passa à dissertação, com a nota.
+CORRECOES_REFS = [
+    {"inicio": "WARREN, Samuel D.; BRANDEIS, Louis D.", "errado": "[201-?]", "certo": "1890", "data": "09/11/2026",
+     "nota": "A lista da tese registra [201-?].", "anos_citados": ["201-?"]},
+    {"inicio": "ANDRADE, Victor Luiz Pereira de. Propriedade industrial na Constituição",
+     "errado": "<strong>Propriedade industrial na Constituição:</strong> interesse social e desenvolvimento. Curitiba: Editora Juruá, 2022.",
+     "certo": ("<strong>A constitucionalização da propriedade industrial:</strong> tendo em vista o interesse social e o desenvolvimento "
+               "tecnológico e econômico do Brasil. 2021. 255 f. Dissertação (Mestrado em Direito) – Universidade Estadual Paulista (Unesp), "
+               "Faculdade de Ciências Humanas e Sociais, Franca, 2021. Disponível em: http://hdl.handle.net/11449/216223. Acesso em: 4 dez. 2026."),
+     "data": "04/12/2026",
+     "nota": ("A lista da tese registra o livro que saiu desta dissertação, Propriedade industrial na Constituição (Curitiba, Juruá, 2022), "
+              "e o texto da tese cita a dissertação, de 2021."),
+     "anos_citados": []},
+]
 
 
 # Cópias arquivadas das referências da web, acréscimo de 24/11/2026, por ordem do autor. O site guarda só o link
@@ -4742,11 +4760,14 @@ def referencias():
         if atual is not None:
             _REFS.append(atual)
     for n, e in enumerate(_REFS, 1):
-        for inicio, errado, certo in CORRECOES_REFS:
-            if _texto_cru(e["html"]).startswith(inicio) and errado in e["html"]:
-                e["html"] = (e["html"].replace(errado, certo)
-                             + f' <span class="nota-par">Correção posterior de {DATA_CORRECOES_REFS}. A lista da tese registra {esc(errado)}.</span>')
-        t = _texto_cru(e["html"])
+        anos_citados = []
+        for c in CORRECOES_REFS:
+            if _texto_cru(e["html"]).startswith(c["inicio"]) and c["errado"] in e["html"]:
+                e["html"] = (e["html"].replace(c["errado"], c["certo"])
+                             + f' <span class="nota-par">Correção posterior de {c["data"]}. {esc(c["nota"])}</span>')
+                anos_citados += c["anos_citados"]
+        # A nota da correção não conta para o título nem para os anos da entrada, que vêm só da entrada corrigida.
+        t = _texto_cru(re.sub(r'\s*<span class="nota-par">.*?</span>', "", e["html"]))
         e.update(n=n, texto=t, id=f"ref-{n}")
         m = re.match(r"^([A-Za-zÁÉÍÓÚÂÊÔÃÕÇÜáéíóúâêôãõçü'\-\. ]+?), (?=[A-ZÁÉÍÓÚ][a-zà-ú]|[A-Z]\.)", t)
         pessoa = bool(m) and not t.startswith(("BRASIL", "RIOT GAMES", "LEAGUE OF LEGENDS"))
@@ -4754,7 +4775,8 @@ def referencias():
         titulo_na_frente = not pessoa and primeira_parte != primeira_parte.upper()
         e["chave"] = _chave_nome(m.group(1)) if pessoa else (_chave_titulo(primeira_parte) if titulo_na_frente else _chave_nome(primeira_parte))
         e["pessoa"] = pessoa
-        e["anos"] = {a + l for a, l in re.findall(r"\[?(\d{4}\??|\d{3}-\?)\]?([a-z]?)(?![\w])", t)} | {a + l for a, l in re.findall(r"\[?(\d{4}|\d{3}-\?)\]?([a-z]?)\b", t)} | {a for a, l in re.findall(r"\[?(\d{4}|\d{3}-\?)\]?([a-z]?)\b", t)}
+        e["anos"] = ({a + l for a, l in re.findall(r"\[?(\d{4}\??|\d{3}-\?)\]?([a-z]?)(?![\w])", t)} | {a + l for a, l in re.findall(r"\[?(\d{4}|\d{3}-\?)\]?([a-z]?)\b", t)}
+                     | {a for a, l in re.findall(r"\[?(\d{4}|\d{3}-\?)\]?([a-z]?)\b", t)} | set(anos_citados))
         if pessoa:
             # O bloco dos autores termina no primeiro ponto que não fecha uma inicial, ou onde começa o título em negrito.
             negrito = len(_texto_cru(e["html"].split("<strong>")[0])) if "<strong>" in e["html"] else len(t)
@@ -4820,14 +4842,27 @@ def autores_pessoas():
     return _AUTORES
 
 
-def _entrada_para(chave, ano):
+def _autores_da_entrada(e):
+    """Quantos autores a entrada traz, ou -1 quando ela termina em et al."""
+    if any(n.endswith("et al.") for n in e.get("nomes", [])):
+        return -1
+    return len(e.get("nomes") or []) or 1
+
+
+def _entrada_para(chave, ano, autores=None):
     candidatas = [e for e in referencias() if e["chave"] == chave]
     if not candidatas:
         return None
     ano_limpo = ano.replace("[", "").replace("]", "")
-    for e in candidatas:
-        if ano_limpo in e["anos"] or ano in e["anos"]:
-            return e
+    do_ano = [e for e in candidatas if ano_limpo in e["anos"] or ano in e["anos"]]
+    if do_ano:
+        # Com duas entradas do mesmo autor no mesmo ano, vale a que tem os mesmos autores da citação. Andrade, 2021 é a obra
+        # de um autor só, e não a de Andrade et al., do mesmo ano. Correção de 04/12/2026.
+        if autores is not None and len(do_ano) > 1:
+            iguais = [e for e in do_ano if _autores_da_entrada(e) == autores]
+            if iguais:
+                return iguais[0]
+        return do_ano[0]
     if len(candidatas) == 1:
         return candidatas[0]
     # A lista da tese às vezes não traz a letra que a citação usa, como em [202-?]h. O balão fica com a fonte, sem arriscar o título.
@@ -4853,10 +4888,17 @@ def unidades_citacao(conteudo, nome_antes=None):
             principal = (pendentes[0] if pendentes else re.split(r",\s*| e ", nomes)[0]) if (nomes or pendentes) else nome_antes
             if principal and " apud " in principal:
                 principal = principal.split(" apud ")[-1]
+            # Quantos autores a citação nomeia, para separar a obra de um autor só da obra em coautoria do mesmo ano.
+            if nomes and re.search(r"\bet al\b", nomes):
+                autores = -1
+            elif nomes or pendentes:
+                autores = len(pendentes) + (len(re.split(r",\s*|\s+e\s+", nomes)) if nomes else 0)
+            else:
+                autores = None
             pendentes = []
             if not principal:
                 continue
-            e = _entrada_para(_chave_nome(principal), m.group(2))
+            e = _entrada_para(_chave_nome(principal), m.group(2), autores)
             if e:
                 achados.append({"entrada": e, "pagina": (m.group(3) or "").strip()})
             continue
