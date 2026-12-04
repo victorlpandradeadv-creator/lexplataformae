@@ -11,7 +11,12 @@ import re
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-CAMPOS_META = {"molde", "modo", "lugar", "titulo", "nota", "pagina", "posicao", "rotulos"}
+CAMPOS_META = {"molde", "modo", "lugar", "titulo", "nota", "pagina", "posicao", "rotulos", "unidade", "realce", "acrescimo"}
+# A marca de acréscimo do site, só a data e a explicação ao passar o mouse. O gerador do site a põe aqui ao importar.
+MARCA_ACRESCIMO = None
+# Modos de um esquema. Informação mostra o esquema só ao leigo, ao lado do texto leigo que ele resume, porque a Doutrina e a Ciência
+# têm seções próprias na mesma página. Plano das ilustrações e dos esquemas de 04/12/2026.
+CLASSE_MODO = {"doutrina": " interno", "ciencia": " ciencia", "informacao": " em-modo modo-0"}
 
 
 def carregar():
@@ -28,6 +33,12 @@ def carregar():
             campo = linha[4:].strip()
             continue
         if atual is None or not campo or not linha.strip():
+            continue
+        if campo == "reusos":
+            # O mesmo esquema em outra página, com a posição e o modo dela. Linha '- caminho | posição | modo'. 04/12/2026.
+            if linha.startswith("- "):
+                partes = [x.strip() for x in linha[2:].split("|")] + ["", ""]
+                atual.setdefault("reusos", []).append({"pagina": partes[0], "posicao": partes[1], "modo": partes[2]})
             continue
         if campo == "ancoras":
             m = re.match(r"^> (.+?) \((p\. [\d\-]+)\)\s*$", linha)
@@ -104,7 +115,8 @@ def _fluxo(p, prefixo, esc, pg):
     sim = p["grupos"].get("sim", [])
     nao = p["grupos"].get("nao", [])
     campos = "".join(f"<li>{_caixa(c, prefixo, esc, pg, tag='div')}</li>" for c in portao)
-    leitor = (f'<p class="so-leitor">Os {NUMERAIS.get(len(portao), len(portao))} campos precisam estar presentes ao mesmo tempo. '
+    unidade = p.get("unidade") or "campos"
+    leitor = (f'<p class="so-leitor">Os {NUMERAIS.get(len(portao), len(portao))} {esc(unidade)} precisam estar presentes ao mesmo tempo. '
               f'Presentes, {esc(_minuscula(sim[0]["nome"]) if sim else "")}. Faltando um, {esc(_minuscula(nao[0]["nome"]) if nao else "")}.</p>')
     return (leitor + '<div class="esq-corpo esq-fluxo">'
             f'<ol class="esq-portao">{campos}</ol>'
@@ -169,13 +181,14 @@ def _camadas(p, prefixo, esc, pg):
 
 
 def _comparacao(p, prefixo, esc, pg):
-    """Linhas por dimensão, com a coluna do antes e a do depois. Cada linha é 'dimensão | antes | depois'."""
+    """Linhas por dimensão, com a coluna do antes e a do depois. Cada linha é 'dimensão | antes | depois'.
+    Com 'realce nenhum', as duas colunas ficam iguais, para comparações sem antes nem depois. 04/12/2026."""
     rot = [x.strip() for x in p.get("rotulos", "Antes|Depois").split("|")]
     linhas = p["grupos"].get("linhas", [])
     cab = f'<div class="esq-cmp-cab" aria-hidden="true"><span></span><span>{esc(rot[0])}</span><span>{esc(rot[1])}</span></div>'
     corpo = "".join(f'<div class="esq-cmp-linha"><span class="esq-cmp-dim">{esc(l["nome"])}</span>'
                     f'<span class="esq-caixa"><span class="so-leitor">{esc(rot[0])}. </span>{esc(l["texto"])}</span>'
-                    f'<span class="esq-caixa destaque"><span class="so-leitor">{esc(rot[1])}. </span>{esc(l["ref"])}</span></div>' for l in linhas)
+                    f'<span class="esq-caixa{"" if p.get("realce") == "nenhum" else " destaque"}"><span class="so-leitor">{esc(rot[1])}. </span>{esc(l["ref"])}</span></div>' for l in linhas)
     return f'<div class="esq-corpo esq-comparacao">{cab}{corpo}</div>'
 
 
@@ -230,10 +243,13 @@ def inserir(corpo, caminho, prefixo, esc, pg, expansao):
     ou, sem posição, antes das saídas. Esquemas chamados pelo próprio gerador não usam esse campo."""
     for ident, p in ESQUEMAS.items():
         # Esquema sem página é chamado pelo próprio gerador. Sem esta guarda ele caía na capa, cujo caminho é vazio.
-        if not p.get("pagina", "").strip() or p["pagina"].strip() != caminho:
+        # Os reusos põem o mesmo esquema em outras páginas, cada uma com a sua posição e o seu modo. 04/12/2026.
+        alvos = ([{"pagina": p["pagina"].strip(), "posicao": p.get("posicao", ""), "modo": ""}] if p.get("pagina", "").strip() else []) + p.get("reusos", [])
+        alvo_aqui = next((a for a in alvos if a["pagina"] == caminho), None)
+        if not alvo_aqui:
             continue
-        peca = esquema(ident, prefixo, esc, pg, expansao)
-        pos = p.get("posicao", "")
+        peca = esquema(ident, prefixo, esc, pg, expansao, modo=alvo_aqui["modo"] or None)
+        pos = alvo_aqui["posicao"]
         modo, _, alvo = pos.partition(" ")
         feito = False
         if alvo:
@@ -263,18 +279,23 @@ def inserir(corpo, caminho, prefixo, esc, pg, expansao):
 
 
 
-def esquema(ident, prefixo, esc, pg, expansao):
+def esquema(ident, prefixo, esc, pg, expansao, modo=None):
     p = ESQUEMAS.get(ident)
     if not p or p.get("molde") not in MOLDES:
         return ""
     USADOS.add(ident)
-    modo = {"doutrina": " interno", "ciencia": " ciencia"}.get(p.get("modo"), "")
+    modo = CLASSE_MODO.get(modo or p.get("modo"), "")
     tid = f"esquema-{ident}"
     nota = ""
     if p.get("nota"):
         m = re.match(r"^(.*?)\s*\((p\. [\d\-]+)\)\s*$", p["nota"])
         texto, ref = (m.group(1), m.group(2)) if m else (p["nota"], "")
-        nota = f'<p class="esq-nota">{esc(texto)}.{(" " + _ref({"ref": ref}, prefixo, pg)) if ref else ""}</p>'
+        nota = f'{esc(texto)}.{(" " + _ref({"ref": ref}, prefixo, pg)) if ref else ""}'
+    # Esquema que não vem da tese leva a marca de acréscimo no fim da nota, como manda a orientação de 24/11/2026.
+    if p.get("acrescimo") and MARCA_ACRESCIMO:
+        data, _, explica = p["acrescimo"].partition("|")
+        nota = (nota + " " if nota else "") + MARCA_ACRESCIMO(data.strip(), explica.strip())
+    nota = f'<p class="esq-nota">{nota}</p>' if nota else ""
     return (f'<figure class="esquema esquema-{p["molde"]}{modo}" id="{tid}" aria-labelledby="{tid}-titulo" '
             f'data-arq="esquema · {esc(ident)}">'
             f'<figcaption class="esq-titulo" id="{tid}-titulo">{esc(p.get("titulo", ""))}</figcaption>'

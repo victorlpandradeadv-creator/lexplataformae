@@ -41,7 +41,8 @@ A primeira vista do site conta a tese inteira a partir da compra de uma skin, em
 
 ## Por problema
 
-- [Qual é o seu problema?](https://lexplataformae.com.br/problemas/): problemas comuns de quem compra itens, contas e acessos digitais, cada um com os blocos do percurso e os direitos que se aplicam.
+- [O que aconteceu com você?](https://lexplataformae.com.br/problemas/): problemas comuns de quem compra itens, contas e acessos digitais, cada um com os blocos do percurso e os direitos que se aplicam.
+- [Do fato ao pedido](https://lexplataformae.com.br/do-fato-ao-pedido/): os mesmos problemas lidos por quem opera o Direito, cada um levado às situações do regime e aos capítulos da Doutrina.
 - [Minha conta foi bloqueada ou banida. E o que eu comprei?](https://lexplataformae.com.br/problemas/conta-bloqueada/)
 - [O que eu comprei mudou numa atualização. E agora?](https://lexplataformae.com.br/problemas/item-alterado/)
 - [O serviço piorou, e o preço continua o mesmo. Posso reclamar?](https://lexplataformae.com.br/problemas/servico-piorou/)

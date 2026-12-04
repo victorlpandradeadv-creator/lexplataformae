@@ -97,6 +97,9 @@ A incidência se decide pela presença cumulativa de elementos verificáveis, e 
 > O quarto limite abrange variações ordinárias do ecossistema que não configuram degradação relevante e persistente do feixe, como atualizações, ajustes de interface, medidas antiabuso, moderação regular e instabilidades pontuais. (p. 434)
 > O quinto limite é o caso em que o núcleo do conflito é outro, como vício pontual clássico, cobrança indevida, publicidade enganosa localizada ou inadimplemento específico de oferta. Nessas hipóteses, a dogmática consumerista comum tende a resolver o litígio sem ganho real em mobilizar o OIC. (p. 435)
 
+### reusos
+- doutrina/objeto/ | depois Como se demonstra que há um OIC |
+
 ## i4-quem-guarda
 
 ### molde
@@ -141,6 +144,9 @@ Você ainda conta uma história coerente e mostra um mínimo, como o antes e o d
 > O art. 373, § 1º, permite a distribuição diversa do ônus probatório quando houver excessiva dificuldade para uma parte cumprir o encargo ou maior facilidade da outra em produzir a prova do fato contrário (p. 659)
 > Isso não elimina a necessidade de verossimilhança, de encadeamento argumentativo ou de delimitação do objeto controvertido. (p. 736)
 > Quanto mais dependente da governança interna for a reconstrução do conflito, menos razoável será exigir do consumidor demonstração minuciosa de fatos cujo suporte documental e técnico jamais esteve sob seu alcance. (p. 736)
+
+### reusos
+- problemas/prova/ | depois O que está ao seu alcance e vale a pena guardar desde já |
 
 ## i2-formas-de-valor
 
@@ -583,6 +589,9 @@ A distinção preserva a proporção entre esforço de documentação e peso arg
 > A primeira compreende elementos de conhecimento geral e amplamente difundidos no setor, utilizados apenas para situar o leitor e tornar inteligível a lógica de serviços digitais contínuos, sem pretensão de provar ocorrência específica. (p. 60)
 > A segunda compreende descrições técnico-operacionais auxiliares, empregadas para nomeação de estruturas internas e compreensão de vocabulário do campo, com apoio subsidiário em repositórios colaborativos quando indispensável. (p. 60)
 
+### reusos
+- doutrina/como-ler/ | depois Que peso tem cada tipo de informação | doutrina
+
 ## c3-tres-leituras
 
 ### molde
@@ -722,3 +731,270 @@ Isso é uma triagem, e não uma sentença. O que decide é encontrar os quatro a
 > Trata-se de delimitar a zona em que a fruição continua existindo formalmente, mas é rebaixada, esvaziada ou reconfigurada (p. 429)
 > A incidência não se decide por intuição tecnológica nem por deferência automática ao contrato, mas pela presença cumulativa de elementos verificáveis do regime (p. 429)
 > O quinto limite é o caso em que o núcleo do conflito é outro, como vício pontual clássico, cobrança indevida, publicidade enganosa localizada ou inadimplemento específico de oferta. Nessas hipóteses, a dogmática consumerista comum tende a resolver o litígio sem ganho real em mobilizar o OIC. (p. 435)
+
+## d9-cinco-requisitos
+
+### molde
+fluxo
+
+### modo
+doutrina
+
+### unidade
+requisitos
+
+### pagina
+doutrina/ilicito/
+
+### posicao
+depois Em que consiste o teste de cinco requisitos
+
+### titulo
+Os cinco requisitos valem juntos, e faltar um afasta a qualificação
+
+### portao
+- Teleologia inscrita | A finalidade exploratória aparece nas escolhas de design, nos termos e no enforcement | p. 448
+- Reprodução como padrão | Regularidade de execução, replicável em escala | p. 448-449
+- Exploração de vulnerabilidades estruturais | Assimetrias de inteligibilidade e de agência mobilizadas como lógica dominante | p. 449
+- Opacidade com baixa contestabilidade | O modo de operar dificulta compreender e impugnar as decisões relevantes | p. 455
+- Efeito relevante sobre o feixe de fruição | Impacto substancial e persistente no uso e no valor, ainda sem interrupção total | p. 455
+
+### sim
+- A teleologia abusiva se qualifica | O programa de funcionamento passa ao exame das três portas do CDC | p. 674
+
+### nao
+- Fica a governança de serviço, ainda que intensa | Sem perda relevante e redirecionamento exploratório, não há teleologia abusiva | p. 452
+
+### nota
+A categoria não funciona como coringa moral e depende de demonstração racional da orientação dominante do desenho (p. 456)
+
+### ancoras
+> Para que essa qualificação permaneça controlável e não se converta em rótulo elástico, ela deve assumir a forma de um teste composto por elementos cumulativos, aptos a reconduzir a discussão a requisitos verificáveis e a delimitar bordas de aplicação. (p. 448)
+> Deve ser possível reconstruir que a finalidade exploratória não está apenas em um efeito colateral eventual, mas aparece incorporada em escolhas de design, termos de uso, mecanismos de autorização e estratégias de enforcement que estruturam o ambiente de fruição. (p. 448)
+> Deve reaparecer como regularidade de execução, replicável em escala, seja porque se aplica a classes de usuários, seja porque se repete em ciclos de atualização, ajuste ou curadoria, revelando direcionalidade consistente do ecossistema. (p. 448-449)
+> A exploração se caracteriza quando o padrão arquitetural mobiliza tais assimetrias para extrair permanência, atenção, dados ou vantagem econômica, não como efeito inevitável da prestação, mas como lógica dominante do fornecimento. (p. 449)
+> É necessário que o modo de operação dificulte, de forma estrutural, a compreensão e a impugnação das decisões relevantes, reduzindo a possibilidade de contestação efetiva, de revisão verificável, de justificativa controlável ou de reversão proporcional dos efeitos. (p. 455)
+> A teleologia abusiva deve produzir impacto substancial e persistente nas condições práticas de uso e valor do objeto adquirido, ainda que não haja interrupção total. (p. 455)
+> Essa hipótese permite separar governança de serviço, ainda que intensa, de teleologia abusiva propriamente dita, que pressupõe perda relevante e redirecionamento exploratório. (p. 452)
+> Ela deve depender da demonstração racional de que a arquitetura é orientada, de modo dominante, à exploração da vulnerabilidade e à captura desproporcional de valor, com opacidade e assimetria persistentes, e não a finalidades legítimas do serviço, como segurança, estabilidade e equilíbrio do ecossistema. (p. 456)
+> O primeiro eixo de enquadramento recai sobre o vício de qualidade, sempre que o programa de funcionamento do serviço produz perda relevante de adequação, continuidade ou equivalência funcional da fruição. (p. 674)
+
+## d10-quatro-passos-da-equivalencia
+
+### molde
+etapas
+
+### modo
+doutrina
+
+### pagina
+doutrina/equivalencia/
+
+### posicao
+depois Como o teste se aplica
+
+### titulo
+Diante de uma mudança relevante, o exame segue quatro passos
+
+### etapa-1
+- Identificar o núcleo funcional | A utilidade que justificou a compra, o papel no ecossistema e, quando pertinente, a densidade simbólica | p. 652
+
+### etapa-2
+- Reconstruir a alteração e o impacto | O antes e o depois. Se a plataforma impede a reconstrução, a opacidade agrava | p. 652-653
+
+### etapa-3
+- Medir a relevância da perda | Variação ordinária ou rebaixamento substancial e persistente | p. 653
+
+### etapa-4
+- Examinar justificativa e recomposição | Razão verificável e alternativas reais, como reversão, versão paralela ou substituto equivalente | p. 653
+
+### nota
+O gatilho não é qualquer mudança miúda, retoque visual ou oscilação marginal da vida normal do serviço (p. 651)
+
+### ancoras
+> O gatilho não é qualquer mudança miúda, qualquer retoque visual ou qualquer oscilação marginal própria da vida normal do serviço. (p. 651)
+> O primeiro passo consiste em identificar o núcleo funcional do objeto. (p. 652)
+> O segundo passo é reconstruir a alteração e o impacto. (p. 652)
+> Se a plataforma impede reconstrução do impacto, a opacidade não é neutra. (p. 653)
+> O terceiro passo é medir a relevância da perda. (p. 653)
+> O quarto passo é examinar justificativa e recomposição. (p. 653)
+> Mesmo quando há perda relevante, a mutação pode ainda ser juridicamente tolerável se houver justificativa verificável e recomposição adequada. (p. 653)
+
+## d11-tres-camadas-da-lei
+
+### molde
+camadas
+
+### modo
+doutrina
+
+### pagina
+doutrina/lei-da-plataforma/
+
+### posicao
+depois Onde está a regra que efetivamente vale
+
+### titulo
+A regra que vale é a que a arquitetura e o enforcement fazem valer
+
+### primeira
+- Texto normativo interno | Termos de serviço, políticas de conduta e regras de moderação | p. 364-365
+
+### segunda
+- Arquitetura | Os enunciados viram possibilidades de interface, fluxos e restrições técnicas | p. 365
+
+### destaque-terceira
+- Enforcement | Gradua consequências, rebaixa visibilidade, suspende funcionalidades e, no extremo, exclui | p. 365
+
+### nota
+A distinção decisiva é entre o enunciado e a norma efetiva (p. 365)
+
+### ancoras
+> Sua estrutura pode ser descrita em três camadas que se pressupõem mutuamente. A primeira é o texto normativo interno, formado por termos de serviço, políticas de conduta, regras de moderação e critérios declarados de participação, que enunciam permissões, proibições e expectativas de uso. A segunda é a camada de arquitetura e implementação, na qual tais enunciados deixam de ser simples declarações e se convertem em configuração de possibilidades por meio de interface, fluxos, padrões de acesso, parâmetros de visibilidade e restrições técnicas que delimitam o intervalo do possível antes de qualquer disputa interpretativa. A terceira é a camada de enforcement e sanções, composta por mecanismos de aplicação que graduam consequências, aplicam restrições, rebaixam visibilidade, suspendem funcionalidades e, em casos extremos, excluem o usuário, reconfigurando sua posição no ambiente. (p. 364-365)
+> A regra interna só ganha densidade normativa quando se converte em condições de possibilidade por arquitetura e em consequências por enforcement. (p. 365)
+> A distinção decisiva é entre o enunciado e a norma efetiva. (p. 365)
+
+## d13-minimo-auditavel
+
+### molde
+etapas
+
+### modo
+doutrina
+
+### pagina
+doutrina/auditabilidade/
+
+### posicao
+depois O que precisa ser auditável
+
+### titulo
+O mínimo auditável nasce do gatilho e basta quando torna o conflito decidível
+
+### etapa-1
+- Quando nasce o dever | Alteração, modulação, supressão, nerf, descontinuação ou sanção que afete de modo relevante a fruição | p. 642
+
+### etapa-2
+- O que o registro mínimo traz | O que mudou e quando, a justificativa técnica mínima, os impactos na fruição e as trilhas verificáveis | p. 643
+- Critérios reconstruíveis da sanção, quando houver
+- Verificação por terceiros qualificados
+
+### etapa-3
+- Para quem precisa bastar | Órgãos de tutela, Judiciário, peritos e, em certa medida, o próprio consumidor | p. 728
+
+### nota
+Não transparência total, mas transparência suficiente (p. 728)
+
+### ancoras
+> Seu campo próprio começa quando a alteração, a modulação unilateral, a supressão, a migração, o nerf, a descontinuação, a reconfiguração de regra ou de interface, ou ainda a sanção aplicada ao usuário, afeta de modo relevante a fruição. (p. 642)
+> O fornecedor deve disponibilizar, de maneira institucionalmente útil, registro inteligível do que foi alterado e do momento da alteração; justificativa técnica mínima, isto é, a racionalidade declarada e o objetivo assumido para a mudança; descrição dos impactos relevantes na fruição e nos parâmetros do OIC; preservação de trilhas verificáveis, como históricos de versões relevantes, logs mínimos de evento, de transação ou de alteração; e, nos casos de enforcement, critérios minimamente reconstruíveis da sanção aplicada. (p. 643)
+> Além disso, precisa existir possibilidade de verificação por terceiros qualificados, inclusive por órgãos de tutela, perícia ou apreciação judicial, sem que o regime de segredo técnico seja utilizado como biombo absoluto contra qualquer escrutínio (p. 643)
+> Auditabilidade aberta significa a existência de condições mínimas de verificabilidade sobre aspectos relevantes do fornecimento, de modo que órgãos de tutela, Judiciário, peritos e, em certa medida, os próprios consumidores possam reconstruir a relação entre promessa, alteração, sanção, impacto funcional e justificação apresentada pelo fornecedor. (p. 727)
+> Não transparência total, mas transparência suficiente. (p. 728)
+
+## i8-fora-do-cdc
+
+### molde
+portas
+
+### modo
+informacao
+
+### pagina
+alem-do-consumo/
+
+### posicao
+depois A lei do consumidor pode valer mesmo assim
+
+### titulo
+Três situações, e a lei protege nas três
+
+### origem
+- O que você construiu na plataforma | Reputação, histórico, clientes e acervo existem para o Direito | p. 565
+
+### portas
+- Comprou para uso próprio | É consumidor, e vale a lei do consumidor
+- Vende ou trabalha pela plataforma e depende dela | A lei do consumidor pode valer, pela exposição às práticas da empresa | p. 780
+- Não é nenhum dos dois | Valem as regras dos contratos, com boa-fé e função social
+
+### comum
+- O que pesa é a dependência real | E não o nome que o contrato dá à relação | p. 780
+
+### acrescimo
+04/12/2026 | Esquema acrescentado em 4 de dezembro de 2026.
+
+### ancoras
+> A doutrina dos bens digitais de Bruno Torquato Zampier Lacerda cumpre função importante porque resolve, com boa densidade, um problema que não pode ser contornado por retórica contratual ou por nostalgia da tangibilidade: ativos tecnodigitais são bens jurídicos e não desaparecem do mundo do Direito só porque são incorpóreos. (p. 565)
+> Nem todo participante de ecossistema de plataforma será consumidor equiparado. (p. 780)
+> O que decide é a estrutura real da sujeição, não a aparência contratual de horizontalidade. (p. 780)
+
+## i9-duas-reguas
+
+### molde
+comparacao
+
+### modo
+informacao
+
+### pagina
+saida-responsavel/
+
+### posicao
+depois E se não havia plano com prazo
+
+### titulo
+Duas réguas medem o tempo da saída, e as duas valem juntas
+
+### rotulos
+Quando havia plano com prazo|Quando não havia plano com prazo
+
+### realce
+nenhum
+
+### linhas
+- O que mede | O prazo do plano que a empresa vendeu | O tempo de vida do serviço
+- O que a empresa deve | Aviso e devolução na medida desse prazo | Tempo para as pessoas se organizarem, maior quanto mais antigo o serviço
+- Onde a lei já faz assim | Nos programas de computador, mantidos pelo prazo informado | Nos contratos em que alguém investiu contando com a continuidade
+
+### nota
+Vale a medida mais protetora que os fatos sustentarem
+
+### acrescimo
+04/12/2026 | Esquema acrescentado em 4 de dezembro de 2026.
+
+### ancoras
+> O art. 7º impõe que o contrato de licença, o documento fiscal e os suportes e embalagens indiquem, de forma facilmente legível, o prazo de validade técnica da versão comercializada, e o art. 8º converte esse prazo em obrigação de assegurar serviços técnicos complementares relativos ao adequado funcionamento do programa durante a validade técnica, inclusive quando houver retirada de circulação comercial (p. 51)
+> Fotografias, históricos, bibliotecas, redes de contato, progressões, identidades projetadas, posições reputacionais e investimentos de longa duração não podem ser juridicamente tratados como resíduos sem densidade apenas porque se encontram tecnicamente alojados em infraestrutura alheia. (p. 796)
+> O direito de explorar, encerrar ou reorganizar atividade econômica não se confunde com um suposto direito de aniquilar, sem deveres de transição, preservação ou transferência, a fruição funcional já estabilizada na esfera do consumidor. (p. 709)
+
+## i10-quem-age-por-todos
+
+### molde
+constelacao
+
+### modo
+todos
+
+### pagina
+problemas/muita-gente/
+
+### posicao
+depois Quem pode levar adiante o problema de todos
+
+### titulo
+Quem a lei deixa agir em nome de todos
+
+### centro
+- O problema de todos | Levá-lo a eles é de graça e dispensa advogado
+
+### satelites
+- Ministério Público | Pode investigar, exigir documentos da empresa e ir à Justiça por todos
+- Defensoria Pública | Também pode levar à Justiça o problema do grupo
+- Procon e órgãos como ele | Fiscalizam, podem punir a empresa e também podem ir à Justiça
+- Associações de consumidores | Podem defender na Justiça o grupo inteiro
+
+### acrescimo
+04/12/2026 | Esquema acrescentado em 4 de dezembro de 2026.
+
+### ancoras
+> É nesse ponto que a auditabilidade aberta se converte de standard dogmático em condição de efetividade da tutela coletiva. Sem ela, a atuação de legitimados coletivos, órgãos administrativos de proteção e estruturas de regulação e fiscalização tende a esbarrar na mesma opacidade que já dificulta a reação individual. Com ela, torna-se possível transformar a exigência de verificabilidade em objeto principal da tutela, deslocando o debate de episódios isolados para a conformação do ambiente. (p. 776)

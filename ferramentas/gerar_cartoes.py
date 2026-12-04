@@ -85,7 +85,9 @@ def cartoes():
     if "epigrafes" in e and e["epigrafes"].get("titulo"):
         lista.append(("epigrafes", e["epigrafes"]["titulo"][0], "Trilha sonora"))
     if problemas():
-        lista.append(("problemas", "Qual é o seu problema?", "Seus direitos · por problema"))
+        lista.append(("problemas", "O que aconteceu com você?", "Seus direitos · por problema"))
+        # Do fato ao pedido, a lista dos problemas lida por quem opera. 04/12/2026.
+        lista.append(("do-fato-ao-pedido", "Do fato ao pedido", "Doutrina · para quem opera"))
     for prob in problemas():
         lista.append((f"problema-{prob['slug']}", prob["titulo"], "Seus direitos · por problema"))
     lista.append(("laboratorio", e["laboratorio"]["titulo"][0], "Plataformas"))

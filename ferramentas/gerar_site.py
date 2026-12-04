@@ -24,7 +24,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.26"
+VERSAO = "0.27"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -50,6 +50,7 @@ VERSOES = [
     ("0.23", "29/11/2026", "Terceira grande adição posterior à defesa. A página Isso já vale na Justiça? diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Uma faixa de aviso leva a ela de todas as páginas."),
     ("0.24", "02/12/2026", "Entra a porta Confiei no que a plataforma me mostrou, com dois problemas novos, o perfil enganoso e a criança num serviço só para adultos. O segundo caso comentado trata da conferência de idade num aplicativo de encontros, e a Legislação e a página Como reclamar ganham o Estatuto Digital e os canais de proteção de crianças e adolescentes."),
     ("0.25", "03/12/2026", "Entra a história Siga o selo, sobre o perfil com selo de verificado que não era quem dizia ser, e a porta Confiei no que a plataforma me mostrou ganha a sua gravura."),
+    ("0.27", "04/12/2026", "A lista dos problemas abre por O que aconteceu com você?. A Doutrina ganha Do fato ao pedido, que leva cada problema às situações e aos capítulos, e sete esquemas novos, com três esquemas reaproveitados em outras páginas."),
     ("0.26", "04/12/2026", "Na Informação, a lista dos problemas passa a se chamar Aconteceu comigo. A lista de referências passa a trazer a dissertação de mestrado do autor, que é a obra que a tese cita, e a versão inglesa traduz o texto das leis da página de Legislação."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
@@ -349,7 +350,7 @@ def chave_mestra(nivel, prefixo="", caminho=""):
 # Desde 04/12/2026, por ordem do autor, a Informação chama a lista dos problemas de Aconteceu comigo. A Doutrina e a segunda
 # linha da Ciência continuam com Problemas, porque o leitor delas não é quem viveu o problema.
 MENU = [
-    ("Aconteceu comigo", "problemas/", (0,)), ("Problemas", "problemas/", (1,)),
+    ("Aconteceu comigo", "problemas/", (0,)), ("Do fato ao pedido", "do-fato-ao-pedido/", (1,)),
     ("Direitos", "direitos/", (0,)), ("Situações", "roteiro/", (1,)),
     ("Caminho", "caminho/", (0,)), ("Doutrina", "doutrina/", (1,)),
     ("Vocabulário", "conceitos/", (0, 1)), ("Plataformas", "plataformas/", (0, 1)), ("Legislação", "legislacao/", (1,)),
@@ -358,7 +359,7 @@ MENU = [
     ("Objeto e instrumentos", "objeto-e-instrumentos/", (2,)), ("Autores", "autores/", (2,)), ("Referências", "referencias/", (2,)),
 ]
 # Menu unificado, decisão do autor de 10/11/2026. Desde 13/11/2026, por decisão do autor, a Doutrina tem nomes próprios, Situações e Doutrina.
-MENU_SEGUNDA = [("Problemas", "problemas/"), ("Situações", "roteiro/"), ("Doutrina", "doutrina/"), ("Vocabulário", "conceitos/"),
+MENU_SEGUNDA = [("Do fato ao pedido", "do-fato-ao-pedido/"), ("Situações", "roteiro/"), ("Doutrina", "doutrina/"), ("Vocabulário", "conceitos/"),
                 ("Plataformas", "plataformas/"), ("Legislação", "legislacao/"), ("Casos", "casos/")]
 
 
@@ -378,7 +379,8 @@ def menu_html(prefixo, atual=""):
 
 # Páginas que o gerador escreve. O menu só mostra endereço que existe.
 PAGINAS_PRONTAS = {"caminho/", "direitos/", "plataformas/", "roteiro/", "roteiro/diretrizes/", "metodo/", "fundamentos/", "dogmatica/", "legislacao/",
-                   "autores/", "referencias/", "objeto-e-instrumentos/", "problemas/", "como-reclamar/", "doutrina/", "conceitos/", "casos/"}
+                   "autores/", "referencias/", "objeto-e-instrumentos/", "problemas/", "como-reclamar/", "doutrina/", "conceitos/", "casos/",
+                   "do-fato-ao-pedido/"}
 
 
 _BQ = re.compile(r'<blockquote class="citacao(?: nao-e)?"><p>(.*?)(?=<a class="pg"|<span class="pg"|</p>)', re.S)
@@ -1313,6 +1315,9 @@ FAMILIAS_PROBLEMAS = [
     ("Provar e reclamar", ["prova", "reclamacao-some", "muita-gente"]),
 ]
 FAMILIA_ID = ["acesso", "mudou", "empurrado", "sair", "decide", "confiei", "comum"]
+# Título da lista dos problemas. Desde 04/12/2026, por decisão do autor, que achou o título anterior com cara de afronta,
+# a página responde ao menu Aconteceu comigo. O mesmo texto serve de botão e de saída nas outras páginas.
+TITULO_PROBLEMAS = "O que aconteceu com você?"
 # Problemas escritos depois da adequação das camadas. A página leva a marca de acréscimo na sobrelinha.
 PROBLEMAS_ACRESCIMO = {
     "perfil-falso": ("02/12/2026", "Acréscimo posterior, de 2 de dezembro de 2026."),
@@ -1327,6 +1332,68 @@ def familia_do_problema(p):
             itens = [(esc(PROBLEMAS[x]["titulo"]), f'../{x}/', x == p["slug"]) for x in slugs if x in PROBLEMAS]
             return (nome, itens + [("Todos os problemas", "../", False)])
     return ("Todos os problemas", [(esc(x["titulo"]), f'../{x["slug"]}/', x is p) for x in PROBLEMAS.values()])
+
+
+def capitulo_da_situacao(letra):
+    """O capítulo da Doutrina de cada situação, pela mesma regra das páginas das Situações."""
+    num, _ = ROTEIRO_MAPA.get(letra, (None, []))
+    return capitulo_curso(slug=CURSO_SITUACAO[letra]) if letra in CURSO_SITUACAO else capitulo_curso(num)
+
+
+def situacoes_do_problema(p, prefixo):
+    """A partir da Doutrina, cada problema leva às situações em que entra. Do fato ao pedido, 04/12/2026."""
+    if not p["direitos"]:
+        return ""
+    itens = "".join(f'<li><a href="{prefixo}roteiro/{l}/">{esc(SITUACOES.get(l, l))}</a></li>' for l in p["direitos"])
+    return (f'<section class="interno fato-situacoes"><p class="rotulo-ext">As situações em que este caso entra</p><ul class="partes-curtas">{itens}</ul>'
+            f'<p class="ver-direitos"><a href="{prefixo}do-fato-ao-pedido/">Do fato ao pedido, caso a caso</a></p></section>')
+
+
+def gerar_fato_pedido():
+    """Do fato ao pedido. Por ordem do autor de 04/12/2026, a Doutrina ganha, no lugar da lista dos problemas, a ponte do fato que o
+    cliente traz às situações em que ele entra, onde estão a prova, o fundamento e o pedido, e aos capítulos que os sustentam.
+    A página só remonta o que o site já tem. Não há modelo de petição, porque o site é do pesquisador, e não do advogado."""
+    if not PROBLEMAS:
+        return
+    prefixo = "../"
+    # Situações e capítulos em etiquetas, e não em lista de links sublinhados, pela revisão de disposição de 12/11/2026.
+    rotulo = lambda t: f'<p class="fato-rotulo">{t}</p>'
+    secoes = []
+    for fid, (nome, slugs) in zip(FAMILIA_ID, FAMILIAS_PROBLEMAS):
+        itens = []
+        for slug in slugs:
+            p = PROBLEMAS.get(slug)
+            if not p:
+                continue
+            sit = "".join(f'<li><a href="{prefixo}roteiro/{l}/">{esc(SITUACOES.get(l, l))}</a></li>' for l in p["direitos"])
+            caps = []
+            for l in p["direitos"]:
+                c = capitulo_da_situacao(l)
+                if c and c not in caps:
+                    caps.append(c)
+            cap = "".join(f'<li><a href="{prefixo}doutrina/{c["slug"]}/">{esc(c["titulo"])}</a></li>' for c in caps)
+            itens.append(f'<li><h3><a href="{prefixo}problemas/{slug}/">{esc(p["titulo"])}</a></h3>'
+                         + (f'{rotulo("Situações")}<ul class="termos-lista">{sit}</ul>' if sit else "")
+                         + (f'{rotulo("Na Doutrina")}<ul class="termos-lista">{cap}</ul>' if cap else "") + "</li>")
+        if itens:
+            secoes.append(f'<section class="fato-familia"><h2 id="porta-{fid}">{esc(nome)}</h2><ul class="fato-lista">{"".join(itens)}</ul></section>')
+    corpo = ('<article class="folha leitura fato-pedido">'
+             '<header class="folha-cabeca"><h1>Do fato ao pedido</h1>'
+             '<p class="abertura-pagina">O conflito chega como fato, e cada fato desta página leva às situações em que entra. '
+             'Em cada situação estão a prova mínima, o fundamento e o que pedir, e cada capítulo da Doutrina traz o raciocínio que os sustenta.</p>'
+             '</header>'
+             + "".join(secoes)
+             + saidas_html([("Situações", f"{prefixo}roteiro/"), ("Doutrina", f"{prefixo}doutrina/"),
+                            ("Os mesmos casos na voz de quem os viveu", f"{prefixo}problemas/")])
+             + "</article>")
+    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "headline": "Do fato ao pedido", "inLanguage": "pt-BR",
+              "url": f"{BASE}/do-fato-ao-pedido/", "isBasedOn": BASE + "/#tese"}
+    pasta = SAIDA / "do-fato-ao-pedido"
+    pasta.mkdir(parents=True, exist_ok=True)
+    (pasta / "index.html").write_text(
+        pagina("Do fato ao pedido em conflitos com plataformas · Lex Plataformae",
+               "Cada problema comum com plataformas, levado às situações em que entra, com prova, fundamento e pedido, e aos capítulos da Doutrina.",
+               corpo, prefixo, "do-fato-ao-pedido/", jsonld, imagem="do-fato-ao-pedido"), encoding="utf-8")
 
 
 def gerar_problemas():
@@ -1362,16 +1429,16 @@ def gerar_problemas():
     if resto:
         raise SystemExit("Problema sem família em FAMILIAS_PROBLEMAS: " + ", ".join(p["slug"] for p in resto))
     corpo = (f'<article class="folha problemas-pagina"><p class="sobrelinha-ext"><a href="../direitos/">Seus direitos</a></p>'
-             f'<header class="folha-cabeca ext-cabeca"><h1>Qual é o seu problema?</h1></header>'
+             f'<header class="folha-cabeca ext-cabeca"><h1>{TITULO_PROBLEMAS}</h1></header>'
              + "".join(grupos)
              + (f'<p class="ver-reclamar"><a href="../como-reclamar/">{esc(COMO_RECLAMAR["titulo"])}</a></p>' if COMO_RECLAMAR else "")
              + cuidado_html("../")
              + f'<section class="ext duvida"><div class="acoes"><a class="botao" href="../direitos/">Todos os seus direitos</a>{botao_desnudar()}</div></section></article>')
-    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "headline": "Qual é o seu problema?", "inLanguage": "pt-BR",
+    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "headline": TITULO_PROBLEMAS, "inLanguage": "pt-BR",
               "url": f"{BASE}/problemas/", "isBasedOn": BASE + "/#tese", "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
     (raiz / "index.html").write_text(
-        pagina("Problemas comuns com contas, itens e jogos digitais · Lex Plataformae",
-               "Conta bloqueada, item alterado, jogo encerrado e outros problemas comuns, com o que a plataforma deve e o que você pode pedir.",
+        pagina("Problemas comuns com contas, compras e plataformas digitais · Lex Plataformae",
+               "Conta bloqueada, item alterado, serviço encerrado e outros problemas comuns, com o que a plataforma deve e o que você pode pedir.",
                corpo, "../", "problemas/", jsonld, camada="mista", imagem="problemas"), encoding="utf-8")
     prefixo = "../../"
     for p in PROBLEMAS.values():
@@ -1404,6 +1471,7 @@ def gerar_problemas():
             direitos = (f'<section class="direitos" aria-label="{ROTULO_EXIGIR}"><p class="rotulo-ext">{ROTULO_EXIGIR}</p>'
                         + "".join(direito_html(l, prefixo, "h2") for l in p["direitos"])
                         + f'<p class="ver-direitos"><a href="{prefixo}direitos/">Todos os seus direitos, e até onde eles vão</a></p></section>')
+        fato = situacoes_do_problema(p, prefixo)
         outros = (f'<section class="ext outros-problemas"><p class="rotulo-ext">Outros problemas parecidos</p>{lista_problemas(p["relacionados"], prefixo)}'
                   f'<p class="ver-direitos"><a href="{prefixo}problemas/">Todos os problemas</a></p></section>') if p["relacionados"] else ""
         corpo = (f'<article class="folha problema-pagina">'
@@ -1411,7 +1479,7 @@ def gerar_problemas():
                  + (" · " + marca_acrescimo(*PROBLEMAS_ACRESCIMO[p["slug"]]) if p["slug"] in PROBLEMAS_ACRESCIMO else "") + '</p>'
                  f'<header class="folha-cabeca ext-cabeca"><h1>{esc(p["titulo"])}</h1></header>'
                  f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in p["abertura"]) + expansao(p["citacoes"], prefixo) + "</section>"
-                 + proprio + "".join(blocos) + direitos + (no_percurso if partes else "") + cuidado_html(prefixo) + outros
+                 + proprio + "".join(blocos) + direitos + fato + (no_percurso if partes else "") + cuidado_html(prefixo) + outros
                  + f'<section class="ext duvida"><div class="acoes"><a class="botao" href="{prefixo}caminho/">Seguir a skin desde a compra</a>{botao_desnudar()}</div></section>'
                  + "</article>")
         jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": p["titulo"], "inLanguage": "pt-BR",
@@ -1468,7 +1536,7 @@ def gerar_como_reclamar():
              + f'<p class="nota-acrescimo">Informação acrescentada em {data}{amplia}, a partir da lei e dos canais oficiais.'
              + '<span class="ciencia"> É acréscimo posterior à tese, que não trata dos canais de reclamação.</span></p></section>'
              + secoes
-             + saidas_html([("Qual é o seu problema?", f"{prefixo}problemas/"), ("Seus direitos", f"{prefixo}direitos/"), ("Siga a skin desde a compra", f"{prefixo}caminho/")])
+             + saidas_html([(TITULO_PROBLEMAS, f"{prefixo}problemas/"), ("Seus direitos", f"{prefixo}direitos/"), ("Siga a skin desde a compra", f"{prefixo}caminho/")])
              + "</article>")
     jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": C["titulo"], "inLanguage": "pt-BR", "url": f"{BASE}/como-reclamar/",
               "dateModified": C.get("ampliado") or C["acesso"], "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
@@ -1746,7 +1814,7 @@ def gerar_aviso():
     leigo = [(COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")]
     if "muita-gente" in PROBLEMAS:
         leigo.append((PROBLEMAS["muita-gente"]["titulo"], f"{prefixo}problemas/muita-gente/"))
-    leigo.append(("Qual é o seu problema?", f"{prefixo}problemas/"))
+    leigo.append((TITULO_PROBLEMAS, f"{prefixo}problemas/"))
     if ALEM:
         leigo.append(("Quando não é relação de consumo, a lei continua protegendo?", f"{prefixo}alem-do-consumo/"))
     tecnico = [("Tutela coletiva sob auditabilidade aberta", f"{prefixo}plataformas/tutela-coletiva/"),
@@ -1832,6 +1900,9 @@ def marca_acrescimo(data_curta, texto):
     Nunca frase no meio do texto. Orientação do autor de 24/11/2026."""
     return (f'<span class="marca-acrescimo" tabindex="0" title="{esc(texto)}" data-arq="acréscimo posterior · fora do texto da tese de 2026">'
             f'<span class="so-leitor">Acréscimo posterior, de </span>{esc(data_curta)}<span class="marca-explica" role="tooltip">{esc(texto)}</span></span>')
+
+
+esquemas.MARCA_ACRESCIMO = marca_acrescimo
 
 
 def gerar_alem_do_consumo():
@@ -2320,7 +2391,7 @@ def gerar_direitos():
         corpo = (f'<article class="folha direitos-pagina direito-unico"><p class="sobrelinha-ext"><a href="../">Seus direitos</a></p>'
                  f'<header class="folha-cabeca ext-cabeca"><h1>{titulo_h1}</h1></header>'
                  + bloco + saidas_html(vizinhos)
-                 + f'<section class="ext duvida"><div class="acoes"><a class="botao" href="{prefixo}problemas/">Qual é o seu problema?</a>{botao_desnudar()}</div></section>'
+                 + f'<section class="ext duvida"><div class="acoes"><a class="botao" href="{prefixo}problemas/">{TITULO_PROBLEMAS}</a>{botao_desnudar()}</div></section>'
                  + "</article>")
         destino = SAIDA / "direitos" / l
         destino.mkdir(parents=True, exist_ok=True)
@@ -2338,7 +2409,7 @@ def gerar_direitos():
     # A lista inteira dos problemas mora em problemas/. Aqui fica a mesma faixa da página dos problemas, uma só, para a
     # lista não aparecer em duas formas. Revisão de disposição de 12/11/2026.
     problemas = (f'<nav class="ext problemas-curto" aria-label="Por problema"><ul class="partes problemas-lista">'
-                 f'<li><a href="{prefixo}problemas/"><span class="parte-titulo">Qual é o seu problema?</span>'
+                 f'<li><a href="{prefixo}problemas/"><span class="parte-titulo">{TITULO_PROBLEMAS}</span>'
                  f'<span class="parte-resumo">{len(PROBLEMAS)} problemas comuns, contados do jeito que acontecem, cada um com o que guardar e o que pedir.</span></a></li>'
                  + (f'<li><a href="{prefixo}como-reclamar/"><span class="parte-titulo">{esc(COMO_RECLAMAR["titulo"])}</span>'
                     f'<span class="parte-resumo">A própria empresa, o Consumidor.gov.br, o Procon e o Juizado, com o que cada um faz.</span></a></li>' if COMO_RECLAMAR else "")
@@ -2858,6 +2929,7 @@ def gerar_inicio():
       <h2 id="regime-titulo">O regime em um parágrafo</h2>
       {ext_html("inicio", "doutrina", "")}
       <nav class="ext saidas" aria-label="Por onde entrar"><ul class="partes-curtas">
+        <li><a href="do-fato-ao-pedido/">Do fato ao pedido, de cada caso às situações</a></li>
         <li><a href="roteiro/">Onze situações, com dever, prova e consequência</a></li>
         <li><a href="doutrina/">Doutrina, em quinze capítulos</a></li>
         <li><a href="legislacao/">Legislação citada, em texto integral</a></li>
@@ -3906,7 +3978,7 @@ def gerar_laboratorio():
         # Cada família termina nos caminhos Siga que acompanham o seu objeto central. 17/11/2026.
         siga_familia = [(SIGA[x]["historia"] or SIGA[x]["titulo"], f'{prefixo}siga/{x}/') for x in SIGA_DA_FAMILIA.get(slug, []) if x in SIGA]
         fecho_familia = ((saidas_html(siga_familia, "Histórias desta família") if siga_familia else "")
-                         + saidas_html([("Seus direitos", f"{prefixo}direitos/"), ("Qual é o seu problema?", f"{prefixo}problemas/")] + outras)
+                         + saidas_html([("Seus direitos", f"{prefixo}direitos/"), (TITULO_PROBLEMAS, f"{prefixo}problemas/")] + outras)
                          + f'<section class="ext duvida">{botao_desnudar(True)}</section>')
         corpo = (f'<article class="folha leitura laboratorio">{externo}'
                  f'<div class="pilha doutrina em-modo modo-1 modo-2">{doutrina_html(f"familia {slug}", prefixo)}'
@@ -5465,7 +5537,7 @@ def gerar_auxiliares():
         "User-agent: *\nAllow: /\n\n"
         + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/"] if SAIDA_RESP else []) + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
+    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/"] if SAIDA_RESP else []) + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -5496,7 +5568,8 @@ def gerar_auxiliares():
         "",
         "## Por problema",
         "",
-        f"- [Qual é o seu problema?]({BASE}/problemas/): problemas comuns de quem compra itens, contas e acessos digitais, cada um com os blocos do percurso e os direitos que se aplicam.",
+        f"- [{TITULO_PROBLEMAS}]({BASE}/problemas/): problemas comuns de quem compra itens, contas e acessos digitais, cada um com os blocos do percurso e os direitos que se aplicam.",
+        f"- [Do fato ao pedido]({BASE}/do-fato-ao-pedido/): os mesmos problemas lidos por quem opera o Direito, cada um levado às situações do regime e aos capítulos da Doutrina.",
     ] + [f"- [{p['titulo']}]({BASE}/problemas/{p['slug']}/)" for p in PROBLEMAS.values()] + [
         "",
         "## Conceitos",
@@ -5830,6 +5903,7 @@ def main():
     gerar_direitos()
     gerar_curso()
     gerar_problemas()
+    gerar_fato_pedido()
     gerar_como_reclamar()
     gerar_alem_do_consumo()
     gerar_saida_responsavel()
