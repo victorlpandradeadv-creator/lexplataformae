@@ -1,5 +1,7 @@
 # Roteiro de alterações das ilustrações
 
+Nota de 04/12/2026. As fases 1 e 2 e o lote 2 deste roteiro estão no ar. Os lotes 3, 4 e 5 e a seção 8 foram substituídos pelo `estrutura/plano-ilustracoes-2026-12-04.md`, que revê as cenas que restavam, acrescenta os esquemas feitos em código e tira deste roteiro as peças que repetiriam o que entrou depois dele. O critério de aceite do 1.4 continua valendo.
+
 Roteiro de 17/11/2026, escrito pelo Claude a pedido do autor, para abrir uma nova conversa de trabalho no repositório `lexplataformae`. A nova sessão deve ler o `CLAUDE.md` antes deste arquivo e seguir as regras dele. Todas as regras de estilo valem também aqui. A prosa do site não usa ponto e vírgula, dois pontos nem travessão. Toda frase explicativa se ancora em página da tese. Citações são literais e passam pelo `ferramentas/conferir_citacoes.py`. Toda mudança vai ao ar no `main` logo depois de conferida.
 
 O autor viu `direitos/b/` no ar e disse que a linha de ilustrações atual não pode prosperar. Ele pediu um roteiro que corrigisse todos os pontos levantados e recriasse as ilustrações problemáticas, com a posição sustentada caso o todo devesse ser trocado. Este roteiro sustenta essa posição para a linha atual e propõe voltar a uma linha que o próprio site já teve.
