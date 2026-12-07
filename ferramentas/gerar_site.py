@@ -24,7 +24,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.27"
+VERSAO = "0.28"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -50,8 +50,9 @@ VERSOES = [
     ("0.23", "29/11/2026", "Terceira grande adição posterior à defesa. A página Isso já vale na Justiça? diz que a teoria é tese de doutorado recém-defendida e ainda não aplicada plenamente pelos tribunais, explica os requisitos de incidência e a preferência pela tutela coletiva e mostra o papel do Procon e do Ministério Público. Uma faixa de aviso leva a ela de todas as páginas."),
     ("0.24", "02/12/2026", "Entra a porta Confiei no que a plataforma me mostrou, com dois problemas novos, o perfil enganoso e a criança num serviço só para adultos. O segundo caso comentado trata da conferência de idade num aplicativo de encontros, e a Legislação e a página Como reclamar ganham o Estatuto Digital e os canais de proteção de crianças e adolescentes."),
     ("0.25", "03/12/2026", "Entra a história Siga o selo, sobre o perfil com selo de verificado que não era quem dizia ser, e a porta Confiei no que a plataforma me mostrou ganha a sua gravura."),
-    ("0.27", "04/12/2026", "A lista dos problemas abre por O que aconteceu com você?. A Doutrina ganha Do fato ao pedido, que leva cada problema às situações e aos capítulos, e sete esquemas novos, com três esquemas reaproveitados em outras páginas."),
     ("0.26", "04/12/2026", "Na Informação, a lista dos problemas passa a se chamar Aconteceu comigo. A lista de referências passa a trazer a dissertação de mestrado do autor, que é a obra que a tese cita, e a versão inglesa traduz o texto das leis da página de Legislação."),
+    ("0.27", "04/12/2026", "A lista dos problemas abre por O que aconteceu com você?. A Doutrina ganha Do fato ao pedido, que leva cada problema às situações e aos capítulos, e sete esquemas novos, com três esquemas reaproveitados em outras páginas."),
+    ("0.28", "07/12/2026", "Os problemas e as histórias ganham gravura de abertura, e são refeitas a gravura da lei, no Caminho, e a da lei da plataforma, no Vocabulário."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
@@ -615,6 +616,13 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     m_dir = re.fullmatch(r"direitos/([a-k])/", caminho)
     if m_dir and "</header>" in corpo and "figura-direito" not in corpo:
         corpo = corpo.replace("</header>", "</header>" + figura(f"direito-{m_dir.group(1)}", prefixo, classe="figura-direito"), 1)
+    # Plano de 04/12/2026, remessas de 07/12/2026. Cada problema e cada história abre com a sua gravura, logo depois do
+    # título e na largura da coluna de texto, como os direitos. A página sem peça no plano fica só com o texto.
+    m_ab = re.fullmatch(r"(problemas|siga)/([a-z0-9-]+)/", caminho)
+    if m_ab and "</header>" in corpo and "figura-abertura" not in corpo:
+        ident_ab = ("problema-" if m_ab.group(1) == "problemas" else "siga-") + m_ab.group(2)
+        if ident_ab in ILUSTRACOES:
+            corpo = corpo.replace("</header>", "</header>" + figura(ident_ab, prefixo, classe="figura-abertura"), 1)
     # Situações e Seus direitos têm uma página por situação desde 13/11/2026. Os links antigos para a âncora
     # da letra passam a levar à página dela.
     corpo = re.sub(r'((?:roteiro|direitos)/)#([a-k])"', r'\1\2/"', corpo)

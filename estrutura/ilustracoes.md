@@ -6,6 +6,8 @@ Em 12/11/2026, por ordem do autor de consolidar a estrutura antes da produção,
 
 Em 17/11/2026, por decisão do autor, a linha de 16/11/2026 saiu do ar. Os pictogramas planos, as vinhetas das portas e dos direitos e as 32 composições SVG não comunicavam a situação da página. As 28 gravuras de 12/11/2026 voltaram, com as versões escuras de 15/11/2026 e o filtro do negativo parcial. A armadura suspensa da capa, de 16/11/2026, ficou. A linha única do site passa a ser a gravura editorial de 12/11/2026, salvo a linguagem geométrica da propriedade intelectual, que é código ensinado e fica só na Doutrina e na Ciência. O roteiro está em `estrutura/roteiro-ilustracoes-2026-11-17.md`.
 
+Em 07/12/2026 entraram as 25 gravuras dos problemas e as sete das histórias, e parte-a-lei e ideia-lex-plataformae foram refeitas, pelo plano de 04/12/2026 (`estrutura/plano-ilustracoes-2026-12-04.md`). As peças novas ficam no fim desta lista, na ordem das portas da capa e depois as histórias. O problema servico-adulto fica sem gravura, pela regra 9 do plano.
+
 Cada peça tem um endereço fixo no site. Enquanto o arquivo não existe, o lugar aparece só no degrau Despir, como contorno tracejado com a etiqueta "ilustração prevista". Quando o arquivo chega em `site/ilustracoes/`, o gerador põe a figura no lugar, com o texto alternativo e a legenda daqui, sem mexer em mais nada.
 
 Como toda frase explicativa do site, cada peça se ancora num trecho da tese, conferido por script junto com os demais (`python3 ferramentas/conferir_citacoes.py estrutura/ilustracoes.md`). A ilustração mostra a ideia do trecho. Não acrescenta afirmação nova.
@@ -25,7 +27,7 @@ Direção editorial revista em 10/11/2026. A família de imagens revela a estrut
 - A rubrica vermelha (#b3161c) pertence à interface. O azul Klein permanece reservado ao objeto comprado ou prometido nas ilustrações. A unidade vem do desenho e da composição, sem alterar as cores científicas por área.
 - A estrutura escondida das peças, inclusive as linhas de projeto da planta da loja, vem sempre em tracejado cinza. Nenhuma peça usa laranja.
 - A armadura é uma só em todas as peças em que aparece (inicio, parte-a-compra, imagem-catraca, imagem-estoque-fluxo, parte-o-desejo, parte-a-mudanca, ideia-oic e ideia-equivalencia-de-valor-funcional). Antes delas sai a folha canônica, que fica em `estrutura/referencias-visuais/armadura.webp` e não vai ao site. A folha fixa silhueta, proporções, componentes e material, com frente, costas, perfil, vista parcial e luz variada, e os estados inteira, fosca, oca e peça isolada. A armadura é inventada, chapada no azul Klein, e continua reconhecível mesmo quando perde o que a torna valiosa.
-- parte-a-lei e ideia-oic formam um díptico, porque ilustram o mesmo trecho da p. 24-25. O terreno, a fundação, o contorno e os marcos são idênticos nas duas.
+- Até 07/12/2026, parte-a-lei e ideia-oic formavam um díptico, porque ilustravam o mesmo trecho da p. 24-25, no mesmo terreno. A nova parte-a-lei mostra o balcão de atendimento, e ideia-oic fica sozinha com o terreno.
 - A cena do curso que corta metade das aulas e continua cobrando o mesmo preço fica como candidata à página da equivalência de valor funcional, onde o texto usa essa imagem. Ela só entra no plano quando o texto da página estiver consolidado.
 - Ísis e Rá recebem composição mais solene, com maior espaço e escala, mantendo o mesmo traço. As HQs das epígrafes formam uma coleção artística separada.
 
@@ -232,7 +234,7 @@ O valor se acende no olhar dos outros.
 
 ### producao
 
-As silhuetas não formam plateia hostil nem torcida de jogo real. As linhas dos olhares vão em tracejado.
+As silhuetas não formam plateia hostil nem torcida de jogo real. As linhas dos olhares vão em tracejado. Em 07/12/2026 saiu uma candidata refeita, pelo pedido da remessa D, imagem 3 de 3, com gente comum num saguão e a armadura no centro dos olhares. Ela fica em `estrutura/rascunhos/gravuras-2026-12-07/parte-o-desejo.webp`, fora do site, até a decisão do autor.
 
 ### procedencia
 
@@ -494,25 +496,25 @@ A
 
 ### ideia
 
-Uma construção contemporânea vista em corte, sustentada por uma fundação anterior, já demarcada e pronta para receber suas estruturas. O azul destaca a construção imaterial e o traço revela a continuidade com a fundação. É o mesmo terreno da ilustração do Objeto Imaterial de Consumo, agora com a obra pronta.
+Num balcão de atendimento de um órgão público, um homem mostra a uma atendente a armadura na tela do celular. Sobre o balcão, um livro grosso aberto, de onde saem linhas tracejadas que chegam à armadura, como se o livro já tivesse um lugar para ela.
 
-> O Objeto Imaterial de Consumo (OIC) apresenta-se, nesse sentido, como o loteamento definitivo de um terreno que o legislador de 1990 já havia demarcado, embora a doutrina contemporânea o tenha mantido na condição de um terreno baldio. (p. 24-25)
+> O CDC já oferece linguagem suficiente para enfrentar esse problema, desde que se aceite que, no consumo digital contínuo, governar o ambiente é governar a própria fruição. (p. 550)
 
 ### alt
 
-Construção contemporânea em corte, com estruturas azuis apoiadas numa fundação anterior e demarcada.
+Um homem mostra a armadura no celular a uma atendente, e um livro aberto no balcão se liga à armadura por linhas finas.
 
 ### legenda
 
-A construção se apoia no espaço que a lei já havia aberto em 1990.
+A lei já tinha lugar para o que você comprou.
 
 ### producao
 
-Díptico com ideia-oic. O terreno, a fundação, o contorno e os marcos são idênticos nas duas peças, e a primeira gerada serve de referência para a segunda. O marco de 1990 fica na legenda, sem números dentro da imagem.
+Pedido da remessa D, imagem 1 de 3, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-d.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Só a armadura na tela. O tracejado também. As linhas que saem do livro e chegam à armadura. Refeita pelo 3.1 do roteiro de 17/11/2026 e pelo 4.5 do plano de 04/12/2026, porque a peça de 12/11/2026 só se entendia junto com ideia-oic, e o leitor da parte 8 não viu ideia-oic. O díptico com ideia-oic acabou aqui.
 
 ### procedencia
 
-Gerada com o gerador de imagens do ChatGPT, da OpenAI, em 12/11/2026, a partir do campo producao desta peça e da folha canônica da armadura. Conferida pelo Claude contra a ideia da peça.
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa D. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 240 KB, e a versão escura, de 223 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor. A versão de 12/11/2026, com a construção azul sobre a fundação, fica no histórico do repositório.
 
 ### estado
 
@@ -668,7 +670,7 @@ O espaço estava demarcado desde 1990, só faltava construir.
 
 ### producao
 
-Díptico com parte-a-lei, no mesmo terreno. A armação não pode lembrar casa nem lote à venda.
+Fazia díptico com parte-a-lei, no mesmo terreno, até 07/12/2026, quando parte-a-lei foi refeita com outra cena. A armação não pode lembrar casa nem lote à venda.
 
 ### procedencia
 
@@ -730,25 +732,25 @@ A
 
 ### ideia
 
-Um livro de regras aberto cujas páginas, vistas por trás, são engrenagens funcionando sozinhas. Ninguém vira as páginas, e o livro roda.
+Uma praça cercada por um muro, vista de cima, onde pessoas conversam, jogam e trocam objetos. Uma mão de fora apaga uma linha do quadro de regras preso ao muro e escreve outra no lugar, enquanto as pessoas continuam lá dentro. Fios tracejados ligam o quadro à mão.
 
-> A expressão Lex Plataformae pretende nomear, portanto, não um conjunto de cláusulas predispostas, mas uma ordenação privada tecnicamente executável, economicamente orientada e semioticamente naturalizada. (p. 27)
+> [...] a plataforma não apenas enuncia regras, mas condiciona materialmente o campo do possível. Ela não apenas promete sanções, mas as implementa. Ela não apenas interpreta comportamentos, mas classifica, registra, prioriza, invisibiliza, recomenda, bloqueia, expulsa, restringe, monetiza e reconfigura o próprio ambiente em que o usuário tenta exercer a fruição do objeto adquirido. (p. 27)
 
 ### alt
 
-Livro de regras aberto com engrenagens girando atrás das páginas, sem ninguém por perto.
+Numa praça cercada, uma mão de fora apaga e reescreve o quadro de regras enquanto as pessoas continuam lá dentro.
 
 ### legenda
 
-Não é um contrato parado, é uma ordem que roda.
+A regra muda com você dentro.
 
 ### producao
 
-Nada de brasão, balança da justiça ou símbolo de lei estatal. Texto ilegível.
+Pedido da remessa D, imagem 2 de 3, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-d.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Os objetos que as pessoas carregam e trocam. O tracejado também. Os fios que passam por dentro do muro e ligam o quadro à mão de fora. Refeita pelo 3.2 do roteiro de 17/11/2026 e pelo 4.5 do plano de 04/12/2026, porque o livro com engrenagens não mostrava quem faz a regra nem sobre quem ela cai. Nenhuma letra no quadro, só riscos.
 
 ### procedencia
 
-Gerada com o gerador de imagens do ChatGPT, da OpenAI, em 12/11/2026, a partir do campo producao desta peça e da folha canônica da armadura. Conferida pelo Claude contra a ideia da peça.
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa D. A primeira escreveu a linha nova do quadro em azul e deixou um rabisco que lembrava letra. Aceita a segunda, com o quadro só de riscos retos e a linha nova a nanquim. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 236 KB, e a versão escura, de 213 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor. A versão de 12/11/2026, com o livro de engrenagens, fica no histórico do repositório.
 
 ### estado
 
@@ -1882,6 +1884,1286 @@ Ilustração editorial em gravura a nanquim, traço fino e hachura discreta, sob
 ### procedencia
 
 Gerada com o gerador de imagens do Canva pelo Claude, em 17/11/2026, a partir do campo producao desta peça, das gravuras familia-produtividade-gig-economy e parte-o-desenho. Conferida pelo Claude contra a ideia da peça e publicada por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-conta-bloqueada
+
+### pagina
+
+Aconteceu comigo, em problemas/conta-bloqueada/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um homem sentado na beira da cama olha o celular, onde um cadeado cobre a grade do inventário e a armadura aparece pequena atrás dele. Na estante acima da cama, no lugar das armaduras que ele comprou, sobraram só os contornos.
+
+> Se a conta é encerrada, perde-se acesso não apenas ao “jogo”, mas ao conjunto de dados e conteúdos virtuais que estruturavam a experiência, além de se afirmar ausência de reembolso em hipóteses de justa causa (p. 375)
+
+### alt
+
+Um homem sentado na cama olha o celular com um cadeado sobre o inventário, abaixo de uma estante onde só restam os contornos das armaduras.
+
+### legenda
+
+Com a conta, vai junto tudo o que estava nela.
+
+### producao
+
+Pedido da remessa B1, imagem 1 de 5, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b1.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Só a armadura pequena na tela, atrás do cadeado. O tracejado também. Os contornos das armaduras que sumiram da estante.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B1. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 123 KB, e a versão escura, de 103 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-presente-retirado
+
+### pagina
+
+Aconteceu comigo, em problemas/presente-retirado/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Num sofá, um rapaz entrega a uma moça uma caixa de presente entreaberta, com a armadura aparecendo pela abertura. De fora do quadro, uma mão grande puxa a fita de volta e já desfaz o laço, e os dois ainda não perceberam.
+
+> O gifting integrava a arquitetura ordinária do serviço. A confiança do consumidor na licitude da circulação de conteúdo virtual por esse canal não era capricho subjetivo. Era confiança produzida pela própria plataforma e apoiada em funcionalidade oficialmente oferecida (p. 610)
+
+### alt
+
+Um rapaz entrega a uma moça, no sofá, um presente com a armadura dentro, e uma mão de fora do quadro puxa a fita de volta.
+
+### legenda
+
+O presente veio pela função que a própria plataforma oferecia.
+
+### producao
+
+Pedido da remessa B1, imagem 2 de 5, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b1.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Só a armadura que aparece pela abertura do embrulho. Sem tracejado.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B1. A primeira saiu com a moça de cabelo cacheado preso, parecida com a figura que não entra na série, e a segunda fechou o quadro e pôs risquinhos de susto em volta das cabeças. Aceita a terceira, que volta ao plano aberto, com a moça de cabelo liso. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 216 KB, e a versão escura, de 185 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-jogo-encerrado
+
+### pagina
+
+Aconteceu comigo, em problemas/jogo-encerrado/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+No portão de um parque de diversões, um funcionário passa a corrente com cadeado, e os brinquedos atrás dele estão cobertos por lonas. Do lado de fora, uma mulher segura num cabide a armadura que só servia lá dentro.
+
+> Quando o serviço apresenta indisponibilidade, não é apenas o acesso que falha, mas o próprio conteúdo virtual perde utilidade imediata, porque o ambiente que o torna fruível deixa de operar. (p. 409)
+
+### alt
+
+Um funcionário acorrenta o portão de um parque de brinquedos cobertos, e do lado de fora uma mulher segura a armadura num cabide.
+
+### legenda
+
+Quando o ambiente fecha, o que você comprou perde o uso.
+
+### producao
+
+Pedido da remessa B1, imagem 3 de 5, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b1.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Só a armadura no cabide. Sem tracejado.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B1. Aceita a primeira geração. A mulher encosta na borda esquerda. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 242 KB, e a versão escura, de 232 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-item-alterado
+
+### pagina
+
+Aconteceu comigo, em problemas/item-alterado/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Numa sala, a armadura está num pedestal junto à parede. Por uma portinhola embutida na parede entra uma mão de fora que lixa os detalhes dela, e o pó azul cai no chão. A dona olha o celular, que mostra só o sinal de atualização.
+
+> A permanência do item, da funcionalidade, da conta, do acesso ou da feature não neutraliza, por si, o esvaziamento da experiência se o papel concreto do objeto for degradado, desviado ou tornado substancialmente diverso daquele que justificou a aquisição. (p. 730)
+
+### alt
+
+Por uma portinhola na parede, uma mão lixa a armadura num pedestal, enquanto a dona olha no celular o sinal de atualização.
+
+### legenda
+
+O item continua lá, e a atualização gasta o que ele tinha.
+
+### producao
+
+Pedido da remessa B2, imagem 1 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. A armadura e o pó que cai dela. O tracejado também. A portinhola e o canal escondido dentro da parede por onde o braço entra.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 224 KB, e a versão escura, de 190 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-servico-piorou
+
+### pagina
+
+Aconteceu comigo, em problemas/servico-piorou/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um restaurante em dois quadros, com o mesmo homem e a mesma mesa. No primeiro o prato vem cheio, e no segundo vem quase só a louça, com o contorno da porção antiga em volta da porção mínima.
+
+> A redução raramente aparece como corte explícito de “aulas”, mas pode se manifestar como perda de alcance, rebaixamento persistente de performance, restrição cumulativa de funcionalidades, compressão de limites, reordenação de visibilidade ou alterações estruturais que elevam o custo de fruir a mesma utilidade. A lógica é a mesma. Mantêm-se o rótulo e o preço, e rebaixa-se a entrega de valor. (p. 480)
+
+### alt
+
+Dois quadros com o mesmo homem à mesa de um restaurante, primeiro com o prato cheio e depois com quase nada no prato.
+
+### legenda
+
+O preço ficou o mesmo, e o prato encolheu.
+
+### producao
+
+Pedido da remessa B2, imagem 2 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. A comida nos dois pratos. O tracejado também. No prato da direita, o contorno da porção antiga em volta da porção mínima.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 210 KB, e a versão escura, de 178 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-so-licenca
+
+### pagina
+
+Aconteceu comigo, em problemas/so-licenca/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Numa vitrine, uma pessoa veste a armadura e segura o elmo. Uma mão de fora prende nela, por um barbante, uma etiqueta de papel sem nada escrito.
+
+> O resultado é uma desigualdade objetiva de decodificação e de agência, porque o consumidor decide sob a gramática do “comprar”, mas a fruição se realiza sob a gramática da “licença revogável” associada à conta (p. 401-402)
+
+### alt
+
+Uma pessoa de armadura numa vitrine recebe de uma mão de fora uma etiqueta de papel em branco, presa por um barbante.
+
+### legenda
+
+Você comprou, e a empresa prende na compra uma etiqueta de licença.
+
+### producao
+
+Pedido da remessa B2, imagem 3 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. A armadura. O tracejado também. O barbante, da etiqueta até fora do quadro.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. Aceita a primeira geração. Há um elmo branco de enfeite na vitrine, a nanquim. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 189 KB, e a versão escura, de 162 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-exclusivo-voltou
+
+### pagina
+
+Aconteceu comigo, em problemas/exclusivo-voltou/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Dois quadros com a mesma mulher diante da mesma loja. No primeiro ela leva nos braços, sob uma redoma, a única armadura à venda. No segundo, cópias da mesma armadura se amontoam numa cesta de promoção.
+
+> Se, passado um período, o mesmo item reaparece em loja alternativa, em moeda especial, em promoção agressiva ou por preço significativamente inferior, e se a limitação temporal da exclusividade não foi informada de modo adequado e compreensível no momento da aquisição, ocorre reconfiguração retroativa do valor entregue, com frustração de expectativa legítima e violação de transparência. (p. 214)
+
+### alt
+
+Uma mulher leva uma armadura sob uma redoma e, no quadro ao lado, vê cópias da mesma armadura amontoadas numa cesta de promoção.
+
+### legenda
+
+O que foi vendido como raro voltou à vitrine, aos montes.
+
+### producao
+
+Pedido da remessa B2, imagem 4 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Todas as armaduras, a da redoma e as da cesta. Sem tracejado.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. A primeira saiu com a mulher de coque cacheado, brinco e bolsa, a grade da cesta em azul e risquinhos sobre a cesta. Aceita a segunda, com a mulher de cabelo liso e curto e a cesta a nanquim. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 242 KB, e a versão escura, de 207 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-moeda
+
+### pagina
+
+Aconteceu comigo, em problemas/moeda/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um rapaz de boné estende a mão com moedas para um balcão que sobe devagar sobre um macaco hidráulico desenhado em tracejado. A armadura, no alto do balcão, fica cada vez mais longe.
+
+> Trata-se de uma apropriação da posição de formador de preços sem os contrapesos que a legitimam, pois a saída é onerosa, a comparação externa é artificialmente dificultada (potencialmente impossibilitada) e o valor do objeto depende de parâmetros controlados unilateralmente pelo próprio fornecedor. (p. 179)
+
+### alt
+
+Um rapaz estende moedas para um balcão que sobe sobre um macaco hidráulico, com a armadura no alto cada vez mais longe.
+
+### legenda
+
+A mesma moeda alcança cada vez menos.
+
+### producao
+
+Pedido da remessa B2, imagem 5 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. As moedas e a armadura. O tracejado também. O macaco hidráulico embaixo do balcão e o contorno das posições antigas dele.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 204 KB, e a versão escura, de 169 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-promessa
+
+### pagina
+
+Aconteceu comigo, em problemas/promessa/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Diante de uma caixa de entrega aberta, uma moça segura numa mão a tampa, com o desenho de uma armadura grandiosa, e na outra a armadura menor e mais simples que veio dentro.
+
+> O dever de fornecimento correspondente é o de assegurar correspondência entre promessa, valor anunciado, custos ocultados e experiência efetivamente disponibilizada sob mutabilidade administrada. (p. 745)
+
+### alt
+
+Uma moça compara a tampa da caixa, com o desenho de uma armadura grandiosa, com a armadura pequena e simples que veio dentro.
+
+### legenda
+
+O que veio na caixa é menor que o desenho da tampa.
+
+### producao
+
+Pedido da remessa B2, imagem 6 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. As duas armaduras, a da tampa e a que veio dentro. Sem tracejado.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. Aceita a primeira geração. A moça tem o rabo de cavalo que o pedido indica e um brinco pequeno. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 235 KB, e a versão escura, de 217 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-programa-no-aparelho
+
+### pagina
+
+Aconteceu comigo, em problemas/programa-no-aparelho/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um rapaz abre a lateral do computador e encontra, entre as peças, um pequeno vigia de capacete instalado no fundo, com linhas finas que saem do binóculo para várias partes da máquina.
+
+> O que está em jogo é a redefinição das fronteiras materiais de soberania do usuário sobre seu próprio equipamento. (p. 521)
+
+### alt
+
+Um rapaz abre o gabinete do computador e encontra lá dentro, entre as peças, um pequeno vigia de capacete com um binóculo.
+
+### legenda
+
+O programa do serviço se instala dentro do seu aparelho.
+
+### producao
+
+Pedido da remessa B2, imagem 7 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b2.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. O vigia. O tracejado também. Linhas finas que saem do binóculo do vigia para várias partes do computador, como o olhar dele.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B2. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 241 KB, e a versão escura, de 242 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-sorteio
+
+### pagina
+
+Aconteceu comigo, em problemas/sorteio/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Uma mulher de cabelo curto, com uma moeda na mão, está diante de uma parede de caixas fechadas e iguais. Uma caixa aberta no chão mostra pouca coisa, e por trás da parede, em tracejado, engrenagens e trilhos decidem qual caixa guarda a armadura.
+
+> Diferentemente de uma fase do jogo, cujas regras existem para que o jogador possa, em tese, vencê-las, o jogo embutido na relação de consumo é desenhado e arbitrado pelo próprio fornecedor, que define as probabilidades, fixa a unidade de conta, recalibra o câmbio interno e estabelece os prazos, reservando-se sistematicamente a posição da banca. (p. 449)
+
+### alt
+
+Uma mulher com uma moeda na mão olha uma parede de caixas iguais, atrás da qual engrenagens tracejadas levam a armadura a uma só caixa.
+
+### legenda
+
+Quem decide o que sai da caixa é quem a vende.
+
+### producao
+
+Pedido da remessa B3, imagem 1 de 6, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b3.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Só a armadura escondida atrás da parede. O tracejado também. O mecanismo de engrenagens e trilhos atrás da parede.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B3. A primeira saiu com a mulher de coque cacheado, brinco e bolsa. Aceita a segunda, com a mulher de cabelo liso e curto. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 210 KB, e a versão escura, de 180 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-pressa
+
+### pagina
+
+Aconteceu comigo, em problemas/pressa/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um homem de terno corre para uma porta de enrolar que desce, sob um grande relógio de parede, com a armadura na vitrine atrás da porta.
+
+> A primeira família dessas técnicas é a da escassez artificial e da urgência fabricada. Seu mecanismo é conhecido. Janelas curtas, rotação acelerada de ofertas, contadores regressivos, “edições limitadas”, eventos efêmeros e benefícios temporários são usados para deslocar a decisão do campo da comparação racional para o da resposta reativa. (p. 670)
+
+### alt
+
+Um homem corre para uma porta de enrolar que está descendo sob um relógio de parede, com a armadura na vitrine.
+
+### legenda
+
+A porta que desce não deixa tempo para comparar.
+
+### producao
+
+Pedido da remessa B3, imagem 2 de 6, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b3.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. A armadura. O tracejado também. A corrente que puxa a porta, até fora do quadro.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B3. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 235 KB, e a versão escura, de 214 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-regras-escondidas
+
+### pagina
+
+Aconteceu comigo, em problemas/regras-escondidas/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um corte de terreno em camadas de papel, como num livro de geologia. Na superfície uma mulher caminha tranquila, e lá no fundo fica uma única folha azul, a cláusula que pesou, ligada ao pé dela por um fio tracejado. Uma pá está encostada na árvore, lá em cima.
+
+> O ponto decisivo, portanto, não está em provar que “o texto estava lá”, mas em aferir se o sentido juridicamente relevante era cognoscível em termos reais. (p. 601)
+
+### alt
+
+Uma mulher caminha sobre um terreno feito de camadas de papel, e bem no fundo delas está enterrada uma única folha azul.
+
+### legenda
+
+A cláusula que pesou ficou enterrada sob camadas de texto.
+
+### producao
+
+Pedido da remessa B3, imagem 3 de 6, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b3.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. A folha enterrada. O tracejado também. O fio que liga a folha ao pé da senhora.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B3. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 244 KB, e a versão escura, de 242 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-crianca
+
+### pagina
+
+Aconteceu comigo, em problemas/crianca/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Numa sala, uma menina usa o tablet no sofá, ao lado de uma mulher adulta. Da bolsa apoiada no braço do sofá sai uma fila de moedas que segue até o tablet.
+
+> Em jogos operados como serviço, decisões de consumo tendem a ser fragmentadas ao longo do tempo, mediadas por ciclos de retorno, sinais de urgência, promessas de progressão, comparação social e incentivos embutidos no próprio desenho de fruição. (p. 494)
+
+### alt
+
+Uma menina usa o tablet no sofá ao lado de uma mulher, e uma fila de moedas sai da bolsa no braço do sofá até o tablet.
+
+### legenda
+
+O gasto sai aos poucos, puxado pelo desenho do próprio jogo.
+
+### producao
+
+Pedido da remessa B3, imagem 4 de 6, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b3.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. As moedas. O tracejado também. O caminho das moedas, da bolsa até o tablet.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B3. Aceita a primeira geração. O pedido levou a frase do cabelo da mãe, liso e solto na altura dos ombros, sem coque e sem brinco. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 126 KB, e a versão escura, de 107 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-sair
+
+### pagina
+
+Aconteceu comigo, em problemas/sair/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Uma mulher de cabelo grisalho atravessa a soleira de casa para fora, com uma caixa de troféus, medalhas e porta-retratos. Do lado de dentro as peças são azuis e cheias de detalhe, e as que passam da soleira viram contornos. Lá dentro, os amigos acenam da mesa.
+
+> A permanência passa a depender de alinhamento contínuo a padrões operacionais mutáveis, e a saída deixa de ser simples substituição de serviço, porque envolve descontinuidade de prestígio, comparabilidade e pertencimento. Essa dependência de reconhecimento administrado é juridicamente relevante porque torna integridade e identidade variáveis governadas da fruição e exige, no plano dogmático, deveres reforçados de transparência qualificada, contestabilidade, auditabilidade e recomposição proporcionais ao tipo de poder exercido pela Lex Plataformae. (p. 358-359)
+
+### alt
+
+Uma mulher sai de casa com uma caixa de troféus, que são azuis do lado de dentro da porta e viram só contornos do lado de fora.
+
+### legenda
+
+O que você construiu lá dentro perde a forma quando você sai.
+
+### producao
+
+Pedido da remessa B1, imagem 4 de 5, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b1.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Os troféus, as medalhas e os porta-retratos que ainda estão do lado de dentro. O tracejado também. Os contornos das mesmas peças do lado de fora da soleira.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B1. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 244 KB, e a versão escura, de 206 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-historia-perdida
+
+### pagina
+
+Aconteceu comigo, em problemas/historia-perdida/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um rapaz, à mesa da cozinha, folheia um álbum de fotos grande. As primeiras páginas estão cheias, e do meio em diante só restam as cantoneiras e o contorno de onde cada foto ficava.
+
+> O que se perde, nesses casos, não é apenas acesso, mas continuidade biográfica objetivada dentro do próprio regime governado. (p. 543)
+
+### alt
+
+Um rapaz folheia um álbum em que as primeiras páginas estão cheias de fotos e as seguintes guardam só o contorno das que sumiram.
+
+### legenda
+
+Do meio em diante, sobra só o lugar onde cada lembrança ficava.
+
+### producao
+
+Pedido da remessa B1, imagem 5 de 5, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b1.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. As fotos que ainda estão no álbum. O tracejado também. O contorno de onde ficavam as fotos que sumiram.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B1. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 240 KB, e a versão escura, de 204 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-rede-social
+
+### pagina
+
+Aconteceu comigo, em problemas/rede-social/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Numa praça, um rapaz fala de cima de um caixote com um megafone, e o público se junta em volta. Atrás do público, uma parede de vidro fosco desce presa por cabos, e quem está atrás dela aparece só em contorno.
+
+> Em redes sociais, essa reconstrução pode envolver ainda o exame da forma como o feed, a recomendação, o alcance e a gestão reputacional condicionam a própria percepção do que está em circulação. (p. 763)
+
+### alt
+
+Um rapaz fala ao megafone de cima de um caixote, e uma parede de vidro fosco desce entre ele e parte do público.
+
+### legenda
+
+Você continua falando, e menos gente consegue ver.
+
+### producao
+
+Pedido da remessa B4, imagem 1 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O megafone. O tracejado também. Os cabos que baixam a parede de vidro.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. A primeira desenhou o vidro fosco como área grande de cinza médio com desfoque. Aceita a segunda, com o vidro em hachura fina e as pessoas de trás só em contorno. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 241 KB, e a versão escura, de 216 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-assistente
+
+### pagina
+
+Aconteceu comigo, em problemas/assistente/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Uma mulher caminha sobre uma ponte de madeira na direção de um grande balão de fala azul. A ponte acaba no meio do rio, e o resto dela é só contorno.
+
+> O serviço vale não apenas porque responde, mas porque induz o usuário a tratar a resposta como ponto relevante de orientação. (p. 758)
+
+### alt
+
+Uma mulher atravessa uma ponte de madeira seguindo um balão de fala azul, e a ponte acaba no meio do rio.
+
+### legenda
+
+A resposta parecia uma ponte inteira.
+
+### producao
+
+Pedido da remessa B4, imagem 2 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O balão de fala. O tracejado também. O contorno da parte da ponte que falta.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. Aceita a primeira geração. O pedido levou a frase do cabelo da mulher, curto e liso, sem coque e sem brinco. A ponte não sai do balão, como o pedido queria, e a ligação entre os dois fica mais fraca. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 200 KB, e a versão escura, de 171 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-trabalho-por-app
+
+### pagina
+
+Aconteceu comigo, em problemas/trabalho-por-app/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um entregador mais velho, de capacete e com a caixa de entrega nas costas, segura a bicicleta e olha o celular. Na rua até o destino, uma fita métrica estendida no chão é esticada por uma mão de fora, e as marcas se afastam.
+
+> Mudanças em critérios de distribuição de chamadas, em parâmetros de precificação, em regras de elegibilidade, em modelos de incentivo ou em pesos reputacionais podem manter o nome do programa, a aparência da parceria e até a existência formal da conta, mas esvaziar de modo relevante a utilidade econômica que justificava a adesão e sustentava a continuidade da fruição produtiva. (p. 767)
+
+### alt
+
+Um entregador de bicicleta olha o celular, e uma mão de fora estica a fita métrica estendida na rua até o destino.
+
+### legenda
+
+A rua é a mesma, e a régua que mede o seu trabalho mudou.
+
+### producao
+
+Pedido da remessa B4, imagem 3 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. A caixa de entrega. O tracejado também. As marcas antigas da fita, no lugar de antes.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. Aceita a primeira geração. As marcas antigas da fita ficam sutis em miniatura. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 240 KB, e a versão escura, de 243 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-vendo-na-plataforma
+
+### pagina
+
+Aconteceu comigo, em problemas/vendo-na-plataforma/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Num pavilhão coberto, uma vendedora arruma a banca, que está sobre um tapete do próprio pavilhão. Uma mão de fora segura a ponta do tapete, sem puxar, enquanto os fregueses passam.
+
+> O seller que depende de ranking, reputação, visibilidade e regras opacas de priorização não se torna imune à tutela consumerista apenas porque vende. (p. 778)
+
+### alt
+
+Uma vendedora arruma a banca num pavilhão, e uma mão de fora segura a ponta do tapete sobre o qual a banca está.
+
+### legenda
+
+A banca é sua, e o chão é da plataforma.
+
+### producao
+
+Pedido da remessa B4, imagem 4 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. Os produtos da banca dela. O tracejado também. O pedaço do tapete que passa escondido por baixo da banca.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. Aceita a primeira geração. O pedido levou a frase do cabelo da vendedora, liso na altura dos ombros, solto, sem coque e sem brinco. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 239 KB, e a versão escura, de 249 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-perfil-falso
+
+### pagina
+
+Aconteceu comigo, em problemas/perfil-falso/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Uma porta vista em corte. Do lado de dentro, um homem olha pelo olho mágico. Do lado de fora, preso ao olho mágico por um suporte tracejado que sobe para fora do quadro, está o cartão do perfil com a foto, as estrelas e o selo, e no corredor quem chegou é outra pessoa.
+
+> O usuário não consome apenas acesso, utilidade, conteúdo ou desempenho. Consome um ambiente que se apresenta como inteligível, assistivo, responsivo e, em alguma medida, digno de crédito prático. Essa confiança não precisa assumir a forma solene de garantia expressa para produzir efeitos jurídicos relevantes. (p. 781)
+
+### alt
+
+Um homem olha pelo olho mágico o cartão de um perfil com selo de verificado, enquanto no corredor espera uma pessoa diferente da foto.
+
+### legenda
+
+Você vê o perfil que a plataforma mostra, e quem está na porta é outra pessoa.
+
+### producao
+
+Pedido da remessa B3, imagem 5 de 6, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b3.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. Só o selo de verificado, chapado, com o visto na cor do papel, sem recorte ondulado. O tracejado também. O suporte que prende o cartão ao olho mágico e sobe até fora do quadro.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B3. Aceita a primeira geração. A foto do cartão foi conferida no visor do ChatGPT e não tem traços no rosto. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 113 KB, e a versão escura, de 97 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-loja-virtual
+
+### pagina
+
+Aconteceu comigo, em problemas/loja-virtual/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Uma mulher com a cesta escolhe produtos numa prateleira. Uma mão de fora cola selos e estrelas em alguns deles, que ficam à frente, e fios tracejados ligam esses selos a moedas atrás da prateleira.
+
+> A posição de destaque de um item, a aparência de confiabilidade de um seller, a forma como avaliações são exibidas, a distinção entre produto patrocinado e organicamente priorizado, a integração com meios de pagamento e logística, a organização das categorias e a forma de exposição das alternativas são todos elementos que interferem materialmente na experiência de consumo. (p. 762)
+
+### alt
+
+Uma mulher escolhe produtos numa prateleira enquanto uma mão de fora cola selos azuis, ligados por fios tracejados a moedas escondidas.
+
+### legenda
+
+Alguns selos foram pagos, e a prateleira não diz quais.
+
+### producao
+
+Pedido da remessa B3, imagem 6 de 6, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b3.md`, com a abertura de leitura obrigatória das dez gravuras, a folha da armadura e o bloco de estilo da série. O azul fica no que o pedido indica. As estrelas e os selos colados nos produtos. O tracejado também. Os fios que ligam os selos às moedas atrás da prateleira.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B3. Aceita a primeira geração. O pedido levou a frase do cabelo da mulher, liso e preso num rabo de cavalo baixo, sem cachos e sem brinco. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 235 KB, e a versão escura, de 246 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-prova
+
+### pagina
+
+Aconteceu comigo, em problemas/prova/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um homem à mesa monta um quebra-cabeça pela metade, com uma peça na mão. As peças que faltam estão do outro lado, num cofre desenhado em tracejado.
+
+> A fórmula “você não provou” torna-se institucionalmente vazia quando não se examina quem controlava as condições de produção, preservação e exibição daquilo que deveria ser provado. (p. 735-736)
+
+### alt
+
+Um homem tenta montar um quebra-cabeça incompleto, e as peças que faltam estão guardadas num cofre do outro lado da mesa.
+
+### legenda
+
+As peças que faltam estão no cofre da empresa.
+
+### producao
+
+Pedido da remessa B4, imagem 5 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. As peças dentro do cofre. O tracejado também. O cofre.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 243 KB, e a versão escura, de 229 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-reclamacao-some
+
+### pagina
+
+Aconteceu comigo, em problemas/reclamacao-some/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Num balcão de atendimento acolhedor, com flores e um atendente gentil, uma mulher entrega uma folha azul. Atrás do atendente, as folhas seguem por uma esteira tracejada até um triturador, e a fila continua.
+
+> O conflito não desaparece. Ele é governado em sua fase pré-jurídica, por meio de mecanismos que transformam perda em ruído tolerável, opacidade em normalidade e assimetria em experiência absorvível. (p. 782)
+
+### alt
+
+Uma mulher entrega a reclamação a um atendente gentil, e as folhas seguem por uma esteira até um triturador.
+
+### legenda
+
+O atendimento é gentil, e a reclamação some no caminho.
+
+### producao
+
+Pedido da remessa B4, imagem 6 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. A folha da reclamação, nas mãos dela e na esteira. O tracejado também. O triturador e a esteira em círculo.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. Aceita a primeira geração. O pedido levou a frase do cabelo da mulher, liso e comprido, solto, sem coque e sem brinco. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 237 KB, e a versão escura, de 203 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## problema-muita-gente
+
+### pagina
+
+Aconteceu comigo, em problemas/muita-gente/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Numa praça, muitas pessoas olham o celular, e em todas as telas aparece o mesmo cadeado, com o mesmo pequeno objeto azul atrás. As pessoas começam a se aproximar e formam um grupo só.
+
+> A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
+
+### alt
+
+Muitas pessoas numa praça têm o mesmo cadeado na tela do celular e se juntam num grupo.
+
+### legenda
+
+O cadeado é o mesmo em todas as telas.
+
+### producao
+
+Pedido da remessa B4, imagem 7 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-b4.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O pequeno objeto atrás do cadeado, igual em todas as telas. O tracejado também. Linhas finas que ligam as telas das pessoas do grupo do centro, como uma rede que se forma.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa B4. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 243 KB, e a versão escura, de 241 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-comunidade
+
+### pagina
+
+Histórias, em siga/comunidade/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Num salão de festas cheio, quem organizou tudo pendura bandeirinhas do alto de uma escada. A estrutura do salão está presa por cabos tracejados a uma mão de fora, que os segura lá em cima.
+
+> Em outras palavras, a comunidade não aparece apenas como “efeito social” do produto, mas como parte de seu valor econômico e de sua arquitetura de monetização. (p. 135)
+
+### alt
+
+Num salão cheio, uma pessoa pendura bandeirinhas azuis, e os cabos que seguram o salão vão até uma mão de fora.
+
+### legenda
+
+Você enfeitou o salão, e os cabos que o seguram estão em outra mão.
+
+### producao
+
+Pedido da remessa C, imagem 1 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. As bandeirinhas que ele pendurou. O tracejado também. Os cabos que prendem o salão à mão de fora.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. Aceita a primeira geração. As paredes não se inclinam, e a ameaça fica na mão que segura os cabos do salão. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 230 KB, e a versão escura, de 202 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-pedido
+
+### pagina
+
+Histórias, em siga/pedido/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Num balcão de retirada, uma mulher segura numa mão a foto do fone que pediu e na outra a caixa pequena com um fone de fio embolado. O atendente aponta para um vendedor ao longe, que aponta de volta.
+
+> Plataformas dessa natureza não apenas conectam. (p. 761)
+
+### alt
+
+Uma mulher segura a foto do fone que pediu e a caixa com o fone errado, enquanto o atendente e o vendedor apontam um para o outro.
+
+### legenda
+
+Um aponta para o outro, e você fica no meio com o item errado.
+
+### producao
+
+Pedido da remessa C, imagem 2 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O objeto da foto, o que ela esperava receber. O tracejado também. A linha que liga a ponta de um dedo à do outro e fecha o círculo em volta dela.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. A primeira pôs na caixa um fone parecido com o da foto, e o erro não se via. Aceita a segunda, com um fone simples de fio, embolado. A mulher tem coque cacheado e brinco, como a figura das portas, mas de óculos, mais velha e de outro corpo. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 185 KB, e a versão escura, de 160 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-assistente
+
+### pagina
+
+Histórias, em siga/assistente/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Numa trilha de montanha, um rapaz de mochila segue um balão de fala azul que ia à frente como guia. O balão some numa curva, e ele fica sozinho na beira.
+
+> O que se oferece é ambiente de orientação cognitiva. (p. 757)
+
+### alt
+
+Um rapaz de mochila, numa trilha de montanha, vê o balão de fala que o guiava sumir numa curva.
+
+### legenda
+
+O guia some na curva, e você fica sozinho na trilha.
+
+### producao
+
+Pedido da remessa C, imagem 3 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O balão de fala. O tracejado também. O rastro do balão, que vai até a curva e some.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 233 KB, e a versão escura, de 212 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-corrida
+
+### pagina
+
+Histórias, em siga/corrida/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um motorista parado numa avenida olha o celular no painel, com o mapa vazio. Nos carros em volta, linhas tracejadas que descem do alto deixam alfinetes nos celulares dos outros motoristas.
+
+> O que se fornece, em termos funcionais, é uma infraestrutura privada de possibilidade econômica. (p. 765)
+
+### alt
+
+Um motorista olha o celular vazio no painel, enquanto linhas tracejadas levam as corridas para os celulares dos carros em volta.
+
+### legenda
+
+As corridas caem nos outros carros, e o seu mapa fica vazio.
+
+### producao
+
+Pedido da remessa C, imagem 4 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O celular dele. O tracejado também. As linhas que descem do alto até os celulares dos outros carros.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. A primeira saiu com os alfinetes dos outros celulares em azul. Na segunda o ChatGPT ofereceu duas versões para escolher, e foi escolhida a segunda, com os alfinetes a nanquim e mais visíveis. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 241 KB, e a versão escura, de 221 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-loja
+
+### pagina
+
+Histórias, em siga/loja/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Uma rua comercial vista de cima, com a loja aberta e a dona na porta. Uma mão de fora apaga com uma borracha a rua que leva até a loja, como num mapa.
+
+> A plataforma que governa a experiência do usuário governa, ao mesmo tempo, o campo perceptível em que a competição se torna possível, legível e economicamente eficaz. (p. 769)
+
+### alt
+
+Vista de cima de uma rua comercial, em que uma mão com uma borracha apaga o caminho que leva a uma loja de toldo azul.
+
+### legenda
+
+A loja continua aberta, e a rua que levava até ela vai sendo apagada.
+
+### producao
+
+Pedido da remessa C, imagem 5 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. A fachada da loja dela. O tracejado também. O trecho da rua que foi apagado.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. Aceita a primeira geração. O pedido levou a frase do cabelo da dona, liso e curto, sem coque e sem brinco. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 239 KB, e a versão escura, de 230 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-reclamacao
+
+### pagina
+
+Histórias, em siga/reclamacao/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um senhor de chapéu sai satisfeito de uma sala de atendimento confortável, com um protocolo na mão. Pela porta aberta atrás dele, a caixa do pedido com o item quebrado continua sobre a mesa.
+
+> O que importa não é saber se o usuário “sentiu-se” mais ou menos acolhido, mas se a plataforma estruturou signos, rotinas e protocolos capazes de deslocar a leitura da perda, reduzir a força crítica da experiência e enfraquecer a probabilidade de contestação inteligível. (p. 782)
+
+### alt
+
+Um senhor sai de uma sala de atendimento com um protocolo na mão, e atrás dele o item quebrado continua sobre a mesa.
+
+### legenda
+
+Você sai com o protocolo, e o item quebrado fica onde estava.
+
+### producao
+
+Pedido da remessa C, imagem 6 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. O objeto quebrado sobre a mesa. O tracejado também. A linha que liga o protocolo ao objeto sobre a mesa.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. Aceita a primeira geração. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 238 KB, e a versão escura, de 199 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## siga-selo
+
+### pagina
+
+Histórias, em siga/selo/, logo depois do título, na largura da coluna de texto.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Na entrada de um salão, a mesa da conferência está vazia, com a câmera e a lupa em tracejado. Mais adiante, o cartão de perfil com o selo passa de uma mão para outra por cima de uma mesa.
+
+> Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
+
+### alt
+
+A mesa de conferência na entrada de um salão está vazia, e mais adiante um cartão de perfil com selo passa de uma mão para outra.
+
+### legenda
+
+A conferência ficou na entrada, e o selo segue passando de mão em mão.
+
+### producao
+
+Pedido da remessa C, imagem 7 de 7, guardado na íntegra em `estrutura/pedidos-ilustracoes/remessa-c.md`, com a abertura de leitura obrigatória das dez gravuras e o bloco de estilo da série. O azul fica no que o pedido indica. Só o selo de verificado no cartão, chapado, com o visto na cor do papel, sem recorte ondulado. O tracejado também. A câmera, a lupa e a mesa vazia da conferência.
+
+### procedencia
+
+Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do autor e pelo Chrome dele, em 07/12/2026, a partir do pedido da remessa C. A primeira saiu com a mulher de coque cacheado, brinco e bolsa e com o fundo em silhuetas cinza. Aceita a segunda, com a mulher de cabelo liso e curto e o fundo só em contorno. Conferida pelo Claude contra o critério de aceite. O PNG de 1672 por 941 foi reduzido a 1600 por 900, em WebP de 170 KB, e a versão escura, de 137 KB, saiu do negativo calculado, com o filtro do negativo parcial na exibição. Publicada em 07/12/2026, por ordem do autor.
 
 ### estado
 

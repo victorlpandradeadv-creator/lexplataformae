@@ -6,6 +6,7 @@ escuro. A conta é feita em OKLab, para que a troca de claridade não mude a cor
 escura definida na encomenda, e este script serve ao acervo que já existe.
 Uso: python3 ferramentas/negativo.py [id ...]
 """
+import io
 import sys
 from pathlib import Path
 import numpy as np
@@ -66,7 +67,14 @@ def negativo(arq):
     b2 = (1 - peso) * (PAPEL_ESCURO[2] + (b - PAPEL_CLARO[2]) * 0.6) + peso * b
     out = de_oklab(np.stack([L2, a2, b2], axis=1)).reshape(rgb.shape)
     destino = arq.with_name(arq.stem + "-escuro.webp")
-    Image.fromarray((out * 255 + 0.5).astype(np.uint8)).save(destino, "WEBP", quality=82, method=6)
+    # A qualidade desce só o bastante para o arquivo ficar abaixo de 250 KB, o teto da especificação. 07/12/2026.
+    escura = Image.fromarray((out * 255 + 0.5).astype(np.uint8))
+    for q in range(82, 49, -2):
+        buf = io.BytesIO()
+        escura.save(buf, "WEBP", quality=q, method=6)
+        if buf.tell() <= 245 * 1024:
+            break
+    destino.write_bytes(buf.getvalue())
     return destino
 
 
