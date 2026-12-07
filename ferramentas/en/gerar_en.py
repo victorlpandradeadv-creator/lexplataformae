@@ -506,7 +506,8 @@ def main():
     if EN.exists():
         import shutil
         shutil.rmtree(EN)
-    paginas = [(p, p.relative_to(DOCS).as_posix()) for p in sorted(DOCS.rglob("*.html"))]
+    # A versão hispânica, em docs/es/, não entra na inglesa. 07/12/2026.
+    paginas = [(p, p.relative_to(DOCS).as_posix()) for p in sorted(DOCS.rglob("*.html")) if not p.relative_to(DOCS).as_posix().startswith(("en/", "es/"))]
     (DOCS / "assets" / "en.css").write_text(CSS, encoding="utf-8")
     for arq, rel in paginas:
         saida = EN / en_rel(rel)

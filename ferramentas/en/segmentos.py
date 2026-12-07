@@ -117,7 +117,7 @@ def textos_jsonld(d):
 def paginas(tese=None):
     for p in sorted(DOCS.rglob("*.html")):
         rel = p.relative_to(DOCS).as_posix()
-        if rel.startswith("en/"):
+        if rel.startswith(("en/", "es/")):
             continue
         e_tese = rel.startswith("tese/")
         if tese is None or tese == e_tese:

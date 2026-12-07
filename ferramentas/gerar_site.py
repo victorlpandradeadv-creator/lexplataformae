@@ -5942,6 +5942,8 @@ def main():
     # A versão inglesa sai das páginas portuguesas prontas, pela memória de tradução em traducao/. 10/11/2026.
     import subprocess, sys as _sys
     subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "en" / "gerar_en.py")], check=True)
+    # A versão hispânica sai do mesmo jeito, pela memória em traducao/es/, depois da inglesa. 07/12/2026.
+    subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "es" / "gerar_es.py")], check=True)
 
 
 if __name__ == "__main__":
