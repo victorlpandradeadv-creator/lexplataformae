@@ -152,3 +152,11 @@ EVITAR
 
 Gere uma imagem só, no estilo e no formato combinados na abertura, e faça a conferência item por item.
 ```
+
+## Execução de 07/12/2026
+
+Gerada pelo Claude no ChatGPT do autor, pelo Chrome dele, por pedido do autor de 07/12/2026, na conversa `https://chatgpt.com/c/6b170601-32fc-83e9-ae43-35b5e04f7a78`. Cada mensagem foi colada como está acima, com a folha da armadura anexa à abertura. As imagens saíram em PNG de 1672 por 941, já em 16 por 9. O ChatGPT não fez a conferência item por item, e a conferência foi do Claude, contra o critério de aceite do plano. Ajustes mandados na conversa e peça aceita, na ordem.
+
+- parte-a-lei. Aceita a primeira geração.
+- ideia-lex-plataformae. A primeira escreveu a linha nova do quadro em azul e deixou um rabisco que lembrava letra. Aceita a segunda, com o quadro só de riscos retos e a linha nova a nanquim.
+- parte-o-desejo. Aceita a primeira geração, como candidata. A troca continua sendo decisão do autor.

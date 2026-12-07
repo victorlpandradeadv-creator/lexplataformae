@@ -237,3 +237,15 @@ EVITAR
 
 Gere uma imagem só, no estilo e no formato combinados na abertura, e faça a conferência item por item.
 ```
+
+## Execução de 07/12/2026
+
+Gerada pelo Claude no ChatGPT do autor, pelo Chrome dele, por pedido do autor de 07/12/2026, na conversa `https://chatgpt.com/c/6b16fe56-5330-83e8-adfd-c60aea937397`. Cada mensagem foi colada como está acima. As imagens saíram em PNG de 1672 por 941, já em 16 por 9. O ChatGPT não fez a conferência item por item, e a conferência foi do Claude, contra o critério de aceite do plano. Ajustes mandados na conversa e peça aceita, na ordem.
+
+- problema-rede-social. A primeira desenhou o vidro fosco como área grande de cinza médio com desfoque. Aceita a segunda, com o vidro em hachura fina e as pessoas de trás só em contorno.
+- problema-assistente. O pedido levou mais uma frase, a mulher tem cabelo curto e liso, sem coque e sem brinco. Aceita a primeira geração. A ponte não sai do balão, como o pedido queria, e a ligação entre os dois fica mais fraca.
+- problema-trabalho-por-app. Aceita a primeira geração. As marcas antigas da fita ficam sutis em miniatura.
+- problema-vendo-na-plataforma. O pedido levou mais uma frase, a vendedora tem cabelo liso na altura dos ombros, solto, sem coque e sem brinco. Aceita a primeira geração.
+- problema-prova. Aceita a primeira geração.
+- problema-reclamacao-some. O pedido levou mais uma frase, a mulher tem cabelo liso e comprido, solto, sem coque e sem brinco. Aceita a primeira geração.
+- problema-muita-gente. Aceita a primeira geração.

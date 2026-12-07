@@ -237,3 +237,15 @@ EVITAR
 
 Gere uma imagem só, no estilo e no formato combinados na abertura, e faça a conferência item por item.
 ```
+
+## Execução de 07/12/2026
+
+Gerada pelo Claude no ChatGPT do autor, pelo Chrome dele, por pedido do autor de 07/12/2026, na conversa `https://chatgpt.com/c/6b16f834-0c18-83e8-b09f-b733c1e3d68b`. Cada mensagem foi colada como está acima, com a folha da armadura anexa à abertura. As imagens saíram em PNG de 1672 por 941, já em 16 por 9. O ChatGPT não fez a conferência item por item, e a conferência foi do Claude, contra o critério de aceite do plano. Ajustes mandados na conversa e peça aceita, na ordem.
+
+- problema-item-alterado. Aceita a primeira geração.
+- problema-servico-piorou. Aceita a primeira geração.
+- problema-so-licenca. Aceita a primeira geração. Há um elmo branco de enfeite na vitrine, a nanquim.
+- problema-exclusivo-voltou. A primeira saiu com a mulher de coque cacheado, brinco e bolsa, a grade da cesta em azul e risquinhos sobre a cesta. Aceita a segunda, com a mulher de cabelo liso e curto e a cesta a nanquim.
+- problema-moeda. Aceita a primeira geração.
+- problema-promessa. Aceita a primeira geração. A moça tem o rabo de cavalo que o pedido indica e um brinco pequeno.
+- problema-programa-no-aparelho. Aceita a primeira geração.

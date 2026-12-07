@@ -219,3 +219,14 @@ EVITAR
 
 Gere uma imagem só, no estilo e no formato combinados na abertura, e faça a conferência item por item.
 ```
+
+## Execução de 07/12/2026
+
+Gerada pelo Claude no ChatGPT do autor, pelo Chrome dele, por pedido do autor de 07/12/2026, na conversa `https://chatgpt.com/c/6b16fb68-2c8c-83e9-a38b-4e31d7344a85`. Cada mensagem foi colada como está acima, com a folha da armadura anexa à abertura. As imagens saíram em PNG de 1672 por 941, já em 16 por 9. O ChatGPT não fez a conferência item por item, e a conferência foi do Claude, contra o critério de aceite do plano. Ajustes mandados na conversa e peça aceita, na ordem.
+
+- problema-sorteio. A primeira saiu com a mulher de coque cacheado, brinco e bolsa. Aceita a segunda, com a mulher de cabelo liso e curto.
+- problema-pressa. Aceita a primeira geração.
+- problema-regras-escondidas. Aceita a primeira geração.
+- problema-crianca. O pedido levou mais uma frase, a mãe tem cabelo liso e solto na altura dos ombros, sem coque e sem brinco. Aceita a primeira geração.
+- problema-perfil-falso. Aceita a primeira geração. A foto do cartão foi conferida no visor do ChatGPT e não tem traços no rosto.
+- problema-loja-virtual. O pedido levou mais uma frase, o cabelo da mulher é liso, preso num rabo de cavalo baixo, sem cachos e sem brinco. Aceita a primeira geração.

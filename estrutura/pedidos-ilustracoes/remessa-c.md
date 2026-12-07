@@ -238,3 +238,17 @@ EVITAR
 
 Gere uma imagem só, no estilo e no formato combinados na abertura, e faça a conferência item por item.
 ```
+
+## Execução de 07/12/2026
+
+Gerada pelo Claude no ChatGPT do autor, pelo Chrome dele, por pedido do autor de 07/12/2026, na conversa `https://chatgpt.com/c/6b1701a3-5d3c-83e9-93e7-303a3ce40bed`. Cada mensagem foi colada como está acima. As imagens saíram em PNG de 1672 por 941, já em 16 por 9. O ChatGPT não fez a conferência item por item, e a conferência foi do Claude, contra o critério de aceite do plano. Ajustes mandados na conversa e peça aceita, na ordem.
+
+- siga-comunidade. Aceita a primeira geração. As paredes não se inclinam, e a ameaça fica na mão que segura os cabos do salão.
+- siga-pedido. A primeira pôs na caixa um fone parecido com o da foto, e o erro não se via. Aceita a segunda, com um fone simples de fio, embolado.
+- siga-assistente. Aceita a primeira geração.
+- siga-corrida. A primeira saiu com os alfinetes dos outros celulares em azul. Na segunda o ChatGPT ofereceu duas versões para escolher, e foi escolhida a segunda, com os alfinetes a nanquim e mais visíveis.
+- siga-loja. O pedido levou mais uma frase, a dona tem cabelo liso e curto, sem coque e sem brinco. Aceita a primeira geração.
+- siga-reclamacao. Aceita a primeira geração.
+- siga-selo. A primeira saiu com a mulher de coque cacheado, brinco e bolsa e com o fundo em silhuetas cinza. Aceita a segunda, com a mulher de cabelo liso e curto e o fundo só em contorno.
+
+Antes desta conversa ficaram duas conversas abortadas no histórico do autor, `https://chatgpt.com/c/6b17013e-9ea0-83e9-801b-783de26e59fb` e `https://chatgpt.com/c/6b170177-b310-83e9-a847-fd2562ab229d`. O ChatGPT restaura na conversa nova o rascunho da abertura anterior, e a colagem somou duas e três aberturas. As duas foram interrompidas antes de gerar imagem.

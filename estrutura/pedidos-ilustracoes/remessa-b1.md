@@ -195,3 +195,13 @@ EVITAR
 
 Gere uma imagem só, no estilo e no formato combinados na abertura, e faça a conferência item por item.
 ```
+
+## Execução de 07/12/2026
+
+Gerada pelo Claude no ChatGPT do autor, pelo Chrome dele, por pedido do autor de 07/12/2026, na conversa `https://chatgpt.com/c/6b16f4f9-90e0-83e9-9415-a2ff229d162d`. Cada mensagem foi colada como está acima, com a folha da armadura anexa à abertura. As imagens saíram em PNG de 1672 por 941, já em 16 por 9. O ChatGPT não fez a conferência item por item, e a conferência foi do Claude, contra o critério de aceite do plano. Ajustes mandados na conversa e peça aceita, na ordem.
+
+- problema-conta-bloqueada. Aceita a primeira geração.
+- problema-presente-retirado. A primeira saiu com a moça de cabelo cacheado preso, parecida com a personagem que não entra na série. A segunda trocou o cabelo, mas fechou o quadro e pôs risquinhos de susto em volta das cabeças. Aceita a terceira, que volta ao plano aberto da primeira, com a moça de cabelo liso.
+- problema-jogo-encerrado. Aceita a primeira geração. A mulher encosta na borda esquerda.
+- problema-sair. Aceita a primeira geração.
+- problema-historia-perdida. Aceita a primeira geração.
