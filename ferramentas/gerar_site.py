@@ -5527,10 +5527,12 @@ img { max-width: 100%; }
         (assets / "cartoes").mkdir(exist_ok=True)
         for arq in (RAIZ / "site" / "cartoes").glob("*.png"):
             shutil.copy(arq, assets / "cartoes" / arq.name)
-        if (RAIZ / "site" / "cartoes" / "en").exists():
-            (assets / "cartoes" / "en").mkdir(exist_ok=True)
-            for arq in (RAIZ / "site" / "cartoes" / "en").glob("*.png"):
-                shutil.copy(arq, assets / "cartoes" / "en" / arq.name)
+        # Cartões das traduções, inglesa e, desde 07/12/2026, hispânica.
+        for lingua in ("en", "es"):
+            if (RAIZ / "site" / "cartoes" / lingua).exists():
+                (assets / "cartoes" / lingua).mkdir(exist_ok=True)
+                for arq in (RAIZ / "site" / "cartoes" / lingua).glob("*.png"):
+                    shutil.copy(arq, assets / "cartoes" / lingua / arq.name)
 
 
 def gerar_auxiliares():

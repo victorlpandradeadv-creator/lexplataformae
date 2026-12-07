@@ -40,7 +40,7 @@ ES = DOCS / "es"
 BASE = "https://lexplataformae.com.br"
 T = RAIZ / "traducao"
 
-PUBLICA = False
+PUBLICA = True
 
 # Avisos próprios da versão hispânica. Acréscimo posterior de 07/12/2026.
 AVISO_TESE = ("Esta es una traducción automática de la tesis, hecha para este sitio y revisada en cuanto a exactitud y continuidad, pero todavía no revisada por el autor. "
@@ -256,7 +256,14 @@ def seletor_idiomas(sopa, rel_pt, atual, linguas):
         a["class"] = ["idioma"]
         a["hreflang"] = lang
         a["lang"] = lang
-        a.string = rotulo
+        a["aria-label"] = rotulo
+        # No celular, com duas línguas ao lado do tema, o rótulo vira a sigla, para os dois links caberem numa linha. 07/12/2026.
+        longo = sopa.new_tag("span", attrs={"class": "idioma-longo"})
+        longo.string = rotulo
+        curto = sopa.new_tag("span", attrs={"class": "idioma-curto", "aria-hidden": "true"})
+        curto.string = {"pt-BR": "PT", "en": "EN", "es": "ES"}[lang]
+        a.append(longo)
+        a.append(curto)
         topo.append(a)
 
 
@@ -492,6 +499,14 @@ def sitemap():
 
 CSS = """/* Acréscimos da versão hispânica e do seletor de três línguas. 07/12/2026. */
 .topo a.idioma + a.idioma { margin-left: .4rem; }
+.topo a.idioma .idioma-curto { display: none; }
+@media (max-width: 600px) {
+  .topo a.idioma .idioma-longo { display: none; }
+  .topo a.idioma .idioma-curto { display: inline; }
+}
+@media (max-width: 400px) {
+  header.topo { column-gap: .75rem; }
+}
 .dedicatoria-pagina .dedicatoria { font-family: Newsreader, serif; font-size: clamp(1.25rem, 1.05rem + .9vw, 1.65rem); line-height: 1.5; font-style: italic; margin: 2.5rem 0 1.5rem; }
 .dedicatoria-pagina .dedicatoria-data { font-size: .875rem; opacity: .75; margin: 0; }
 """
@@ -558,6 +573,9 @@ def pagina_dedicatoria():
         m["content"] = DEDICATORIA_DESC
     for m in sopa.select('meta[property="og:title"], meta[property="og:image:alt"], meta[name="twitter:title"]'):
         m["content"] = titulo
+    # O cartão da página Sobre traz o nome do autor. A dedicatória usa o cartão da capa.
+    for m in sopa.select('meta[property="og:image"], meta[name="twitter:image"]'):
+        m["content"] = re.sub(r"/[\w-]+\.png$", "/inicio.png", m.get("content", ""))
     for m in sopa.select('meta[property="og:url"]'):
         m["content"] = BASE + "/es/dedicatoria/"
     for l in sopa.select('link[rel="canonical"]'):

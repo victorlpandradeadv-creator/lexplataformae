@@ -1,4 +1,12 @@
 /* Acréscimos da versão hispânica e do seletor de três línguas. 07/12/2026. */
 .topo a.idioma + a.idioma { margin-left: .4rem; }
+.topo a.idioma .idioma-curto { display: none; }
+@media (max-width: 600px) {
+  .topo a.idioma .idioma-longo { display: none; }
+  .topo a.idioma .idioma-curto { display: inline; }
+}
+@media (max-width: 400px) {
+  header.topo { column-gap: .75rem; }
+}
 .dedicatoria-pagina .dedicatoria { font-family: Newsreader, serif; font-size: clamp(1.25rem, 1.05rem + .9vw, 1.65rem); line-height: 1.5; font-style: italic; margin: 2.5rem 0 1.5rem; }
 .dedicatoria-pagina .dedicatoria-data { font-size: .875rem; opacity: .75; margin: 0; }

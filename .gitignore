@@ -1,5 +1,2 @@
 __pycache__/
 *.pyc
-
-# Versão hispânica fora do repositório até a tradução cobrir o site e a tese (decisão do autor de 07/12/2026). Sai daqui quando PUBLICA for True em ferramentas/es/gerar_es.py.
-docs/es/

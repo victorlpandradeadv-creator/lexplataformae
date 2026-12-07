@@ -141,7 +141,7 @@ def siga():
 
 def pagina(frase, rotulo, en=False):
     f = FONTES.as_uri()
-    return f"""<!doctype html><html lang="{"en" if en else "pt-BR"}"><head><meta charset="utf-8"><style>
+    return f"""<!doctype html><html lang="{"es" if en == "es" else "en" if en else "pt-BR"}"><head><meta charset="utf-8"><style>
 @font-face {{ font-family: "Archivo"; font-weight: 100 900; font-stretch: 62% 125%; src: url({f}/archivo-latin-wdth-normal.woff2) format("woff2"); }}
 @font-face {{ font-family: "Newsreader"; font-style: italic; font-weight: 200 800; src: url({f}/newsreader-latin-opsz-italic.woff2) format("woff2"); }}
 @font-face {{ font-family: "IBM Plex Mono"; font-weight: 500; src: url({f}/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); }}
@@ -159,23 +159,24 @@ body {{ box-sizing: border-box; padding: 64px 72px; background: {INFO["papel"]};
 .chave i {{ display: inline-block; width: 44px; height: 26px; border-radius: 99px; background: {TESE["chapado"]}; position: relative; }}
 .chave i::after {{ content: ""; position: absolute; top: 4px; right: 4px; width: 18px; height: 18px; border-radius: 50%; background: {INFO["papel"]}; }}
 </style></head><body>
-<div class="marca"><small>{"Project" if en else "Projeto"}</small>Lex Plataformae</div>
+<div class="marca"><small>{"Proyecto" if en == "es" else "Project" if en else "Projeto"}</small>Lex Plataformae</div>
 {simbolo.svg(50, "simbolo")}
 <p class="frase" id="frase">{html.escape(frase)}</p>
 <div class="pe"><span class="rotulo">{html.escape(rotulo)}</span><span class="url chave"><i></i>lexplataformae.com.br</span></div>
 </body></html>"""
 
 
-def cartoes_en():
-    """Cartões da versão inglesa, lidos do og:image:alt das páginas de docs/en/ (frase · rótulo · Lex Plataformae). 12/11/2026."""
+def cartoes_en(lingua="en"):
+    """Cartões da versão inglesa, lidos do og:image:alt das páginas de docs/en/ (frase · rótulo · Lex Plataformae). 12/11/2026.
+    Desde 07/12/2026 serve também à versão hispânica, com lingua="es", lendo docs/es/."""
     import sys
     vistos = {}
-    raiz_en = RAIZ / "docs" / "en"
+    raiz_en = RAIZ / "docs" / lingua
     # Primeiro as páginas que dão nome ao próprio cartão, depois as que só o herdam, da mais rasa à mais funda.
     # Antes a ordem era alfabética, e o cartão padrão da capa saía da página de um autor citado. Correção de 21/11/2026.
     def dona(pag):
         t = pag.read_text(encoding="utf-8")
-        img = re.search(r'content="[^"]*/assets/cartoes/(?:en/)?([\w-]+)\.png" property="og:image"', t)
+        img = re.search(r'content="[^"]*/assets/cartoes/(?:en/|es/)?([\w-]+)\.png" property="og:image"', t)
         rel = pag.parent.relative_to(raiz_en).as_posix()
         ultimo = "" if rel == "." else rel.rsplit("/", 1)[-1]
         nome = img.group(1) if img else ""
@@ -183,7 +184,7 @@ def cartoes_en():
         return (0 if propria else 1, rel.count("/") + (rel != "."), rel)
     for pag in sorted(raiz_en.rglob("index.html"), key=dona):
         t = pag.read_text(encoding="utf-8")
-        img = re.search(r'content="[^"]*/assets/cartoes/(?:en/)?([\w-]+)\.png" property="og:image"', t)
+        img = re.search(r'content="[^"]*/assets/cartoes/(?:en/|es/)?([\w-]+)\.png" property="og:image"', t)
         alt = re.search(r'content="([^"]*)" property="og:image:alt"', t)
         if not img or not alt or img.group(1) in vistos:
             continue
@@ -192,7 +193,7 @@ def cartoes_en():
             partes = partes[:-1]
         # A capa inglesa põe o nome do site antes da pergunta. A frase do cartão é a pergunta. Correção de 21/11/2026.
         if len(partes) > 1 and partes[0] == "Lex Plataformae":
-            partes = partes[1:] + ["Path through digital consumption"]
+            partes = partes[1:] + ["Camino por el consumo digital" if lingua == "es" else "Path through digital consumption"]
         vistos[img.group(1)] = (partes[0], " · ".join(partes[1:]))
     return [(k, f, r) for k, (f, r) in vistos.items()]
 
@@ -200,15 +201,15 @@ def cartoes_en():
 def main():
     import sys
     global SAIDA
-    en = "--en" in sys.argv
+    en = "es" if "--es" in sys.argv else "--en" in sys.argv
     if en:
-        SAIDA = SAIDA / "en"
+        SAIDA = SAIDA / ("es" if en == "es" else "en")
     SAIDA.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
         nav = pw.chromium.launch()
         p = nav.new_page(viewport={"width": 1200, "height": 630})
         temp = SAIDA / "_cartao.html"
-        for ident, frase, rotulo in (cartoes_en() if en else cartoes()):
+        for ident, frase, rotulo in (cartoes_en("es") if en == "es" else cartoes_en() if en else cartoes()):
             # Página em arquivo, para que as fontes locais carreguem.
             temp.write_text(pagina(frase, rotulo, en), encoding="utf-8")
             p.goto(temp.as_uri())
