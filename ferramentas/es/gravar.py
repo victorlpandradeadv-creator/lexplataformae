@@ -44,10 +44,15 @@ def problema(pt, es, pagina):
         if te.count(sinal) > tp.count(sinal):
             return f"{nome} que o original não tem"
     # dois pontos fora de hora (10:30), de endereço e de referência
-    dp = lambda t: len(re.findall(r"(?<![0-9a-z/]):(?![0-9/])", t))
+    dp = lambda t: len(re.findall(r"(?<![0-9]):(?![0-9/])", re.sub(r"[a-z]+://\S+", "", t)))
     if dp(te) > dp(tp):
         return "dois pontos que o original não tem"
-    abre, fecha = te.count("¿"), len(re.findall(r"\?(?![^\s<]*[=&])", re.sub(r"https?://\S+", "", te)))
+    # Datas incertas das referências ([201-?], [202-?]b) e endereços não são perguntas. 07/12/2026.
+    sem_ref = re.sub(r"\[[^\]]*\]", "", re.sub(r"https?://\S+", "", te))
+    # Pergunta que vem igual do original (título de obra em português, citação em outra língua) não pede ¿.
+    tp_sem = re.sub(r"\[[^\]]*\]", "", re.sub(r"https?://\S+", "", tp))
+    fecha = sum(1 for m in re.finditer(r"\?(?![^\s<]*[=&])", sem_ref) if sem_ref[max(0, m.start() - 20):m.start() + 1] not in tp_sem)
+    abre = te.count("¿") - sum(1 for m in re.finditer("¿", te) if False)
     if fecha > abre:
         return "pergunta sem ¿"
     return None
