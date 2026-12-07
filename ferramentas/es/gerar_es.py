@@ -515,7 +515,7 @@ CSS = """/* Acréscimos da versão hispânica e do seletor de três línguas. 07
 def llms_es():
     """llms.txt da versão hispânica, com cada página pelo título e pela descrição traduzidos. 07/12/2026."""
     linhas = ["# Lex Plataformae (español)", "",
-              "> Versión en español de lexplataformae.com.br, que adapta la tesis doctoral de Victor L. P. Andrade, \"Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae\" (UNESP, Franca, 2026), sobre el régimen jurídico del Objeto Inmaterial de Consumo (OIC) en el derecho del consumidor brasileño. La tesis fue aprobada por unanimidad, con distinción y recomendación de publicación, según el acta de la defensa del 30 de marzo de 2026. Las citas literales aparecen en traducción libre, con el original en portugués al lado. El texto íntegro de la tesis es una traducción automática, revisada en cuanto a continuidad pero todavía no revisada por el autor. La versión en portugués es la auténtica. Esta versión está dedicada a la Prof.ª Dr.ª Vanessa Corsetti Gonçalves Teixeira y al Prof. Dr. Jorge David Barrientos-Parra.", "",
+              "> Versión en español de lexplataformae.com.br, que adapta la tesis doctoral de Victor L. P. Andrade, \"Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae\" (UNESP, Franca, 2026), sobre el régimen jurídico del Objeto Inmaterial de Consumo (OIC) en el derecho del consumidor brasileño. La tesis fue aprobada por unanimidad, con distinción y recomendación de publicación, según el acta de la defensa del 30 de marzo de 2026. Las citas literales aparecen en traducción libre, con el original en portugués al lado. El texto íntegro de la tesis es una traducción automática, revisada en cuanto a continuidad pero todavía no revisada por el autor. La versión en portugués es la auténtica. Esta versión está dedicada a la Prof.ª Dra. Vanessa Corsetti Gonçalves Teixeira y al Prof. Dr. Jorge David Barrientos-Parra.", "",
               f"- [Versión en portugués]({BASE}/llms.txt)", f"- [English version]({BASE}/en/llms.txt)", f"- [PDF de la tesis, original en portugués]({BASE}/tese/andrade-2026-tese-oic-lex-plataformae.pdf)", "", "## Páginas", ""]
     if PDF_ES.exists():
         linhas.insert(7, f"- [PDF de la tesis, traducción al español]({BASE}/es/tesis/{PDF_ES.name})")
@@ -554,9 +554,9 @@ def atlas_es():
 # A dedicatória, texto do autor da versão hispânica, por ordem de 07/12/2026. Só existe em docs/es/.
 DEDICATORIA_TITULO = "Dedicatoria"
 DEDICATORIA = ("Esta versión en español está dedicada, en agradecimiento, a la profesora "
-               "<b>Vanessa Corsetti Gonçalves Teixeira</b> y al profesor <b>Jorge David Barrientos-Parra</b>.")
+               "<b>Dra. Vanessa Corsetti Gonçalves Teixeira</b> y al profesor <b>Dr. Jorge David Barrientos-Parra</b>.")
 DEDICATORIA_DATA = "7 de diciembre de 2026."
-DEDICATORIA_DESC = "Dedicatoria de la versión en español a la profesora Vanessa Corsetti Gonçalves Teixeira y al profesor Jorge David Barrientos-Parra."
+DEDICATORIA_DESC = "Dedicatoria de la versión en español a la profesora Dra. Vanessa Corsetti Gonçalves Teixeira y al profesor Dr. Jorge David Barrientos-Parra."
 
 
 def pagina_dedicatoria():
