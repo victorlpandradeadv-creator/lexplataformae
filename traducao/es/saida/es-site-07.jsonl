@@ -1,0 +1,745 @@
+{"k": "08018934bc4ce84d", "es": "Quien controla el servicio controla, en gran medida, los registros decisivos de la relación. Logs, historiales de versión, transacciones, parámetros de interfaz, comunicaciones de cambio y documentación técnica relevante tienden a permanecer en poder del proveedor. Por eso, la operacionalización de la categoría necesita venir acompañada de pedidos de preservación y exhibición de documentación mínima del suministro.<1>p. 608</1>"}
+{"k": "80e22aff7ba6a8af", "es": "¿Por qué esto importa incluso a quien no perdió nada?"}
+{"k": "7da854f42daa7e84", "es": "Porque la regla que hoy le quitó algo a alguien vale para todos los que usan el servicio. Quien todavía no perdió nada está bajo el mismo diseño, que reparte de forma desigual la información, la prueba y la oportunidad de impugnar."}
+{"k": "8ffbced093928670", "es": "Una respuesta colectiva protege también ese lugar común, y no solo el patrimonio de quien ya perdió. Sin ella, las pérdidas se van contando una por una, mientras el servicio sigue produciendo las siguientes."}
+{"k": "95b26f7100b9f2f5", "es": "Si conoces a alguien que perdió algo en una plataforma, puedes enviarle esta página. Entender lo que pasó ayuda a esa persona a dejar de pensar que fue mala suerte."}
+{"k": "e83dda6c34ae22c5", "es": "Lo que se tutela, entonces, no es solo el patrimonio o la experiencia individual de consumidores dispersos, sino la integridad institucional de las condiciones bajo las cuales el disfrute puede ser comprendido, probado, impugnado y recompuesto.<1>p. 777</1>"}
+{"k": "54ee94c040ed99a3", "es": "Cuando el régimen privado de suministro compromete esas condiciones a escala arquitectural, la respuesta jurídica necesita ser igualmente capaz de alcanzar la arquitectura. De lo contrario, el sistema solo contabiliza daños mientras la opacidad sigue produciéndolos en silencio.<1>p. 777</1>"}
+{"k": "52fda980d55b767b", "es": "El problema, en ese escenario, es de la arquitectura del suministro, y no solo de la mala suerte de un usuario específico.<1>p. 775</1>"}
+{"k": "c0723df6223a9886", "es": "¿Cómo opera el régimen dentro del CDC?"}
+{"k": "bee5ee5328593422", "es": "El Objeto Inmaterial de Consumo (OIC) no inaugura un microsistema ni inventa un derecho nuevo para lo digital. La categoría parte del producto inmaterial del art. 3.º, § 1.º, del Código de Defensa del Consumidor de Brasil (CDC)<1><2>1</2></1> y organiza en una secuencia controlable la calificación del objeto, la prueba y la consecuencia."}
+{"k": "88983d00f29b31dc", "es": "De ahí la estrategia. La pretensión se funda en las disposiciones del CDC, y la categoría entra como criterio de calificación y de selección, un lenguaje de prueba que no depende de que el juzgador adopte el nombre."}
+{"k": "7b035277b6749e96", "es": "La practicabilidad también está en el diseño. Los criterios no exigen acceso íntegro al algoritmo, a los registros y a las reglas internas, lo que volvería la categoría impracticable y reservada a casos excepcionales."}
+{"k": "7045b605b391a84e", "es": "Los criterios de incidencia no pueden depender del acceso íntegro al algoritmo, a los logs y a las reglas internas como condición de posibilidad, pues eso convertiría el OIC en una categoría impracticable, reservada a casos excepcionales.<1>p. 429</1>"}
+{"k": "04ee0830584ac3d2", "es": "¿Cuáles son los requisitos de incidencia?"}
+{"k": "b72efb645ddc5e66", "es": "Son cuatro elementos verificables, y todos tienen que estar presentes al mismo tiempo."}
+{"k": "7a7d94f50c7bdd8b", "es": "El primero es económico-funcional, un núcleo de utilidad identificable, prometido y disfrutado como adquirido, reconstruible por la oferta relevante y por el modo efectivo de disfrute. El segundo es estructural, porque la utilidad se realiza como posición de disfrute sostenida en el tiempo, y no como evento agotado."}
+{"k": "4e554e0d9c4c401f", "es": "El tercero es infraestructural. La utilidad depende de condiciones gobernadas por ejecución continua, como acceso, permanencia, visibilidad, circulación y sanción. El cuarto es de relevancia jurídica, la posibilidad típica de degradación relevante del haz sin ruptura total del acceso, de modo persistente y sustantivo."}
+{"k": "7849f1a2309e05ea", "es": "El borde negativo tiene cinco límites. Quedan fuera el acceso puntual sin posición sostenida, la plataforma que funciona como canal o vitrina sin gobernar la utilidad y el valor simbólico accesorio al núcleo del haz."}
+{"k": "ce3d3ce7d3d9ee11", "es": "Quedan fuera también las variaciones ordinarias del ecosistema, como actualizaciones, ajustes de interfaz, medidas antiabuso y moderación regular, y los conflictos cuyo núcleo es otro, que la dogmática consumerista común resuelve."}
+{"k": "25a2541c0a7df16e", "es": "Los cuatro campos son la puerta de entrada de las once situaciones"}
+{"k": "6df8f47aa3ec4b3b", "es": "Los cuatro campos tienen que estar presentes al mismo tiempo. Presentes, incidencia del régimen. Si falta uno, fuera del OIC, la protección común sigue."}
+{"k": "56939d425229f6d9", "es": "<1>Objeto prometido como haz de disfrute</1><2>La utilidad ofrecida en funcionalidades y significaciones, identificable</2><3><4>p. 428</4></3>"}
+{"k": "db4e11e06c96da64", "es": "<1>Posición de disfrute sostenida</1><2>La adquisición inaugura una posición que necesita permanecer</2><3><4>p. 428</4></3>"}
+{"k": "5c6905a119b3b117", "es": "<1>Gobernanza infraestructural</1><2>Criterios internos y mecanismos ejecutivos como modo de ejecución del suministro</2><3><4>p. 428</4></3>"}
+{"k": "89ab8bdb941dd7de", "es": "<1>Degradación relevante sin ruptura total</1><2>El disfrute continúa formalmente, pero es rebajado, vaciado o reconfigurado</2><3><4>p. 429</4></3>"}
+{"k": "fa303df199fce47e", "es": "<1>todos presentes</1><2>falta uno</2>"}
+{"k": "d59037fad373b99f", "es": "todos presentes"}
+{"k": "ce5050efd68fd648", "es": "<1>Incidencia del régimen</1><2>Las once situaciones, de la a a la k, operan el CDC a partir de la calificación del objeto</2><3><4>p. 429</4></3>"}
+{"k": "68ed24fc35331155", "es": "falta uno"}
+{"k": "484ad71c4bd49add", "es": "<1>Fuera del OIC, la protección común sigue</1><2>Los cinco límites de exclusión</2><3><4>p. 433-435</4></3>"}
+{"k": "d4ec891086e30c46", "es": "Acceso puntual sin posición sostenida<1><2>p. 433</2></1>"}
+{"k": "d7cc69ff1ce023e8", "es": "Canal o vitrina que no gobierna la utilidad<1><2>p. 434</2></1>"}
+{"k": "1582329c1aa34a16", "es": "Valor simbólico accesorio al núcleo del haz<1><2>p. 434</2></1>"}
+{"k": "245fcb19f830bb9f", "es": "Variaciones ordinarias del ecosistema<1><2>p. 434</2></1>"}
+{"k": "c8acf90cdc57efff", "es": "Conflicto cuyo núcleo es otro<1><2>p. 435</2></1>"}
+{"k": "b79435ab2e90e9eb", "es": "La incidencia se decide por la presencia acumulativa de elementos verificables, y no por intuición tecnológica ni por deferencia al contrato. <1><2>p. 429</2></1>"}
+{"k": "e88078a919945368", "es": "Como filtro, define lo que entra y lo que permanece fuera del campo de incidencia, impidiendo que cualquier relación digital con apariencia de continuidad sea absorbida por la categoría e impidiendo, también, que el proveedor expulse el conflicto del CDC mediante un etiquetado estratégico<1>p. 428</1>"}
+{"k": "dd92943e1ef4d53b", "es": "El tercer límite recae sobre situaciones en que el valor simbólico o semiótico es funcionalmente accesorio y no integra el núcleo del haz de disfrute prometido.<1>p. 434</1>"}
+{"k": "5377d39bea7907df", "es": "El segundo límite no excluye el marketplace por definición. Admitido el art. 29 del CDC<1><2>2</2></1>, el régimen alcanza al seller en posición fáctica de vulnerabilidad cuando el objeto explotado es el propio haz de disfrute en posición sostenida."}
+{"k": "fae6d62a10c8f346", "es": "Fuera de la categoría, la protección continúa. La relación de consumo sigue por la dogmática consumerista común, y quien depende de una plataforma sin ser consumidor tiene en el Código Civil el régimen del Objeto Inmaterial de Disfrute Gobernado."}
+{"k": "9625f700e4a10044", "es": "<1>Fragmento ya citado arriba</1><2>p. 429</2>"}
+{"k": "187119eda5136c1f", "es": "El segundo elemento es estructural. La utilidad se realiza como posición de disfrute sostenida en el tiempo, y no como evento agotado. El tercer elemento es infraestructural. La utilidad depende de condiciones gobernadas, como acceso, permanencia, visibilidad, circulación y sanción, administradas por ejecución continua.<1>p. 433</1>"}
+{"k": "a24c55c637d216b1", "es": "El cuarto elemento es de relevancia jurídica. Hay posibilidad típica de degradación relevante del haz sin ruptura total del acceso, de modo persistente y sustantivo, y no como incomodidad puntual.<1>p. 433</1>"}
+{"k": "db97d763788f6afe", "es": "Es el caso que aparta, en principio, al marketplace que presta servicios de posicionamiento y captación de clientela por vía publicitaria, pero no ejerce injerencia material relevante sobre la gobernanza efectiva de las operaciones comerciales subsiguientes. Ese límite, sin embargo, no puede leerse como cláusula de remoción de las plataformas marketplace del régimen del OIC.<1>p. 434</1>"}
+{"k": "bde2072aff988084", "es": "El borde negativo preserva el sistema del colapso por amplitud e impide que el OIC invada conflictos cuyo núcleo ya puede resolverse por claves tradicionales del CDC.<1>p. 435</1>"}
+{"k": "5ad84da2af391953", "es": "¿Por qué la tutela colectiva es la vía preferente?"}
+{"k": "7cc6ccd6eb99528a", "es": "En entornos de plataforma, la fuente lesiva puede estar en el propio diseño del régimen de suministro. La unidad del problema viene entonces de la permanencia de una estructura única, reiterable y expansiva de pérdida, opacidad y asimetría, y no de la repetición de episodios."}
+{"k": "04000ff69d2a6db3", "es": "Es el daño-arquitectura. La lesión alcanza la verificabilidad institucional del suministro, y su indivisibilidad deriva de la unidad funcional de la fuente agresora, y no solo de la comunidad material de perjuicios."}
+{"k": "01226b38be3ca34f", "es": "Por eso la tutela colectiva deja de ser una conveniencia procesal y se impone como consecuencia dogmática del régimen. Se justifica cuando la fuente lesiva permanece unitaria, reiterable e incorporada al funcionamiento ordinario de la plataforma, y no por el número de afectados."}
+{"k": "ac51663267beed67", "es": "El tratamiento solo atomizado monetiza episodios sin alterar la máquina que los reproduce y convierte la dificultad sistémica de prueba en fracaso privado de consumidores dispersos. En esos contextos, la tutela colectiva no es un desvío expansionista del CDC."}
+{"k": "f026f272260848ff", "es": "La tutela individual sigue siendo indispensable para reparar pérdidas concretas. Lo que no puede es agotarse en ella cuando el litigio revela un patrón estructural de opacidad, ausencia de rastros, mutabilidad degradante o sanción no auditable."}
+{"k": "b50550e4e619f32e", "es": "La lesión, entonces, no es solo plural. Es arquitectural.<1>p. 774</1>"}
+{"k": "5dd419bdcfcc0775", "es": "En entornos de plataforma, la fuente lesiva puede residir en el propio diseño del régimen de suministro, de modo que la unidad del problema no deriva primariamente de la repetición empírica de episodios, sino de la permanencia de una estructura única, reiterable y funcionalmente expansiva de producción de pérdida, opacidad y asimetría.<1>p. 774</1>"}
+{"k": "4bb462e9d1eac09f", "es": "Es en ese punto donde la tutela colectiva deja de ser mera conveniencia procesal y pasa a imponerse como consecuencia dogmática coherente del régimen del OIC.<1>p. 774</1>"}
+{"k": "1a53c93816f74a97", "es": "El daño, así, no es solo al resultado individual del consumo. Es a la verificabilidad institucional del suministro.<1>p. 774</1>"}
+{"k": "3ad8feb61890c076", "es": "La noción de daño-arquitectura ayuda además a comprender por qué la indivisibilidad de la lesión no depende solo de la comunidad material de perjuicios, sino de la unidad funcional de la fuente agresora.<1>p. 776</1>"}
+{"k": "82a963e5ac9a47cd", "es": "En esos contextos, la tutela colectiva no representa un desvío expansionista del CDC. Representa la forma adecuada de tratar lesiones cuya unidad dogmática ya está dada por la arquitectura del suministro.<1>p. 776</1>"}
+{"k": "843b0c01f6d08b1d", "es": "Lo que se afirma es que, cuando el litigio revele un patrón estructural de opacidad, de ausencia de rastros, de mutabilidad degradante o de sanción no auditable, la respuesta institucional adecuada no puede agotarse en el plano individual.<1>p. 775-776</1>"}
+{"k": "2ccf4a6b816658e6", "es": "¿Qué derechos defiende la acción colectiva y qué pide?"}
+{"k": "4a7b2d1656cd4063", "es": "El art. 81 del CDC<1><2>3</2></1> distingue tres categorías. Los intereses difusos y los colectivos en sentido estricto son transindividuales e indivisibles, y los individuales homogéneos derivan de un origen común."}
+{"k": "7fd277ffe4a4f527", "es": "La lesión a la controlabilidad del disfrute tiende a calificarse como difusa o colectiva, porque recae sobre el nivel institucional del régimen al que todos los usuarios se someten. La reparación de las pérdidas de cada uno se organiza como derecho individual homogéneo."}
+{"k": "40bf9829b9c98410", "es": "El art. 90 del CDC<1><2>4</2></1> manda aplicar a las acciones colectivas la Ley n.º 7.347/1985, incluso en cuanto a la investigación civil (inquérito civil). Por la integración entre los dos cuerpos legales, caben providencias mandamentales y ejecutivas, con la tutela específica del art. 84 del CDC<3><4>5</4></3>."}
+{"k": "1efb6a47d0ef86be", "es": "La tutela colectiva está orientada a medidas inhibitorias, procedimentales y analíticas, que reintroducen verificabilidad en el entorno. Caben la preservación de registros mínimos, la motivación verificable de sanciones relevantes, el historial accesible de alteraciones y la explicitación de los criterios mínimos de distribución, prioridad y ranking."}
+{"k": "5b842c2115401dc0", "es": "La lesión colectiva, entonces, no se limita al contenido final de la pérdida de cada uno. Incide sobre el propio nivel de controlabilidad institucional del régimen de suministro.<1>p. 776</1>"}
+{"k": "697f0ae5ae55cb79", "es": "Por la integración entre el CDC y la Ley de la Acción Civil Pública, son admisibles providencias mandamentales y ejecutivas capaces de propiciar la tutela adecuada y efectiva, garantizando que los servicios sean suministrados de modo adecuado y, si son esenciales, continuos<1>p. 657</1>"}
+{"k": "d5979b52e59e93dd", "es": "La consecuencia institucional de esto es clara. Cuando la plataforma organiza el suministro bajo patrones recurrentes de opacidad estructural, la tutela no puede contentarse con remedios estrictamente retrospectivos e individualizados. La corrección necesita alcanzar el régimen.<1>p. 775</1>"}
+{"k": "5276f20dd83ab987", "es": "¿Quién puede proponer la acción y cómo se provoca la actuación?"}
+{"k": "520fa5d1d0adc372", "es": "Son legitimados concurrentes, por el art. 82 del CDC<1><2>6</2></1>, el Ministerio Público, los entes federados, los órganos públicos destinados a la defensa del consumidor y las asociaciones constituidas hace al menos un año."}
+{"k": "4b299f4269d53191", "es": "El art. 5.º, inciso II, de la Ley n.º 7.347/1985<1><2>7</2></1> incluye a la Defensoría Pública. El § 6.º del mismo artículo permite a los órganos públicos legitimados celebrar un acuerdo de ajuste de conducta, con eficacia de título ejecutivo extrajudicial."}
+{"k": "73d193db20a7c653", "es": "La provocación es abierta. El art. 6.º de la Ley n.º 7.347/1985<1><2>8</2></1> autoriza a cualquier persona, y obliga al servidor público, a llevar al Ministerio Público los hechos que constituyan objeto de la acción civil, con los elementos de convicción."}
+{"k": "ceed8c344f806339", "es": "Recibida la noticia, el Ministerio Público puede instaurar una investigación civil y requerir de cualquier organismo, público o particular, certificados, informaciones, exámenes o peritajes, por el art. 8.º, § 1.º, de la Ley n.º 7.347/1985<1><2>9</2></1>."}
+{"k": "4a384b9bf1c4989d", "es": "La función tiene asiento en el art. 129, inciso III, de la Constitución<1><2>10</2></1>, que atribuye al Ministerio Público la investigación civil y la acción civil pública para la protección de intereses difusos y colectivos."}
+{"k": "ce0eed6ebe46b97a", "es": "Dos efectos interesan a quien presenta la representación. La instauración de la investigación civil impide la caducidad del art. 26 del CDC<1><2>11</2></1> hasta su cierre, y el archivo de la noticia de hecho se comunica a quien la presentó, que puede recurrir en diez días."}
+{"k": "0372294d83d10052", "es": "Por la Resolución CNMP n.º 174/2017, la noticia de hecho debe ser apreciada en treinta días, prorrogables una vez por hasta noventa."}
+{"k": "212908aa83ac229c", "es": "Fuentes de esta parte (2)"}
+{"k": "e6b3761bc63804fc", "es": "<1>Resolución CNMP n.º 174/2017, texto compilado publicado por el Ministerio Público de Alagoas</1>"}
+{"k": "cc848b03bf03133f", "es": "Es en ese punto donde la auditabilidad abierta se convierte de estándar dogmático en condición de efectividad de la tutela colectiva. Sin ella, la actuación de legitimados colectivos, órganos administrativos de protección y estructuras de regulación y fiscalización tiende a chocar con la misma opacidad que ya dificulta la reacción individual.<1>p. 776</1>"}
+{"k": "e4da0481d45c2d43", "es": "¿Qué alcanza la vía administrativa?"}
+{"k": "cac7087ceae3a794", "es": "El Procon, el organismo estatal de defensa del consumidor, integra el Sistema Nacional de Defensa del Consumidor, por el art. 105 del CDC<1><2>12</2></1>. Le corresponde atender al consumidor, procesar los reclamos fundamentados, fiscalizar las relaciones de consumo e instruir y juzgar el proceso administrativo, por el art. 4.º del Decreto n.º 2.181/1997<3><4>13</4></3>."}
+{"k": "22f206b83683747c", "es": "Los órganos oficiales pueden notificar al proveedor para que preste informaciones de interés del consumidor, bajo pena de desobediencia y resguardado el secreto industrial, por el art. 55, § 4.º, del CDC<1><2>14</2></1>."}
+{"k": "d8976476e1c27c68", "es": "Las infracciones sujetan al proveedor a las sanciones administrativas del art. 56 del CDC<1><2>15</2></1>, entre ellas multa, suspensión del suministro, suspensión temporal de la actividad y contrapublicidad, aplicables de forma acumulativa y por medida cautelar."}
+{"k": "a4cd8dcb246a423e", "es": "El art. 44 del CDC<1><2>16</2></1> obliga a los órganos públicos de defensa del consumidor a mantener y divulgar cada año el registro de reclamos fundamentados, con la indicación de si el proveedor los atendió. Es una fuente pública de patrones, útil para la prueba de la replicabilidad."}
+{"k": "231643f75bec74fe", "es": "La vía administrativa choca con la misma opacidad que dificulta la reacción individual. Por eso la auditabilidad abierta es condición de efectividad también aquí, y la exigencia de verificabilidad puede ser el propio objeto de la actuación."}
+{"k": "0a1591c4d0876d8f", "es": "Es en ese punto donde la auditabilidad abierta se convierte de estándar dogmático en condición de efectividad de la tutela colectiva. Sin ella, la actuación de legitimados colectivos, órganos administrativos de protección y estructuras de regulación y fiscalización tiende a chocar con la misma opacidad que ya dificulta la reacción individual. Con ella, se vuelve posible transformar la exigencia de verificabilidad en objeto principal de la tutela, desplazando el debate de episodios aislados hacia la conformación del entorno.<1>p. 776</1>"}
+{"k": "daf3a899a6be494e", "es": "La prueba mínima exigible consiste en la demostración del patrón, de su replicabilidad, de la coordinación entre mecanismos del ecosistema y del impacto relevante producido sobre la autonomía práctica, la inteligibilidad o la utilidad de la experiencia.<1>p. 746-747</1>"}
+{"k": "e833226e750c7657", "es": "¿Qué lleva una representación útil?"}
+{"k": "d3ed83a7da042fe0", "es": "La representación rinde más cuando sigue la secuencia que vuelve decidible el conflicto. Parte del mecanismo de gobernanza predominante y de la fricción que produce, identifica la vulnerabilidad central, fija el estándar de prueba y señala la consecuencia posible."}
+{"k": "dc3dae91ca0d2699", "es": "El respaldo viene de los rastros de interfaz con fecha, del historial de oferta y de mutabilidad y de las piezas publicitarias. Los relatos de otros usuarios ilustran la política, sin ser la prueba central del ilícito."}
+{"k": "f04ed275024c659b", "es": "En los casos de patrón, la prueba mínima es la demostración del patrón, de su replicabilidad, de la coordinación entre mecanismos del ecosistema y del impacto relevante sobre la experiencia."}
+{"k": "5499afd2e9c1a407", "es": "La pretensión incluye la preservación y la exhibición de la documentación mínima del suministro, porque los registros decisivos quedan en manos de quien controla el servicio. Y pide la corrección del régimen, además de la reparación de quien ya perdió."}
+{"k": "cf98f30e5b5a60d0", "es": "La aplicación de esos parámetros está orientada por una secuencia reiterable. Se parte del mecanismo de gobernanza predominante y del tipo de fricción que produce. Se identifica la vulnerabilidad central activada en el vínculo. Se fija el estándar de prueba compatible con la estructura del conflicto. Se señala, por último, la consecuencia dogmática posible bajo el régimen del OIC.<1>p. 715</1>"}
+{"k": "03fda71fad65e00c", "es": "La primera fuente de respaldo son los rastros de interfaz y de flujo decisorio: capturas de pantalla fechadas, grabaciones de pantalla, pantallas de compra, aceptación, upgrade, confirmación, mensajes sobre rareza, equivalencia, tiempo restante, descuento, evento o alteración.<1>p. 607</1>"}
+{"k": "dfc769054dbef8c2", "es": "La segunda fuente de respaldo es el historial de oferta y de mutabilidad. Se compara la promesa publicitaria e institucional con el disfrute efectivamente entregado y con sus alteraciones posteriores.<1>p. 607</1>"}
+{"k": "82d2f0c2c677e92f", "es": "<1>Fragmento ya citado arriba</1><2>p. 746-747</2>"}
+{"k": "20b3321f971f082b", "es": "Nota del autor · 29 de noviembre de 2026"}
+{"k": "04183c4b4c7465ec", "es": "¿Qué de esta página está en la tesis y qué vino después?"}
+{"k": "5937b2cf55b63a06", "es": "Esta página es un agregado posterior a la defensa, del 29 de noviembre de 2026. El texto defendido sostiene los criterios de incidencia y los límites de exclusión (p. 427-435), la secuencia decisoria (p. 715) y la preferencia por la tutela colectiva (p. 773-777)."}
+{"k": "a8e214a093375f5c", "es": "La tesis no desarrolla el papel del Ministerio Público ni el del Procon. Habla de legitimados colectivos, órganos administrativos de protección y estructuras de regulación y fiscalización, y hace de la auditabilidad abierta la condición de efectividad de su actuación (p. 776)."}
+{"k": "7c467a9072560d59", "es": "Son agregados la descripción de cada institución, las disposiciones que la tesis no cita, la Resolución CNMP n.º 174/2017 y el estado de la teoría, descrito en la apertura. El resultado del tribunal examinador, en el cuadro de la parte superior de la página, viene del acta de la defensa, firmada por todos los miembros del tribunal, y se agregó el 2 de diciembre de 2026."}
+{"k": "ba36f906fca85c29", "es": "La conclusión sobre la tutela colectiva es fuerte, pero metodológicamente contenida, y el cuadro de encuadramiento no mecaniza la decisión."}
+{"k": "3c064c5ed150cb26", "es": "El resultado es una conclusión institucional fuerte, pero metodológicamente contenida.<1>p. 777</1>"}
+{"k": "ccb8520898c9ffc7", "es": "Ese cuadro no pretende mecanizar la decisión ni reducir la complejidad del entorno a una fórmula rígida.<1>p. 748</1>"}
+{"k": "dbbbbc17831c4d04", "es": "Compartir esta página"}
+{"k": "dbe3c57d3a1fe9e3", "es": "<1>Le pasó a mucha gente. ¿Se puede resolver de una vez?</1>"}
+{"k": "cb33c428fde33690", "es": "<1>¿Qué te pasó?</1>"}
+{"k": "c6b1bdb166cb0c9e", "es": "<1>Cuando no es relación de consumo, ¿la ley sigue protegiendo?</1>"}
+{"k": "e74d0a1a4d40b8ab", "es": "<1>Tutela colectiva bajo auditabilidad abierta</1>"}
+{"k": "792e5fce5dda4b91", "es": "<1>Las once situaciones, con deber, prueba y consecuencia</1>"}
+{"k": "ccc35da2159e2b7f", "es": "<1>Legislación citada, en texto íntegro</1>"}
+{"k": "ab3d2818dd4996b7", "es": "art. 29 del CDC <1>↩</1>"}
+{"k": "567bd6c786a0ca5f", "es": "art. 81 del CDC <1>↩</1>"}
+{"k": "8aa84a4064d39d00", "es": "Art. 81. La defensa de los intereses y derechos de los consumidores y de las víctimas podrá ejercerse en juicio individualmente, o a título colectivo."}
+{"k": "1e35f16a51242009", "es": "Párrafo único. La defensa colectiva se ejercerá cuando se trate de:"}
+{"k": "75b29ecd126b9a5f", "es": "I - intereses o derechos difusos, así entendidos, para efectos de este código, los transindividuales, de naturaleza indivisible, de los que sean titulares personas indeterminadas y ligadas por circunstancias de hecho;"}
+{"k": "a44e72d87135e2e2", "es": "II - intereses o derechos colectivos, así entendidos, para efectos de este código, los transindividuales, de naturaleza indivisible de los que sea titular un grupo, categoría o clase de personas ligadas entre sí o con la parte contraria por una relación jurídica base;"}
+{"k": "66671a6edd8f43e0", "es": "III - intereses o derechos individuales homogéneos, así entendidos los derivados de origen común."}
+{"k": "a6d0a0e436e97b68", "es": "Texto vigente copiado del <1>sitio del Planalto</1> el 29/11/2026. Agregado posterior, fuera de la tesis."}
+{"k": "bad2bb669feefd80", "es": "art. 90 del CDC <1>↩</1>"}
+{"k": "962d80f84806add0", "es": "Art. 90. Se aplican a las acciones previstas en este título las normas del Código de Proceso Civil y de la Ley n.º 7.347, del 24 de julio de 1985, incluso en lo que respecta a la investigación civil, en aquello que no contraríe sus disposiciones."}
+{"k": "181da909a36413dd", "es": "art. 84 del CDC <1>↩</1>"}
+{"k": "f5a4b59c4188e3fb", "es": "“Art. 84. En la acción que tenga por objeto el cumplimiento de la obligación de hacer o no hacer, el juez concederá la tutela específica de la obligación o determinará providencias que aseguren el resultado práctico equivalente al del cumplimiento.”"}
+{"k": "2893e6361ec7e337", "es": "Redacción transcrita en la nota 574, p. 540."}
+{"k": "9747a91584201187", "es": "art. 82 del CDC <1>↩</1>"}
+{"k": "01f37170b2edca9a", "es": "art. 5.º, inciso II, de la Ley n.º 7.347/1985 <1>↩</1>"}
+{"k": "1168d49b464ca639", "es": "Texto vigente copiado del <1>sitio del Planalto</1> el 29/11/2026. Agregado posterior, fuera de la tesis."}
+{"k": "99a29d08f81db7af", "es": "art. 6.º de la Ley n.º 7.347/1985 <1>↩</1>"}
+{"k": "12019dd5fbaff498", "es": "art. 8.º, § 1.º, de la Ley n.º 7.347/1985 <1>↩</1>"}
+{"k": "190ee684a9fc9395", "es": "art. 129, inciso III, de la Constitución <1>↩</1>"}
+{"k": "88617f2fe9568abe", "es": "Art. 129. Son funciones institucionales del Ministerio Público:"}
+{"k": "200d32548d54a22d", "es": "III - promover la investigación civil y la acción civil pública, para la protección del patrimonio público y social, del medio ambiente y de otros intereses difusos y colectivos;"}
+{"k": "eaddecb89adaf46a", "es": "Texto vigente copiado del <1>sitio del Planalto</1> el 29/11/2026. Agregado posterior, fuera de la tesis."}
+{"k": "5eb4e0f279aa557e", "es": "art. 26 del CDC <1>↩</1>"}
+{"k": "7f4709ae05ae2ba6", "es": "art. 105 del CDC <1>↩</1>"}
+{"k": "ae2c2f613874a6f2", "es": "Art. 105. Integran el Sistema Nacional de Defensa del Consumidor (SNDC) los órganos federales, estatales, del Distrito Federal y municipales y las entidades privadas de defensa del consumidor."}
+{"k": "d49a48baf7954939", "es": "art. 4.º del Decreto n.º 2.181/1997 <1>↩</1>"}
+{"k": "d3849983af1c6381", "es": "Texto vigente copiado del <1>sitio del Planalto</1> el 29/11/2026. Agregado posterior, fuera de la tesis."}
+{"k": "ec4dfbafc45cf60b", "es": "art. 55, § 4.º, del CDC <1>↩</1>"}
+{"k": "fdb897330fdc7026", "es": "art. 56 del CDC <1>↩</1>"}
+{"k": "eeb74c28dad12b7b", "es": "art. 44 del CDC <1>↩</1>"}
+{"k": "2a65b01c8427b963", "es": "<1>¿Qué vale ya hoy?</1>"}
+{"k": "efbc857c141bd991", "es": "<1>¿Cuándo entra tu caso en esta protección?</1>"}
+{"k": "ddd5034e1c2d4194", "es": "<1>¿Y si tu caso queda fuera?</1>"}
+{"k": "dabb70341285d4c4", "es": "<1>¿Por qué reclamar en conjunto funciona mejor?</1>"}
+{"k": "577a22b950cce580", "es": "<1>¿Quién puede actuar en nombre de todos?</1>"}
+{"k": "b2e73f791acade11", "es": "<1>¿Qué hace el Procon con tu reclamo?</1>"}
+{"k": "f483f6a8a115bef3", "es": "<1>¿Y el Ministerio Público?</1>"}
+{"k": "ca1b7347132ddbeb", "es": "<1>¿Cómo ayuda tu reclamo a todos?</1>"}
+{"k": "8a5e2323edefa0e4", "es": "<1>¿Por qué esto importa incluso a quien no perdió nada?</1>"}
+{"k": "b8d5ef65f6b148a8", "es": "<1>¿Cómo opera el régimen dentro del CDC?</1>"}
+{"k": "ad0c773acc4f3137", "es": "<1>¿Cuáles son los requisitos de incidencia?</1>"}
+{"k": "602fd97fda9dfa66", "es": "<1>¿Por qué la tutela colectiva es la vía preferente?</1>"}
+{"k": "a89437a5c2ad9171", "es": "<1>¿Qué derechos defiende la acción colectiva y qué pide?</1>"}
+{"k": "e791e7232439790f", "es": "<1>¿Quién puede proponer la acción y cómo se provoca la actuación?</1>"}
+{"k": "5c23cc65a9330d27", "es": "<1>¿Qué alcanza la vía administrativa?</1>"}
+{"k": "a1145f78eb3f0e20", "es": "<1>¿Qué lleva una representación útil?</1>"}
+{"k": "7e346da6bbb377c4", "es": "<1>¿Qué de esta página está en la tesis y qué vino después?</1>"}
+{"k": "23ea77bfc00ed7af", "es": "<1>Cómo reclamar</1> <2>Acerca de</2>"}
+{"k": "cd65ac58d6ae86d1", "es": "En qué punto está la teoría, cuándo entra el caso, por qué reclamar en conjunto funciona mejor y qué pueden hacer el Procon y el Ministerio Público."}
+{"k": "9f1a38e76c917e9e", "es": "Página agregada el 29 de noviembre de 2026."}
+{"k": "afdc7e4b202a7fe0", "es": "estado de la teoría · agregado posterior, del 29/11/2026"}
+{"k": "5e45da1804dff975", "es": "resultado del tribunal examinador · acta de la defensa · agregado del 02/12/2026"}
+{"k": "de62af2b4549ba34", "es": "esquema · i7-aviso-quatro"}
+{"k": "50bc720896eb26b3", "es": "esquema · d1-portao"}
+{"k": "d96210b30cedc1c3", "es": "Victor L. P. Andrade · Lex Plataformae"}
+{"k": "23930282a19c1202", "es": "Acerca de"}
+{"k": "75635e32019a16cb", "es": "Victor L. P. Andrade"}
+{"k": "4c026c753a87e7d8", "es": "El contenido de este sitio deriva de la tesis doctoral en Derecho presentada por el <1>Dr. Victor L. P. Andrade</1> al Programa de Posgrado en Derecho de la Universidad Estadual Paulista (UNESP), Facultad de Ciencias Humanas y Sociales, bajo la dirección de la <2>Prof.ª Dr.ª Luciana Lopes Canavez</2>."}
+{"k": "ad09465fc8b605ad", "es": "ANDRADE, Victor Luiz Pereira de. <1>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</1>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026."}
+{"k": "c1f8c7cf028d8c68", "es": "<1>Leer la tesis completa en PDF</1> <2>Leer sección por sección</2>"}
+{"k": "3bd69fa345144d59", "es": "La investigación nació de un recorrido que atravesó la dimensión institucional de la propiedad industrial y ganó nitidez en el entretenimiento interactivo, donde el disfrute depende de centros privados de decisión y de infraestructuras opacas. No nació de una agenda institucional previa, sino de una incomodidad que se repitió durante años, mientras capas técnicas dejaban de ser herramientas y pasaban a funcionar como entorno."}
+{"k": "55a6be360e17c649", "es": "Vino también de la docencia y de la necesidad de sostener el Derecho del Consumidor como lenguaje de protección, y no como ritual. Enseñar y acompañar discusiones sobre tutela colectiva del consumo llevó la perspectiva más allá del contrato como papel, hasta el consumo como rutina, expectativa y frustración."}
+{"k": "c027a7e61cc37279", "es": "Allí se repitió un patrón: la lesión contemporánea rara vez se anuncia como golpe explícito. Suele venir como normalidad administrada, como promesa de experiencia, como incentivo de permanencia, como costo que se aprende a llamar inevitable.<1>p. 22</1>"}
+{"k": "16ea5c749d5a0847", "es": "Esta tesis no nace de una agenda institucional previa, ni de mera curiosidad privada convertida en pretexto académico, sino de una incomodidad recurrente que se repitió durante años, con la misma forma, aunque en escenarios distintos.<1>p. 21</1>"}
+{"k": "f50a1e531e06efa6", "es": "La percepción de que el consumo digital opera bajo condiciones revocables y mutables no surge como intuición suelta.<1>p. 21</1>"}
+{"k": "b28ee44bb9f96324", "es": "Deriva de un recorrido investigativo que atravesó la dimensión institucional de la propiedad industrial y ganó nitidez en el entretenimiento interactivo, en el cual el disfrute depende de centros privados de decisión y de infraestructuras opacas.<1>p. 21</1>"}
+{"k": "39ad3da2a3702179", "es": "<1>Fragmento ya citado arriba</1><2>p. 21</2>"}
+{"k": "bf8e0acf971bcf89", "es": "Vino también de la docencia y de la necesidad de sostener el Derecho del Consumidor como lenguaje de protección, y no como mero ritual.<1>p. 22</1>"}
+{"k": "17435199ac4d3bc4", "es": "La investigación, realizada de 2022 a 2026, contó con el apoyo de la Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES), la agencia federal brasileña de formación de posgrado. Proceso n.º 88887.670298/2022-00."}
+{"k": "bc3eeab29963d8c3", "es": "Este sitio se construyó con uso supervisado de inteligencia artificial, desde las ilustraciones conceptuales hasta la organización del texto, la traducción al inglés y el código que arma las páginas. El contenido parte de la tesis, y lo que vino después de ella aparece marcado como agregado. El sitio está en revisión y mejora constantes, y cada versión corrige y amplía la anterior."}
+{"k": "004b1d89813e97c8", "es": "<1>Currículo Lattes</1> <2>LinkedIn</2>"}
+{"k": "eebe8e0309251258", "es": "<1>Cómo reclamar</1> <2>Aviso</2>"}
+{"k": "dec48f1f335e8741", "es": "Acerca del autor. La tesis doctoral de donde viene todo lo que está en el sitio."}
+{"k": "6bc9bd781cdf0276", "es": "Símbolo del autor"}
+{"k": "5d660f6ee4fd5f63", "es": "Del régimen jurídico del Objeto Inmaterial de Consumo (OIC) bajo la Lex Plataformae: la tutela de la vulnerabilidad semiótica del consumidor a la luz del orden constitucional y económico de Brasil"}
+{"k": "6c51576c30f63b95", "es": "Anticipación hipercuratorial · Conceptos · Lex Plataformae"}
+{"k": "4e9076ed8318333d", "es": "<1>Vocabulario</1>"}
+{"k": "9c992c4c3e9f36f3", "es": "<1>← Todo el vocabulario</1>"}
+{"k": "c43f03a56cbe5f91", "es": "<1>¿Por qué esperar el próximo lanzamiento también cuesta?</1><2>Anticipación hipercuratorial</2>"}
+{"k": "f0b741ce53f8e068", "es": "Antes de que algo llegue, la plataforma ya lo está vendiendo. Anuncia lo que viene, lo que va a desaparecer, lo que vuelve por tiempo limitado y lo que se va a convertir en un gran evento. Lanza tráileres cortos, muestra la planificación del año y marca fechas."}
+{"k": "2159b8bda724774a", "es": "Con eso, la expectativa pasa a valer como si ya fuera presente. Se vuelve un motivo para quedarte, para gastar y para no irte, porque irte ahora sería perder lo que está por llegar. Cuando compras algo en este régimen, no compras solo un ítem. Entras en un flujo, en el que lo que vale es también seguir contando ahí dentro a medida que avanza el calendario."}
+{"k": "6a8b0e3f616fb0c6", "es": "Anticipación hipercuratorial designa una técnica económico-semiológica por la cual la plataforma produce futuro consumible por curaduría continua, definiendo lo que vendrá, lo que desaparecerá, lo que retornará y lo que será elevado al estatuto de \"evento\".<1>p. 313</1>"}
+{"k": "cae799ecd1aeca58", "es": "Esa anticipación es económicamente relevante para los OIC porque sostiene la conversión de la expectativa en valor presente, alterando la propia lógica de decisión y de permanencia del consumidor.<1>p. 316</1>"}
+{"k": "b087bb29ad9ae07d", "es": "Al adquirir un bien inmaterial en ese régimen, no se adhiere solo a un ítem aislado, sino a una inserción dentro de un flujo gobernado, en el cual lo que “vale” es también la capacidad de seguir contando en el ecosistema a medida que el calendario se despliega.<1>p. 316</1>"}
+{"k": "e60f5ce94d60b2a0", "es": "<1>Anticipación hipercuratorial</1>"}
+{"k": "223816fc87520274", "es": "Curaduría es decidir qué se va a ver, premiar y repetir, como hace quien arma una exposición. Aquí es tan intensa, tan hiper, que pasa a gobernar el tiempo y a vender la propia espera. Parece solo publicidad bonita, pero funciona como un método que transforma la expectativa en una forma regular de mantener el valor de las cosas. Y hace una promesa sobre el futuro sin darte, en la misma medida, cómo comprobar si esa promesa se va a cumplir."}
+{"k": "a65ff0201437ea95", "es": "La plataforma aparece como instancia de administración privada que organiza el disfrute por arquitectura, reglas y enforcement, definiendo acceso, permanencia y visibilidad. Eso incluye tanto decisiones explícitas, como políticas y sanciones, como decisiones incrustadas en el diseño, en la curaduría y en las métricas que seleccionan lo que será visto, premiado y reproducido<1>p. 262</1>"}
+{"k": "a1433d297e3a9ef8", "es": "La anticipación hipercuratorial, en ese sentido, no es ornamento de marketing, sino técnica de gobierno del tiempo que monetiza la expectativa como forma regular de mantenimiento del valor.<1>p. 316</1>"}
+{"k": "95cb208d5e69eba0", "es": "Esa vulnerabilidad se intensifica por prácticas de anticipación hipercuratorial, por las cuales la plataforma proyecta imágenes de desempeño, recompensa y experiencia futura sin ofrecer, en la misma medida, condiciones reales de verificación y control por el consumidor<1>p. 34</1>"}
+{"k": "7c126a065968305c", "es": "La espera también se vende. <1>Ilustración conceptual hecha con IA.</1>"}
+{"k": "e1d854f004f9a557", "es": "¿Por qué el presente se vuelve una sala de espera?"}
+{"k": "06d38bfa23d53f67", "es": "El presente se vuelve una sala de espera. Siempre estás aguardando el próximo ciclo, la próxima actualización, la próxima oportunidad. Anuncios, adelantos, cronogramas y temporadas entregan el futuro antes de tiempo, como si el anuncio ya fuera un pedazo de lo prometido."}
+{"k": "b04fbb806b42a53b", "es": "Y la espera pasa a ser parte de lo que consumes. La plataforma no vende solo el ahora. Vende también tu permanencia a la espera de lo que viene."}
+{"k": "aa96bc2c80a541cf", "es": "El presente deja de ser el lugar de una entrega estabilizada y se convierte en una antecámara gobernada, en la que la promesa se renueva mediante anuncios, teasers, roadmaps y “temporadas” que funcionan como entrega anticipada en el plano del reconocimiento.<1>p. 314</1>"}
+{"k": "90a3d87747b709c5", "es": "¿Cómo decide la plataforma el ritmo de la espera?"}
+{"k": "2700e6bbf300277e", "es": "Son cuatro movimientos. Decir lo que viene, lo que va a desaparecer, lo que vuelve y lo que se convierte en evento. Con ellos la plataforma decide el ritmo de las cosas, lo que es importante en cada momento y lo que debes esperar."}
+{"k": "b48103c3f90aa56b", "es": "El efecto es cambiar la lógica de la entrega por la lógica del camino. La promesa se vuelve una secuencia de etapas, de modo que lo que tienes parece siempre incompleto sin el próximo ciclo. Ni siquiera hace falta que el futuro llegue entero. Basta con que siga siendo creíble y movilizador. Así, la entrega puede postergarse una y otra vez sin parecer una falla."}
+{"k": "bb1da0b101dc556f", "es": "Anticipación hipercuratorial designa una técnica económico-semiológica por la cual la plataforma produce futuro consumible por curaduría continua, definiendo lo que vendrá, lo que desaparecerá, lo que retornará y lo que será elevado al estatuto de “evento”<1>p. 313</1>"}
+{"k": "2eb73474df1007c8", "es": "Esa producción gobierna el propio valor al decidir ritmos, relevancias y expectativas en el interior del ecosistema<1>p. 313</1>"}
+{"k": "d82c1953a46d9018", "es": "El efecto económico inmediato es la sustitución de la lógica “por entrega” por una lógica “por trayectoria dirigida”. La promesa se reencuadra siempre como una sucesión de etapas, eventos y retornos, de modo que el disfrute se vuelve estructuralmente incompleto sin el ciclo siguiente.<1>p. 316</1>"}
+{"k": "7a4fc5acee9aa7ba", "es": "No es necesario que el futuro se realice íntegramente; basta con que permanezca creíble y movilizador. Así, la entrega puede postergarse continuamente sin parecer una falla<1>p. 316</1>"}
+{"k": "20481249d719872a", "es": "¿Qué pasa cuando el futuro se vuelve el calendario de la empresa?"}
+{"k": "4597a4a3ef54f471", "es": "En comunicados sobre la temporada del año, una empresa de videojuegos presentó lo que preparaba para los meses siguientes como una secuencia oficial de anuncios, con resumen, previsiones y enlaces a textos más largos. El futuro dejó de ser solo una expectativa de los jugadores y se convirtió en un calendario de la empresa."}
+{"k": "a499838ce2a7f28f", "es": "El efecto es claro. Esos anuncios ofrecen dirección y continuidad, y eso pasa a formar parte del valor de seguir atento al juego. Quien deja de seguirlo siente que se va a perder algo."}
+{"k": "6b73db927db857f9", "es": "En ese registro, los comunicados de desarrollo funcionan como gestión explícita del “por venir”, al presentar lo que se prepara para el año y al condensar anuncios en forma de secuencia, con recortes temporales, previsiones y remisiones a piezas más extensas de contexto<1>p. 314</1>"}
+{"k": "8def79b1fec88b67", "es": "La forma importa porque organiza el “por venir” como secuencia oficial de ítems, ofreciendo dirección y continuidad como parte del valor de permanecer atento al ecosistema<1>p. 314</1>"}
+{"k": "7dd4e401623cc9d3", "es": "¿Se puede comprobar una promesa sobre el futuro?"}
+{"k": "922921aefa4a6d29", "es": "La promesa sobre el futuro casi nunca viene con una forma de comprobar si se va a cumplir. Pagas por la imagen de algo que todavía no puedes verificar."}
+{"k": "37dad8a526da84e2", "es": "Por eso esa expectativa no puede descartarse como humo publicitario, cuando fue justamente ella la que te llevó a comprar. Si la plataforma prometió valor, rareza, desempeño o ventaja, y después lo rebaja todo con criterios que nadie ve, la frustración no es una simple molestia. Puede ser la señal de que la propia entrega falló, y la publicidad pasa a formar parte de la oferta."}
+{"k": "8ce9489370e913d4", "es": "[...] prácticas de anticipación hipercuratorial, por las cuales la plataforma proyecta imágenes de desempeño, recompensa y experiencia futura sin ofrecer, en la misma medida, condiciones reales de verificación y control por el consumidor.<1>p. 34</1>"}
+{"k": "33298044150fc2df", "es": "El segundo es la equivalencia de valor funcional, porque la expectativa producida por la anticipación hipercuratorial no puede descartarse como humo promocional cuando sirvió precisamente para inducir la adquisición y moldear la comprensión del objeto<1>p. 634</1>"}
+{"k": "db3a979a1ba5cdd4", "es": "Si la plataforma promete una experiencia curada de valor, rareza, desempeño o ventaja, y después la reequilibra o la rebaja bajo criterios opacos, la frustración no es un mero sinsabor.<1>p. 634</1>"}
+{"k": "7f827109aa1d400b", "es": "la publicidad integrará materialmente la oferta<1>p. 744-745</1>"}
+{"k": "cc8d4d8dbc224ab3", "es": "¿Todo rumor entre fans entra en la cuenta?"}
+{"k": "58961439d43dc0e1", "es": "No todo murmullo entre fans entra en esa cuenta. El rumor espontáneo, la conversación de comunidad y la especulación son solo eso, conversación."}
+{"k": "6abf44df594067fa", "es": "La cuestión surge cuando el rumor deja de ser ruido espontáneo y pasa a funcionar como parte de la gestión de la expectativa, del deseo y de la espera, administrada o aprovechada por la plataforma. Ahí ya no está fuera del problema."}
+{"k": "1e668d78fe2dc28f", "es": "[...] el control del OIC necesita alcanzar también las zonas informalizadas de administración de la expectativa, siempre que dejen de ser ruido comunitario espontáneo y pasen a integrar, funcionalmente, la gobernanza del deseo, de la espera y de la planificación del consumo.<1>p. 787</1>"}
+{"k": "0e5e910dd45fee55", "es": "El rumor, cuando se estabiliza como infraestructura social de predisfrute, ya no está fuera del problema jurídico.<1>p. 787</1>"}
+{"k": "61afa3aab386efc1", "es": "¿Dónde cuenta más el camino?"}
+{"k": "8a9c246256352d32", "es": "<1>¿Por qué esa skin vale tanto?</1>"}
+{"k": "2520e42beda71f1e", "es": "Si el futuro ya se vendió, ¿quién responde cuando no llega como se prometió?"}
+{"k": "a194f14dae6038ae", "es": "Ver la ficha para operar"}
+{"k": "6937914ee5cd1c45", "es": "¿Qué es la anticipación hipercuratorial?"}
+{"k": "a96fe8c58e3b84de", "es": "Es una técnica por la cual la plataforma produce futuro consumible por curaduría continua. Define lo que vendrá, lo que desaparecerá, lo que retornará y lo que será tratado como evento. Proyecta imágenes de desempeño, recompensa y experiencia futura sin dar al consumidor, en la misma medida, condiciones reales de verificación y control."}
+{"k": "4d8c0f945a31c640", "es": "<1>Fragmento ya citado arriba</1><2>p. 34</2>"}
+{"k": "32d0c34adb007f8c", "es": "¿Por qué le interesa al régimen?"}
+{"k": "a29b59f06f5eb08a", "es": "No es ornamento de marketing. Es técnica de gobierno del tiempo, que monetiza la expectativa como forma regular de mantenimiento del valor y cambia la lógica de decisión y de permanencia del consumidor. Esa conversión de la expectativa en valor presente es lo que la vuelve económicamente relevante para los objetos inmateriales de consumo."}
+{"k": "540ecdc837b8ff34", "es": "La anticipación hipercuratorial, en ese sentido, no es ornamento de marketing, sino técnica de gobierno del tiempo que monetiza la expectativa como forma regular de mantenimiento del valor. Esa anticipación es económicamente relevante para los OIC porque sostiene la conversión de la expectativa en valor presente, alterando la propia lógica de decisión y de permanencia del consumidor.<1>p. 316</1>"}
+{"k": "c0aebc266174bdcc", "es": "¿Hasta dónde alcanza el control?"}
+{"k": "908007876420b453", "es": "El control puede llegar a las zonas informales de administración de la expectativa, como los rumores, siempre que dejen de ser ruido comunitario espontáneo y pasen a integrar, funcionalmente, la gobernanza del deseo, de la espera y de la planificación del consumo."}
+{"k": "0e4bef966c8429c0", "es": "<1>Fragmento ya citado arriba</1><2>p. 787</2>"}
+{"k": "5968bed1e3a44c57", "es": "En las situaciones"}
+{"k": "bf83690fec21e9cb", "es": "<1>Cuando la vitrina prometió más de lo que se entregó</1>"}
+{"k": "cadc773324a7063c", "es": "¿Dónde estudiarlo a fondo?"}
+{"k": "c003766a5f966ffd", "es": "En el capítulo <1>Información, publicidad y anticipación</1>, en el camino del jurista."}
+{"k": "37f99207c092e7c0", "es": "<1>Concepto</1>"}
+{"k": "fd452d3f69fff94f", "es": "Anticipación hipercuratorial"}
+{"k": "4a7b0c4f670ce627", "es": "<1>Versión 0.27</1>"}
+{"k": "d16175914e03b769", "es": "Función en el régimen"}
+{"k": "706bcad6c4a0351b", "es": "Lee la expectativa gobernada<1>p. 800</1>."}
+{"k": "9e08f786db38732c", "es": "Lo que no es"}
+{"k": "00e5f9c6f0e9002d", "es": "Pendiente. No encontré, para este concepto, un criterio negativo general como los que la tesis ofrece para los demás. Lo más cercano trata de la extensión a los rumores."}
+{"k": "457572aef52936ff", "es": "Dónde vive en la tesis"}
+{"k": "fe8dc805a41c42b4", "es": "donde nace. Después 6.2.5"}
+{"k": "d23851394697b090", "es": "<1>7.1.1.4 (p. 725, dentro del parámetro de la oferta y la publicidad) y 7.2.7.1</1>"}
+{"k": "683cbe1ebd12a8e5", "es": "En las tres lecturas"}
+{"k": "e3d0e070efad4840", "es": "<1>Camino del régimen</1><2>lee la expectativa gobernada</2>"}
+{"k": "5f862e46aae4cd84", "es": "En las plataformas"}
+{"k": "5778dc1842529758", "es": "Las familias de plataforma en las que opera el concepto."}
+{"k": "80f44749b46b5890", "es": "<1>De la administración de confianza a la neutralización de conflictos por arquitectura</1> <2>2×</2>"}
+{"k": "2d727357ed9f193a", "es": "Los otros ocho nombres"}
+{"k": "389494cc2d9c574c", "es": "<1>Objeto Inmaterial de Consumo (OIC)</1>"}
+{"k": "dc5423c1b5969d39", "es": "<1>Auditabilidad abierta</1>"}
+{"k": "ad3f6a0d9feac02a", "es": "<1>Equivalencia de valor funcional</1>"}
+{"k": "c8561d0c9777f31c", "es": "<1>Haz de disfrute gobernado</1>"}
+{"k": "2e0efa1dcf34b4c4", "es": "<1>Ilícito de arquitectura</1>"}
+{"k": "7a80d2ff1a27aa3e", "es": "<1><2>La ley de la plataforma</2><3>Lex Plataformae</3></1>"}
+{"k": "d769d3f57f5d3183", "es": "<1>Teleología abusiva</1>"}
+{"k": "83111d5f91935370", "es": "<1>Vulnerabilidad semiótica</1>"}
+{"k": "3538d46bfddc352f", "es": "<1>¿Por qué el presente se vuelve una sala de espera?</1>"}
+{"k": "9580387649e8eb4e", "es": "<1>¿Cómo decide la plataforma el ritmo de la espera?</1>"}
+{"k": "9dc0da5751349d6a", "es": "<1>¿Qué pasa cuando el futuro se vuelve el calendario de la empresa?</1>"}
+{"k": "6c18703ceba1047d", "es": "<1>¿Se puede comprobar una promesa sobre el futuro?</1>"}
+{"k": "1d7fcf58d4b4f6d7", "es": "<1>¿Todo rumor entre fans entra en la cuenta?</1>"}
+{"k": "8927c0ae45e9d2c0", "es": "<1>¿Qué es la anticipación hipercuratorial?</1>"}
+{"k": "0f2b386a0824c5bb", "es": "<1>¿Por qué le interesa al régimen?</1>"}
+{"k": "131cf8b271aece04", "es": "<1>¿Hasta dónde alcanza el control?</1>"}
+{"k": "cacfb370af69302f", "es": "<1>En las situaciones</1>"}
+{"k": "9125b2cf688199d5", "es": "<1>¿Dónde estudiarlo a fondo?</1>"}
+{"k": "eb162fecaab29c10", "es": "<1>Anticipación hipercuratorial</1>"}
+{"k": "0f9920b8782c583c", "es": "<1>Función en el régimen</1>"}
+{"k": "7a10511fe81e2cbd", "es": "<1>Lo que no es</1>"}
+{"k": "3a727f554aad444f", "es": "<1>Dónde vive en la tesis</1>"}
+{"k": "038a06b804e784f2", "es": "<1>En las tres lecturas</1>"}
+{"k": "43596e36d48b9efd", "es": "<1>En las plataformas</1>"}
+{"k": "fd04249a18f39c77", "es": "El vocabulario"}
+{"k": "c25269edbf644245", "es": "<1>Anticipación hipercuratorial</1>"}
+{"k": "b43f88de7509eae5", "es": "Cuando la plataforma vende el futuro antes de entregar el presente."}
+{"k": "c3ac70215dbeb941", "es": "Sala de espera con personas que miran la luz que se filtra por debajo de una puerta cerrada, regulada por una mano que también mueve el reloj."}
+{"k": "39371aa2d0b253ee", "es": "Abre el modo Doctrina"}
+{"k": "c639d4f83896c1b1", "es": "arquitectura · el concepto en el texto íntegro"}
+{"k": "3913b29dcb919f89", "es": "versión · el contenido sigue en revisión por el autor"}
+{"k": "1ca909536367c20e", "es": "ancla · secciones de la tesis, con enlace al texto"}
+{"k": "f450ec5d7d26d779", "es": "Anticipación hipercuratorial designa una técnica económico-semiológica por la cual la plataforma produce futuro consumible por curaduría continua, definiendo lo que vendrá, lo que desaparecerá, lo que retornará y lo que será elevado al estatuto de \"evento\"."}
+{"k": "f1b952bd384ac760", "es": "Atlas Lex Plataformae"}
+{"k": "14f018e2dcf8807a", "es": "Auditabilidad abierta · Conceptos · Lex Plataformae"}
+{"k": "7395e8e010c2a69f", "es": "<1>¿Se puede comprobar lo que cambió?</1><2>Auditabilidad abierta</2>"}
+{"k": "7da7c4d0c5a18986", "es": "Un ítem fue alterado, una regla cambió, una cuenta fue sancionada. La mayoría de las veces, quien usa el servicio no tiene cómo saber qué pasó, cuándo, por qué y con qué efecto. La plataforma sí lo sabe."}
+{"k": "ead2502e7ffaaaf3", "es": "Ella controla el diseño del entorno, los criterios de los cambios, los registros del sistema, el momento en que cada cosa cambia e incluso los medios por los que vas a percibir el cambio. Por eso no tiene solo el poder de cambiar. Tiene también el poder de contar sola la historia de lo que pasó. Te quedas con su versión, y la impugnación se vuelve palabra contra palabra."}
+{"k": "01caad0f4f29837f", "es": "La auditabilidad abierta nace, así, como respuesta directa a la opacidad funcional típica de los OIC.<1>p. 636</1>"}
+{"k": "180b78e6395edf75", "es": "Si el proveedor controla la arquitectura, los criterios de alteración, los logs relevantes, la temporalidad del cambio y los propios medios por los cuales la modificación será percibida, concentra no solo poder de reconfiguración, sino también poder de narrar unilateralmente lo que ocurrió.<1>p. 636</1>"}
+{"k": "5e2069825b4d4cf7", "es": "con asimetrías estructurales de impugnación y de prueba<1>p. 393</1>"}
+{"k": "bec5c0405704977e", "es": "<1>Auditabilidad abierta</1>"}
+{"k": "3ffa5989c1da071f", "es": "Auditar es comprobar, y el concepto describe un estándar de transparencia que sirve para algo. Es la exigencia de condiciones mínimas para que jueces, peritos, órganos de defensa del consumidor y, en cierta medida, el propio consumidor puedan reconstruir la historia de lo que pasó. Esa historia une lo que se prometió, lo que cambió, la sanción aplicada, el efecto sobre el uso y la justificación que dio la empresa. Vale la pena entender de dónde viene. No es una ley nueva con nombre propio, ni un derecho que surgió de la nada. Es un desdoblamiento de deberes que la ley del consumidor ya tiene, como el deber de informar, la buena fe y la facilitación de la defensa del consumidor. Sirve para que la información no cumpla su función solo en el papel, escondida en documentos enormes, avisos e historiales de actualización que nadie logra encontrar ni relacionar con lo que pasó."}
+{"k": "0e0a5b0f1c4ca0dd", "es": "Auditabilidad abierta significa la existencia de condiciones mínimas de verificabilidad sobre aspectos relevantes del suministro, de modo que los órganos de tutela, el Poder Judicial, los peritos y, en cierta medida, los propios consumidores puedan reconstruir la relación entre promesa, alteración, sanción, impacto funcional y justificación presentada por el proveedor.<1>p. 727</1>"}
+{"k": "b17cf2960700e27b", "es": "No es abrirlo todo, es abrir lo suficiente. <1>Ilustración conceptual hecha con IA.</1>"}
+{"k": "ae5cf3559e202398", "es": "¿Y si solo un conductor tuviera las cámaras?"}
+{"k": "7cdbe7c0f0d556ec", "es": "¿Quién cuenta la historia de un accidente de tránsito? Si solo uno de los conductores tuviera acceso a las cámaras, a las marcas en el asfalto y a los registros del auto, su versión sería la única que se podría probar."}
+{"k": "4bc5708a025bee58", "es": "En una plataforma es así por defecto. Quien controla el diseño, los criterios, los registros y el momento del cambio controla también la versión de lo que pasó. Sin rastros mínimos, solo existe el relato de un lado. La auditabilidad abierta es lo que le devuelve a la historia más de un testigo."}
+{"k": "181be705097dca2a", "es": "<1>Fragmento ya citado arriba</1><2>p. 636</2>"}
+{"k": "179c4f9fce5db5c3", "es": "Recoloca el conflicto en un terreno reconstruible e impide que la falta de acceso a los elementos de prueba se convierta en imposibilidad práctica de tutela<1>p. 642</1>"}
+{"k": "79b38759f9a0e1bc", "es": "¿Qué necesita quedar a tu alcance?"}
+{"k": "34142857ddc11fe6", "es": "Lo que necesita quedar al alcance es fácil de decir. Qué cambió, cuándo cambió, por qué cambió, qué efecto tuvo el cambio y qué registros permiten reconstruir el caso."}
+{"k": "2e44d65ac76c5075", "es": "No se pide el secreto de la empresa ni el código del juego. Se pide un mínimo demostrable, suficiente para ver si hubo un cambio relevante, relacionarlo con lo que se prometió y comprobar si tuvo justificación y si respetó la previsibilidad, la proporción y la oportunidad de impugnar. En un conflicto, hay instrumentos para llegar a ese mínimo, como órdenes para conservar y mostrar registros, peritajes en puntos delimitados y, según el caso, presunciones en su contra."}
+{"k": "07b4ef68f5a43834", "es": "Lo que se necesita es inteligibilidad suficiente para identificar la ocurrencia de una alteración relevante, relacionarla con el disfrute prometido, verificar si hubo justificación compatible con el régimen jurídico y determinar si la sanción, el cambio o la modulación respetaron estándares mínimos de previsibilidad, proporcionalidad e impugnabilidad.<1>p. 728</1>"}
+{"k": "a1be70dbc41ddbe8", "es": "La consecuencia institucional incluye órdenes de preservación y exhibición de registros, peritaje delimitado, presunciones desfavorables al proveedor<1>p. 745</1>"}
+{"k": "d704f564d36f3dce", "es": "¿Quién tiene los registros de un conflicto?"}
+{"k": "fa11b754e795d5cd", "es": "En un conflicto sobre un ítem o una cuenta, casi todo lo que muestra lo que pasó queda en manos del proveedor. Los registros del sistema, los rastros de pantalla, el historial de cambios, los criterios de sanción y las conversaciones internas del soporte están del otro lado."}
+{"k": "1476f1dadcd096c5", "es": "Esa es la situación normal en estos conflictos, y no una excepción. Quien controla esos vestigios controla, en buena parte, lo que se puede reconstruir después. Es exactamente esa concentración la que la auditabilidad abierta busca equilibrar."}
+{"k": "0469b45b6e78bb1b", "es": "¿Qué pasa a poder impugnarse?"}
+{"k": "9e3743c501d1888a", "es": "Con eso, lo que se decide dentro de sistemas cerrados pasa a poder impugnarse. Y otro concepto depende directamente de este, la equivalencia de valor funcional. Si no logras reconstruir qué cambió, en qué medida, por qué motivo y cuándo, no puedes mostrar que perdiste la equivalencia de lo que compraste."}
+{"k": "132aacaf17e45d15", "es": "[...] incluso en lo que respecta a reglas de acceso, modulaciones de entrega y mecanismos de sanción, de modo que se vuelva impugnable lo que producen sistemas opacos<1>p. 393</1>"}
+{"k": "2c0e5eb9f3ea0def", "es": "Sin auditabilidad, la equivalencia funcional es difícil de demostrar, porque el consumidor no logra reconstruir qué se alteró, en qué extensión, con qué motivación y en qué momento.<1>p. 638</1>"}
+{"k": "201ef376719e7637", "es": "¿Hace falta abrir el código del juego?"}
+{"k": "c260fefadab22ec5", "es": "No es abrir el código del programa, ni exponer toda la tecnología de la empresa, ni acabar con los secretos comerciales. No es transparencia total. Es transparencia suficiente, verificabilidad mínima."}
+{"k": "cc0ab5d6eed76de1", "es": "Y no vale para cualquier ajuste pequeño, cambio solo de apariencia u oscilación sin importancia. El deber empieza cuando la alteración, la sanción o el cambio de regla afecta de modo relevante lo que usas, tu permanencia o tu oportunidad de probar e impugnar."}
+{"k": "a95aecf1248c3632", "es": "La expresión no designa apertura irrestricta del código fuente, exposición íntegra de la arquitectura tecnológica ni renuncia generalizada a los secretos empresariales.<1>p. 727</1>"}
+{"k": "4c273e4e4176677d", "es": "No transparencia total, sino transparencia suficiente. No revelación absoluta, sino verificabilidad mínima.<1>p. 728</1>"}
+{"k": "04cb6a91ee08f9ce", "es": "<1>Fragmento ya citado arriba</1><2>p. 641</2>"}
+{"k": "abba5ecaa5683f2c", "es": "<1>Fragmento ya citado arriba</1><2>p. 648</2>"}
+{"k": "2c3845e01577d9e6", "es": "<1>Fragmento ya citado arriba</1><2>p. 642</2>"}
+{"k": "1480192abc91c29e", "es": "<1>Fragmento ya citado arriba</1><2>p. 642</2>"}
+{"k": "33748e1b591942bf", "es": "<1>¿Y si tu skin cambia mañana?</1>"}
+{"k": "3a94423f4bfe503c", "es": "¿Cuánta transparencia es suficiente, y quién lo decide?"}
+{"k": "6dba7a83f6597ac0", "es": "¿Qué exige la auditabilidad abierta?"}
+{"k": "9b1f96c0374c4496", "es": "Exige condiciones mínimas de verificabilidad sobre aspectos relevantes del suministro. Los órganos de tutela, el Poder Judicial, los peritos y, en cierta medida, los propios consumidores necesitan poder reconstruir la relación entre promesa, alteración, sanción, impacto funcional y justificación del proveedor."}
+{"k": "d421fcadd9e845bc", "es": "<1>Fragmento ya citado arriba</1><2>p. 727</2>"}
+{"k": "96a0959594b2266b", "es": "¿A qué problema responde?"}
+{"k": "53145c3d7f34a61f", "es": "Responde a la opacidad funcional típica de los objetos inmateriales de consumo. Ella y la equivalencia funcional operan sobre el régimen de disfrute concretamente gobernado, y no sobre un objeto tomado en abstracto."}
+{"k": "1510fe344961b967", "es": "<1>Fragmento ya citado arriba</1><2>p. 636</2>"}
+{"k": "5cde439c693d900b", "es": "Por eso, en los OIC, la auditabilidad abierta y la equivalencia funcional no operan sobre un objeto tomado en abstracción, sino sobre el régimen de disfrute concretamente gobernado.<1>p. 663</1>"}
+{"k": "d5fa645828e8a8a6", "es": "¿Qué no exige?"}
+{"k": "fa236754000ab5e4", "es": "No exige apertura irrestricta del código fuente, exposición íntegra de la arquitectura tecnológica ni renuncia general a los secretos empresariales. El estándar es de suficiencia."}
+{"k": "2ca423f109b9ab84", "es": "<1>Fragmento ya citado arriba</1><2>p. 727</2>"}
+{"k": "257bf12a9670eace", "es": "Los bloques siguen el enunciado del 7.1.1 al que corresponde cada uno. Las demás situaciones también operan con el concepto."}
+{"k": "6661167671d4a8f5", "es": "<1>Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "4f146c3a706ac9e7", "es": "<1>Directrices de control de arquitectura y gobernanza</1> <2>segunda y novena directrices</2>"}
+{"k": "394101185f837f9a", "es": "En el capítulo <1>La auditabilidad abierta</1>, en el camino del jurista."}
+{"k": "82ae5e5e78c5a95b", "es": "Auditabilidad abierta"}
+{"k": "6ee36b1be008aec1", "es": "Controla la alteración<1>p. 800</1>. Criterio de legitimidad."}
+{"k": "f208d2e5bf5ff5d3", "es": "<1>Camino del consumidor</1><2>criterio operativo de verificación y recomposición</2>"}
+{"k": "7cca0368df4c131e", "es": "<1>Camino del juzgador</1><2>criterio de verificación, contención e imputación</2>"}
+{"k": "a82df9b85901ae7c", "es": "<1>Camino del régimen</1><2>controla las alteraciones</2>"}
+{"k": "22ace81756e3b335", "es": "<1>De los OIC de funcionalidad cognitiva y régimen de información</1> <2>1×</2>"}
+{"k": "4809f6e9d4964771", "es": "<1>De los OIC de infraestructura e intermediación</1> <2>2×</2>"}
+{"k": "21cff058477cd3a5", "es": "<1>De los OIC de productividad bajo la gig economy</1> <2>1×</2>"}
+{"k": "198b61a66738b5ec", "es": "<1>De la competencia bajo la Lex Plataformae</1> <2>1×</2>"}
+{"k": "9f7483642f669ff1", "es": "<1>De la tutela colectiva bajo auditabilidad abierta</1> <2>2×</2>"}
+{"k": "5922ac36cec6a262", "es": "<1>Anticipación hipercuratorial</1>"}
+{"k": "66514c03dfb3752a", "es": "<1><2>La aplicación dice que solo entran adultos. ¿Quién comprueba la edad de quienes están ahí?</2><3><4>Caso comentado, la verificación de edad en la aplicación de citas</4>. La confianza producida por el diseño, la frecuencia de la verificación como elección de arquitectura y el riesgo que el proveedor organiza.</3></1>"}
+{"k": "c630fce56772e466", "es": "<1>¿Y si solo un conductor tuviera las cámaras?</1>"}
+{"k": "37f58860c3e1eef1", "es": "<1>¿Qué necesita quedar a tu alcance?</1>"}
+{"k": "078ac192864a3f3f", "es": "<1>¿Quién tiene los registros de un conflicto?</1>"}
+{"k": "9c43c5f650deba6e", "es": "<1>¿Qué pasa a poder impugnarse?</1>"}
+{"k": "c1eeb1b2e576024e", "es": "<1>¿Hace falta abrir el código del juego?</1>"}
+{"k": "18a17f0cf7725b0a", "es": "<1>¿Qué exige la auditabilidad abierta?</1>"}
+{"k": "b0b3c9bbf75ec572", "es": "<1>¿A qué problema responde?</1>"}
+{"k": "889faff5eb9084aa", "es": "<1>¿Qué no exige?</1>"}
+{"k": "3c3fe3235925b464", "es": "<1>Auditabilidad abierta</1>"}
+{"k": "e8b415509fab52d9", "es": "<1>Auditabilidad abierta</1>"}
+{"k": "e3a9bd1038ac8008", "es": "El deber de dejar verificable qué cambió, por qué cambió y con qué efecto, sin exigir que la empresa abra todos sus secretos."}
+{"k": "5e93bfad4f132dd3", "es": "Caja negra con una pequeña ventana por donde algunas personas ven los engranajes, con un libro de registro abierto al lado."}
+{"k": "5b07ab0fca7f4965", "es": "Auditabilidad abierta significa la existencia de condiciones mínimas de verificabilidad sobre aspectos relevantes del suministro, de modo que los órganos de tutela, el Poder Judicial, los peritos y, en cierta medida, los propios consumidores puedan reconstruir la relación entre promesa, alteración, sanción, impacto funcional y justificación presentada por el proveedor."}
+{"k": "2331c79ea4848edf", "es": "Cautiverio identitario · Conceptos · Lex Plataformae"}
+{"k": "474fe1ff185c41e5", "es": "Concepto derivado<1> · junto a los nueve</1>"}
+{"k": "aba6cec54dc2b375", "es": "Cautiverio identitario"}
+{"k": "d3eedef65a0cb736", "es": "La explicación en palabras simples está en el camino de la skin, en <1>¿Por qué irse cuesta más que dinero?</1>"}
+{"k": "4d1342d4b4c89aff", "es": "Es la modalidad de dependencia en la que el costo de salir no se reduce al patrimonio, porque implica pérdida de reconocimiento, de reputación y de continuidad narrativa, registradas en desempeño, acervos, historiales y señales de distinción producidos dentro del entorno. La dependencia es institucional y semiótica, y no psicológica en el sentido individualizante. Deriva de un régimen de visibilidad y de sanción que define lo que vale, lo que pertenece y lo que progresa, y cómo todo eso puede ser rebajado o borrado."}
+{"k": "fa8eac14c5b686a6", "es": "En el plano del consumo, el concepto no crea un bien nuevo. Vuelve controlable una forma específica de pérdida."}
+{"k": "580259a9211d4899", "es": "En el capítulo <1>La vulnerabilidad semiótica</1>, en el camino del jurista."}
+{"k": "c6a33b537a604b2f", "es": "Dónde usa el nombre el texto íntegro"}
+{"k": "bfdae1aacb902295", "es": "<1>2.6 De las epígrafes como registro sintomático y recurso hermenéutico</1> <2>1×</2>"}
+{"k": "a72832b4bccfe66d", "es": "<1>3.2.3 Extracción de valor, escasez artificial y el consumidor como exterior incorporado</1> <2>3×</2>"}
+{"k": "b23dd3dbd4e1fbe1", "es": "<1>3.2.6 Regímenes de valor, producción de sentido y economía de la atención en las plataformas</1> <2>1×</2>"}
+{"k": "11924019a4857868", "es": "<1>4.2 Dominación informacional, poder privado y subjetividad</1> <2>1×</2>"}
+{"k": "38065159d4f64cc4", "es": "<1>4.2.3 Psicopolítica, autoexplotación y cautiverio identitario</1> <2>4×</2>"}
+{"k": "0446c6b2b974e781", "es": "<1>5.1.4 De la integridad personal, identidad simbólica y ciudadanía digital</1> <2>3×</2>"}
+{"k": "cd262a31662b75b4", "es": "<1>Los nueve conceptos</1>"}
+{"k": "e27bce28e045a173", "es": "<1>Qué es</1>"}
+{"k": "d240d468aa334647", "es": "<1>Dónde usa el nombre el texto íntegro</1>"}
+{"k": "7647b75af285453a", "es": "Los otros nueve derivados"}
+{"k": "322e409fc4d6ad79", "es": "<1><2>Consentimiento viciado por sentido</2></1>"}
+{"k": "b817d8757721d372", "es": "<1><2>Consumidor-ciudadano</2></1>"}
+{"k": "f2e2c785e924e21f", "es": "<1><2>Continuidad biográfica</2></1>"}
+{"k": "564a3817c66fe464", "es": "<1><2>Corrección de régimen</2></1>"}
+{"k": "03d26a8fffd423e8", "es": "<1><2>Daño-arquitectura</2></1>"}
+{"k": "ec5c3d70483b3d34", "es": "<1><2>Publicidad engañosa por arquitectura</2></1>"}
+{"k": "22891980d4b24525", "es": "<1><2>Recomposición funcional</2></1>"}
+{"k": "2620c5fd639f16cc", "es": "<1><2>Teleología arquitectural</2></1>"}
+{"k": "8d84280e1b062a13", "es": "<1><2>Transparencia performativa</2></1>"}
+{"k": "d996855db47a4fef", "es": "El miedo a perder lo acumulado, a ver su identidad digital desvalorizada o borrada, se vuelve instrumento de disciplina, consolidando una forma de…"}
+{"k": "0906877cc6b4fbe6", "es": "conteo mecánico del nombre en el cuerpo y en las notas"}
+{"k": "4ec27a02344b2b1a", "es": "El miedo a perder lo acumulado, a ver su identidad digital desvalorizada o borrada, se vuelve instrumento de disciplina, consolidando una forma de cautiverio existencial que se suma al cautiverio económico ya descrito. Ese efecto puede nombrarse, con precisión operativa, como cautiverio identitario, entendido como modalidad de dependencia en la que el costo de salida no se reduce al plano patrimonial, sino que implica pérdida de reconocimiento, de reputación y de continuidad narrativa objetivada en registros públicos de desempeño, acervos, historiales y señales de distinción producidos en el interior del ecosistema."}
+{"k": "620fa14a237d1bd8", "es": "Consentimiento viciado por sentido · Conceptos · Lex Plataformae"}
+{"k": "b591466c5e3df1cb", "es": "Consentimiento viciado por sentido"}
+{"k": "7b1594ef5c4aa050", "es": "La explicación en palabras simples está en el camino de la skin, en <1>¿De verdad aceptaste lo que pulsaste?</1>"}
+{"k": "f9eea33dcf02dcc0", "es": "Es el vicio que no se reduce a un error fáctico puntual, como confundir un precio o un plazo. El consumidor adhiere dentro de un marco de lenguaje que lo deja fuera del centro de inteligibilidad de la relación. Las condiciones comunicacionales del suministro producen, de forma estructural, la incapacidad de decodificar, comparar y anticipar consecuencias relevantes."}
+{"k": "c09ababc33c0c04f", "es": "<1>6.2.4.2 Del lenguaje, código y consentimiento viciado por sentido</1> <2>1×</2>"}
+{"k": "c5f5117f067cc5a7", "es": "<1><2>Cautiverio identitario</2></1>"}
+{"k": "651e5e29dd146f41", "es": "El consumidor no se equivoca solo en un dato. Adhiere dentro de un marco de lenguaje que ya lo coloca fuera del centro de inteligibilidad de la relación. Es en ese…"}
+{"k": "4937da9b16054c9b", "es": "El consumidor no se equivoca solo en un dato. Adhiere dentro de un marco de lenguaje que ya lo coloca fuera del centro de inteligibilidad de la relación. Es en ese punto donde se puede hablar de consentimiento viciado por sentido. No se trata de un error fáctico puntual, como confundir un precio o un plazo aislado."}
+{"k": "c763c24aa98bbb59", "es": "Consumidor-ciudadano · Conceptos · Lex Plataformae"}
+{"k": "d907a941b502c265", "es": "Consumidor-ciudadano"}
+{"k": "71bb490308a6403d", "es": "La explicación en palabras simples está en el camino de la skin, en <1>¿Eres solo cliente ahí dentro?</1>"}
+{"k": "070c75b186b3fc42", "es": "Es consumidor porque hay adquisición y expectativa legítima de disfrute. Es ciudadano en un sentido analítico, porque su presencia en el entorno depende de condiciones de pertenencia y de continuidad fijadas por una gobernanza privada. La palabra no trata de nacionalidad, soberanía o estatuto constitucional. Trata de las condiciones prácticas de participación y permanencia en un entorno en el que la alteración unilateral de esas condiciones reconfigura el propio objeto disfrutado."}
+{"k": "aa1449043c79bce3", "es": "En el capítulo <1>La ley de la plataforma</1>, en el camino del jurista."}
+{"k": "46238b89129d7895", "es": "<1>4.2 Dominación informacional, poder privado y subjetividad</1> <2>2×</2>"}
+{"k": "dd4248d34bd3a76b", "es": "<1>4.2.4 Reglas privadas, enforcement y la gobernanza de la plataforma</1> <2>1×</2>"}
+{"k": "82b5a5736b9f454a", "es": "<1>4.2.5 El consumidor-ciudadano bajo la Lex Plataformae</1> <2>3×</2>"}
+{"k": "ce964eb1601ab748", "es": "Consumidor-ciudadano es el sujeto que adquiere OIC cuya utilidad se realiza como permanencia funcional en un ecosistema, y no como entrega aislada de un bien…"}
+{"k": "987be31ab577220b", "es": "Consumidor-ciudadano es el sujeto que adquiere OIC cuya utilidad se realiza como permanencia funcional en un ecosistema, y no como entrega aislada de un bien transferido."}
+{"k": "2e406bb25dca5509", "es": "Continuidad biográfica · Conceptos · Lex Plataformae"}
+{"k": "25e1bfa9577842b4", "es": "Continuidad biográfica"}
+{"k": "2f0ca2f50ced509d", "es": "La explicación en palabras simples está en el camino de la skin, en <1>¿Qué pierdes cuando se borra la cuenta?</1>"}
+{"k": "6411ce32290bf1ca", "es": "Es la trayectoria construida en el entorno por elecciones reiteradas, desempeño, inversión de tiempo, adquisición, cooperación, señales de pertenencia y permanencia. Aun mediada por la ley de la plataforma, sigue siendo atribuible al consumidor. Cuando se pierde la cuenta, no se pierde solo un ítem aislado, sino la posición global de disfrute, el historial, el inventario y la inserción práctica en el entorno. La integridad del consumidor puede incluir la preservación de condiciones mínimas de esa continuidad, y no solo el reembolso de una compra frustrada."}
+{"k": "c40c8f278bc7cbb0", "es": "En el capítulo <1>Los bienes jurídicos protegidos</1>, en el camino del jurista."}
+{"k": "c40e61987632dd54", "es": "<1>5.1.4 De la integridad personal, identidad simbólica y ciudadanía digital</1> <2>2×</2>"}
+{"k": "eb3f9d41625010c1", "es": "<1>6.1.3 De la integridad personal, identidad simbólica y continuidad biográfica como bienes jurídicos de referencia</1> <2>12×</2>"}
+{"k": "8747a27ee2ef3c16", "es": "<1>6.2.2 De la doctrina de los bienes digitales y el régimen del Objeto Inmaterial de Consumo</1> <2>1×</2>"}
+{"k": "e7100d0c64d138a5", "es": "<1>6.4.1 Del ilícito de teleología abusiva: vicio de concepción y práctica abusiva</1> <2>1×</2>"}
+{"k": "02c63fc9ae64e7e3", "es": "<1>6.4.3 Del encuadramiento en vicios de calidad, cláusulas y prácticas abusivas</1> <2>1×</2>"}
+{"k": "946c874c84bfd4b3", "es": "<1>7.1.4 De la ciudadanía digital y límites al poder privado de plataforma</1> <2>1×</2>"}
+{"k": "0572858d54dc6d97", "es": "<1>8 Conclusión</1> <2>1×</2>"}
+{"k": "2f0a0947530d7c10", "es": "Es resultado biográfico producido por elecciones reiteradas, desempeño, inversión de tiempo, adquisición, cooperación, acumulación de señales de pertenencia y…"}
+{"k": "d8e99764929b4d16", "es": "Es resultado biográfico producido por elecciones reiteradas, desempeño, inversión de tiempo, adquisición, cooperación, acumulación de señales de pertenencia y permanencia en el ecosistema. Aunque esa construcción ocurra bajo mediación de la Lex Plataformae, sigue siendo atribuible al consumidor como expresión de continuidad biográfica en el interior del régimen de suministro."}
+{"k": "95d9668e264ebf1a", "es": "Daño-arquitectura · Conceptos · Lex Plataformae"}
+{"k": "b78b2fda5e189632", "es": "Daño-arquitectura"}
+{"k": "e79f58c0aca19e48", "es": "La explicación en palabras simples está en el camino de la skin, en <1>¿Y cuando mucha gente pierde de la misma manera?</1>"}
+{"k": "cf7645ff25139a3e", "es": "Es la lesión producida por el propio diseño del régimen de suministro. La unidad del problema no viene principalmente de la repetición de episodios, sino de la fuente lesiva común. Esa unidad funcional es lo que justifica el tratamiento institucional colectivo."}
+{"k": "4f0cbd821304929a", "es": "En el capítulo <1>La teleología abusiva y el ilícito de arquitectura</1>, en el camino del jurista."}
+{"k": "3d7f6c9c7f216e54", "es": "<1>7.2.5 De la tutela colectiva bajo auditabilidad abierta</1> <2>2×</2>"}
+{"k": "f01540e172e009f2", "es": "En entornos de plataforma, la fuente lesiva puede residir en el propio diseño del régimen de suministro, de modo que la unidad del problema no deriva…"}
+{"k": "0cf189d23275f726", "es": "En entornos de plataforma, la fuente lesiva puede residir en el propio diseño del régimen de suministro, de modo que la unidad del problema no deriva primariamente de la repetición empírica de episodios"}
+{"k": "567e3b35d31d30be", "es": "Equivalencia de valor funcional · Conceptos · Lex Plataformae"}
+{"k": "b065fb77e4b1e91b", "es": "<1>¿Y cuando una actualización te quita lo que compraste?</1><2>Equivalencia de valor funcional</2>"}
+{"k": "e5a756129031f9eb", "es": "Los servicios digitales cambian todo el tiempo, y eso es normal. Un juego necesita un motor gráfico nuevo, ajustes de equilibrio, compatibilidad con computadoras diferentes."}
+{"k": "122adc0d2978c29a", "es": "Pero a veces, después de una actualización, el ítem sigue ahí y ya no sirve para lo que servía. Perdió una función, perdió el lugar que ocupaba entre los otros jugadores o perdió el sentido que tenía para quien lo compró. Sigues con la cuenta, sigues viendo el ítem y sigues entrando al juego, y aun así perdiste lo principal."}
+{"k": "85ccd855bd485aae", "es": "Por eso, la equivalencia de valor funcional es criterio de estabilidad del programa de prestación, no exigencia de inmovilidad del objeto. Permite reconocer lo obvio sofisticado: los servicios digitales continuos cambian, pero no pueden cambiar de cualquier manera<1>p. 655</1>"}
+{"k": "6f756567d5b3a5a5", "es": "El consumidor no pierde solo \"una feature\"; pierde sustancia funcional de lo que compró<1>p. 672</1>"}
+{"k": "0f3e6ea3a63c1f2b", "es": "<1>Equivalencia de valor funcional</1>"}
+{"k": "981ab733bfdb446e", "es": "Es la prueba que pregunta si, después del cambio, el producto todavía cumple el mismo papel en tu experiencia. La prueba es exigente. No basta con que el ítem siga funcionando, ni con que mantenga los mismos números en algún atributo aislado. Lo que cuenta es el papel completo que tenía. Eso incluye la utilidad concreta en el juego, el lugar que ocupa entre los otros usuarios y, cuando eso importa para el derecho, lo que significa para quien lo tiene. Un ítem puede seguir en la cuenta y abrir normalmente, y aun así haber perdido aquello que justificó la compra."}
+{"k": "1934a05eda74258d", "es": "Igual por fuera, más liviano por dentro. <1>Ilustración conceptual hecha con IA.</1>"}
+{"k": "0067c21e547c9605", "es": "<1>Fragmento ya citado arriba</1><2>p. 729</2>"}
+{"k": "d26620a0ee07bb56", "es": "¿Pagar el semestre entero por medio curso?"}
+{"k": "f63bd2768390e570", "es": "Un curso que, a mitad del semestre, recorta la mitad de las clases y sigue cobrando el mismo precio hace lo que cualquier persona consideraría incorrecto. La ley del consumidor considera nula la cláusula que permite al proveedor cambiar por su cuenta el contenido o la calidad de lo que vende."}
+{"k": "f7666e3aafdba269", "es": "En las plataformas, el recorte rara vez viene con ese nombre. Aparece como menor alcance, desempeño rebajado de a poco, funciones que van desapareciendo, límites más estrictos o un uso que se vuelve más caro para rendir lo mismo. La etiqueta y el precio siguen iguales, mientras la entrega se encoge. La lógica es la misma del curso."}
+{"k": "65bd59bb74f49099", "es": "¿Cómo comparar el antes y el después?"}
+{"k": "651657a080964ffc", "es": "Para hacer la prueba, se compara el antes y el después. Se examinan las versiones que importan y se identifica el centro de la utilidad que fue afectado. Después, se evalúa el papel del objeto en la experiencia, mirando la utilidad, el lugar que ocupa entre los demás y, cuando importa, lo que significa."}
+{"k": "1639972331d0a57b", "es": "Algunas preguntas ayudan. ¿La actualización quitó una función importante? ¿Debilitó el ítem al punto de que perdiera la utilidad por la que pagaste? ¿Cambió la pantalla de una forma que desordena el uso de todos los días? ¿Redefinió reglas de modo que rebaja lo que se había prometido como equivalente? Si la respuesta es sí, la plataforma podía cambiar, pero debería haber preservado el valor de lo que tenías o abierto espacio para una recomposición. Y no necesitas probar que eres dueño pleno del ítem para reclamar por eso."}
+{"k": "74d787d6c8adb6af", "es": "¿Cuándo deja de ser mejora la actualización del celular?"}
+{"k": "ff05d8a9f759e4fd", "es": "Una actualización del celular puede, en nombre de la mejora, dejar el aparato lento o incompatible con aplicaciones, todavía dentro de la vida útil que se esperaba de él. Nadie serio dice que toda actualización sea ilegal."}
+{"k": "034f524de6838ec6", "es": "La cuestión es otra. Es saber si la actualización comprometió de modo relevante el uso, sin información adecuada, sin un consentimiento verdadero y sin una salida para quien resultó perjudicado. Con un ítem digital, la estructura es la misma."}
+{"k": "0d4e1ca409cefa3e", "es": "El ejemplo de actualizaciones que degradan accesibilidad y compatibilidad en software o firmware ayuda a visualizar la estructura del problema. En esos casos, nadie discute seriamente que toda actualización sea ilícita.<1>p. 655</1>"}
+{"k": "559c8c3d4030ca7f", "es": "Lo que se discute es si, con el pretexto de la mejora, la actualización compromete de modo relevante el uso, el desempeño o la compatibilidad de bienes todavía dentro de la durabilidad esperada, sin información adecuada, sin consentimiento efectivo y sin vías de mitigación<1>p. 655</1>"}
+{"k": "9336b6bb22773ed1", "es": "La estructura jurídica es la misma en los OIC<1>p. 655</1>"}
+{"k": "0ad1d90f11eb1c55", "es": "El ítem todavía existe, pero ¿es el mismo que compraste?"}
+{"k": "c78889f0553b6b3d", "es": "Un objeto puede seguir existiendo y, aun así, ya no ser aquello que se compró. Es esa pérdida la que la prueba vuelve visible."}
+{"k": "643e064e5288672b", "es": "Y cambia la conversación cuando la empresa dice que fue solo una actualización, un ajuste o una evolución del servicio. A partir de ahí, lo que importa es mostrar que lo esencial de lo que compraste se preservó, y no el tamaño de la complejidad técnica. Cuando la equivalencia se pierde, la primera respuesta es devolver la función, deshaciendo el cambio cuando se pueda, cambiándolo por algo equivalente o corrigiendo la forma de actualizar, y no solo pagar."}
+{"k": "1d3c775c06dc3e64", "es": "¿Entonces cambiar es ilegal?"}
+{"k": "6e8a6987572ac3ea", "es": "Cambiar no es ilegal. La prueba no congela el servicio ni exige que la versión nueva sea idéntica a la anterior. Los entornos digitales necesitan evolucionar, adaptarse y, muchas veces, reequilibrarse."}
+{"k": "67bfa50bb418243a", "es": "Lo que rechaza es el cambio usado para cargarte el costo de empeorar seriamente lo que compraste, sin una recomposición a la altura. Y, si el cambio es solo de apariencia y el valor simbólico no formaba parte del centro de lo que se vendió, por regla general queda fuera."}
+{"k": "4abe0b141317ad21", "es": "Eso no significa exigir identidad perfecta entre la versión anterior y la posterior, ni imponer el congelamiento del servicio. Los entornos digitales continuos presuponen evolución, adaptación y, en muchos casos, reequilibrio interno.<1>p. 730</1>"}
+{"k": "da9ccc62b66c1f02", "es": "<1>Fragmento ya citado arriba</1><2>p. 637</2>"}
+{"k": "cb418e7c1e9f051e", "es": "<1>Fragmento ya citado arriba</1><2>p. 635</2>"}
+{"k": "f382d90f88c80d03", "es": "<1>Fragmento ya citado arriba</1><2>p. 746</2>"}
+{"k": "cb30bbac7d1afd67", "es": "<1>Fragmento ya citado arriba</1><2>p. 730</2>"}
+{"k": "bc5be379deccae01", "es": "Y cuando la equivalencia se pierde, ¿qué debe pasar? ¿Que te devuelvan el dinero, o que te devuelvan lo que compraste?"}
+{"k": "c4ecd329b51a6c5a", "es": "¿Qué controla la equivalencia de valor funcional?"}
+{"k": "0a751e6c9a2f9ee4", "es": "Controla la licitud de las alteraciones unilaterales en servicios digitales continuos. Es el núcleo material de control de la mutabilidad y también orienta el remedio. Lo que se preserva es el papel que el objeto ejercía en la experiencia adquirida, considerados la utilidad concreta en el entorno, la inserción relacional en el uso y, cuando es jurídicamente relevante, la densidad identitaria o simbólica."}
+{"k": "9ee444dec807bb08", "es": "Sirve también para orientar remedios.<1>p. 731</1>"}
+{"k": "71f44bfa15a067ea", "es": "La equivalencia de valor funcional opera como criterio de licitud de las alteraciones unilaterales promovidas en servicios digitales continuos que administran Objetos Inmateriales de Consumo.<1>p. 648</1>"}
+{"k": "cd994b732f79258d", "es": "La equivalencia de valor funcional, por lo tanto, constituye el núcleo material de control de la mutabilidad en objetos inmateriales de consumo.<1>p. 731</1>"}
+{"k": "200a2bcda3a34dfe", "es": "¿Qué no prohíbe?"}
+{"k": "c812790a81dbae58", "es": "El cambio, por sí mismo, no es ilícito. El criterio no exige identidad perfecta entre la versión anterior y la posterior, ni el congelamiento del servicio. Es legítima la mutabilidad que preserva, en términos sustanciales, la función del objeto en la experiencia del consumidor."}
+{"k": "1c364c44fc326f21", "es": "Desde esa perspectiva, la mutabilidad jurídicamente legítima es aquella que preserva, en términos sustanciales, la función del objeto en la experiencia del consumidor. Eso no significa exigir identidad perfecta entre la versión anterior y la posterior, ni imponer el congelamiento del servicio.<1>p. 730</1>"}
+{"k": "422f91ea873734ef", "es": "<1>Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "a0a17c1175c878a3", "es": "En el capítulo <1>La equivalencia de valor funcional</1>, en el camino del jurista."}
+{"k": "ed31de2555a3dddc", "es": "Equivalencia de valor funcional"}
+{"k": "0fbba6a84b7f3a8e", "es": "Controla la alteración<1>p. 800</1>. También orienta el remedio<2>p. 731</2>."}
+{"k": "7e9632ca869513cc", "es": "<1>De los OIC de infraestructura e intermediación</1> <2>3×</2>"}
+{"k": "43a428cf5a026a35", "es": "<1>De la competencia bajo la Lex Plataformae</1> <2>2×</2>"}
+{"k": "a69fd2404c5191f1", "es": "<1><2>Compré la impresora. ¿Quién decide qué cartucho acepta?</2><3><4>Caso comentado, la impresora de HP</4>. El bloqueo de cartuchos por actualización, leído a través de la equivalencia de valor funcional y de la venta atada (venda casada) funcional.</3></1>"}
+{"k": "aae9ff3ac0ee41b9", "es": "<1>¿Pagar el semestre entero por medio curso?</1>"}
+{"k": "5829e82c46725b67", "es": "<1>¿Cómo comparar el antes y el después?</1>"}
+{"k": "54d4724e00903d4e", "es": "<1>¿Cuándo deja de ser mejora la actualización del celular?</1>"}
+{"k": "35e9fde37d549423", "es": "<1>El ítem todavía existe, pero ¿es el mismo que compraste?</1>"}
+{"k": "74600e80812e8558", "es": "<1>¿Entonces cambiar es ilegal?</1>"}
+{"k": "1f8b3e26925a846b", "es": "<1>¿Qué controla la equivalencia de valor funcional?</1>"}
+{"k": "0ee42b4d79cd2c8a", "es": "<1>¿Qué no prohíbe?</1>"}
+{"k": "871ba3ce644e09c9", "es": "<1>Equivalencia de valor funcional</1>"}
+{"k": "11964c4f59521792", "es": "<1>Equivalencia de valor funcional</1>"}
+{"k": "daf25426c6d63f1f", "es": "La plataforma puede cambiar, siempre que lo que compraste siga cumpliendo el papel que tenía en tu experiencia."}
+{"k": "ace7be6436d68066", "es": "Balanza con dos piezas de armadura iguales, en la que el platillo de la pieza de después sube porque pesa menos."}
+{"k": "b386ea125bc2856b", "es": "Lo que importa es la preservación sustancial del papel ejercido por el objeto en la experiencia adquirida, considerando su utilidad concreta en el ecosistema, su inserción relacional en el entorno de uso y, cuando es jurídicamente relevante, su densidad identitaria o simbólica."}
+{"k": "e94663803b853b48", "es": "Haz de disfrute gobernado · Conceptos · Lex Plataformae"}
+{"k": "01f363bacee75d8f", "es": "<1>¿Qué compraste exactamente?</1><2>Haz de disfrute gobernado</2>"}
+{"k": "9a7925230022d9b2", "es": "Un ítem en un juego no es solo una imagen. Sirve para algo en las partidas, aparece ante los otros jugadores, cuenta para tu reputación y dice algo sobre quién eres en ese lugar. Una skin rara, por ejemplo, es bonita, pero también muestra hace cuánto tiempo juegas y a qué grupo perteneces."}
+{"k": "acb0d1b8c5f412f3", "es": "Todo eso junto es lo que compraste. Y cada una de esas partes depende de reglas que la plataforma ajusta con el tiempo. Son reglas sobre lo que queda visible, en qué orden aparecen las cosas, qué señales cuentan como logro y qué le pasa a quien rompe una regla."}
+{"k": "6934f4a0b3115f9b", "es": "A partir de ese operador, el objeto puede describirse como haz de funcionalidades y significaciones administradas a lo largo de la relación, acoplado a permisos y límites de uso, a regímenes de visibilidad y ordenación, a métricas y señales de reconocimiento, y a mecanismos de curaduría y enforcement ejecutados por diseño.<1>p. 426</1>"}
+{"k": "c0dc7cb8f05439fd", "es": "<1>Haz de disfrute gobernado</1>"}
+{"k": "d6ace10d0f5d302c", "es": "Un haz es un conjunto de hilos atados juntos, y disfrute es el uso y el provecho que sacas de algo. El nombre describe el conjunto de usos, de señales y de posiciones que ofrece un producto de este tipo, todos administrados por la plataforma mientras dure la relación. El haz va pegado al OIC, que es el nombre jurídico de lo que compraste, y ese producto es, él mismo, un haz de disfrute sostenido en el tiempo. Por eso, de las cuatro preguntas que muestran si un caso es de este tipo, la primera es qué haz se prometió."}
+{"k": "e3890a67cd298e99", "es": "[...] la definición del Objeto Inmaterial de Consumo como haz de disfrute sostenido en el tiempo [...]<1>p. 394</1>"}
+{"k": "41db2c5c0ae150de", "es": "El primer campo cubierto por los criterios es el objeto prometido, entendido como haz de disfrute.<1>p. 428</1>"}
+{"k": "7cc9e1da65587f9a", "es": "Cada hilo de lo que compraste pasa por arriba, por la mano de otro. <1>Ilustración conceptual hecha con IA.</1>"}
+{"k": "4caca10bb1b72b30", "es": "<1>Fragmento ya citado arriba</1><2>p. 426</2>"}
+{"k": "27383a029a6f1891", "es": "¿El valor del haz queda guardado o corre?"}
+{"k": "8a80102c67aa613c", "es": "El dinero guardado en un cajón es stock. Queda ahí, quieto, y mañana sigue siendo dinero. El agua que corre por una tubería es flujo, porque solo llega a la llave mientras alguien mantiene la red funcionando."}
+{"k": "8151adf731cd4480", "es": "El valor del haz es como el agua. No queda guardado en un rincón solo tuyo. Existe mientras corre, con servidores encendidos, conexión y un entorno mantenido todos los días. Si el servicio se cae, el ítem sigue en la cuenta, pero en ese momento no sirve para nada, porque el lugar donde funciona se detuvo."}
+{"k": "14bb0760aae45d81", "es": "¿Cuáles son los hilos del haz?"}
+{"k": "4ebdc08d88ecce37", "es": "El haz tiene varios hilos, y vale la pena mirarlos uno por uno. Están los permisos y los límites de uso, que dicen lo que puedes hacer. Está lo que queda visible y en qué orden, que decide lo que ven los demás. Están las métricas y las señales de reconocimiento, como nivel, rareza e insignia. Y están la curaduría y las sanciones, aplicadas por el propio diseño del entorno."}
+{"k": "cc5e96bca18af64f", "es": "Un cambio en un solo hilo puede afectar el centro de lo que compraste. El acceso sigue, la cuenta sigue, el nombre del ítem sigue, y aun así lo que tenías puede haber sido vaciado. Por eso no basta con mirar solo si el ítem todavía está ahí."}
+{"k": "744206ebbd120357", "es": "Exige identificar qué funciones centrales organizan la expectativa legítima de disfrute y, en consecuencia, delimitar qué alteraciones pueden alcanzar el núcleo del objeto aun cuando se preserve la continuidad formal del acceso<1>p. 428</1>"}
+{"k": "c3aa46c20ecebb1e", "es": "¿Qué necesita una skin del juego para funcionar?"}
+{"k": "041aa97b452e937f", "es": "Muchas skins van más allá de una imagen pegada al personaje, y algunas cambian de forma durante la propia partida, con transformaciones, efectos y animaciones. Eso solo ocurre si el juego sigue siendo capaz de dibujar modelos, efectos, animaciones y pantallas, que se rehacen en cada actualización."}
+{"k": "32e691a079b50595", "es": "El aspecto, la lectura que los demás hacen de él y la transformación vuelven a ocurrir en cada partida, como un desempeño repetido. Por eso lo que compraste no fue un archivo quieto. Fue una posición de uso que solo se realiza mientras el entorno sigue funcionando de cierta manera."}
+{"k": "d72834ef57be08b8", "es": "Es lo que ocurre con las skins, en especial con aquellas estructuradas como modelos evolutivos que cambian de forma durante la propia partida.<1>p. 439</1>"}
+{"k": "8c0d73a0f6c9b345", "es": "¿Se puede perder lo que pagaste sin perder el ítem?"}
+{"k": "afc7d3487d472942", "es": "Como el valor del haz corre y no queda guardado, perder una parte de él puede ser perder lo que pagaste, aunque el ítem siga en la cuenta."}
+{"k": "66b59221485bbe3d", "es": "Un objeto puede seguir existiendo y, aun así, ya no ser aquello que se compró. Ver el haz es lo que permite notar esa pérdida y separar, con criterio, el cambio normal del empeoramiento que importa para el derecho, incluso cuando el acceso sigue en pie."}
+{"k": "694bb2c72fc73089", "es": "<1>Fragmento ya citado arriba</1><2>p. 409</2>"}
+{"k": "bf712bcdb33f32f1", "es": "Estabiliza una gramática para identificar el núcleo del haz de disfrute prometido y distinguir, por criterios controlables, entre modulaciones ordinarias del régimen y degradaciones significativas jurídicamente relevantes, incluso cuando el acceso nominal persiste.<1>p. 426</1>"}
+{"k": "6eceb84aa204c0c6", "es": "¿Una lista de funciones en el anuncio ya forma un haz?"}
+{"k": "b6f614f3d1e01a02", "es": "Una lista bonita de funciones en un anuncio no forma un haz. El haz es lo que de verdad se prometió y se usó, y no lo que aparece en un eslogan."}
+{"k": "09086d5e8b1a0550", "es": "Tampoco toda oscilación del servicio es pérdida. Las actualizaciones, los ajustes de pantalla, las medidas contra las trampas, la moderación común y las inestabilidades pasajeras forman parte de la vida del juego. Lo que importa es el empeoramiento serio y duradero del centro del haz."}
+{"k": "150802c9c888b2fd", "es": "El cuarto límite abarca variaciones ordinarias del ecosistema que no configuran degradación relevante y persistente del haz, como actualizaciones, ajustes de interfaz, medidas antiabuso, moderación regular e inestabilidades puntuales.<1>p. 434</1>"}
+{"k": "f28d3674f1959fa8", "es": "La fuerza del criterio aparece con nitidez en hipótesis como remociones de funcionalidades relevantes, nerfs que vacían la utilidad adquirida<1>p. 637</1>"}
+{"k": "e6295cbae12eed38", "es": "<1>Fragmento ya citado arriba</1><2>p. 635</2>"}
+{"k": "61336edc36a078f0", "es": "<1>¿Qué compraste, al fin y al cabo?</1>"}
+{"k": "84e88546e0550a3e", "es": "Si el valor está en el flujo, ¿quién decide cuándo cambia el flujo?"}
+{"k": "b4d9d7d606d042c2", "es": "¿Qué compone el haz?"}
+{"k": "c7ba7f8015177c2d", "es": "El OIC se describe como haz, funcional y semiótico. Es el conjunto de funcionalidades y significaciones administradas a lo largo de la relación, ligado a permisos y límites de uso, a regímenes de visibilidad y ordenación, a métricas y señales de reconocimiento y a mecanismos de curaduría y enforcement ejecutados por diseño. Las posiciones que lo integran son accesibles mediante un identificador institucional y una infraestructura que estabiliza lo que es visible, utilizable y reconocible."}
+{"k": "7679db96207ff16a", "es": "El haz de disfrute aparece, entonces, como colección de posiciones accesibles mediante un identificador institucional y una infraestructura que estabiliza lo que es visible, utilizable y reconocible en el ecosistema.<1>p. 408-409</1>"}
+{"k": "402a9ac5b1a7bc3d", "es": "<1>Fragmento ya citado arriba</1><2>p. 394</2>"}
+{"k": "2e910375b525d92c", "es": "El OIC le da forma jurídica al haz"}
+{"k": "184216d247ae136e", "es": "<1>Objeto Inmaterial de Consumo</1><2><3>p. 11</3></2>"}
+{"k": "bee962f00931734c", "es": "<1>Concreta el producto inmaterial del art. 3.º del CDC<2><3>1</3></2> y lleva el haz a la tutela</1>"}
+{"k": "347f23451811a0a1", "es": "<1>Haz de disfrute gobernado</1><2><3>p. 426</3></2>"}
+{"k": "6dcf78487ac25051", "es": "<1>Funcionalidades y significaciones administradas a lo largo de la relación</1>"}
+{"k": "56d8b489f761523e", "es": "Permisos y límites de uso"}
+{"k": "541d3fb985af115f", "es": "Regímenes de visibilidad y ordenación"}
+{"k": "60aab4e50c0ae5d3", "es": "Métricas y señales de reconocimiento"}
+{"k": "9ed124a8a5d35d2e", "es": "Curaduría y enforcement ejecutados por diseño"}
+{"k": "605e17cd48c73f11", "es": "La formulación organiza jurídicamente es del autor, agregado posterior del 05/11/2026. La tesis propone el OIC en cuanto haz de disfrute gobernado. <1><2>p. 11</2></1>"}
+{"k": "d48d0cb3afdce862", "es": "Para volver jurídicamente visible ese fenómeno, se propone la categoría de Objeto Inmaterial de Consumo (OIC) como concepto-infraestructura apto para concretar la noción de producto inmaterial prevista en el art. 3.º, § 1.º, del Código de Defensa del Consumidor<1><2>2</2></1> en cuanto haz de disfrute gobernado.<3>p. 11</3>"}
+{"k": "66d3d12c8497b305", "es": "¿Por qué importa el haz para la calificación?"}
+{"k": "8b808e510e881c08", "es": "Porque la utilidad solo se realiza bajo condiciones que el proveedor organiza de forma continua. El valor de uso no queda guardado, porque depende del flujo de suministro. Por eso el primer campo de los criterios del régimen es el objeto prometido, entendido como haz."}
+{"k": "f7f0e3e83d05fd67", "es": "[...] la identificación de un haz de utilidades inmateriales que solo se realiza bajo condiciones continuamente organizadas por el proveedor.<1>p. 717</1>"}
+{"k": "24621e3f7bc536c3", "es": "<1>Fragmento ya citado arriba</1><2>p. 428</2>"}
+{"k": "0235588bc9ee0efe", "es": "¿Qué no sirve como haz?"}
+{"k": "609f87c8f773128c", "es": "Las listas ornamentales de funcionalidades y los eslóganes publicitarios genéricos no bastan para demostrar el haz. También quedan fuera las variaciones ordinarias que no degradan el haz de forma relevante y persistente, como actualizaciones, ajustes de interfaz, medidas antiabuso, moderación regular e inestabilidades puntuales."}
+{"k": "b5dfb8303fbedd5e", "es": "<1>Fragmento ya citado arriba</1><2>p. 428</2>"}
+{"k": "51557681d20478c6", "es": "<1>Fragmento ya citado arriba</1><2>p. 434</2>"}
+{"k": "a969fd193f89bf81", "es": "<1>Cuando lo que se compró depende del entorno que administra la plataforma</1>"}
+{"k": "08a83361ec565cb5", "es": "En el capítulo <1>El Objeto Inmaterial de Consumo</1>, en el camino del jurista."}
+{"k": "d28412b77bf94b59", "es": "Haz de disfrute gobernado"}
+{"k": "aea8df3ea16ca928", "es": "<1>Versión 0.27</1><2>En par con Objeto Inmaterial de Consumo (OIC)</2>"}
+{"k": "70d9d865895cf51e", "es": "Aparece siempre junto al OIC. El OIC nombra la categoría jurídica. El haz nombra lo que ella contiene, el disfrute gobernado que constituye lo adquirido. <1>La propia tesis define uno por el otro, al hablar de la \"definición del Objeto Inmaterial de Consumo como haz de disfrute sostenido en el tiempo\"<2>p. 394</2>.</1>"}
+{"k": "1e6273737d4eb91c", "es": "Resumen y palabras clave"}
+{"k": "0c24270a8bbbd201", "es": "<1>Camino del consumidor</1><2>describe el objeto</2>"}
+{"k": "87ffbf890461fe2e", "es": "<1>Camino del juzgador</1><2>calificación del objeto y del régimen de disfrute</2>"}
+{"k": "fea96b28731069a6", "es": "<1>Camino del régimen</1><2>califica el producto inmaterial</2>"}
+{"k": "865cead8b7117a5d", "es": "<1><2>Cuando no es relación de consumo, ¿la ley sigue protegiendo?</2><3><4>Objeto Inmaterial de Disfrute Gobernado (OIDG)</4>. El género civil del que el OIC es la especie consumerista, para quien depende de una plataforma sin ser consumidor.</3></1>"}
+{"k": "64bef104b1b8c7d6", "es": "<1><2>Agregado posterior, del </2>15/11/2026<3>Agregado posterior, del 15 de noviembre de 2026.</3></1>"}
+{"k": "03a1d57f77f16c35", "es": "art. 3.º del CDC <1>↩</1>"}
+{"k": "937b07fa2d45a7c7", "es": "art. 3.º, § 1.º, del Código de Defensa del Consumidor <1>↩</1>"}
+{"k": "0596e7f85990323d", "es": "<1>¿El valor del haz queda guardado o corre?</1>"}
+{"k": "5ccd56a5204fec1f", "es": "<1>¿Cuáles son los hilos del haz?</1>"}
+{"k": "197ef2f5bde69661", "es": "<1>¿Qué necesita una skin del juego para funcionar?</1>"}
+{"k": "c41d87778d05786b", "es": "<1>¿Se puede perder lo que pagaste sin perder el ítem?</1>"}
+{"k": "9b9650f5c371f563", "es": "<1>¿Una lista de funciones en el anuncio ya forma un haz?</1>"}
+{"k": "e001d651f9bdf382", "es": "<1>¿Qué compone el haz?</1>"}
+{"k": "3b1ff4c6e7aa66d4", "es": "<1>¿Por qué importa el haz para la calificación?</1>"}
+{"k": "d174699e482d6335", "es": "<1>¿Qué no sirve como haz?</1>"}
+{"k": "42d1bca3a973a8fe", "es": "<1>Haz de disfrute gobernado</1>"}
+{"k": "4708fb3d6e2e031a", "es": "<1>Haz de disfrute gobernado</1>"}
+{"k": "9ac0887830240db5", "es": "Todo lo que se puede hacer, mostrar y ser con lo que compraste, bajo las reglas de la plataforma."}
+{"k": "f7dfb6044aa037fa", "es": "Haz de hilos sostenido por una mano abajo y por un mecanismo de poleas arriba, que tira de los hilos y los corta."}
+{"k": "9cd7ced352ae2f65", "es": "esquema · d6-oic-feixe"}
+{"k": "eb946098a2adfdb5", "es": "ancla · página de la tesis"}
+{"k": "41c7afd8c9ecb9f9", "es": "Agregado posterior, del 15 de noviembre de 2026."}
+{"k": "ec506e604c35d8f3", "es": "A partir de ese operador, el objeto puede describirse como haz de funcionalidades y significaciones administradas a lo largo de la relación, acoplado a permisos y límites de uso, a regímenes de visibilidad y ordenación, a métricas y señales de reconocimiento, y a mecanismos de curaduría y enforcement ejecutados por diseño."}
+{"k": "63a03106c7e686fd", "es": "Función social de la propiedad intelectual · Conceptos · Lex Plataformae"}
+{"k": "29e78006d5b0f827", "es": "Fuera de los nueve · enunciado de los Parámetros · 7.1.1.9"}
+{"k": "dafaa7fc2bff003b", "es": "Función social de la propiedad intelectual"}
+{"k": "d99097df74d18ce5", "es": "¿Cuándo entra la propiedad intelectual en el conflicto de consumo?"}
+{"k": "d054c3d3c146cc83", "es": "Cuando deja de operar solo como protección de la creación o de la innovación y pasa a estructurar entornos de disfrute cautivo, continuo y gobernado. En esos casos, la exclusividad también es infraestructura de poder privado sobre el acceso, la permanencia, la modulación, la actualización y la impugnación de la experiencia del consumidor."}
+{"k": "5fb3382f8e593a05", "es": "[...] cuando la propiedad intelectual deja de operar solo como instrumento de protección de la creación o de la innovación y pasa a estructurar entornos de disfrute cautivo, continuo y gobernado. En esos contextos, la exclusividad no es solo un título jurídico sobre un activo. Es también infraestructura de poder privado sobre el acceso, la permanencia, la modulación, la actualización y la impugnación de la experiencia del consumidor.<1>p. 738</1>"}
+{"k": "9b7ede87abb5e1cb", "es": "¿Cómo conviven los dos regímenes?"}
+{"k": "073b992434ced589", "es": "Ninguno de los dos suspende al otro. El conflicto relevante muchas veces no está en la violación directa de una posición dominical o autoral, sino en el uso de la titularidad exclusiva para gobernar el disfrute, redistribuir riesgos, concentrar poder de alteración y dificultar la impugnación. Eso no absorbe la propiedad intelectual en el CDC, ni reduce su régimen a la lógica del consumo."}
+{"k": "7e5f46b059c7c571", "es": "El CDC no elimina la propiedad intelectual. La propiedad intelectual no suspende el CDC.<1>p. 738</1>"}
+{"k": "69653e875e7a51bd", "es": "El conflicto relevante muchas veces no reside en la violación directa de una posición dominical o autoral, sino en el modo en que la titularidad exclusiva se instrumentaliza para gobernar el disfrute, redistribuir riesgos, concentrar poder de alteración y dificultar la impugnación. Eso no representa una absorción de la propiedad intelectual por el CDC ni una reducción de su régimen a la lógica consumerista.<1>p. 738</1>"}
+{"k": "1b3f76546b037810", "es": "<1>Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "4702f0ff661db2d7", "es": "En el capítulo <1>La propiedad intelectual</1>, en el camino del jurista."}
+{"k": "2d3abf3de54d511c", "es": "Situación"}
+{"k": "c5c64f3c4997110d", "es": "No está entre los nueve conceptos. Aparece en el régimen como límite de la exclusividad, en una de las situaciones para operar."}
+{"k": "36fb85e14973f093", "es": "Contiene la exclusividad<1>p. 800</1>. La conclusión habla de \"función social de la propiedad y de la propiedad intelectual\"."}
+{"k": "febcb6c59a022225", "es": "<1>6.5 y subsecciones</1>"}
+{"k": "810df8e2e3586712", "es": "<1>Camino del juzgador</1><2>cierre operativo. Límite de la exclusividad privada</2>"}
+{"k": "6b4cea08cf87b586", "es": "<1>Camino del régimen</1><2>contiene la exclusividad</2>"}
+{"k": "bb9f1ae2b0c2b877", "es": "<1>¿Cuándo entra la propiedad intelectual en el conflicto de consumo?</1>"}
+{"k": "1a10521a2377a585", "es": "<1>¿Cómo conviven los dos regímenes?</1>"}
+{"k": "cf4f53b4b9d53187", "es": "<1>Situación</1>"}
+{"k": "d78bf5fb0ca53880", "es": "La propiedad intelectual protege el ecosistema, pero no absuelve su gobernanza."}
+{"k": "4df21f09f58d9e24", "es": "Ilícito de arquitectura · Conceptos · Lex Plataformae"}
+{"k": "2463b3f02231460e", "es": "<1>¿Puede una infracción estar en el diseño de una aplicación?</1><2>Ilícito de arquitectura</2>"}
+{"k": "9b3b8a9fa9edf240", "es": "Estamos acostumbrados a buscar el abuso en una cláusula del contrato, en una frase que se puede subrayar y mostrarle al juez. Pero hay casos en los que ninguna cláusula, por sí sola, es el problema."}
+{"k": "c71c3779527d3308", "es": "El problema es el conjunto que se repite. Opciones que ya vienen marcadas, fricciones para hacer lo que quieres, urgencias fabricadas y un camino para cancelar que parece hecho para que te rindas. Y también equivalencias que cambian según la conveniencia, sanciones difíciles de entender y pruebas imposibles de reunir. Cada pieza parece pequeña. Juntas, funcionan como método."}
+{"k": "d1d39a7de0149dea", "es": "<1>Ilícito de arquitectura</1>"}
+{"k": "5393a19b1b6ee3a8", "es": "Ilícito es lo que el derecho no acepta, y arquitectura, aquí, es el diseño del servicio, las pantallas, los caminos, las reglas incorporadas y los sistemas de sanción. Ese diseño también es conducta de la empresa, y no un escenario neutro donde las cosas simplemente ocurren. Por eso, cuando el diseño organiza pérdidas de forma estable, la infracción está en el diseño. Lo que se discute deja de ser solo el cumplimiento de una promesa aislada y pasa a ser la propia manera en que se armó el servicio para funcionar."}
+{"k": "c8d2a7c81a30ae06", "es": "Cuando la inducción, la extracción y la normalización de pérdidas se incorporan de manera estable al diseño del ecosistema, el problema deja de ser solo de incumplimiento fragmentario y pasa a configurar un ilícito teleológico de arquitectura.<1>p. 732</1>"}
+{"k": "0a0166cb93d07f8b", "es": "La abusividad, entonces, deja de aparecer solo como accidente puntual o cláusula separable y pasa a residir en el propio programa de funcionamiento del servicio.<1>p. 664</1>"}
+{"k": "82da7deb64ad142c", "es": "Ningún cartel prohíbe nada, pero el diseño atrapa. <1>Ilustración conceptual hecha con IA.</1>"}
+{"k": "821295628c397c00", "es": "<1>Fragmento ya citado arriba</1><2>p. 732</2>"}
+{"k": "e9a6a6a79ddb8763", "es": "¿Cómo puede un edificio prohibir sin escribir nada?"}
+{"k": "48383f27e82dad54", "es": "El diseño habla. Es un lenguaje hecho de pantallas, botones, caminos y reglas automáticas, y ese lenguaje define lo que puede ser visto, probado, impugnado, reparado e incluso recordado."}
+{"k": "69e39c009274c505", "es": "En un edificio, la salida de emergencia puede quedar detrás de tres puertas cerradas con llave. Nadie escribió una regla que diga que está prohibido salir. El diseño lo resuelve antes de cualquier conversación. Con las aplicaciones pasa algo parecido, porque quien diseña decide muchas cosas antes de que notes que había algo que decidir."}
+{"k": "eb280903d10d9d0e", "es": "La técnica pasa a operar como lenguaje manifiesto, es decir, plenamente operante. Un lenguaje de arquitectura e ingeniería que define lo que puede ser visto, probado, impugnado, reparado e incluso recordado.<1>p. 32</1>"}
+{"k": "d46b8ae08a3f8ffa", "es": "La segunda es la capa de arquitectura e implementación, en la cual tales enunciados dejan de ser simples declaraciones y se convierten en configuración de posibilidades por medio de la interfaz, los flujos, los patrones de acceso, los parámetros de visibilidad y las restricciones técnicas que delimitan el intervalo de lo posible antes de cualquier disputa interpretativa<1>p. 365</1>"}
+{"k": "bfcbe6e4fe3dbf0e", "es": "¿Qué cinco piezas forman el ilícito?"}
+{"k": "5afd46d14d61d1fa", "es": "Son cinco piezas que se organizan juntas y se repiten. El ruido en la información, que confunde en lugar de orientar. La fricción a la hora de decidir, que empuja hacia un lado. La prueba fuera del alcance de quien usa el servicio. Los cambios que no se pueden comprobar. Y la reparación que no cubre la pérdida."}
+{"k": "116fcbd44e77f3b6", "es": "Ninguna de ellas, por sí sola, constituye el ilícito. Lo que lo constituye es el conjunto estable. Y eso evita dos errores comunes. Uno es aceptar que todo es innovación, como si cambiar todo el tiempo dejara a la plataforma libre para rebajar cualquier cosa. El otro es andar a la caza de cláusulas sueltas, como si el servicio solo pudiera controlarse en pedazos de texto y nunca en la manera en que funciona."}
+{"k": "48e9ba367ea5775a", "es": "<1>Fragmento ya citado arriba</1><2>p. 664</2>"}
+{"k": "beaca499e2113efb", "es": "¿Qué trampas de pantalla ya tienen nombre?"}
+{"k": "941ded41774f4d24", "es": "Algunas trampas de pantalla ya tienen un nombre conocido, patrones oscuros (dark patterns). Son la casilla que ya viene marcada, el camino de cancelación escondido y la urgencia que presiona para decidir rápido."}
+{"k": "a01cb1b217b8158b", "es": "<1>Fragmento ya citado arriba</1><2>p. 666</2>"}
+{"k": "eceb8cc19b25d95c", "es": "¿Ya basta con el Código de Defensa del Consumidor?"}
+{"k": "dcf2c22f3743da85", "es": "Esto no requiere una ley nueva ni un derecho aparte para las plataformas. El Código de Defensa del Consumidor de Brasil ya tiene la gramática para ver el problema, siempre que se mire el programa del servicio, y no solo el texto del contrato."}
+{"k": "7378e8ed8535e5c3", "es": "Y la respuesta puede llegar a la fuente. Cuando la pérdida nace del diseño, arreglar un caso a la vez no basta. Cabe pedir la corrección del propio diseño, más transparencia, cambios en los caminos del servicio y medidas que alcancen a todos los que pasan por el mismo problema."}
+{"k": "a840e6830b46527e", "es": "La calificación jurídica posible alcanza práctica abusiva estructural, vicio del régimen de suministro, eventual acumulación con vicio de calidad y fundamento para tutela inhibitoria y correctiva de arquitectura.<1>p. 747</1>"}
+{"k": "2f1c99ef4f6846bf", "es": "¿Lo que se juzga es la belleza de la pantalla?"}
+{"k": "f830b9cd3cb03722", "es": "No se juzga el estilo ni la belleza de la pantalla. El diseño puede y debe organizar la experiencia, porque para eso existe. Lo que no puede es convertir eso en un programa estable de explotación."}
+{"k": "19ccac6bab11a27c", "es": "Tampoco se trata de convertir toda diferencia de poder en sospecha, ni de moralizar la actividad económica. La categoría solo tiene sentido cuando existe un patrón estable, que se repite y que afecta de modo relevante tu libertad práctica y lo que compraste."}
+{"k": "3200d9d7353851a5", "es": "Lo que se pone en cuestión no es el diseño en cuanto estilo, lenguaje visual o estética de interfaz [...]<1>p. 664</1>"}
+{"k": "0a6c66a30b7bd1a7", "es": "[...] la arquitectura del servicio puede organizar el disfrute, pero no puede hacerlo como programa estable de explotación.<1>p. 665</1>"}
+{"k": "da3295932d9b7f1c", "es": "No se trata de moralizar el ejercicio de la actividad económica ni de transformar toda asimetría en sospecha genérica.<1>p. 664</1>"}
+{"k": "073339a68cca66a4", "es": "La categoría solo se justifica cuando el efecto explotador deriva del propio diseño del flujo y de la gobernanza, cuando el mecanismo se presenta como patrón estable y replicable de funcionamiento y cuando ese patrón alcanza de modo relevante la autonomía práctica del consumidor y la integridad del disfrute<1>p. 666</1>"}
+{"k": "93c85103b4930f5f", "es": "<1>Fragmento ya citado arriba</1><2>p. 747</2>"}
+{"k": "3263c7cf83eade08", "es": "<1>¿Y si la pérdida forma parte del plan?</1>"}
+{"k": "16a18f73cf0c7cf0", "es": "Si la infracción está en el diseño, ¿quién logra ver el diseño por dentro?"}
+{"k": "e991df05e9690b3a", "es": "¿Cuándo se vuelve ilícita la arquitectura?"}
+{"k": "3795b5790127e615", "es": "Cuando la gobernanza organiza, de forma reiterada, ruido informacional, fricción decisoria, opacidad probatoria, mutación no auditable y recomposición insuficiente. En esa hipótesis, la ilicitud ya no está solo en el enunciado del contrato. La inducción, la extracción y la normalización de pérdidas pasan a integrar, de manera estable, el diseño del entorno, y el caso deja de ser solo un incumplimiento fragmentario."}
+{"k": "e6997d02d22b8ed3", "es": "¿Por qué es una conducta imputable?"}
+{"k": "03957ca619aeba1f", "es": "En los servicios continuos que administran objetos inmateriales de consumo, la prestación no se agota en el texto contractual y no se comprende sin la gobernanza que la ejecuta. La arquitectura se lee como conducta, y por eso puede imputarse al proveedor. El servicio puede organizar el disfrute mediante su arquitectura, pero no puede hacerlo como programa estable de explotación."}
+{"k": "5574386e7d0c6e66", "es": "El OIC incorpora esa capa, pero agrega otra: la lectura de la arquitectura como conducta y de la teleología abusiva como vicio de concepción del régimen de disfrute gobernado.<1>p. 573</1>"}
+{"k": "85b605b24cac8370", "es": "En servicios digitales continuos que administran Objetos Inmateriales de Consumo, la prestación no se agota en el texto contractual ni puede comprenderse sin la gobernanza que la ejecuta.<1>p. 664</1>"}
+{"k": "1df57d0f20a88580", "es": "Es en ese sentido que el ilícito teleológico de arquitectura puede calificarse como conducta jurídicamente imputable.<1>p. 733</1>"}
+{"k": "fbe42d4907b4a5e3", "es": "<1>Fragmento ya citado arriba</1><2>p. 665</2>"}
+{"k": "abdedb7a28d0ef3e", "es": "¿Qué no está en cuestión?"}
+{"k": "0ea593884132a7c1", "es": "El examen no recae sobre el estilo, el lenguaje visual o la estética de interfaz. Tampoco hace falta inventar un derecho paralelo para las plataformas, porque la calificación se hace dentro de la gramática del CDC."}
+{"k": "33d56da19a0f333d", "es": "<1>Fragmento ya citado arriba</1><2>p. 664</2>"}
+{"k": "0bbf6ae1d56744a2", "es": "<1>Fragmento ya citado arriba</1><2>p. 665</2>"}
+{"k": "441714455ecf457c", "es": "<1>Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "bc5c24b16616d604", "es": "Ilícito de arquitectura"}
+{"k": "0a1de9873182c9d1", "es": "<1>Versión 0.27</1><2>En par con Teleología abusiva</2>"}
+{"k": "c535dc24b330a9b3", "es": "Nombra la forma del ilícito. Es la arquitectura leída como conducta. <1>\"El núcleo del parámetro está en tratar la arquitectura como conducta.\"<2>p. 732</2> La tesis no lo define de modo autónomo.</1> Aparece siempre junto a la teleología abusiva, que la conclusión llama \"categoría de ilícito de arquitectura\"<3>p. 794</3>. <4>El 7.1.2 lo trata como \"hipótesis más amplia de ilícito arquitectural\"<5>p. 746</5>.</4> Lectura propuesta, a confirmar. El ilícito de arquitectura es el género. La teleología abusiva es el criterio que lo identifica por la finalidad."}
+{"k": "cf4115c06c40a401", "es": "<1>Conclusión (p. 794)</1>"}
+{"k": "b65545c8f8947721", "es": "<1>Camino del consumidor</1><2>describe el ilícito</2>"}
+{"k": "36a82b5131ea3a29", "es": "<1>Camino del régimen</1><2>puede identificar el ilícito</2>"}
+{"k": "7f26fa1c137acc55", "es": "<1>¿Cómo puede un edificio prohibir sin escribir nada?</1>"}
+{"k": "950d01c5425ad85b", "es": "<1>¿Qué cinco piezas forman el ilícito?</1>"}
+{"k": "28bed97659accc59", "es": "<1>¿Qué trampas de pantalla ya tienen nombre?</1>"}
+{"k": "cb2bbb9410e8aa3f", "es": "<1>¿Ya basta con el Código de Defensa del Consumidor?</1>"}
+{"k": "f06b9c389af5bcb7", "es": "<1>¿Lo que se juzga es la belleza de la pantalla?</1>"}
+{"k": "55c37a19e1e87ad2", "es": "<1>¿Cuándo se vuelve ilícita la arquitectura?</1>"}
+{"k": "6e10c4a963bb546a", "es": "<1>¿Por qué es una conducta imputable?</1>"}
+{"k": "e98b8c8754ace3f8", "es": "<1>¿Qué no está en cuestión?</1>"}
+{"k": "9cfa8bbe7fd8064c", "es": "<1>Ilícito de arquitectura</1>"}
+{"k": "8984d1c1a115c4f5", "es": "<1>Ilícito de arquitectura</1>"}
+{"k": "820f31a13e1d3b6c", "es": "Cuando la infracción no está en una cláusula, sino en la manera en que se construyó el entorno."}
+{"k": "fc94c1213ebb72ab", "es": "Edificio en corte con escaleras que solo bajan, puertas que solo abren hacia adentro y ventanas pintadas en la pared."}
+{"k": "a7add4a57bb20879", "es": "Cuando esa gobernanza organiza, de forma reiterada, ruido informacional, fricción decisoria, opacidad probatoria, mutación no auditable y recomposición insuficiente, el ilícito ya no está solo en el enunciado. Está en la arquitectura."}
+{"k": "6a5b8c9e5e40e315", "es": "Vocabulario para impugnar el consumo digital · Lex Plataformae"}
+{"k": "9d27e6c775ff68a1", "es": "<1>Vocabulario</1>"}
+{"k": "3c2d2da6f6bd9a9e", "es": "Un vocabulario para impugnar"}
+{"k": "5e3381c0a3e8d65f", "es": "Tu skin es un producto, pero un producto de un tipo especial. No te la llevas a casa, y su uso, lo que muestra a los demás y el lugar que te da solo existen mientras la plataforma mantiene el entorno funcionando. La categoría jurídica de ese producto es el Objeto Inmaterial de Consumo, u OIC."}
+{"k": "9f7dec8f6c4f17e1", "es": "La ley brasileña ya le había dejado espacio en 1990, cuando el Código de Defensa del Consumidor de Brasil dijo que un producto puede ser inmaterial. También se sabía ya que los bienes digitales son bienes. Lo que faltaba eran criterios para los casos en que el uso sigue dependiendo de una plataforma que continúa mandando sobre él, cambiándolo y sancionando con el tiempo."}
+{"k": "472641247a6b2d5c", "es": "Lo que se afirma es que, siempre que la utilidad consumida se presente como posición de disfrute sostenida por una gobernanza privada continua, habrá producto inmaterial en sentido jurídicamente relevante para la incidencia del art. 3.º, § 1.º, del CDC<1><2>1</2></1>.<3>p. 718</3>"}
+{"k": "d60804e8e5f41f64", "es": "El Artículo 3.º, § 1.º, del Código de Defensa del Consumidor ya contiene la apertura normativa necesaria para el reconocimiento de bienes que circulan sin soporte corpóreo estable y cuyo disfrute depende de condiciones técnicas y organizacionales continuas.<1>p. 24</1>"}
+{"k": "63a725e1c26c1283", "es": "[...] con buena densidad, un problema que no puede eludirse con retórica contractual o con nostalgia de la tangibilidad: los activos tecnodigitales son bienes jurídicos y no desaparecen del mundo del Derecho solo porque son incorpóreos<1>p. 565</1>"}
+{"k": "190e74efa37e5352", "es": "La insuficiencia no estaría en la incapacidad de ese marco para reconocer el activo, sino en el hecho de que, aun reconociendo apropiación y circulación, no agota los conflictos de disfrute continuo, mutabilidad unilateral y gobernanza funcional en entornos de plataforma<1>p. 566</1>"}
+{"k": "b8af408b85bb3303", "es": "<1><2>El producto que compras cuando su uso depende de un entorno que la plataforma gobierna y puede cambiar.</2><3>Objeto Inmaterial de Consumo (OIC)</3></1>"}
+{"k": "571cbb2dac1be5d4", "es": "<1><2>Todo lo que se puede hacer, mostrar y ser con lo que compraste, bajo las reglas de la plataforma.</2><3>Haz de disfrute gobernado</3></1>"}
+{"k": "476e17029e7c62fc", "es": "<1>Fragmento ya citado arriba</1><2>p. 718</2>"}
+{"k": "c6e1ed8fa659bad3", "es": "Sin la correcta calificación del objeto como disfrute inmaterial gobernado, los parámetros subsiguientes tienden a perder adherencia, porque auditabilidad, equivalencia funcional, teleología abusiva y remedios de recomposición presuponen justamente la existencia de un vínculo en el que la utilidad consumida depende de la administración continuada del entorno.<1>p. 719</1>"}
+{"k": "fcfe6b5a3ea16137", "es": "En el camino aparecen nueve conceptos propios y otros que vienen de otros campos del saber, cada uno a cargo de una parte del problema. Leídos por separado, serían etiquetas. Juntos, hablan el mismo idioma, y el centro de ese idioma es el OIC, porque sin él los demás pierden el suelo."}
+{"k": "c0a0d31f0de021c9", "es": "Sin esa articulación interna, cada categoría podría leerse de forma aislada, como etiqueta conceptual de un problema específico, y perdería la capacidad de operar como lenguaje unificado para abusos por diseño, degradaciones relevantes y respuestas proporcionales.<1>p. 394</1>"}
+{"k": "5a9c7a44d5b6a2d0", "es": "<1>Fragmento ya citado arriba</1><2>p. 719</2>"}
+{"k": "cb10d96b258abed3", "es": "<1><2>Cuando la plataforma vende el futuro antes de entregar el presente.</2><3>Anticipación hipercuratorial</3></1>"}
+{"k": "46307b3ff8e415ef", "es": "<1><2>El deber de dejar verificable qué cambió, por qué cambió y con qué efecto, sin exigir que la empresa abra todos sus secretos.</2><3>Auditabilidad abierta</3></1>"}
+{"k": "969b998abcc55a9a", "es": "<1><2>La plataforma puede cambiar, siempre que lo que compraste siga cumpliendo el papel que tenía en tu experiencia.</2><3>Equivalencia de valor funcional</3></1>"}
+{"k": "5eac246670c8cdca", "es": "<1><2>Cuando la infracción no está en una cláusula, sino en la manera en que se construyó el entorno.</2><3>Ilícito de arquitectura</3></1>"}
+{"k": "39605364481cea06", "es": "<1><2>Las reglas que la plataforma escribe, ejecuta y aplica dentro de su propio entorno.</2><3><4>La ley de la plataforma</4><5>Lex Plataformae</5></3></1>"}
+{"k": "4b4b82a23be0abf1", "es": "<1><2>Cuando el patrón de funcionamiento del servicio apunta a explotar a quien lo usa, sin que haga falta probar intención.</2><3>Teleología abusiva</3></1>"}
+{"k": "4c1f212a5442e4b6", "es": "<1><2>La desventaja para entender, comprobar e impugnar cuando quien fija el sentido de las cosas ahí dentro es la plataforma.</2><3>Vulnerabilidad semiótica</3></1>"}
+{"k": "d21fa8dee957be48", "es": "<1><2>Las palabras que el camino toma prestadas de la economía, de la semiótica y de otros campos.</2><3>Conceptos que vienen de otros campos</3></1>"}
+{"k": "d69dfcbf3909de54", "es": "De dónde viene cada nombre"}
+{"k": "0f2c97ec92ff4123", "es": "A partir de ese operador, el objeto puede describirse como haz de funcionalidades y significaciones administradas a lo largo de la relación<1>p. 426</1>"}
+{"k": "31cb0e4213b024a1", "es": "Anticipación hipercuratorial designa una técnica económico-semiológica por la cual la plataforma produce futuro consumible por curaduría continua<1>p. 313</1>"}
+{"k": "681270682b8476b2", "es": "[...] de modo que los órganos de tutela, el Poder Judicial, los peritos y, en cierta medida, los propios consumidores puedan reconstruir la relación entre promesa, alteración, sanción, impacto funcional y justificación presentada por el proveedor<1>p. 727</1>"}
+{"k": "c280eacce6dabfac", "es": "Lo que importa es la preservación sustancial del papel ejercido por el objeto en la experiencia adquirida<1>p. 729</1>"}
+{"k": "f2cfec402eeaf05a", "es": "Cuando esa gobernanza organiza, de forma reiterada, ruido informacional, fricción decisoria, opacidad probatoria, mutación no auditable y recomposición insuficiente, el ilícito ya no está solo en el enunciado. Está en la arquitectura.<1>p. 664</1>"}
+{"k": "a9ea0bdbf7041dc6", "es": "<1>La ley de la plataforma</1><2>Lex Plataformae</2>"}
+{"k": "84377500847371be", "es": "La expresión Lex Plataformae pretende nombrar, por lo tanto, no un conjunto de cláusulas predispuestas, sino una ordenación privada técnicamente ejecutable, económicamente orientada y semióticamente naturalizada<1>p. 27</1>"}
+{"k": "54b035e135ffa3e4", "es": "Teleología abusiva"}
+{"k": "779dc27187fd8e6c", "es": "La teleología abusiva designa, en el régimen del CDC, una forma calificada de ilicitud en la que la explotación de la vulnerabilidad no aparece como desvío episódico del funcionamiento del servicio, sino como finalidad incorporada a su propio programa de operación<1>p. 665</1>"}
+{"k": "ed6363b1c55823d5", "es": "No se trata de investigar la intención psicológica subjetiva de agentes empresariales<1>p. 732</1>"}
+{"k": "4e7545ebc52e40b7", "es": "Vulnerabilidad semiótica"}
+{"k": "8ba3947fd6c83263", "es": "[...] como la condición objetiva de exposición del consumidor a una desigualdad estructural de inteligibilidad y de agencia en ecosistemas de disfrute gobernados por plataforma, en los cuales la producción de sentido y la atribución de valor dependen de códigos, métricas y regímenes de visibilidad administrados por el propio entorno<1>p. 396</1>"}
+{"k": "00831402e3935f15", "es": "<1>Fragmento ya citado arriba</1><2>p. 396</2>"}
+{"k": "b9a80c4ce492f831", "es": "Dos nombres que amplían el vocabulario"}
+{"k": "742b2bd0f55d012f", "es": "El vocabulario crece sin volverse una lista de diez. Un nombre alcanza a quien no es consumidor, y el otro mide cuánto exige cada caso."}
+{"k": "65efbe703e3024bf", "es": "<1><2>El género civil del que el OIC es la especie consumerista, para quien depende de una plataforma sin ser consumidor.</2><3>Objeto Inmaterial de Disfrute Gobernado (OIDG)</3></1>"}
+{"k": "6a2845501131f56a", "es": "<1><2>Agregado posterior, del </2>15/11/2026<3>Nombre agregado el 15 de noviembre de 2026.</3></1>"}
+{"k": "d47817dbaa64bed7", "es": "<1><2>El criterio que mide los deberes del proveedor por las elecciones que él mismo hizo.</2><3>Autometría</3></1>"}
+{"k": "e0ee191b9d18498b", "es": "<1><2>Agregado posterior, del </2>24/11/2026<3>Nombre agregado el 24 de noviembre de 2026.</3></1>"}
+{"k": "a6a26721286bcaa9", "es": "Los otros ocho funcionan integrados bajo el OIC"}
+{"k": "e00fd72098acb6b7", "es": "<1>Haz de disfrute gobernado</1><2>Es lo que el OIC organiza jurídicamente</2><3><4>p. 11</4></3>"}
+{"k": "776eb76255ae8b33", "es": "<1>La ley de la plataforma</1><2>El régimen en funcionamiento que gobierna la posición de disfrute</2><3><4>p. 364</4></3>"}
+{"k": "ba8366a2b7688994", "es": "<1>Vulnerabilidad semiótica</1><2>Localiza la asimetría relevante</2><3><4>p. 800</4></3>"}
+{"k": "f7e4f36f50e46911", "es": "<1>Anticipación hipercuratorial</1><2>Lee la expectativa gobernada</2><3><4>p. 800</4></3>"}
+{"k": "6b77705a1642eb85", "es": "<1>Objeto Inmaterial de Consumo</1><2>Califica el objeto y funciona como disparador de los demás</2><3><4>p. 719</4></3>"}
+{"k": "a74c97cad1cc5433", "es": "<1>Teleología abusiva</1><2>Puede identificar el ilícito</2><3><4>p. 800</4></3>"}
+{"k": "0f37a1dec1f0f2de", "es": "<1>Ilícito de arquitectura</1><2>Lee el diseño del suministro como conducta</2><3><4>p. 573</4></3>"}
+{"k": "69b1f9defd3778b0", "es": "<1>Auditabilidad abierta</1><2>Controla las alteraciones</2><3><4>p. 800</4></3>"}
+{"k": "cc28028ce60e8bc2", "es": "<1>Equivalencia de valor funcional</1><2>Controla las alteraciones</2><3><4>p. 800</4></3>"}
+{"k": "cb63be205836c030", "es": "Sin la calificación del objeto, los demás parámetros pierden adherencia. <1><2>p. 719</2></1>"}
+{"k": "fc4ac374e66d8917", "es": "Ese parámetro ejerce, así, una función de disparador para los demás.<1>p. 719</1>"}
+{"k": "3635a1399affb76b", "es": "El OIC incorpora esa capa, pero agrega otra: la lectura de la arquitectura como conducta y de la teleología abusiva como vicio de concepción del régimen de disfrute gobernado.<1>p. 573</1>"}
+{"k": "f6a4024c295ed4b0", "es": "Tres lecturas del texto íntegro"}
+{"k": "10a466496d9f7712", "es": "El texto íntegro también recorre los conceptos en tres órdenes. Son lecturas del texto, no una jerarquía entre los conceptos."}
+{"k": "8fcb992be6e1d6fb", "es": "Agregado posterior del 05/11/2026. El vínculo “organiza jurídicamente el” es posterior al texto íntegro, cuyo resumen dice “en cuanto haz de disfrute gobernado” (p. 11)."}
+{"k": "79b070d2532792ed", "es": "Elige una lectura"}
+{"k": "759c0dfdc2a727ad", "es": "<1>Camino del consumidor</1><2>5.1 · p. 394-395</2>"}
+{"k": "35ae31d4ec6c0d7d", "es": "<1>Camino del juzgador</1><2>7.1.1 · p. 716-717</2>"}
+{"k": "1f8ee10ffb76d350", "es": "<1>Camino del régimen</1><2>Conclusión · p. 800</2>"}
+{"k": "7277eceff55ee09a", "es": "Resume el régimen entero en una frase, concepto por concepto. <1>El régimen se propone articular coherentemente la calificación del producto inmaterial por el Objeto Inmaterial de Consumo, la localización de la asimetría relevante por la vulnerabilidad semiótica, la lectura de la expectativa gobernada por la anticipación hipercuratorial, la identificación del ilícito por la teleología abusiva, el control de las alteraciones por la auditabilidad abierta y por la equivalencia de valor funcional, la contención de la exclusividad por la función social de la propiedad y de la propiedad intelectual y la reorganización de los remedios en torno a la recomposición funcional y a la corrección de régimen.</1><2>p. 800</2>"}

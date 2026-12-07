@@ -39,7 +39,7 @@ La regla de mayúsculas es la misma del portugués. "Objeto Inmaterial de Consum
 |---|---|
 | Objeto Imaterial de Fruição Governada (OIFG) | Objeto Inmaterial de Disfrute Gobernado (OIDG) |
 | autometria, autométrico | autometría, autométrico (deber autométrico) |
-| a régua (da autometria) | la regla de medida, la vara (según el contexto, "la regla" si no hay ambigüedad) |
+| a régua (da autometria), régua de relevância | la vara (las dos varas, la vara de la vinculación contractual). Nunca "regla", que choca con las reglas de la plataforma |
 | função social da propriedade intelectual | función social de la propiedad intelectual |
 | recomposição funcional | recomposición funcional |
 | correção de regime | corrección de régimen |
@@ -93,6 +93,22 @@ La regla de mayúsculas es la misma del portugués. "Objeto Inmaterial de Consum
 | ficha (do conceito) | ficha |
 | Bens protegidos | Bienes jurídicos protegidos |
 | Desdobramento (páginas 7.2.4 a 7.2.6) | Desdoblamiento |
+| acréscimo posterior | adición posterior |
+| contestar, contestação | impugnar, impugnación (Un vocabulario para impugnar) |
+| banca examinadora | tribunal examinador |
+| catraca | torniquete |
+| parceiro (trabalhador ou vendedor de aplicativo) | socio |
+| trabalhador de aplicativo | trabajador de aplicación |
+| ranque, ranqueada | ranking, clasificatoria |
+| conferir, conferência (de idade, de identidade) | verificar, verificación |
+| perdas e danos | daños y perjuicios |
+| engajamento | engagement |
+| epígrafe | epígrafe (masculino, los epígrafes) |
+| Isso pode? (títulos dos problemas) | ¿Pueden hacer eso? |
+| vitrine | escaparate |
+| segredo de justiça | reserva judicial del expediente (segredo de justiça) en la primera mención |
+| peça (processual) | escrito judicial |
+| levantamento (empírico), coleta | relevamiento, recolección |
 
 ## Derecho e instituciones brasileñas
 
@@ -122,7 +138,7 @@ Nombre en español, original en la primera mención de cada página y una glosa 
 | termo de ajustamento de conduta | acuerdo de ajuste de conducta |
 | notícia de fato | noticia de hecho |
 | CNMP | Consejo Nacional del Ministerio Público (CNMP) |
-| ouvidoria | defensoría del cliente, ombudsman (ouvidoria) |
+| ouvidoria | defensoría del cliente (ouvidoria) en empresas, defensoría del ciudadano (ouvidoria) en órganos públicos |
 | legitimados coletivos | legitimados colectivos |
 | art. 6º, VIII | art. 6.º, inciso VIII |
 | § 1º | § 1.º |
@@ -219,6 +235,8 @@ El texto de ley citado en el sitio es traducción no oficial. Mantener la numera
 - En momentos clave, el texto reconoce que trata del derecho brasileño. No sugerir que el régimen vale en otros ordenamientos.
 
 ## Lo que queda en portugués
+
+- Títulos de obras, noticias y artículos en portugués quedan exactamente como están, sin ¿ agregado.
 
 - Referencias bibliográficas (entradas ABNT, títulos de obras, datos de editorial). Traducir solo las palabras de enlace del sitio ("Disponível em" pasa a "Disponible en", "Acesso em" a "Consultado el").
 - Nombres propios, títulos de canciones, nombres de juegos, URL, correos.

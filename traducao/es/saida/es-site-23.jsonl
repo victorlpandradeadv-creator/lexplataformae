@@ -1,0 +1,685 @@
+{"k": "19980c7b124eae05", "es": "El deber de suministro correspondiente es el de asegurar correspondencia entre promesa, valor anunciado, costos ocultados y experiencia efectivamente puesta a disposición bajo mutabilidad administrada."}
+{"k": "73e0b1cc6b596ceb", "es": "El entorno promocional, las piezas de comunicación, las saliencias simbólicas, el contexto de presentación y la relación entre la promesa y el disfrute posterior."}
+{"k": "5491bc03faa855cc", "es": "La prueba mínima exigible implica la reconstrucción del entorno promocional, de las piezas de comunicación, de las saliencias simbólicas, del contexto de presentación del objeto y de la relación entre la promesa antecedente y el disfrute posterior."}
+{"k": "2a69392064953654", "es": "Publicidad engañosa o abusiva, oferta vinculante, práctica abusiva por ambigüedad administrada y, dentro de un programa exploratorio más amplio, elemento de teleología abusiva."}
+{"k": "41b8d43d5c9fcd2a", "es": "La calificación jurídica podrá recaer en publicidad engañosa o abusiva, oferta vinculante, práctica abusiva por ambigüedad administrada y, cuando se articule con un programa exploratorio más amplio, elemento de teleología abusiva."}
+{"k": "de387833eba81b03", "es": "Corrección de la oferta, recomposición funcional, tutela inhibitoria sobre la comunicación y, según el caso, invalidación de estrategias promocionales incompatibles con lo que se entregó."}
+{"k": "677ce34780048911", "es": "La consecuencia institucional posible abarca la corrección de la oferta, la recomposición funcional, la tutela inhibitoria sobre la comunicación y, según el caso, la invalidación de estrategias promocionales incompatibles con la experiencia real entregada."}
+{"k": "c2731f741dd4b957", "es": "<1>Información, publicidad y anticipación, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.4 en la tesis</4></3> · <5>Anticipación hipercuratorial</5>"}
+{"k": "3441c39fb15c9156", "es": "<1>Antes · Cuando la información existe, pero se pierde en el exceso</1>"}
+{"k": "4b53fea171a74407", "es": "<1>Después · Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "90c2e9c05d9f82c7", "es": "art. 30 del CDC <1>↩</1>"}
+{"k": "0f1691e601e58c22", "es": "art. 35 del CDC <1>↩</1>"}
+{"k": "9705208f5e7b4985", "es": "art. 38 del CDC <1>↩</1>"}
+{"k": "455acd1b25345d13", "es": "<1>Cuando el escaparate prometió más de lo que se entregó</1>"}
+{"k": "b7dde97f388fc335", "es": "Cuando el escaparate prometió más de lo que se entregó Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "fea9bd3082e8dc3f", "es": "Cuando el escaparate prometió más de lo que se entregó · Lex Plataformae"}
+{"k": "898a6207b730b754", "es": "Directrices de control de las plataformas digitales · Lex Plataformae"}
+{"k": "06b29c6291d38fe7", "es": "<1>Directrices de control</1><2>De las directrices para el control de arquitectura y gobernanza</2>"}
+{"k": "9fcca6bc6ac6d60b", "es": "Las diez directrices orientan el control del diseño y de la gobernanza de la plataforma. Cada una dice qué examinar y qué no puede aceptar el examen como respuesta."}
+{"k": "cf191b4f9f3ccd2f", "es": "<1>Leer en el texto íntegro</1>"}
+{"k": "d466df976c2ff28f", "es": "¿Dónde debe recaer el examen?"}
+{"k": "447396c89971dae8", "es": "El examen no se queda en cláusulas aisladas, actos terminales o eventos puntuales. El centro es el régimen del suministro, es decir, el programa de funcionamiento del entorno, los mecanismos con los que se administra el disfrute y los filtros de legitimidad que lo vuelven controlable. Las diez directrices de abajo organizan ese control y, en conjunto, rechazan tanto el examen atomizado como la generalización inflamada."}
+{"k": "85dc95b36c379c97", "es": "El punto de gravedad del examen debe ser el régimen del<1>p. 748</1>"}
+{"k": "0af71a8be55a3980", "es": "Estas directrices, en conjunto, ofrecen un criterio de aplicación que rechaza tanto el examen atomizado como la generalización inflamada.<1>p. 752</1>"}
+{"k": "10399534fd483ec1", "es": "Las diez directrices"}
+{"k": "8510e17228aa6810", "es": "<1>Arquitectura y gobernanza integran el suministro</1>"}
+{"k": "bdb9d39749d9e4a6", "es": "<1>Los cambios se juzgan por auditabilidad y equivalencia</1>"}
+{"k": "35f228ef995d14bf", "es": "<1>La sanción exige motivación e impugnación de verdad</1>"}
+{"k": "d7448542b91df6b0", "es": "<1>El caso se lee en su trayectoria</1>"}
+{"k": "96d188018338f7a9", "es": "<1>La opacidad no es privilegio procesal</1>"}
+{"k": "059b24616416abde", "es": "<1>Ni pulverizar, ni convertir en manifiesto</1>"}
+{"k": "3cc0bdf018f5998c", "es": "<1>Recomponer antes de indemnizar</1>"}
+{"k": "ef0df95d7302983f", "es": "<1>Un patrón reiterado pide corrección de régimen</1>"}
+{"k": "4cd0f3fff8df7000", "es": "<1>El juzgador no necesita volverse ingeniero</1>"}
+{"k": "07bef9a0c40a0964", "es": "<1>Suministro, prueba y remedio son un solo problema</1>"}
+{"k": "09e32f544c33841a", "es": "Arquitectura y gobernanza integran el suministro"}
+{"k": "f7de7164cf651aad", "es": "La arquitectura y la gobernanza integran el propio suministro y no son un escenario neutro. Es por la arquitectura que la plataforma define recorridos, fricciones, saliencias, reversibilidad y costos de comprensión, y es por la gobernanza que administra permanencia, sanción, actualización, prioridad, visibilidad e impugnación. Invisibilizar esa estructura reduce el debate a los actos finales de un entorno que ya predeterminó gran parte de la experiencia controvertida."}
+{"k": "bcb5ea03c9c5b49e", "es": "Es por la gobernanza que el proveedor administra permanencia, sanción, actualización, prioridad, visibilidad y mecanismos de impugnación.<1>p. 749</1>"}
+{"k": "7509e977a01f1718", "es": "Los cambios se juzgan por auditabilidad y equivalencia"}
+{"k": "acf0efbc9c6df58d", "es": "Los cambios relevantes, las modificaciones de reglas y las reconfiguraciones con impacto material no se juzgan por el discurso genérico de actualización, innovación o conveniencia técnica. Se examinan por la auditabilidad abierta y por la equivalencia de valor funcional. La pregunta es si el cambio se volvió inteligible y si preservó la función que justificó la adquisición, y no solo si la plataforma podía cambiar."}
+{"k": "d3df31a842800471", "es": "Deben examinarse a la luz de la auditabilidad abierta y de la equivalencia de valor funcional.<1>p. 749</1>"}
+{"k": "54be69ecddc2980a", "es": "La pregunta relevante no es solo si la plataforma podía cambiar.<1>p. 749</1>"}
+{"k": "621d7b1a3853bc71", "es": "La sanción exige motivación e impugnación de verdad"}
+{"k": "a2dd56456c6a5d2a", "es": "Las sanciones privadas pueden afectar el acceso, la permanencia, la visibilidad, la reputación, la inserción relacional y la continuidad del disfrute. Por eso exigen motivación verificable, coherencia decisoria y vías inteligibles de impugnación. El procedimiento tiene que ser reconstruible, y la impugnación no puede ser un ritual vacío. El examen alcanza también las condiciones procedimentales que el proveedor diseñó para la adhesión, el disfrute, la prueba y la resistencia."}
+{"k": "c1e0202514e91d05", "es": "Exigen motivación verificable, coherencia decisoria y vías inteligibles de impugnación.<1>p. 749</1>"}
+{"k": "d28be743b36152a4", "es": "El caso se lee en su trayectoria"}
+{"k": "3ecd609eff9638bb", "es": "La controversia se reconstruye a partir del entorno en que surgió, y no solo del momento en que se exteriorizó. Los juzgadores y los órganos de tutela consideran cómo organizó la plataforma, desde el inicio, la adhesión, la comprensión, la circulación de información, el acceso a registros y la impugnación. El caso se ve en su trayectoria, y no solo en su desenlace."}
+{"k": "e7bc516544429dcb", "es": "Esto significa que juzgadores y órganos de tutela necesitan considerar la forma en que la plataforma organizó, desde el inicio, las condiciones de adhesión, comprensión, circulación de información, acceso a registros y posibilidad de impugnación.<1>p. 750</1>"}
+{"k": "afa5f2713f3c24a3", "es": "La opacidad no es privilegio procesal"}
+{"k": "fce9ab9b1dc16c36", "es": "La opacidad estructural no debe tratarse como un rasgo inevitable y neutro de la complejidad digital. Es un factor de intensificación de la vulnerabilidad y de la asimetría probatoria. Justifica órdenes de preservación y exhibición de registros mínimos, delimitación de peritajes y redistribución dinámica de la carga siempre que la prueba relevante nazca y permanezca bajo control técnico del proveedor."}
+{"k": "70efc5f741696f0a", "es": "Debe reconocerse como factor de intensificación de la vulnerabilidad y de la asimetría probatoria.<1>p. 750</1>"}
+{"k": "6cf1d7d90a760132", "es": "Este dato justifica órdenes de preservación y exhibición de registros mínimos, delimitación de peritajes y redistribución dinámica de la carga probatoria siempre que la prueba relevante nazca y permanezca bajo control técnico del proveedor.<1>p. 750</1>"}
+{"k": "ee28472da04d167b", "es": "Ni pulverizar, ni convertir en manifiesto"}
+{"k": "a9e31aa23f7561a5", "es": "El control evita tanto la pulverización en litigios individuales incapaces de alcanzar la fuente de la lesión como la transformación de cada caso en un manifiesto contra la tecnología. Tiene que distinguir la inadecuación individual, corregible sin mayor expansión, del vicio de régimen, repetible e incorporado al funcionamiento ordinario. Esa distinción calibra la respuesta."}
+{"k": "3b82ac15ae74aa43", "es": "Ni atomización, ni grandilocuencia.<1>p. 750</1>"}
+{"k": "0dd3aec2c90d32f3", "es": "El control tiene que ser lo bastante específico para responder al conflicto concreto y lo bastante atento a la estructura para identificar cuándo ese conflicto es una manifestación localizada de un patrón reiterado.<1>p. 750</1>"}
+{"k": "eff9e0a49857afe1", "es": "Recomponer antes de indemnizar"}
+{"k": "aefa31a773413c67", "es": "En la lesión arquitectural, la respuesta privilegia la recomposición funcional y la corrección procedimental. Siempre que sea posible, caben la restauración del acceso, la reversión o revisión de sanciones, la recomposición de funcionalidad, la preservación del historial, la sustitución equivalente y el ajuste de procedimientos de gobernanza."}
+{"k": "067ec38e5ed06400", "es": "Un patrón reiterado pide corrección de régimen"}
+{"k": "81194f3bb76e6521", "es": "Cuando el patrón de lesión es reiterado, replicable e incorporado a la estructura, la tutela no se limita al caso singular. Se abre espacio para la tutela inhibitoria y la corrección de régimen, con deberes procedimentales, ajustes de arquitectura, auditabilidad reforzada, revisión de los flujos de sanción y canales inteligibles de impugnación."}
+{"k": "3bf2c628dcac9124", "es": "Cuando el patrón de lesión se revele reiterado, replicable e incorporado a la estructura del entorno, la tutela no debe limitarse al caso singular.<1>p. 751</1>"}
+{"k": "fa6f4949fad76998", "es": "Esto incluye deberes procedimentales, ajustes de arquitectura, exigencias reforzadas de auditabilidad, revisión de flujos de sanción, imposición de canales inteligibles de impugnación<1>p. 751</1>"}
+{"k": "825e1e5193ef22d7", "es": "El juzgador no necesita volverse ingeniero"}
+{"k": "0161ad6b16efe0f5", "es": "El control no exige que el juzgador se vuelva ingeniero del sistema. Exige reconducir el entorno a filtros verificables de legitimidad. La auditabilidad abierta, la equivalencia funcional, la motivación verificable, la coherencia procedimental, la inteligibilidad de la impugnación, la preservación de registros y la compatibilización entre exclusividad y tutela bastan para volver decidible el conflicto."}
+{"k": "b3912f684d2977f0", "es": "La complejidad de lo digital no elimina el Derecho. Solo exige que elija con más rigor lo que necesita comprender para controlar.<1>p. 751</1>"}
+{"k": "322d1ffa4eebf4e3", "es": "Suministro, prueba y remedio son un solo problema"}
+{"k": "79516aa439452155", "es": "Suministro, prueba y remedio no se separan de forma rígida. La oferta interfiere en la percepción de la pérdida, la gobernanza condiciona la prueba y la distribución del acceso y de la opacidad influye en la adecuación del remedio. Separar esos planos produce decisiones organizadas en la forma y ciegas en la materia."}
+{"k": "d523da7d8d62bf58", "es": "Por último, una décima directriz impone que el examen institucional preserve la unidad entre suministro, prueba y remedio.<1>p. 751</1>"}
+{"k": "0b10a81eab516400", "es": "<1>La teleología abusiva y el ilícito de arquitectura, en el camino del jurista</1>"}
+{"k": "822a39c90304c93b", "es": "<1>Los límites al poder de la plataforma</1>"}
+{"k": "e949b54d89b4dfee", "es": "<1>La legislación citada</1>"}
+{"k": "bb45c32b7614b593", "es": "<1>¿Dónde debe recaer el examen?</1>"}
+{"k": "37eebb11b7f62d19", "es": "<1>Arquitectura y gobernanza integran el suministro</1>"}
+{"k": "f0edd2a72b2a9c0d", "es": "<1>Los cambios se juzgan por auditabilidad y equivalencia</1>"}
+{"k": "6cc39f12a99ba345", "es": "<1>La sanción exige motivación e impugnación de verdad</1>"}
+{"k": "bdaa92f914552566", "es": "<1>El caso se lee en su trayectoria</1>"}
+{"k": "cc971ab0a4863710", "es": "<1>La opacidad no es privilegio procesal</1>"}
+{"k": "8350fcf9fa7189e4", "es": "<1>Ni pulverizar, ni convertir en manifiesto</1>"}
+{"k": "a85b574c6dbfe857", "es": "<1>Recomponer antes de indemnizar</1>"}
+{"k": "d442a3c7af849054", "es": "<1>Un patrón reiterado pide corrección de régimen</1>"}
+{"k": "420dfb68f5a2679e", "es": "<1>El juzgador no necesita volverse ingeniero</1>"}
+{"k": "60ec9a5257275eda", "es": "<1>Suministro, prueba y remedio son un solo problema</1>"}
+{"k": "102edf961bf5eab3", "es": "<1><2>Parámetros</2><3><4>7.1.1</4> De los enunciados operativos de controlabilidad del OIC</3></1>"}
+{"k": "2d52d82602a4980c", "es": "<1><2>Situaciones</2><3><4>7.1.2</4> De la calificación jurídica y los deberes de suministro del OIC</3></1>"}
+{"k": "77a819ee6c02322c", "es": "<1><2>Directrices de control</2><3><4>7.1.3</4> De las directrices para el control de arquitectura y gobernanza</3></1>"}
+{"k": "c17b6291b840d7c0", "es": "<1><2>Límites al poder de la plataforma</2><3><4>7.1.4</4> De la ciudadanía digital y los límites al poder privado de plataforma</3></1>"}
+{"k": "73aeeb7a6c5a4847", "es": "Las diez directrices para el control de arquitectura y gobernanza en plataformas digitales, con lo que hay que examinar en cada una."}
+{"k": "70c29f3d4604d04e", "es": "De las directrices para el control de arquitectura y gobernanza"}
+{"k": "52f04aa3960e3843", "es": "Cuando la plataforma cambió las reglas y no dejó rastro · Situaciones · Lex Plataformae"}
+{"k": "2e87da27a70ea633", "es": "Situación e) · 7.1.2 de la tesis"}
+{"k": "76d2618cca2878c1", "es": "Cuando la plataforma cambió las reglas y no dejó rastro"}
+{"k": "260fa5dc98288143", "es": "<1>e)</1> opacidad estructural y auditabilidad abierta"}
+{"k": "d4b72f05c03f8745", "es": "¿Qué hechos muestran un cambio sin rastro?"}
+{"k": "5a588dfb2e637d55", "es": "Cambio relevante de acceso, desempeño, utilidad, regla de funcionamiento o sanción sin preservación de rastros mínimos de reconstrucción. En la práctica, aparecen respuestas genéricas como que la información ya no existe, que son datos de uso interno o que no hay cómo reconstruir el procedimiento."}
+{"k": "505e821d45aca0b5", "es": "¿Qué registros pedir para reconstruir el cambio?"}
+{"k": "f90ca56b11811937", "es": "Logs esenciales, historial de versiones relevantes, registros de sanción, justificaciones operativas mínimas, datos de contexto y elementos técnicos delimitados, lo suficiente para volver cognoscible la controversia. Casi todo eso está en manos del proveedor, y por eso el camino suele ser pedir la exhibición. Sirven también los elementos atribuibles al proveedor y públicamente recuperables, como registros de actualización, razones declaradas para los cambios, políticas de acceso y criterios internos de sanción."}
+{"k": "f8177435f96b372f", "es": "¿De dónde viene el deber de dejar rastro?"}
+{"k": "f7b5b020402b5a88", "es": "La auditabilidad abierta es un parámetro, y no un instituto ajeno al sistema. Es un desdoblamiento del deber de información, de la buena fe objetiva y de la facilitación de la defensa del art. 6.º del CDC<1><2>1</2></1>. El régimen de exhibición de documento o cosa de los arts. 396 a 400 del CPC<3><4>2</4></3> es la vía más directa para operarla. Ella es el umbral mínimo de verificabilidad externa que transforma modulaciones opacas en materia de contradictorio, prueba y decisión."}
+{"k": "2d3a26f759e48f17", "es": "¿Cómo evitar la pesca procesal?"}
+{"k": "1bda8ced29f9167b", "es": "El pedido tiene que ser quirúrgico, y no una pesca procesal. La solicitud indica, de la forma más completa posible, el documento o registro, su finalidad probatoria y las circunstancias que muestran que está en poder de la parte, como el historial de versiones de un ítem, el rastro de pantallas de la compra o la categoría y el motivo de la sanción. Si el proveedor niega tener el documento, el solicitante puede demostrar por otros medios que esa negativa no corresponde a la verdad. Si la negativa es injustificada, el juez puede admitir como verdaderos los hechos que el documento probaría. El parámetro no alcanza cualquier ajuste microscópico. La auditabilidad no exige la apertura íntegra del código fuente ni descarta el examen técnicamente delimitado bajo protección de confidencialidad."}
+{"k": "b89612ee3df8794d", "es": "¿Hasta dónde llegó la gobernanza en el caso Vanguard?"}
+{"k": "d6426167ddafaf67", "es": "En el caso Vanguard, la protección contra trampas pasó a depender de un software cargado en el núcleo del sistema operativo, iniciado con la computadora y mantenido como condición del disfrute. La gobernanza de la plataforma llega así al propio equipo del consumidor. El interés en preservar la integridad competitiva es legítimo, pero la cuestión es si basta para autorizar esa expansión sin control reforzado. Los arts. 8.º, 10 y 12 del CDC<1><2>3</2></1> alcanzan el riesgo que la arquitectura transfiere al equipo, y el art. 6.º de la Ley n.º 13.709/2018<3><4>4</4></3> exige finalidad, necesidad y transparencia en el tratamiento de datos. El punto no es afirmar la ilicitud automática del software, sino rechazar su inmunización jurídica. La seguridad alegada no sustituye a la seguridad jurídicamente demostrada, y la auditabilidad abierta impide que la plataforma se oculte detrás de la opacidad técnica y del secreto industrial."}
+{"k": "2583cb4866ee145f", "es": "En litigios relacionados con plataformas, las garantías procesales satisfacen la necesidad de reaccionar a las respuestas genéricas como “ya no poseemos esa información”, “son datos de uso interno”, “son informaciones no accesibles al público” o “no tenemos capacidad de reconstruir el procedimiento”<1>p. 660</1>"}
+{"k": "e4dc8759e849a769", "es": "En el mismo sentido, el régimen de exhibición de documento o cosa previsto en los arts. 396 a 400 del CPC<1><2>2</2></1> ofrece la vía más directa para operativizar la auditabilidad abierta.<3>p. 659</3>"}
+{"k": "8641909060566591", "es": "siempre que la solicitud indique, de la forma más completa posible, el documento o registro pretendido, su finalidad probatoria y las circunstancias que demuestran que está en poder de la parte<1>p. 659</1>"}
+{"k": "b57f130e85b80384", "es": "Esto permite pedidos quirúrgicos, no pescas procesales. En lugar de requerir genéricamente “todos los datos del sistema”, el consumidor puede solicitar, por ejemplo, el historial de versiones relevantes de determinado ítem, el rastro de pantallas exhibidas en el recorrido de compra, los registros mínimos de la transacción específica, el contenido de la comunicación del cambio o la categoría y el motivo de la sanción aplicada.<1>p. 660</1>"}
+{"k": "089a75f5335b2ce3", "es": "Si el proveedor niega poseer el documento, el art. 398<1>p. 660</1>"}
+{"k": "247a2fff9a24bcc1", "es": "permite que el solicitante demuestre por otros medios que la negativa es falsa; si la negativa es injustificada, el art. 400<1>p. 660</1>"}
+{"k": "97e27ecd8ed11bb1", "es": "autoriza al juez a admitir como verdaderos los hechos que el documento serviría para probar<1>p. 660</1>"}
+{"k": "755a118f78a117af", "es": "[...] porque la disciplina analítica deriva de la explicitación previa de las lentes conceptuales y de la exigencia de reconstrucción verificable por elementos atribuibles al proveedor y públicamente recuperables, entre los cuales se incluyen registros de actualización, racionalidades declaradas de cambio, políticas de acceso y criterios internos de sanción<1>p. 498-499</1>"}
+{"k": "2a594adf4fe5bd21", "es": "Auditabilidad abierta designa el umbral mínimo de verificabilidad externa capaz de transformar modulaciones opacas en materia susceptible de contradictorio, prueba y decisión.<1>p. 469</1>"}
+{"k": "b726a60ea02fd851", "es": "El caso del anti-cheat Vanguard expone, de forma particularmente nítida, una mutación cualitativa en la gobernanza privada del objeto inmaterial de consumo.<1>p. 520</1>"}
+{"k": "47d002114c47103d", "es": "Las comunicaciones oficiales de la propia Riot muestran que Vanguard se presenta como un sistema compuesto por client y driver en modo kernel, iniciado en el arranque de la computadora y mantenido como condición estructural del disfrute en más de un ecosistema de juego<1>p. 521</1>"}
+{"k": "2a04567f3e5d2f2b", "es": "El CDC no permite invisibilizar Vanguard como si fuera una mera opción de ingeniería.<1>p. 532</1>"}
+{"k": "8ba2bd029e7bfd98", "es": "El tratamiento de datos vinculado a Vanguard no puede justificarse en bloque con la rúbrica genérica de “seguridad”, porque tiene que observar una finalidad legítima, específica, explícita e informada<1>p. 533</1>"}
+{"k": "315e650e2bbdae5c", "es": "[...] se evidencia la pretensión de soberanía práctica sobre el consumidor y sobre sus medios materiales, lo que refuerza la necesidad de auditabilidad abierta como exigencia mínima para que la plataforma no se oculte detrás de la opacidad técnica y del secreto industrial<1>p. 499</1>"}
+{"k": "a07d1747b4221982", "es": "Cuando cambios relevantes de acceso, desempeño, utilidad, regla o sanción afectan el disfrute sin rastros mínimos de reconstrucción."}
+{"k": "a2e905859d5c0847", "es": "Siempre que cambios relevantes de acceso, desempeño, utilidad, regla de funcionamiento o sanción incidan sobre el disfrute sin preservación de rastros mínimos de reconstrucción institucional, habrá violación del parámetro de auditabilidad abierta."}
+{"k": "7a81375eca9904f7", "es": "Mantener una verificabilidad mínima sobre qué cambió, cuándo, por qué motivo y con qué efectos funcionalmente relevantes."}
+{"k": "fe9fa93abe916ab1", "es": "El deber de suministro correspondiente es el de mantener una verificabilidad mínima sobre lo que se cambió, cuándo se cambió, con qué motivo se justificó y qué efectos funcionalmente relevantes produjo."}
+{"k": "3c9f42d94320707f", "es": "Logs esenciales, historial de versiones relevantes, registros de sanción, justificaciones operativas mínimas, datos de contexto y elementos técnicos delimitados."}
+{"k": "cec2d6cfdc28e2af", "es": "La prueba mínima exigible consiste en logs esenciales, historial de versiones relevantes, registros de sanción, justificaciones operativas mínimas, datos de contexto y elementos técnicos delimitados suficientes para volver cognoscible la controversia."}
+{"k": "502a555a447d95b8", "es": "Práctica abusiva por opacidad inmunizante, inadecuación del régimen de suministro y refuerzo del deber de cooperación probatoria, sin perjuicio de otras incidencias."}
+{"k": "38a9c1b936c549eb", "es": "La calificación jurídica posible puede asumir la forma de práctica abusiva por opacidad inmunizante, inadecuación del régimen de suministro y refuerzo del deber de cooperación probatoria, sin perjuicio de otras incidencias combinadas."}
+{"k": "7a58f72f147d411d", "es": "Órdenes de preservación y exhibición, peritaje delimitado, presunciones desfavorables al proveedor y control de la licitud del cambio o de la sanción."}
+{"k": "893be03cad301e00", "es": "La consecuencia institucional incluye órdenes de preservación y exhibición de registros, peritaje delimitado, presunciones desfavorables al proveedor y control de la licitud del cambio o la sanción con base en una inteligibilidad institucional mínima."}
+{"k": "9aacfc620f87fdb4", "es": "<1>La auditabilidad abierta, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.5 en la tesis</4></3> · <5>Auditabilidad abierta</5>"}
+{"k": "6df018c46dd7ad83", "es": "<1>Antes · Cuando el escaparate prometió más de lo que se entregó</1>"}
+{"k": "1410b6dcdb5686b5", "es": "<1>Después · Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "20d5a9912a9e6bdb", "es": "art. 6.º del CDC <1>↩</1>"}
+{"k": "0d4b461bf35edac2", "es": "arts. 396 a 400 del CPC <1>↩</1>"}
+{"k": "008dd4b1dc10d199", "es": "arts. 8.º, 10 y 12 del CDC <1>↩</1>"}
+{"k": "ab1e5f79ca84db83", "es": "art. 6.º de la Ley n.º 13.709/2018 <1>↩</1>"}
+{"k": "3ddbd51e911cf33d", "es": "<1>Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "fec839636aa413e8", "es": "Cuando la plataforma cambió las reglas y no dejó rastro Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "9ca6380be3cda47c", "es": "Cuando la plataforma cambió las reglas y no dejó rastro · Lex Plataformae"}
+{"k": "f13b680c41310f98", "es": "Cuando la actualización le quitó el valor a lo que se compró · Situaciones · Lex Plataformae"}
+{"k": "307b2b42bb40ccdd", "es": "Situación f) · 7.1.2 de la tesis"}
+{"k": "e2b89344ca5001f4", "es": "Cuando la actualización le quitó el valor a lo que se compró"}
+{"k": "58bc510f93da1bf5", "es": "<1>f)</1> mutabilidad relevante y equivalencia de valor funcional"}
+{"k": "66128bd0a34380b7", "es": "¿Qué hechos muestran la utilidad vaciada?"}
+{"k": "97970845e00677d6", "es": "Nerfs que vacían la utilidad adquirida, eliminación de funcionalidades relevantes, cambios de interfaz que desorganizan el uso ordinario y redefiniciones de reglas que rebajan la equivalencia prometida. El consumidor sigue con la cuenta y con el acceso, pero la utilidad disfrutada se rebajó sustancialmente. La pérdida puede afectar la integridad funcional, ligada al desempeño y a la utilidad entregada, o la integridad simbólica, ligada a pertenencia, reputación y distinción, cuando esos elementos integran la prestación tal como se ofreció."}
+{"k": "f848761137efdf15", "es": "¿Cómo comparar el antes y el después del cambio?"}
+{"k": "47ebc4b12e9be88d", "es": "La utilidad incorporada antes al vínculo, el cambio ocurrido, el impacto funcional concreto y la insuficiencia de la recomposición ofrecida. En la práctica, se compara el antes y el después, se examinan las versiones relevantes y se identifica el núcleo de utilidad afectado."}
+{"k": "7bf148e903325897", "es": "¿Qué normas controlan la modificación unilateral?"}
+{"k": "83dfd999c52f419b", "es": "El art. 51, XIII, del CDC<1><2>1</2></1> declara nula la cláusula que autoriza la modificación unilateral del contenido o de la calidad de la prestación después de la contratación. Los arts. 18 y 20 del CDC<3><4>2</4></3> abren la puerta del vicio de calidad, que no exige la inutilidad total. Los arts. 421 y 422 del Código Civil<5><6>3</6></5> limitan la libertad contractual por la función social del contrato y exigen buena fe también en la ejecución."}
+{"k": "3228c5044aee043a", "es": "¿Toda mutación es ilícita?"}
+{"k": "00aeb7d5dbf4e5d2", "es": "La mutabilidad no es ilícita por sí misma. El parámetro no exige identidad entre las versiones ni congela el servicio. Los cambios predominantemente estéticos, por regla general, quedan fuera, salvo cuando integran un conjunto convergente de señales que sostenga el reconocimiento de un ilícito arquitectural por indicios estructurales de teleología abusiva. No es necesario demostrar dominio pleno sobre el objeto. La respuesta prioriza la recomposición funcional, la reversión técnica, la sustitución equivalente y la corrección de la forma de actualizar. La pregunta decisiva no es si el ítem todavía existe en sentido formal, sino si la equivalencia práctica de lo adquirido sigue siendo reconocible. Por eso los sustitutos simbólicos vacíos no bastan como recomposición."}
+{"k": "fd419e3cf4cc0799", "es": "En hipótesis de rebaje unilateral del disfrute, la puerta del vicio de calidad sigue disponible<1>p. 557</1>"}
+{"k": "52739d73fcc0f639", "es": "justamente porque la inadecuación relevante no necesita asumir la forma burda de la inutilidad total<1>p. 557</1>"}
+{"k": "94a50f73f5ef7489", "es": "La responsabilidad objetiva por defectos del servicio y por informaciones insuficientes o inadecuadas, la disciplina de los vicios de calidad que vuelvan el servicio impropio o le disminuyan el valor<1>p. 520</1>"}
+{"k": "ae17406022e9be76", "es": "La libertad contractual encuentra límites en la función social del contrato<1>p. 561</1>"}
+{"k": "0138b2a0e6ca247d", "es": "La buena fe objetiva exige respeto al modo concreto en que el disfrute fue organizado, mantenido y legítimamente confiado por el consumidor a lo largo del tiempo.<1>p. 560</1>"}
+{"k": "dfa4e5e30cfd81e3", "es": "La integridad funcional, ligada al desempeño, a las condiciones de uso y a la utilidad efectivamente entregada. Y la integridad simbólica, ligada a pertenencia, reputación, distinción y promesas de identidad mediadas por signos y equivalencias internas del entorno, cuando esos elementos integran la prestación tal como fue ofrecida y percibida.<1>p. 391</1>"}
+{"k": "dad658e03733ce9d", "es": "En otras palabras, se volvió inequívoco que la cuestión decisiva no es si algo “todavía existe” en sentido formal, sino si la equivalencia práctica de lo adquirido sigue siendo reconocible y operativa<1>p. 498</1>"}
+{"k": "df8f4b9cfb69f099", "es": "[...] sino si la equivalencia práctica de lo adquirido sigue siendo reconocible y operativa, lo que desplaza el debate hacia criterios de equivalencia de valor funcional y hacia deberes de recomposición que no se satisfagan con sustitutos simbólicos vacíos<1>p. 498</1>"}
+{"k": "9ea1e8e9c88d0aa5", "es": "Cuando el cambio degrada, vacía o desvía sustancialmente la función que justificó la adquisición."}
+{"k": "2a356cb321a3aef4", "es": "Siempre que la plataforma cambie la experiencia de modo que degrade, vacíe o desvíe sustancialmente la función que justificó la adquisición, habrá ruptura de la equivalencia de valor funcional."}
+{"k": "acf5de9dd277b4f7", "es": "Preservar, en términos sustanciales, el papel funcional, relacional y, cuando sea jurídicamente relevante, simbólico del objeto."}
+{"k": "26a3ed8b102bdd4a", "es": "El deber de suministro correspondiente es el de preservar, en términos sustanciales, el papel funcional, relacional y, cuando sea jurídicamente relevante, simbólico del objeto en la experiencia del consumidor."}
+{"k": "c9860a24b3d8ad9e", "es": "La utilidad incorporada antes al vínculo, el cambio, el impacto funcional concreto y la insuficiencia de la recomposición ofrecida."}
+{"k": "cf53b40a1771bc36", "es": "La prueba mínima exigible requiere la demostración de la utilidad <1>p. 746</1> incorporada anteriormente al vínculo, del cambio ocurrido, del impacto funcional concreto del cambio y de la insuficiencia de la eventual recomposición ofrecida."}
+{"k": "dd6c634013fca13c", "es": "Vicio de calidad del producto o del servicio, inadecuación relevante del suministro y, si hay explotación coordinada de la mutabilidad, elemento adicional de práctica abusiva o teleología abusiva."}
+{"k": "227faf885a639ed6", "es": "La calificación jurídica posible tiende a recaer en vicio de calidad del producto o servicio, inadecuación relevante del suministro y, si hubiera explotación coordinada de la mutabilidad, elemento adicional de práctica abusiva o teleología abusiva."}
+{"k": "76564052d70c4c6b", "es": "Prioridad para la recomposición funcional, la reversión técnica cuando sea viable, la sustitución equivalente y la corrección de la forma de actualización, y no para la monetización automática."}
+{"k": "c3dcc2e60181adfe", "es": "La consecuencia institucional posible prioriza la recomposición funcional, la reversión técnica cuando sea viable, la sustitución equivalente y la corrección de la forma de actualización, en lugar de la mera monetización automática de la pérdida."}
+{"k": "370b8cefb33bf75c", "es": "<1>La equivalencia de valor funcional, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.6 en la tesis</4></3> · <5>Equivalencia de valor funcional</5>"}
+{"k": "ce8bddccca8bc565", "es": "<1>Antes · Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "7d4b2ff7c2f638e7", "es": "<1>Después · Cuando sancionar es fácil e impugnar es difícil</1>"}
+{"k": "6af14348d0f360bd", "es": "arts. 18 y 20 del CDC <1>↩</1>"}
+{"k": "c32eb908d7365558", "es": "arts. 421 y 422 del Código Civil <1>↩</1>"}
+{"k": "c1ac34297938397f", "es": "<1>Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "468efe874c3e66b5", "es": "Cuando la actualización le quitó el valor a lo que se compró Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "665f9fe3573cfb48", "es": "Cuando la actualización le quitó el valor a lo que se compró · Lex Plataformae"}
+{"k": "357faa55d65c2dd9", "es": "Cuando sancionar es fácil e impugnar es difícil · Situaciones · Lex Plataformae"}
+{"k": "16c5d7918e7829e8", "es": "Situación g) · 7.1.2 de la tesis"}
+{"k": "84f3c1a7245319b6", "es": "Cuando sancionar es fácil e impugnar es difícil"}
+{"k": "94947ff36e61fcef", "es": "<1>g)</1> gobernanza por fricción, sanción y reversibilidad asimétrica"}
+{"k": "ef65adb13059783c", "es": "¿Qué hechos muestran una sanción opaca o una reversión asimétrica?"}
+{"k": "65336766d10971cd", "es": "Acceso, permanencia, visibilidad o impugnación condicionados por sanciones opacas, fricciones selectivas, costos de reacción excesivos o reversión asimétrica. Aparecen baneos, restricciones de chat, penalidades automatizadas, pérdida de elegibilidad para recompensas y flujos de impugnación que no llevan a ningún lado."}
+{"k": "ed9558c312e010dd", "es": "¿Qué registros de la sanción pedir?"}
+{"k": "c6300eb2c7f05934", "es": "Registros de sanción, flujo de impugnación, criterios utilizados, dificultades estructurales de reversión e impactos concretos de la medida sobre la continuidad de la experiencia. La exhibición puede alcanzar la categoría y el motivo de la sanción aplicada."}
+{"k": "d27d00b4293b593f", "es": "¿Qué normas controlan la sanción sin motivo?"}
+{"k": "b67864ebd7886a14", "es": "El art. 39 del CDC<1><2>1</2></1> prohíbe las prácticas abusivas, incluso dejar el cumplimiento de la obligación al exclusivo criterio del proveedor. La cláusula-barrera, que dificulta el ejercicio de la pretensión sin justificación plausible, contraría el art. 51, IV, del CDC<3><4>2</4></3>. Según el caso, hay defecto del servicio cuando se compromete la seguridad jurídica y procedimental del disfrute. La defensa del consumidor, como derecho fundamental y principio del orden económico, ya basta para encuadrar formas privadas de gobierno que producen efectos amplios y reiterados sobre el disfrute, aunque no se confundan con el poder estatal."}
+{"k": "77065aa26fad0ab4", "es": "¿Basta con que exista el poder de sancionar?"}
+{"k": "7436dcdb7b6a68ea", "es": "La plataforma tiene poder de sancionar, pero la simple existencia formal de ese poder no basta. La sanción con impacto material exige motivación verificable, coherencia decisoria y vías inteligibles de impugnación. La pregunta no es solo si el usuario infringió la regla, sino también si son legítimos los criterios con los que la desviación se produce, se lee y se castiga."}
+{"k": "ac64f5adc08377eb", "es": "¿Qué muestra el caso de los regalos irregulares?"}
+{"k": "caaf9338ce64f9c3", "es": "En el caso de los regalos irregulares, la plataforma reaccionó a fraudes de pago desactivando por un largo período la función oficial de regalos en el servidor brasileño, suprimiendo activos recibidos y aplicando bloqueos y restauraciones regresivas de cuentas, incluso sobre destinatarios que no participaron conscientemente del fraude. El caso permite formular cinco alegaciones. La primera es la de inadecuación del servicio por falla en la seguridad del entorno transaccional, con redistribución del riesgo al consumidor. La segunda es la de violación de la confianza legítima, porque la función de regalos era un canal oficial. La tercera es la de abusividad de la respuesta privada, por presunción ampliada de mala fe y falta de individualización de las conductas. La cuarta es la de ineficacia, en el caso concreto, de las cláusulas usadas para volver precario el disfrute y negar la recomposición. La quinta es la de asimetría probatoria, que exige preservar rastros, historiales de transacción, el origen de los ítems eliminados y los criterios del rollback. Los pedidos van desde la restauración de los activos, cuando la buena fe no fue descartada por prueba individualizada, hasta la exhibición de los registros y la corrección de la información sobre los canales legítimos de adquisición."}
+{"k": "27c00061af2781c9", "es": "[...] por ejemplo, el historial de versiones relevantes de determinado ítem, el rastro de pantallas exhibidas en el recorrido de compra, los registros mínimos de la transacción específica, el contenido de la comunicación del cambio o la categoría y el motivo de la sanción aplicada<1>p. 660</1>"}
+{"k": "0ce5c43e2b47a54d", "es": "Claudia Lima Marques muestra que la “cláusula-barrera” es contraria al art. 51, IV, del CDC<1><2>2</2></1>, justamente porque desequilibra sustancialmente la relación contractual <3>Marques</3><4>(Marques, 2016, p. 1236)</4>.<5>p. 669</5>"}
+{"k": "b102a67acf41b601", "es": "La calificación jurídica posible puede implicar práctica abusiva, defecto del servicio cuando haya compromiso de la seguridad jurídica y procedimental del disfrute, además de la integración en una hipótesis más amplia de ilícito arquitectural.<1>p. 746</1>"}
+{"k": "f65ed1b857957a34", "es": "En clave dogmática, el Caso de los Regalos Irregulares permite formular alegaciones bastante precisas.<1>p. 617</1>"}
+{"k": "1eb4057fb3f19f8d", "es": "La primera es la de inadecuación del servicio por falla en la seguridad y en la gobernanza del entorno transaccional, con posterior redistribución abusiva del riesgo al consumidor.<1>p. 617</1>"}
+{"k": "dbe8452c0fd9b7ab", "es": "La segunda es la de violación de la confianza legítima, porque la propia plataforma ofrecía la funcionalidad de gifting como canal ordinario e institucionalizado de circulación de contenido.<1>p. 617</1>"}
+{"k": "9adc3c1c1f04e083", "es": "La tercera es la de abusividad de la respuesta privada, por presunción ampliada de mala fe y ausencia de individualización confiable de las conductas.<1>p. 617</1>"}
+{"k": "a6850abe98e5c424", "es": "La cuarta es la de ineficacia, en el caso concreto, de las cláusulas usadas para transformar el disfrute en tolerancia absolutamente precaria y para negar la recomposición.<1>p. 617</1>"}
+{"k": "3e66838979e7a219", "es": "Cuando el acceso, la permanencia, la visibilidad o la impugnación quedan condicionados por sanciones opacas, fricciones selectivas, costos de reacción excesivos o reversión asimétrica. Hay indicio de gobernanza abusiva del vínculo."}
+{"k": "dd354542b46f96ca", "es": "Siempre que el acceso, la permanencia, la visibilidad o la impugnación estén condicionados por sanciones opacas, fricciones selectivas, costos de reacción excesivos o mecanismos asimétricos de reversión, habrá indicio de gobernanza abusiva del vínculo."}
+{"k": "d98b299b5069342a", "es": "Asegurar procedimientos inteligibles, motivación verificable, posibilidad razonable de impugnación y trato no arbitrario."}
+{"k": "52028561fec8ce89", "es": "El deber de suministro correspondiente es el de asegurar procedimientos mínimamente inteligibles, motivación verificable, posibilidad razonable de impugnación y trato no arbitrario del usuario en la administración del disfrute."}
+{"k": "ec072510d886c954", "es": "Registros de sanción, flujo de impugnación, criterios usados, dificultades estructurales de reversión e impacto concreto en la continuidad de la experiencia."}
+{"k": "d0de88d7e71bdebc", "es": "La prueba mínima exigible recae sobre registros de sanción, flujo de impugnación, criterios utilizados, dificultades estructurales de reversión e impactos concretos de la medida sobre la continuidad de la experiencia."}
+{"k": "73ca22fd2154e8aa", "es": "Práctica abusiva, defecto del servicio cuando se compromete la seguridad jurídica y procedimental del disfrute, e integración en una hipótesis más amplia de ilícito arquitectural."}
+{"k": "70de361788bd1284", "es": "La calificación jurídica posible puede implicar práctica abusiva, defecto del servicio cuando haya compromiso de la seguridad jurídica y procedimental del disfrute, además de la integración en una hipótesis más amplia de ilícito arquitectural."}
+{"k": "415e88ff21acd715", "es": "Reversión o revisión de sanciones, deberes procedimentales, mecanismos de impugnación y, en casos repetitivos, corrección del régimen de enforcement."}
+{"k": "d8b38c0d090bdf71", "es": "La consecuencia institucional incluye la reversión o revisión de sanciones, deberes procedimentales, la creación o el perfeccionamiento de mecanismos de impugnación y, en casos estructuralmente repetitivos, la corrección del régimen de enforcement del ecosistema."}
+{"k": "f4c1bef0f8d2a063", "es": "<1>La ley de la plataforma, en el camino del jurista</1>"}
+{"k": "e2203fbe39563b76", "es": "<1>Antes · Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "1d012098347c8c84", "es": "<1>Después · Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "dad6285e3590fb7e", "es": "art. 51, IV, del CDC <1>↩</1>"}
+{"k": "c72bbab0d872b78a", "es": "<1>Cuando sancionar es fácil e impugnar es difícil</1>"}
+{"k": "9301b39cf94791ed", "es": "Cuando sancionar es fácil e impugnar es difícil Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "04c3575461207bd1", "es": "Cuando sancionar es fácil e impugnar es difícil · Lex Plataformae"}
+{"k": "6ea24b825c2c3e1c", "es": "Cuando la pérdida es rutina del diseño, y no accidente · Situaciones · Lex Plataformae"}
+{"k": "17fa7c1c67306280", "es": "Situación h) · 7.1.2 de la tesis"}
+{"k": "16cc714f2db755ec", "es": "Cuando la pérdida es rutina del diseño, y no accidente"}
+{"k": "2caaaa5cf6d369e8", "es": "<1>h)</1> teleología abusiva e ilícito de arquitectura"}
+{"k": "cdc0b63ebf5d6e14", "es": "¿Qué hechos muestran mecanismos que operan juntos?"}
+{"k": "e645320dc8bec497", "es": "Microfricciones, pérdidas normalizadas, urgencias fabricadas, escaseces artificiales, opacidad estratégica y equivalencias elásticas que operan de modo coordinado. También opciones premarcadas, rutas de cancelación hostiles, regímenes de sanción y arreglos de prueba que funcionan en conjunto como método."}
+{"k": "80434d72e1a73ee2", "es": "¿Cómo demostrar el patrón, y no solo el episodio?"}
+{"k": "768751eddc9a0252", "es": "El patrón, su replicabilidad, la coordinación entre mecanismos y el impacto relevante sobre la autonomía práctica, la inteligibilidad o la utilidad. La prueba no queda presa del microevento y combina evidencias de flujo, documentación de campañas, reglas del ecosistema y registros del recorrido decisorio. El caso no necesita mostrar que un único consumidor fue psicológicamente vencido por el sistema."}
+{"k": "62a418fc0c9a41b7", "es": "¿Qué normas alcanzan el arreglo completo?"}
+{"k": "03ca38cdb616e2af", "es": "El art. 39 del CDC<1><2>1</2></1> prohíbe las prácticas abusivas, como aprovecharse de la debilidad del consumidor. El art. 51, IV, del CDC<3><4>2</4></3>, leído a partir de la cláusula-barrera, permite controlar arreglos procedimentales completos concebidos para producir fricción asimétrica. El art. 84 del CDC<5><6>3</6></5> sostiene la tutela específica y, ante un patrón reiterado, el sistema pide también tutela inhibitoria. El art. 29 del CDC<7><8>4</8></7> alcanza a quien está expuesto a las prácticas de la plataforma. El encuadre en el CDC pasa por tres puertas. La primera es el vicio de calidad, cuando el programa produce una pérdida relevante de adecuación, continuidad o equivalencia del disfrute. La segunda son las prácticas abusivas, cuando la escasez artificial, la urgencia fabricada y las fricciones asimétricas operan de modo previsible y repetido. La tercera son las cláusulas abusivas, cuando el programa toma forma en términos, políticas y aceptaciones predispuestos. No es necesario salir del CDC ni inventar un derecho paralelo de las plataformas."}
+{"k": "f82779e39578828d", "es": "¿Qué requisitos tienen que estar presentes juntos?"}
+{"k": "0367e43c41307d17", "es": "Los cinco requisitos son acumulativos. Son la teleología inscrita en el diseño, la reproducción como patrón, la explotación de vulnerabilidades estructurales, la opacidad combinada con baja impugnabilidad y el efecto jurídicamente relevante sobre el haz de disfrute. La categoría no depende de la intención psicológica y no funciona como comodín moral. El análisis debe demostrar la orientación dominante del arreglo hacia la explotación de la vulnerabilidad y la captura desproporcionada de valor, distinguiéndola de las finalidades legítimas del servicio, como la seguridad, la estabilidad y el equilibrio del ecosistema."}
+{"k": "ab600900b904ec8d", "es": "Surge cuando defaults, fricciones, urgencias fabricadas, rutas de cancelación hostiles, equivalencias elásticas, regímenes de sanción o arreglos de prueba funcionan en conjunto como método de explotación.<1>p. 666</1>"}
+{"k": "0cdcde8d12e3b76e", "es": "Por lo tanto, la prueba de la práctica abusiva no puede volverse prisionera del microevento. Exige la combinación de evidencias de flujo, documentación de campañas, reglas del ecosistema, capturas de pantalla o grabaciones del recorrido decisorio<1>p. 676</1>"}
+{"k": "b4726be98f2c0571", "es": "[...] la disciplina de los vicios de calidad que vuelvan el servicio impropio o le disminuyan el valor y la prohibición de prácticas abusivas que se aprovechen de la debilidad del consumidor<1>p. 520</1>"}
+{"k": "4cd13f337e3025c6", "es": "Claudia Lima Marques muestra que la “cláusula-barrera” es contraria al art. 51, IV, del CDC<1><2>2</2></1><3>p. 669</3>"}
+{"k": "52c39f0c4c43bf81", "es": "Aplicado al ilícito de teleología abusiva, este razonamiento permite controlar arreglos procedimentales completos concebidos para producir fricción asimétrica, aumentar el costo de reversión y desmovilizar la impugnación.<1>p. 669</1>"}
+{"k": "09cd5e81fc0acee8", "es": "y del art. 84<1>p. 540</1>"}
+{"k": "0e51c224f42d7397", "es": "que consagra la tutela específica de la obligación y el resultado práctico equivalente al cumplimiento<1>p. 540</1>"}
+{"k": "88c4c9dec4931d68", "es": "La utilidad del art. 29 del CDC<1><2>4</2></1><3>p. 779</3>"}
+{"k": "722aa66e1bbde376", "es": "No exige salir del CDC ni inventar un derecho paralelo de las plataformas. Vicio, defecto, práctica abusiva y cláusula abusiva siguen siendo las puertas del sistema.<1>p. 679</1>"}
+{"k": "e8a839cc3e8c58ab", "es": "Cuando microfricciones, pérdidas normalizadas, urgencias fabricadas, escaseces artificiales, opacidad estratégica y equivalencias elásticas operan de modo coordinado para extraer valor de la vulnerabilidad o degradar el disfrute como rutina."}
+{"k": "cd472d4bd17b839e", "es": "Siempre que microfricciones, pérdidas normalizadas, urgencias fabricadas, escaseces artificiales, opacidad estratégica, equivalencias elásticas y otros mecanismos operen de modo coordinado para extraer valor de la vulnerabilidad o degradar el disfrute como rutina del entorno, habrá hipótesis de teleología abusiva."}
+{"k": "e0912876e13d39fb", "es": "No estructurar la experiencia a partir de una finalidad exploratoria incompatible con la buena fe, la transparencia, el equilibrio y la tutela del disfrute."}
+{"k": "52b5eb242db9a6ca", "es": "El deber de suministro correspondiente es el de no estructurar la experiencia a partir de una finalidad exploratoria incompatible con la buena fe, la transparencia, el equilibrio y la tutela del disfrute legítimamente incorporado al vínculo."}
+{"k": "eb5a5ec5ce5411cf", "es": "El patrón, la replicabilidad, la coordinación entre los mecanismos y el impacto relevante sobre la autonomía práctica, la inteligibilidad o la utilidad."}
+{"k": "a157acc4a4674e02", "es": "La prueba mínima exigible consiste en la demostración del patrón, de su replicabilidad, de la coordinación entre mecanismos del ecosistema y del impacto relevante producido sobre la autonomía práctica, <1>p. 747</1> la inteligibilidad o la utilidad de la experiencia."}
+{"k": "6b154aea94a619d2", "es": "Práctica abusiva estructural, vicio del régimen de suministro, eventual acumulación con vicio de calidad y fundamento para la tutela inhibitoria y correctiva de arquitectura."}
+{"k": "611520196d8c9007", "es": "La calificación jurídica posible alcanza la práctica abusiva estructural, el vicio del régimen de suministro, la eventual acumulación con vicio de calidad y el fundamento para la tutela inhibitoria y correctiva de arquitectura."}
+{"k": "08194b37327ae005", "es": "Va más allá de la reparación de episodios y puede incluir la reconfiguración de flujos, deberes reforzados de transparencia, la corrección del diseño y medidas estructurales o colectivas."}
+{"k": "309d8daad8b4d6f8", "es": "La consecuencia institucional va más allá de la reparación de episodios aislados y puede incluir la reconfiguración de flujos, deberes reforzados de transparencia, la corrección del diseño y medidas estructurales o colectivas."}
+{"k": "61f6852933e168ed", "es": "<1>La teleología abusiva y el ilícito de arquitectura, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.7 en la tesis</4></3> · <5>Teleología abusiva</5> · <6>Ilícito de arquitectura</6>"}
+{"k": "f82be9190a32cc00", "es": "<1>Antes · Cuando sancionar es fácil e impugnar es difícil</1>"}
+{"k": "1a10c405e0faa3f5", "es": "<1>Después · Cómo probar cuando la prueba está en manos de la plataforma</1>"}
+{"k": "6e09b81aaa0217bb", "es": "art. 84 del CDC <1>↩</1>"}
+{"k": "30cf0025c56849b4", "es": "art. 29 del CDC <1>↩</1>"}
+{"k": "f716fefb673d5760", "es": "<1>Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "31ac36a7434fbfee", "es": "Cuando la pérdida es rutina del diseño, y no accidente Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "92e171e950991a5f", "es": "Cuando la pérdida es rutina del diseño, y no accidente · Lex Plataformae"}
+{"k": "2acd0b44c2fdfdb5", "es": "Cómo probar cuando la prueba está en manos de la plataforma · Situaciones · Lex Plataformae"}
+{"k": "feaca71e514cc352", "es": "Situación i) · 7.1.2 de la tesis"}
+{"k": "167bfb43e3c48a9e", "es": "Cómo probar cuando la prueba está en manos de la plataforma"}
+{"k": "bcc0eeced6297d2a", "es": "<1>i)</1> prueba en un entorno de asimetría estructural"}
+{"k": "9f3e5f764ec22646", "es": "¿Qué hechos muestran la prueba concentrada en la plataforma?"}
+{"k": "f5bfb8725c65e45e", "es": "La plataforma concentra los elementos esenciales para narrar, demostrar y reconstruir el conflicto, como logs, rastros de interfaz, historiales de cambios, criterios de sanción, comunicaciones internas de soporte y registros técnicos."}
+{"k": "247edd7be1773f2b", "es": "¿Qué le corresponde mostrar a cada parte?"}
+{"k": "21cbcd1bb4f6b481", "es": "Del lado del consumidor, la presentación plausible de la experiencia lesiva, de su inserción en el ecosistema y de los elementos de contexto accesibles. Del lado del proveedor, la exhibición de rastros, logs, historiales, versiones y justificaciones técnicamente delimitadas."}
+{"k": "821338ae8458d837", "es": "¿Qué normas redistribuyen la carga de la prueba?"}
+{"k": "e2ea61498d8fe604", "es": "El art. 6.º del CDC<1><2>1</2></1> incluye la facilitación de la defensa entre los derechos básicos, y la inversión de la carga de la prueba es, en muchos casos, el único instrumento capaz de viabilizar la tutela. El art. 373, § 1.º, del CPC<3><4>2</4></3> permite una distribución distinta de la carga probatoria ante una dificultad excesiva de una parte o una mayor facilidad de la otra. En la publicidad, el art. 38 del CDC<5><6>3</6></5> atribuye la carga a quien la patrocina."}
+{"k": "b184e77932028620", "es": "¿La redistribución prescinde de la verosimilitud?"}
+{"k": "c467638658ec3ae6", "es": "La distribución dinámica prevista en el art. 373, § 1.º, del CPC<1><2>2</2></1> depende de una decisión fundamentada. La redistribución no elimina la necesidad de verosimilitud, de encadenamiento argumentativo y de delimitación del objeto controvertido. Lo que elimina es la ficción de simetría."}
+{"k": "0b28af609e7a5f50", "es": "El art. 373, § 1.º<1>p. 659</1>"}
+{"k": "26cdad7578b1a793", "es": "[...] podrá el juez atribuir la carga de la prueba de modo distinto, siempre que lo haga por decisión fundamentada<1>p. 659</1>"}
+{"k": "0967f5a42aec2a9a", "es": "Esta consecuencia se reafirma cuando se sostiene que es insuficiente la protección que hoy ofrecen el CDC y la LGPD ante las nuevas bases de relación en el entorno digital<1>p. 593</1>"}
+{"k": "ae6db61cee15b8b3", "es": "En lugar de recortar selectivamente el mecanismo específico de producción de la asimetría, la categoría funciona como fundamento para un régimen protector ampliado en masa.<1>p. 593</1>"}
+{"k": "59b41fc2c04dd2e0", "es": "La carga de la prueba de la veracidad y corrección de la información o comunicación publicitaria corresponde a quien la patrocina<1>p. 627</1>"}
+{"k": "b3ed6cfa40047e57", "es": "Cuando la plataforma concentra los elementos esenciales para narrar, demostrar y reconstruir el conflicto. La verificabilidad pasa a integrar el régimen legítimo del suministro."}
+{"k": "2869679000b65c0b", "es": "Siempre que la plataforma concentre los elementos esenciales para narrar, demostrar y reconstruir el conflicto, la disciplina probatoria deberá reconocer que la verificabilidad integra el propio régimen legítimo del suministro."}
+{"k": "7c6dbc50c3d9cbb7", "es": "Preservar y exhibir los registros mínimos necesarios para reconstruir el evento."}
+{"k": "f6259b5b2344dd18", "es": "El deber correspondiente es el de preservar y exhibir los registros mínimos necesarios para la reconstrucción del evento controvertido."}
+{"k": "53ece87dcb91cebc", "es": "Del consumidor, la presentación plausible de la experiencia lesiva, su inserción en el ecosistema y los elementos de contexto accesibles. Del proveedor, rastros, logs, historiales, versiones y justificaciones técnicamente delimitadas."}
+{"k": "f546a2db6c6ed4e1", "es": "La prueba mínima exigible, desde el punto de vista del consumidor, consiste en la presentación plausible de la experiencia lesiva, de su inserción en el ecosistema y de los elementos de contexto accesibles; desde el punto de vista del proveedor, se exige la exhibición de rastros, logs, historiales, versiones y justificaciones técnicamente delimitadas."}
+{"k": "952df77aaeb3fe7a", "es": "Redistribución dinámica de la carga de la prueba, presunciones favorables al consumidor y refuerzo del deber de cooperación, sin perjuicio de los demás parámetros."}
+{"k": "024c1c0a666de698", "es": "La calificación jurídica posible implica la redistribución dinámica de la carga de la prueba, presunciones favorables al consumidor y el refuerzo del deber de cooperación, sin perjuicio de la incidencia material de los demás parámetros."}
+{"k": "96eb9b887e0b6239", "es": "Impedir que la opacidad técnica se vuelva un blindaje procesal y hacer efectivas la auditabilidad abierta y la equivalencia funcional."}
+{"k": "08c89d649c0e51f5", "es": "La consecuencia institucional consiste en impedir que la opacidad técnica se convierta en blindaje procesal y en hacer efectivos estándares como la auditabilidad abierta y la equivalencia funcional."}
+{"k": "ea2ca35f3767ba80", "es": "<1>La prueba, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.8 en la tesis</4></3>"}
+{"k": "2f712a0999c46a12", "es": "<1>Antes · Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "de2637540546365f", "es": "<1>Después · Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "d9e533ba8f86fa1e", "es": "art. 373, § 1.º, del CPC <1>↩</1>"}
+{"k": "12c7e011cca73cc2", "es": "<1>Cómo probar cuando la prueba está en manos de la plataforma</1>"}
+{"k": "f8741de87384b22d", "es": "Cómo probar cuando la prueba está en manos de la plataforma Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "5465e0ab8cd1788c", "es": "Cómo probar cuando la prueba está en manos de la plataforma · Lex Plataformae"}
+{"k": "ea876f184b8a9885", "es": "Situaciones para actuar en conflictos con plataformas digitales · Lex Plataformae"}
+{"k": "08bd32b9961115ad", "es": "<1>Situaciones</1>"}
+{"k": "803b23c10c94430a", "es": "Situaciones · 7.1.2 de la tesis"}
+{"k": "341ace2c2972e69c", "es": "Once situaciones en las que el régimen se aplica a un conflicto con la plataforma. Cada una trae la guía para actuar y el cuadro, con lo que incide, lo que se debe, lo que hay que probar y lo que se puede pedir."}
+{"k": "1e9bf0edf86353e9", "es": "¿Para qué sirven las situaciones?"}
+{"k": "3a996229aed68cc8", "es": "El régimen necesita una grilla operativa que preserve la unidad dogmática en contextos diferentes. Las once situaciones cumplen ese papel como pieza de consulta. No simplifican el objeto. Organizan el paso entre el mecanismo de gobernanza, el deber de suministro, la prueba mínima, la calificación jurídica y la consecuencia institucional posible."}
+{"k": "64066004a0ea1951", "es": "El cuadro opera por filtros acumulativos. Primero se identifica el objeto y el régimen de disfrute. Después se califica la vulnerabilidad semiótica y se verifican, según el caso, opacidad, mutabilidad y gobernanza por sanción. La auditabilidad abierta y la equivalencia de valor funcional operan como filtros transversales. La calificación jurídica viene solo después, sin perjuicio de la acumulación cuando el mismo arreglo revele más de un problema."}
+{"k": "e80d9ccfc7a23b10", "es": "Solo entonces se procede a la calificación jurídica de la controversia, sin perjuicio de la acumulación<1>p. 743</1>"}
+{"k": "747d8d48f53bf1fa", "es": "La auditabilidad abierta y la equivalencia de valor funcional operan como filtros transversales, que inciden sobre diferentes formas de conflicto.<1>p. 742-743</1>"}
+{"k": "a37d07cf98f8de1b", "es": "A continuación, se califica la vulnerabilidad semiótica y se verifican, según el caso, opacidad estructural, mutabilidad relevante y gobernanza por sanción.<1>p. 742</1>"}
+{"k": "364a25361e002e36", "es": "El paso del régimen del Objeto Inmaterial de Consumo a su incidencia en diferentes familias de plataforma exige una grilla operativa capaz de preservar la unidad dogmática en contextos distintos.<1>p. 714</1>"}
+{"k": "89a938fb0d02b1a2", "es": "Por eso, la presente sistematización funciona como pieza de consulta.<1>p. 742</1>"}
+{"k": "1298a1f22e2eb06f", "es": "El cuadro opera por filtros acumulativos.<1>p. 742</1>"}
+{"k": "6538826c6644d6e1", "es": "¿Por qué importa el orden?"}
+{"k": "2451f88633667305", "es": "Los parámetros no forman un inventario de conceptos. Forman una secuencia decisoria, en la que cada paso prepara el siguiente y limita la variación interpretativa del paso posterior. Sin calificar el objeto, el resto del análisis se desorganiza."}
+{"k": "777f31583ec6b315", "es": "Se parte de la calificación del objeto y del régimen de disfrute, sin lo cual el resto del análisis se desorganiza.<1>p. 717</1>"}
+{"k": "edcc67215b8d8fcb", "es": "¿Esto es un objeto inmaterial de consumo?"}
+{"k": "ea3f2543a6254f7b", "es": "La entrada en el régimen exige cuatro campos, todos presentes. El primero es el objeto prometido, identificado por las funciones centrales que organizan la expectativa legítima de disfrute. El segundo es la posición de disfrute sostenida, porque la adquisición inaugura un lugar en el ecosistema, y no una entrega que se agota en un instante. El tercero es la gobernanza infraestructural, con criterios internos y mecanismos ejecutivos que conforman la experiencia y distribuyen consecuencias, sin que baste la mediación técnica trivial. El cuarto es la posibilidad típica de degradación relevante sin ruptura total, en la que el disfrute sigue existiendo en el papel, pero se rebaja, se vacía o se reconfigura."}
+{"k": "c7d68aefd2305206", "es": "La incidencia se decide por esos elementos verificables, y no por intuición tecnológica ni por deferencia automática al contrato. Los criterios tampoco dependen del acceso íntegro al algoritmo, los logs y las reglas internas. Lo que se demuestra es la gobernanza relevante para la utilidad adquirida y la estabilidad suficiente para producir patrones de disfrute y de degradación."}
+{"k": "10878227f249d88c", "es": "[...] suficiente para producir patrones de disfrute y de degradación relevante sin ruptura total del acceso.<1>p. 430</1>"}
+{"k": "f321cb7b7d46942a", "es": "El primer campo cubierto por los criterios es el objeto prometido, entendido como haz de disfrute.<1>p. 428</1>"}
+{"k": "e767d0c420dac1be", "es": "Exige identificar qué funciones centrales organizan la expectativa legítima de disfrute y, en consecuencia, delimitar qué cambios pueden alcanzar el núcleo del objeto incluso cuando se preserva la continuidad formal del acceso.<1>p. 428</1>"}
+{"k": "a07fb8cc02c53fa5", "es": "El cuarto campo es la posibilidad típica de degradación relevante sin ruptura total.<1>p. 429</1>"}
+{"k": "9c7a4c27cca1b1c2", "es": "Se trata de delimitar la zona en la que el disfrute sigue existiendo formalmente, pero se rebaja, se vacía o se reconfigura de modo que frustra el núcleo de utilidad ofrecida o reordena la posición del consumidor en el ecosistema en términos incompatibles con la promesa que justificó la adquisición.<1>p. 429</1>"}
+{"k": "3d6a0c9e1989b03f", "es": "La incidencia no se decide por intuición tecnológica ni por deferencia automática al contrato, sino por la presencia acumulativa de elementos verificables del régimen, lo que permite estabilizar un recorrido de calificación.<1>p. 429</1>"}
+{"k": "ac8eed25b6503fe0", "es": "<1><2>a)</2> Cuando lo que se compró depende del entorno que administra la plataforma</1>"}
+{"k": "9ab0728065aff4af", "es": "<1><2>b)</2> Cuando el consumidor solo entiende lo que la interfaz le deja entender</1>"}
+{"k": "a73cb2fd020cc9fe", "es": "<1><2>c)</2> Cuando la información existe, pero se pierde en el exceso</1>"}
+{"k": "f0fadf26ba0b90bc", "es": "<1><2>d)</2> Cuando el escaparate prometió más de lo que se entregó</1>"}
+{"k": "7e0df935c63d653e", "es": "<1><2>e)</2> Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "51e049b1a183ca45", "es": "<1><2>f)</2> Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "04b85f7f68ae678d", "es": "<1><2>g)</2> Cuando sancionar es fácil e impugnar es difícil</1>"}
+{"k": "f316ec0f2a8f4920", "es": "<1><2>h)</2> Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "5671385c9693f2ba", "es": "<1><2>i)</2> Cómo probar cuando la prueba está en manos de la plataforma</1>"}
+{"k": "c97bc3c875b005cd", "es": "<1><2>j)</2> Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "964801a4e1ede0e2", "es": "<1><2>k)</2> Qué pedir, restaurar antes de indemnizar</1>"}
+{"k": "7b9b85019bbfd2a5", "es": "Cómo usar"}
+{"k": "579b9f6368368a02", "es": "Cada situación trae, primero, una guía para actuar, con los hechos que suelen aparecer, la forma de demostrarlos, el fundamento normativo y los cuidados. Después viene el cuadro, en cinco partes. El parámetro es el criterio que organiza la lectura del caso. El fundamento normativo es la regla legal en la que se apoya el pedido. La consecuencia es lo que se puede pedir, según el caso."}
+{"k": "d8a321f348474fca", "es": "El CDC funciona como la infraestructura normativa de estas situaciones. No se trata de inventar un nuevo código ni de injertar un régimen extraño en el texto legal, sino de leer las categorías del sistema según el modo real en que ocurre el suministro, en el que gobernar el entorno es gobernar el propio disfrute."}
+{"k": "82bb1bb7252b5f31", "es": "El cuadro no mecaniza la decisión. Organiza el paso entre la estructura de gobernanza, el deber violado, la exigencia probatoria mínima, la calificación jurídica y la consecuencia posible."}
+{"k": "91ef5b83f743b9ba", "es": "La prueba mínima de cada situación indica lo que vuelve demostrable el conflicto con prueba posible e inferencias controlables, para que la discusión no dependa del acceso íntegro a los algoritmos, registros y reglas internas de la plataforma."}
+{"k": "9345f8803f41ea73", "es": "Organiza, en lenguaje consultable, el paso entre estructura de gobernanza, deber violado, exigencia probatoria mínima, calificación jurídica y consecuencia institucional posible.<1>p. 748</1>"}
+{"k": "c14d4b243f69a620", "es": "<1>Fragmento ya citado arriba</1><2>p. 429</2>"}
+{"k": "82c2a24c298eb1d9", "es": "Para el OIC, los criterios deben operar con prueba posible e inferencias controlables<1>p. 429</1>"}
+{"k": "eeae7699c025b125", "es": "No se trata de inventar un nuevo código ni de injertar, a la fuerza, un régimen extraño sobre el texto legal.<1>p. 549</1>"}
+{"k": "d8cee7ddc697d6e5", "es": "El derecho del consumidor brasileño ya contiene, en su propia arquitectura, instrumentos suficientes para alcanzar disfrutes inmateriales, continuados y gobernados por un tercero, siempre que sus categorías se lean a partir del modo real de prestación del suministro<1>p. 549</1>"}
+{"k": "aa86c5ae668cfc24", "es": "El CDC ya ofrece un lenguaje suficiente para enfrentar este problema, siempre que se acepte que, en el consumo digital continuo, gobernar el entorno es gobernar el propio disfrute.<1>p. 550</1>"}
+{"k": "f8c823dc9bf26a8a", "es": "<1>Fragmento ya citado arriba</1><2>p. 428</2>"}
+{"k": "861fa61b2787defb", "es": "<1>Fragmento ya citado arriba</1><2>p. 429</2>"}
+{"k": "ba5ff8cc26ea4b78", "es": "<1>Fragmento ya citado arriba</1><2>p. 429</2>"}
+{"k": "73edbb91a451098f", "es": "Las once situaciones lado a lado"}
+{"k": "856af0ba7e8c4a68", "es": "Cuando la plataforma invoca titularidad exclusiva, secreto empresarial, licencia o estructura propietaria para resistir el control del modo de suministro. La compatibilización se hace por la función social y por los límites constitucionales."}
+{"k": "de239b14fbc1e713", "es": "Ejercer la exclusividad sin convertirla en escudo para la opacidad absoluta, la mutabilidad degradante o la supresión arbitraria del disfrute."}
+{"k": "d88b39f3aa19cfd8", "es": "Compatibilizar exclusividad y tutela del consumidor mediante auditabilidad delimitada, control de la equivalencia funcional y sujeción a los deberes de adecuación, transparencia y recomposición."}
+{"k": "787edb9cc4222f7f", "es": "Cuando la lesión afecta el acceso, la continuidad, la equivalencia, el historial, la posición relacional o la densidad significativa del disfrute. La respuesta prioriza la recomposición funcional, y la indemnización queda para cuando la restauración es inviable o insuficiente."}
+{"k": "4c1f99d221c94e5d", "es": "Estructurar la tutela según la naturaleza de la pérdida, apuntando al disfrute afectado, y no solo a su traducción en dinero."}
+{"k": "cae87706f23e32eb", "es": "Restauración del acceso, reversión de sanciones, preservación del historial, sustitución equivalente, ajustes de gobernanza, tutela inhibitoria y corrección estructural cuando el daño revele un patrón repetible."}
+{"k": "6e241f6bfcbcbc9d", "es": "El cuadro orienta la lectura y no mecaniza la decisión. Cada situación trae la prueba mínima y la calificación en su página."}
+{"k": "18ae05595fcfe3f5", "es": "¿Qué no hace el cuadro?"}
+{"k": "206473337b7b1cbf", "es": "No mecaniza la decisión ni reduce la complejidad del entorno a una fórmula rígida. Organiza el paso entre la estructura de gobernanza, el deber violado, la exigencia probatoria mínima, la calificación jurídica y la consecuencia institucional posible."}
+{"k": "373c8e1ad90562ce", "es": "<1>Fragmento ya citado arriba</1><2>p. 748</2>"}
+{"k": "c246a0e41de51dd7", "es": "<1>Fragmento ya citado arriba</1><2>p. 748</2>"}
+{"k": "4dae65a0b4acd97b", "es": "<1>¿Para qué sirven las situaciones?</1>"}
+{"k": "01e607761e70fe2b", "es": "<1>¿Por qué importa el orden?</1>"}
+{"k": "9c25e506dddb0c8f", "es": "<1>¿Esto es un objeto inmaterial de consumo?</1>"}
+{"k": "ffdc1f33e7397db5", "es": "<1>Cómo usar</1>"}
+{"k": "43330898e75e6a9a", "es": "<1>¿Qué no hace el cuadro?</1>"}
+{"k": "8f8a727e4bd12cc8", "es": "<1><2>Parámetros</2><3><4>7.1.1</4> De los enunciados operativos de controlabilidad del OIC</3></1>"}
+{"k": "1cb9d45ac68e4cf4", "es": "<1><2>Situaciones</2><3><4>7.1.2</4> De la calificación jurídica y los deberes de suministro del OIC</3></1>"}
+{"k": "bbfac73323e40cf3", "es": "<1><2>Directrices de control</2><3><4>7.1.3</4> De las directrices para el control de arquitectura y gobernanza</3></1>"}
+{"k": "d3e0c654531310f6", "es": "<1><2>Límites al poder de la plataforma</2><3><4>7.1.4</4> De la ciudadanía digital y los límites al poder privado de plataforma</3></1>"}
+{"k": "be5baaba98cc3f3d", "es": "Once situaciones para quien va a litigar, cada una con hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "89b0c469ea160c2c", "es": "Las situaciones"}
+{"k": "6631b5b4ea9880ad", "es": "esquema · d3-quadro"}
+{"k": "684c302dff1b0410", "es": "Situaciones · Lex Plataformae"}
+{"k": "774bd4a5dce53916", "es": "Cuando la propiedad intelectual se vuelve escudo · Situaciones · Lex Plataformae"}
+{"k": "1e2026a68d7a1697", "es": "Situación j) · 7.1.2 de la tesis"}
+{"k": "5608134fe7d11e53", "es": "Cuando la propiedad intelectual se vuelve escudo"}
+{"k": "be5ca056e0191f63", "es": "<1>j)</1> compatibilización con la propiedad intelectual"}
+{"k": "32a957ec26b9ab66", "es": "¿Qué hechos muestran la exclusividad usada como escudo?"}
+{"k": "d6a8a03be7dfa46e", "es": "El proveedor invoca titularidad exclusiva, secreto empresarial, licenciamiento o estructura propietaria del ecosistema para resistir el control del modo de suministro. Aparecen respuestas como que los datos son de uso interno o no accesibles al público."}
+{"k": "06f6ba9c09c1e696", "es": "¿Cómo separar la protección del activo de la inmunización de la gobernanza?"}
+{"k": "4b8a38d52f5352c9", "es": "La relación entre la prerrogativa invocada y el aspecto concreto del conflicto, mostrando si la restricción es necesaria para proteger el activo o si opera como inmunización de la gobernanza."}
+{"k": "71c3e0e3ae4b5c2d", "es": "¿Qué normas vinculan la exclusividad con el interés social?"}
+{"k": "e4fe7b17cf941286", "es": "El art. 5.º, XXIX, de la Constitución<1><2>1</2></1> vincula la protección de las creaciones industriales, de las marcas y de otros signos al interés social y al desarrollo, y no protege la exclusividad como fin en sí misma. La propiedad se somete a la función social, y la defensa del consumidor integra el orden económico. Los arts. 7.º y 8.º de la Ley n.º 9.609/1998<3><4>2</4></3> imponen al proveedor de software deberes de información y de soporte durante la validez técnica. La protección del programa de computadora en Brasil sigue un régimen especial predominantemente autoral, y no una lógica de patentes sobre función, método o resultado, de modo que el control técnico de la infraestructura no se convierte en poder total sobre la experiencia consumida."}
+{"k": "8aacb08fdfc82f05", "es": "¿La propiedad intelectual es un veto general al CDC?"}
+{"k": "0ded676176e49fc7", "es": "La propiedad intelectual sigue siendo válida en su propio plano y no es un veto general al CDC. La compatibilización se hace mediante auditabilidad delimitada, con instrumentos que preservan la confidencialidad, como la reserva judicial del expediente (segredo de justiça), mediante el control de la equivalencia funcional y mediante la sujeción del ejercicio de la exclusividad a los deberes de adecuación, transparencia y recomposición. En el cierre del servicio o en el apagado definitivo de servidores, la precariedad formal de la licencia no autoriza el sacrificio íntegro de lo que se incorporó a la trayectoria del consumidor. La salida debe compatibilizarse, tanto como sea técnica y jurídicamente posible, con continuidad, portabilidad, recomposición funcional o cesión de la operación. La infraestructura de propiedad intelectual tampoco es homogénea. Marcas, derechos de autor, software y signos distintivos no confieren el mismo tipo ni la misma extensión de exclusividad, y por eso el control técnico del entorno no deriva de una soberanía unitaria sobre la experiencia consumida. La exclusividad no se confunde con inmunidad frente a la auditabilidad. La propiedad intelectual solo interesa aquí en la medida en que organiza poder sobre el disfrute. No debe reducirse ni demonizarse, pero su exclusividad no autoriza la opacidad, la mutabilidad oportunista ni el blindaje contra el control."}
+{"k": "5e8104b1cc5fc962", "es": "En litigios relacionados con plataformas, las garantías procesales satisfacen la necesidad de reaccionar a las respuestas genéricas como “ya no poseemos esa información”, “son datos de uso interno”, “son informaciones no accesibles al público”<1>p. 660</1>"}
+{"k": "15fd52804c620b48", "es": "La propiedad se somete a la función social<1>p. 507</1>"}
+{"k": "23ad64beafe8fd63", "es": "La Constitución la inscribe, por un lado, en el plano de los derechos fundamentales<1>p. 504</1>"}
+{"k": "ef17d0fc0845ce38", "es": "y, por otro, en el núcleo de principios del orden económico<1>p. 504</1>"}
+{"k": "07a2b6fd2b37b818", "es": "El art. 7.º impone que el contrato de licencia, el documento fiscal y los soportes y embalajes indiquen, de forma fácilmente legible, el plazo de validez técnica de la versión comercializada, y el art. 8.º convierte ese plazo en la obligación de asegurar servicios técnicos complementarios relativos al adecuado funcionamiento del programa durante la validez técnica<1>p. 51</1>"}
+{"k": "f0960524bf254637", "es": "La propia disciplina jurídica prevé la reserva judicial del expediente, lo que restringe el acceso de terceros a informaciones sensibles, como el código fuente<1>p. 643</1>"}
+{"k": "91193ac1e7ea0fc6", "es": "Este límite adquiere un contorno particularmente nítido en hipótesis de cierre de actividades, discontinuación de servicios o apagado definitivo de servidores.<1>p. 709</1>"}
+{"k": "10896500f2b0731b", "es": "A medida que partes relevantes de la vida contemporánea migran a ecosistemas digitales privados, la precariedad formal de las licencias de uso ya no puede leerse como autorización automática para el sacrificio íntegro de objetos inmateriales de consumo incorporados a la trayectoria del consumidor<1>p. 709</1>"}
+{"k": "a3219a87aa18052e", "es": "La infraestructura de propiedad intelectual que sostiene la plataforma no es homogénea. Marcas, derechos de autor, software, signos distintivos, interfaces e institutos conexos no confieren el mismo tipo ni la misma extensión de exclusividad.<1>p. 682</1>"}
+{"k": "da0820bc05c5fd34", "es": "El ordenamiento brasileño no autoriza a tratar todo control técnico del entorno como si derivara de una soberanía unitaria e irrestricta sobre la experiencia consumida.<1>p. 682</1>"}
+{"k": "c38116c4b1e41ec6", "es": "La exclusividad no se confunde con inmunidad frente a la auditabilidad.<1>p. 695</1>"}
+{"k": "9cbbbed81001b539", "es": "En este cuadro, la propiedad intelectual no debe reducirse ni demonizarse.<1>p. 680</1>"}
+{"k": "c03b392bbb56dc98", "es": "El punto es solo rechazar su lectura como autorización automática para la opacidad, para la mutabilidad oportunista o para el blindaje contra el control.<1>p. 680</1>"}
+{"k": "e74707131df4c4c1", "es": "Siempre que la plataforma invoque titularidad exclusiva, secreto empresarial, licenciamiento o estructura propietaria del ecosistema para resistir el control del modo de suministro, la compatibilización deberá hacerse a la luz de la función social y de los límites constitucionales del ejercicio de las posiciones privadas."}
+{"k": "cd31e5052c045bac", "es": "El deber correspondiente es el de ejercer la exclusividad sin convertirla en escudo para la opacidad absoluta, la mutabilidad degradante o la supresión arbitraria del disfrute."}
+{"k": "dad5e845334906a1", "es": "La relación entre la prerrogativa invocada y el aspecto concreto del conflicto, para saber si la restricción protege el activo o inmuniza la gobernanza."}
+{"k": "a511228356ff6626", "es": "La prueba mínima exigible recae sobre la relación entre la prerrogativa invocada y el aspecto concreto del conflicto, demostrando si la restricción es realmente necesaria para la protección del activo o si opera, en verdad, como inmunización indebida de la gobernanza."}
+{"k": "d9784281a2cc84b0", "es": "La propiedad intelectual sigue siendo válida en su propio plano, pero no funciona como veto general a la incidencia del CDC."}
+{"k": "14e70154180a4e8b", "es": "La calificación jurídica posible preserva la validez de la propiedad intelectual en su propio plano, pero descarta su invocación como veto general a la incidencia del CDC."}
+{"k": "4d1690efc1a0e115", "es": "La <1>p. 748</1> consecuencia institucional consiste en compatibilizar exclusividad y tutela consumerista mediante auditabilidad delimitada, control de la equivalencia funcional y sujeción del ejercicio de la PI a los deberes de adecuación, transparencia y recomposición."}
+{"k": "74be839cc8d51d6f", "es": "<1>La propiedad intelectual, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.9 en la tesis</4></3> · <5>Función social de la propiedad intelectual</5>"}
+{"k": "7453bf1be2fa78c9", "es": "<1>Antes · Cómo probar cuando la prueba está en manos de la plataforma</1>"}
+{"k": "351ee41f8dea94e5", "es": "<1>Después · Qué pedir, restaurar antes de indemnizar</1>"}
+{"k": "516f0a51541193c3", "es": "arts. 7.º y 8.º de la Ley n.º 9.609/1998 <1>↩</1>"}
+{"k": "283a071eb38120dd", "es": "<1>Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "d56c0e076f1e4240", "es": "Cuando la propiedad intelectual se vuelve escudo Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "3d3d7f7a146101b2", "es": "Cuando la propiedad intelectual se vuelve escudo · Lex Plataformae"}
+{"k": "7c1524ebb8c99930", "es": "Qué pedir, restaurar antes de indemnizar · Situaciones · Lex Plataformae"}
+{"k": "60a3aacd6e5f2324", "es": "Situación k) · 7.1.2 de la tesis"}
+{"k": "b0d24c84d52d5bff", "es": "Qué pedir, restaurar antes de indemnizar"}
+{"k": "4e2bc6647fd67bab", "es": "<1>k)</1> remedios adecuados a la recomposición funcional y corrección de régimen"}
+{"k": "584b3eb84b797c06", "es": "¿Qué pérdidas piden recomposición?"}
+{"k": "83a4032aaaffb392", "es": "Lesión al acceso, a la continuidad, a la equivalencia, al historial, a la posición relacional o a la densidad significativa del disfrute, como la cuenta cerrada, la sanción mantenida sin revisión, el ítem rebajado o el historial borrado."}
+{"k": "bf6a0b413d761390", "es": "¿Cómo vincular la gobernanza con la pérdida funcional?"}
+{"k": "ccff6e56b889d123", "es": "El nexo entre el mecanismo de gobernanza y la pérdida funcional, y la posibilidad técnica o institucional de recomposición, reversión, sustitución equivalente o corrección procedimental."}
+{"k": "daf4bb0a0dd0e8ed", "es": "¿Qué normas sostienen la tutela específica?"}
+{"k": "8b7f1fa84fe1bc05", "es": "El art. 35 del CDC<1><2>1</2></1> permite exigir el cumplimiento forzado, aceptar una prestación equivalente o rescindir con daños y perjuicios. El art. 84 del CDC<3><4>2</4></3> consagra la tutela específica de la obligación y el resultado práctico equivalente al cumplimiento."}
+{"k": "123918ba87b6f5bd", "es": "¿La indemnización sale de escena?"}
+{"k": "333e7e9ab3c6ea1b", "es": "La respuesta prioriza la restauración del acceso, la reversión de sanciones, la preservación del historial, la sustitución funcional equivalente y los ajustes de gobernanza. La indemnización sigue siendo posible y tiene un papel importante, incluso por daños extrapatrimoniales, pero no como respuesta automática. Cuando el daño revela un patrón repetible, cabe la corrección de régimen, con tutela inhibitoria, medidas estructurales y providencias colectivas."}
+{"k": "ca685855226580ac", "es": "De ahí la importancia del art. 35 del CDC<1><2>1</2></1><3>p. 540</3>"}
+{"k": "0b7b7f1ab5329fe9", "es": "que permite exigir el cumplimiento forzado de la obligación, aceptar una prestación equivalente o rescindir el contrato con daños y perjuicios, y del art. 84<1>p. 540</1>"}
+{"k": "003e65d17658013e", "es": "En estas hipótesis, la compensación monetaria sigue desempeñando un papel importante, ya sea para resarcir pérdidas materiales, ya sea para reconocer daños extrapatrimoniales cuando estén presentes. Lo que se rechaza es su transformación en respuesta automática y preferente en cualquier hipótesis<1>p. 742</1>"}
+{"k": "ec2d899736a1b77d", "es": "Siempre que la lesión afecte el acceso, la continuidad, la equivalencia, el historial, la posición relacional o la densidad significativa del disfrute, la respuesta jurídica deberá priorizar la recomposición funcional, y reservar la indemnización pecuniaria para hipótesis de inviabilidad o insuficiencia de la restauración."}
+{"k": "1559eac1265fef89", "es": "El deber correspondiente es el de estructurar la tutela de conformidad con la naturaleza de la pérdida, apuntando al disfrute afectado y no solo a su traducción monetaria residual."}
+{"k": "00db8a647ef9cd39", "es": "La prueba mínima exigible implica demostrar el nexo entre el mecanismo de gobernanza y la pérdida funcional, así como la posibilidad técnica o institucional de recomposición, reversión, sustitución equivalente o corrección procedimental."}
+{"k": "c2f18b074fbc2c9e", "es": "Varía según la incidencia principal del caso. La monetización sigue siendo posible, como respuesta residual o complementaria."}
+{"k": "ae5ad0133151af71", "es": "La calificación jurídica posible varía según la incidencia principal del caso, pero la consecuencia institucional debe privilegiar la restauración del acceso, la reversión de sanciones, la preservación del historial, la sustitución funcional equivalente, los ajustes de gobernanza, la tutela inhibitoria y la corrección estructural cuando el daño revele un patrón repetible. La monetización sigue siendo posible, pero como respuesta residual o complementaria, no como reflejo automático de la lesión."}
+{"k": "84b9af6b9a4ed40f", "es": "<1>Los remedios, en el camino del jurista</1> · <2>El parámetro</2><3> · <4>Enunciado 7.1.1.10 en la tesis</4></3> · <5>Recomposición funcional y corrección de régimen</5>"}
+{"k": "b08fd4ce0bddc1f0", "es": "<1>Antes · Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "0ed09cb0a55a32d2", "es": "<1>Qué pedir, restaurar antes de indemnizar</1>"}
+{"k": "61b20a017dbec067", "es": "Qué pedir, restaurar antes de indemnizar Hechos típicos, prueba, fundamento normativo, cuidados y qué pedir."}
+{"k": "65cb0eafeddf9808", "es": "Qué pedir, restaurar antes de indemnizar · Lex Plataformae"}
+{"k": "e7b64305536f245d", "es": "Ciudadanía digital y límites al poder de la plataforma · Lex Plataformae"}
+{"k": "c23af531d3135095", "es": "En la práctica<1> · 7.1.4 · p. 752 a 755</1>"}
+{"k": "94206244038e496d", "es": "<1>Límites al poder de la plataforma</1><2>De la ciudadanía digital y los límites al poder privado de plataforma</2>"}
+{"k": "8cefa4589928b4b9", "es": "El suministro puede alcanzar condiciones prácticas de participación y de permanencia. El régimen limita ese poder sin equiparar la plataforma al Estado."}
+{"k": "3a79bf54fb103393", "es": "<1>Leer en el texto íntegro</1>"}
+{"k": "5676657fc2dff934", "es": "¿Hasta dónde llega el poder privado de la plataforma?"}
+{"k": "b07fff28a783e238", "es": "El suministro puede incidir sobre condiciones prácticas de participación, visibilidad, reputación, permanencia e impugnación. En los objetos de larga duración, las sanciones, los borrados y las degradaciones unilaterales pueden afectar la continuidad biográfica, la inserción relacional y la identidad simbólica, además de lo patrimonial. Esto no transforma cualquier incomodidad digital en drama identitario."}
+{"k": "e78ea508a5292525", "es": "Incide, cada vez más, sobre condiciones prácticas de participación, visibilidad, reputación, permanencia e impugnación en entornos que estructuran partes relevantes de la vida social contemporánea.<1>p. 752</1>"}
+{"k": "f904c5a65d033aa3", "es": "No se trata de inflar cualquier incomodidad digital hasta la condición de drama identitario.<1>p. 753</1>"}
+{"k": "d56b5f3fb7a45526", "es": "¿La plataforma se equipara al Estado?"}
+{"k": "d75035cece5702e7", "es": "No. La relevancia pública funcional no produce equiparación estatal, y el CDC no se vuelve una constitución paralela de la vida digital. Pero la plataforma tampoco es un proveedor institucionalmente neutro. El ordenamiento ya tiene matrices de limitación, como la Constitución y el CDC, en compatibilización con la función social de la propiedad y con la propiedad intelectual."}
+{"k": "b6919963cab32ad0", "es": "Cuando poderes privados administran el acceso, la permanencia, la visibilidad, la reputación y la impugnación en entornos estructuralmente relevantes para la participación social, el ordenamiento ya dispone de matrices jurídicas de limitación.<1>p. 753</1>"}
+{"k": "1267af8ab7c00409", "es": "No se trata de equiparar la plataforma al Estado, ni de convertir el CDC en una constitución paralela de la vida digital.<1>p. 753</1>"}
+{"k": "6671be02033a76a9", "es": "¿Qué hacer con las autodescripciones de la plataforma?"}
+{"k": "858e28f318e347a2", "es": "La plataforma suele presentarse como mero intermediario, tecnología neutra o prestador global regido por sus propios términos. Esas figuras desplazan la discusión fuera de la imputación, y el régimen no las acepta como criterio suficiente. Importa cómo organiza el acceso, la permanencia, la visibilidad, la impugnación y el disfrute."}
+{"k": "ddf2b11097e6297b", "es": "El intermediario dirá que solo conecta. La tecnología neutra dirá que solo ejecuta. El prestador global dirá que solo opera según sus propios términos universales.<1>p. 754</1>"}
+{"k": "159b34dfb768f36d", "es": "¿Qué cambia en la aplicación a las familias de plataforma?"}
+{"k": "9e8861584ee13d30", "es": "La incidencia se vuelve reconocible sin depender de la sensibilidad cultural del lector o del juzgador. El argumento pasa a operar por criterios de suministro, gobernanza y limitación del poder privado, y no por la adhesión emotiva a la importancia social del servicio. Incluso bajo discursos de neutralidad, innovación, globalidad o intermediación, el caso vuelve a lo que importa, que es quién organiza el disfrute, quién administra la inteligibilidad, quién controla la permanencia y quién define la impugnación."}
+{"k": "69ef61c144826bcb", "es": "quién organiza el disfrute, quién administra su inteligibilidad, quién controla su permanencia y quién define las condiciones de su impugnación.<1>p. 754</1>"}
+{"k": "0b1ccec7e5a7d0e6", "es": "¿Cuál es el papel de la ciudadanía digital?"}
+{"k": "afae022c276fc7ea", "es": "Es un problema funcional de participación bajo gobernanza privada, y no una categoría celebratoria. No sustituye al régimen. Ayuda a explicar por qué ciertos conflictos no pueden tratarse como molestias contractuales de baja densidad, cuando la plataforma administra puertas de entrada, criterios de permanencia, visibilidad y medios de impugnación."}
+{"k": "78a9f4eef19a6ab8", "es": "Ayuda a iluminar por qué ciertos conflictos de disfrute gobernado no pueden tratarse como meras molestias contractuales de baja densidad.<1>p. 754</1>"}
+{"k": "2128f8249c44ed62", "es": "Comparece como problema funcional de participación bajo gobernanza privada.<1>p. 754</1>"}
+{"k": "57380106b50b599a", "es": "La ciudadanía digital, en este contexto, no sustituye al régimen del OIC.<1>p. 754</1>"}
+{"k": "699697a8caae1171", "es": "<1>Las directrices de control</1>"}
+{"k": "fb86fe31fcab898e", "es": "<1>¿Hasta dónde llega el poder privado de la plataforma?</1>"}
+{"k": "ce6e4f7866a6a73c", "es": "<1>¿La plataforma se equipara al Estado?</1>"}
+{"k": "ae4e9ebc32b57d91", "es": "<1>¿Qué hacer con las autodescripciones de la plataforma?</1>"}
+{"k": "38e9868758a9d739", "es": "<1>¿Qué cambia en la aplicación a las familias de plataforma?</1>"}
+{"k": "d1ad79b07a7f042f", "es": "<1>¿Cuál es el papel de la ciudadanía digital?</1>"}
+{"k": "a47effe43d825770", "es": "<1><2>Directrices de control</2><3><4>7.1.3</4> De las directrices para el control de arquitectura y gobernanza</3></1>"}
+{"k": "077de3fb6bbc6687", "es": "<1><2>Límites al poder de la plataforma</2><3><4>7.1.4</4> De la ciudadanía digital y los límites al poder privado de plataforma</3></1>"}
+{"k": "4726319f33f2c8a5", "es": "Ciudadanía digital y límites al poder privado de plataforma, con lo que el régimen controla y lo que no equipara al Estado."}
+{"k": "8d34ae3b981882d7", "es": "De la ciudadanía digital y los límites al poder privado de plataforma"}
+{"k": "cac72b78589e03b9", "es": "Parámetros para actuar en conflictos con plataformas digitales · Lex Plataformae"}
+{"k": "405e9a7c4436420b", "es": "Parámetros"}
+{"k": "e01bbb98ef06be45", "es": "Los diez parámetros organizan la lectura de cada caso, uno por situación, en el orden en que avanza el análisis. Cada uno dice qué controla, qué no basta y adónde lleva."}
+{"k": "e4d13f5197406f3c", "es": "¿Qué resuelven los parámetros?"}
+{"k": "e08123bb9e7fb909", "es": "El conflicto no se resuelve por la apariencia del sector ni por la familiaridad social con la tecnología. El caso tiene que reconducirse a parámetros lo bastante densos para estabilizar expectativas, orientar la prueba y permitir consecuencias consistentes. Reducen la dependencia de repertorios subjetivos del intérprete y contienen la tendencia a decidir por impresiones vagas sobre innovación, complejidad técnica o libertad empresarial. Lo que decide es la forma en que el entorno organiza el poder privado, redistribuye capacidades de comprensión e impugnación y produce fricciones relevantes sobre la experiencia de consumo."}
+{"k": "6a39518e8c164c61", "es": "La condición digital, por sí misma, no decide nada.<1>p. 715</1>"}
+{"k": "c944cd35c6f333e1", "es": "Se impone la reconducción del caso a parámetros suficientemente densos para estabilizar expectativas institucionales, orientar la formación de la prueba y permitir consecuencias normativas consistentes.<1>p. 714</1>"}
+{"k": "8a1d2c7fa8bc27ea", "es": "Lo que decide, jurídicamente, es la forma en que el entorno organiza el poder privado, redistribuye capacidades de comprensión e impugnación y produce fricciones relevantes sobre la experiencia de consumo.<1>p. 715</1>"}
+{"k": "5280af2df964cee7", "es": "¿En qué secuencia se aplica?"}
+{"k": "35c4b8c9fc69e38f", "es": "La aplicación parte del mecanismo de gobernanza predominante y del tipo de fricción que produce. Identifica la vulnerabilidad central activada en el vínculo. Fija el estándar de prueba compatible con la estructura del conflicto. Señala la consecuencia dogmática posible. La secuencia funciona como traba, porque impide tanto la descomposición del conflicto en cláusulas aisladas como el reemplazo del análisis jurídico por una impresión difusa sobre la tecnología."}
+{"k": "b0a3ee116707c8e3", "es": "En el orden de los parámetros, vienen primero la calificación del objeto y la vulnerabilidad semiótica. Luego, información y publicidad. Después, auditabilidad abierta, equivalencia de valor funcional, teleología abusiva y cargas de prueba. La propiedad intelectual y la recomposición funcional cierran el recorrido."}
+{"k": "43dc9d533a791652", "es": "La secuencia funciona como traba de controlabilidad.<1>p. 715</1>"}
+{"k": "8f7c89fe5aba3633", "es": "Cada parámetro prepara el siguiente"}
+{"k": "18c9fb577e86e527", "es": "<1>Calificar el objeto</1><2>El OIC y el régimen de disfrute, sin lo cual el resto del análisis se desorganiza</2><3><4>p. 717</4></3>"}
+{"k": "17232c5947abecd4", "es": "<1>Vulnerabilidad semiótica</1><2>Gobernanza del sentido y de la inteligibilidad del vínculo</2><3><4>p. 717</4></3>"}
+{"k": "62527d534068aa16", "es": "<1>Información y publicidad</1><2>Deberes que organizan la expectativa, la elección y la impugnación</2><3><4>p. 717</4></3>"}
+{"k": "722f6ebd9e4d8603", "es": "Deber de informar como adecuación verificable"}
+{"k": "9b7ae0dcc91c5706", "es": "Publicidad y oferta como gestión de sentido controlable"}
+{"k": "18cc30d936d570da", "es": "<1>Verificación, contención e imputación</1><2>Los criterios que vuelven controlable el conflicto</2><3><4>p. 717</4></3>"}
+{"k": "4e68c6c71de90d5b", "es": "Teleología abusiva e ilícito de arquitectura"}
+{"k": "b9d90c7dc52cf0cd", "es": "Prueba y distribución dinámica de la carga"}
+{"k": "7c7982cbb2af89da", "es": "<1>Cierres operativos</1><2>El límite de la exclusividad y la forma de la respuesta</2><3><4>p. 717</4></3>"}
+{"k": "583497db62ec1fcf", "es": "Compatibilización con la propiedad intelectual"}
+{"k": "aaa1d9b964d34ad8", "es": "Los enunciados no forman un inventario de conceptos. Cada paso limita la variación interpretativa del siguiente. <1><2>p. 716-717</2></1>"}
+{"k": "4ff33c031cee0dd7", "es": "Los enunciados no deben leerse como un inventario horizontal de conceptos.<1>p. 716</1>"}
+{"k": "9ed781df10481ed0", "es": "Se parte de la calificación del objeto y del régimen de disfrute, sin lo cual el resto del análisis se desorganiza.<1>p. 717</1>"}
+{"k": "190d37a8ce9f8abe", "es": "A continuación, incide la vulnerabilidad semiótica como mecanismo de gobernanza del sentido y de la inteligibilidad del vínculo.<1>p. 717</1>"}
+{"k": "341dccaafb34e727", "es": "¿Qué no exigen los filtros de legitimidad?"}
+{"k": "7784513f6dd4d205", "es": "La auditabilidad abierta, la equivalencia de valor funcional y la teleología abusiva distinguen la modulación legítima del cambio que degrada el disfrute. No congelan la innovación y no exigen transparencia absoluta sobre los procesos internos del proveedor, ni dominio técnico exhaustivo del juzgador."}
+{"k": "a61db4f1441d24d1", "es": "No se trata de congelar la innovación, ni de exigir transparencia absoluta sobre todos los procesos internos del proveedor.<1>p. 716</1>"}
+{"k": "8a0b596e67eb2646", "es": "Su relevancia está en ofrecer criterios de imputación verificables, capaces de organizar el razonamiento decisorio sin exigir dominio técnico exhaustivo del ecosistema por parte del juzgador.<1>p. 716</1>"}
+{"k": "4ba298935386b429", "es": "Los diez parámetros"}
+{"k": "49f0ab8750c85ec5", "es": "<1>Cuando lo que se compró depende del entorno que administra la plataforma</1>"}
+{"k": "7a86eb6c29534717", "es": "<1>Cuando el consumidor solo entiende lo que la interfaz le deja entender</1>"}
+{"k": "d19dd2a5857d5172", "es": "<1>Cuando la información existe, pero se pierde en el exceso</1>"}
+{"k": "974f02e5d26d74c8", "es": "<1>Cuando el escaparate prometió más de lo que se entregó</1>"}
+{"k": "6ce7b3af33f9ed8b", "es": "<1>Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "770523c7a9fc4e19", "es": "<1>Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "fb30e68308504721", "es": "<1>Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "131ec92d8998adc9", "es": "<1>Cómo probar cuando la prueba está en manos de la plataforma</1>"}
+{"k": "5280bb4b1ab18556", "es": "<1>Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "7998cbbc6a502229", "es": "<1>Qué pedir, restaurar antes de indemnizar</1>"}
+{"k": "475b63f630a8ac75", "es": "<1>7.1.1.1</1> De los parámetros para la calificación del Objeto Inmaterial de Consumo como producto inmaterial bajo disfrute gobernado"}
+{"k": "c83cacea102b0684", "es": "La calificación es la llave de entrada del régimen. El foco sale de la ontología civilista del bien y va al régimen continuado de mantenimiento, puesta a disposición y modulación del disfrute. El consumidor no disfruta de un bien presumiblemente estable, sino de una experiencia condicionada por infraestructura técnica, curaduría de acceso, actualización, visibilidad, reglas de interacción y mecanismos privados de ejecución. La titularidad formal, la licencia de uso y la disponibilidad nominal no agotan el problema."}
+{"k": "dafa02d6c85717d9", "es": "La calificación produce efecto en dos planos. Impide que el control se neutralice con el alegato de mera prestación de servicio o mera licencia de contenido. Y redefine la lectura del CDC, que pasa a tomar como punto de partida el disfrute como relación gobernada, sin negar la relevancia del contrato. La dimensión prestacional no desaparece, porque comparece como modo de sostener, actualizar y conformar el propio objeto. La vieja pregunta sobre producto o servicio, en clave excluyente, pierde gran parte de su utilidad analítica."}
+{"k": "a8e92d964f9cbee5", "es": "Desplaza el foco de la ontología civilista del bien al régimen continuado de mantenimiento, puesta a disposición y modulación del disfrute.<1>p. 717</1>"}
+{"k": "d3eff817046cecb5", "es": "En tales contextos, la titularidad formal, la licencia de uso o la mera disponibilidad nominal del objeto no agotan el problema jurídico.<1>p. 718</1>"}
+{"k": "da60588c4f67a195", "es": "En el primero, impide que el control jurídico sea neutralizado por estrategias descriptivas del proveedor, especialmente por el alegato de que solo habría prestación de servicio o mera licencia de contenido<1>p. 718</1>"}
+{"k": "64636a72bca3d247", "es": "En lugar de operar prioritariamente a partir del contrato como enunciado formal, la disciplina pasa a estructurarse a partir del disfrute como relación gobernada.<1>p. 718</1>"}
+{"k": "5849df01f74ba0e7", "es": "<1>El Objeto Inmaterial de Consumo, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "37c3acb635ce5e2f", "es": "<1>Objeto Inmaterial de Consumo (OIC)</1> <2>4×</2>"}
+{"k": "c9d3ea4f36e818c9", "es": "<1>Equivalencia de valor funcional</1> <2>1×</2>"}
+{"k": "59be3e24bfe3c696", "es": "<1>Teleología abusiva</1> <2>1×</2>"}
+{"k": "f831fe02f85a1aff", "es": "<1>7.1.1.2</1> De los parámetros de la vulnerabilidad semiótica como mecanismo"}
+{"k": "66f81681d5f778cb", "es": "La vulnerabilidad relevante no es un atributo genérico de lo digital, ni hiposuficiencia económica, ni menor aptitud individual. La cuestión es objetiva. Siempre que la experiencia esté mediada por signos e interfaces cuyo diseño, jerarquía, saliencia y mutabilidad controla el proveedor, hay un campo de asimetría potencialmente relevante. No se indaga si el usuario fue atento, desconfiado o informado."}
+{"k": "e2fda9759b9851d7", "es": "La asimetría de sentido suele venir acompañada de asimetría de prueba, porque quien controla la forma de volver inteligible el objeto con frecuencia controla también logs, historiales de interfaz, versiones de pantallas, criterios de curaduría y registros de cambios. La categoría sirve a la imputación y al control, y explica por qué el deber de informar no se satisface con volumen de texto y por qué la publicidad se lee como gestión de expectativas."}
+{"k": "c045c293feecde0a", "es": "El parámetro también delimita. No basta que el caso involucre una interfaz, un algoritmo o un entorno en línea. Es necesario que la gobernanza del sentido actúe de forma estructural sobre la comprensión, la comparabilidad, la previsibilidad o la impugnación del disfrute."}
+{"k": "f9e4b2b051142e2d", "es": "La vulnerabilidad semiótica es relacional, estructural y funcional.<1>p. 721</1>"}
+{"k": "c803049f7a67ae9b", "es": "Siempre que la experiencia de consumo esté mediada por signos e interfaces cuyo diseño, jerarquía, saliencia y mutabilidad sean controlados por el proveedor, habrá un campo de asimetría semiótica potencialmente relevante para el Derecho.<1>p. 720</1>"}
+{"k": "c427ce3b5b38832f", "es": "La particularidad de este mecanismo está en que la asimetría de sentido tiende a venir acompañada de asimetría de prueba.<1>p. 720</1>"}
+{"k": "eecfd809fe9defff", "es": "La vulnerabilidad semiótica no opera solo como descripción sociológica del entorno, sino como categoría de imputación y de control.<1>p. 720</1>"}
+{"k": "2d045f0d295545e1", "es": "Es necesario que la gobernanza del sentido actúe de forma estructural sobre la comprensión, la comparabilidad, la previsibilidad o la impugnación del disfrute.<1>p. 721</1>"}
+{"k": "56c26f7e5aedf971", "es": "<1>La vulnerabilidad semiótica, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "ee3ecf976a4fbce2", "es": "<1>Objeto Inmaterial de Consumo (OIC)</1> <2>2×</2>"}
+{"k": "aca7d7e445f2c89a", "es": "<1>Vulnerabilidad semiótica</1> <2>5×</2>"}
+{"k": "35e57e0e41160cdb", "es": "<1>7.1.1.3</1> De los parámetros del deber de informar como adecuación verificable"}
+{"k": "2ea347779e1611af", "es": "El deber de informar no se mide por cantidad. Acumular textos, enlaces, avisos, políticas y términos no satisface la exigencia y puede operar en sentido contrario. Informar es volver inteligibles los elementos esenciales del disfrute en el momento en que se forma la decisión y preservar condiciones para reconstruir después lo que se prometió, se mostró y se cambió."}
+{"k": "a781ff2c8563fbeb", "es": "La inadecuación puede asumir tres formas. Exceso, cuando la sobrecarga impide distinguir lo esencial de lo accesorio. Dispersión, cuando lo relevante se pulveriza en documentos, pantallas y caminos sin integración. Arquitectura de flujo, cuando lo atractivo se valoriza y lo oneroso va a zonas de baja visibilidad. El caso es de opacidad funcional producida por diseño."}
+{"k": "ea0447792ca6ea83", "es": "La pregunta deja de ser si el dato estaba en algún lugar. Pasa a ser si fue accesible, comprensible y relevante en el momento en que podía influir en la expectativa o en la reacción. Por eso la defensa de que todo estaba en el contrato no basta, porque confunde la existencia formal con el cumplimiento material del deber."}
+{"k": "dab7334ebe01560d", "es": "El deber de informar no protege solo contra la mentira fáctica directa. Protege también contra el desplazamiento estratégico de lo jurídicamente relevante hacia regiones de baja inteligibilidad.<1>p. 723</1>"}
+{"k": "6e0745753d38b50e", "es": "Informar, en sentido jurídicamente relevante, es volver inteligibles los elementos esenciales del disfrute en el momento en que se forma la decisión del consumidor y, al mismo tiempo, preservar condiciones mínimas para la reconstrucción posterior de lo que se prometió, de lo que se mostró y de lo que se cambió.<1>p. 722</1>"}
+{"k": "e1a96356f092612d", "es": "La inadecuación informacional, así, puede asumir la forma de exceso, dispersión y arquitectura de flujo.<1>p. 722</1>"}
+{"k": "8219a9a50967c40d", "es": "Se trata de opacidad funcional producida por diseño<1>p. 723</1>"}
+{"k": "e2433d1771d3bddc", "es": "Pasa a ser si ese dato se volvió accesible, comprensible y relevante en el momento en que podía influir en la formación legítima de la expectativa o en la reacción del consumidor.<1>p. 723</1>"}
+{"k": "b7ee634b24fdc12b", "es": "Esa fórmula confunde la existencia formal con el cumplimiento material del deber.<1>p. 723</1>"}
+{"k": "76a3ac06ce88e04e", "es": "<1>Información, publicidad y anticipación, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "2bd619c252107332", "es": "<1>Objeto Inmaterial de Consumo (OIC)</1> <2>1×</2>"}
+{"k": "dd12dcc14bae4bf7", "es": "<1>7.1.1.4</1> De los parámetros de la publicidad y la oferta como gestión de sentido controlable"}
+{"k": "363f31ba68c89636", "es": "En los ecosistemas en los que el disfrute es antecedido, preparado y orientado por ciclos continuos de anticipación, la publicidad y la oferta no son una capa externa del consumo. En estas hipótesis, la oferta se construye mediante una economía de señales que antecede al disfrute y condiciona la forma en que el consumidor interpreta lo que adquiere. Teasers, escaparates, eventos promocionales, avances, cuentas regresivas, sugerencias de rareza y promesas de prestigio o desempeño componen el programa de oferta cuando participan en la formación de la expectativa legítima."}
+{"k": "680f156bbd460f78", "es": "El engaño no depende de una falsedad frontal. Puede resultar de una ambigüedad construida, de una omisión relevante distribuida de forma estratégica o de un desfase entre el sentido global de la promesa y las condiciones reales del disfrute. La publicidad puede sugerir estabilidad donde hay precariedad, equivalencia donde hay asimetría, rareza donde hay artificialidad y continuidad donde hay mutabilidad intensa."}
+{"k": "f5a424a1b3547ce3", "es": "El control recae sobre lo que se prometió como valor y como función, sobre lo que se ocultó como costo o limitación y sobre la correspondencia entre ese marco y el disfrute real. No se aísla la frase de una pieza, porque la promesa puede surgir de la articulación de varios elementos, incluso saliencia, timing y repetición. No se niega la función persuasiva de la actividad económica."}
+{"k": "0dab076e6d1555e9", "es": "No interesa solo lo que se dijo formalmente, sino lo que se prometió jurídicamente mediante la gestión de signos, expectativas y saliencias.<1>p. 726</1>"}
+{"k": "a3c695c53c8f6e66", "es": "La oferta, en estas hipótesis, no se reduce al enunciado final de compra.<1>p. 724</1>"}
+{"k": "fce2851c419388c4", "es": "Componen el programa de oferta en la medida en que participan en la formación de la expectativa legítima y en la determinación del valor atribuido al objeto.<1>p. 724</1>"}
+{"k": "3fe33a639975bb05", "es": "No se trata de negar la función persuasiva propia de la actividad económica<1>p. 725</1>"}
+{"k": "fbb65233bc708ee2", "es": "<1>Información, publicidad y anticipación, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "2d4d52922be498ef", "es": "<1>Objeto Inmaterial de Consumo (OIC)</1> <2>3×</2>"}
+{"k": "91829a0768f55959", "es": "<1>Anticipación hipercuratorial</1> <2>1×</2>"}
+{"k": "a616703d82e16a74", "es": "<1>7.1.1.5</1> De los parámetros de auditabilidad abierta para el control sin apertura indiscriminada de código"}
+{"k": "0948ee7d7c79273e", "es": "Los cambios relevantes tienen que poder reconstruirse en caso de controversia, para que la opacidad no funcione como inmunización contra el control. La exigencia es selectiva y funcional. Debe ser auditable lo que importa para volver decidible la controversia, como los cambios en las reglas de acceso, las reconfiguraciones con impacto funcional, los cambios de versión, las sanciones y los criterios con repercusión material. La plataforma debe preservar y exhibir rastros, registros, logs mínimos, justificaciones operativas y elementos de contexto."}
+{"k": "25f9812e1a09deb7", "es": "El parámetro no exige la apertura del código fuente ni la renuncia generalizada a secretos, y tampoco acepta la complejidad técnica como coartada. El secreto empresarial, la exclusividad económica y la complejidad dejan de ser vetos absolutos y pasan a compatibilizarse con la verificabilidad mínima. Los instrumentos son las órdenes de preservación, la exhibición delimitada, el peritaje restringido y la motivación verificable. El mínimo de verificabilidad racionaliza el litigio, porque da un objeto cognoscible a los peritajes y a las órdenes de aclaración."}
+{"k": "49790759d0f04949", "es": "La exigencia, por eso, es selectiva y funcional. Lo que debe ser auditable no es todo, sino aquello que importa para volver decidible la controversia.<1>p. 727</1>"}
+{"k": "bc2463e569f993ad", "es": "En estos casos, la plataforma debe ser capaz de preservar y exhibir rastros, registros, logs mínimos, justificaciones operativas y elementos de contextualización suficientes para permitir una verificación institucional delimitada.<1>p. 727</1>"}
+{"k": "99bbde0b9059df3e", "es": "La primera transforma la complejidad técnica en coartada para la irresponsabilidad.<1>p. 727</1>"}
+{"k": "89cf09ef7b5db9e8", "es": "La racionaliza.<1>p. 728</1>"}
+{"k": "2d78bc8fb751d8e2", "es": "<1>La auditabilidad abierta, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "35dd2a84c3f325c6", "es": "<1>Auditabilidad abierta</1> <2>4×</2>"}
+{"k": "906dc7ed31eac66a", "es": "<1>7.1.1.6</1> De los parámetros de equivalencia de valor funcional como núcleo de disfrute en un entorno mutable"}
+{"k": "2f330e8d41739ce4", "es": "El cambio, en sí, no es ilícito. El problema comienza cuando degrada, vacía o desvía, de modo relevante, la función que justificó la adquisición. El criterio no se reduce al desempeño técnico ni a atributos aislados. Recae sobre el papel del objeto en la experiencia adquirida, su utilidad en el ecosistema, su inserción relacional y, cuando componga de modo objetivamente reconocible el núcleo de la adquisición, su dimensión simbólica."}
+{"k": "736fa6c93de7b819", "es": "La pregunta deja de ser si el cambio cabía en el poder general de actualización. Pasa a ser si la experiencia sigue siendo funcionalmente equivalente, en términos sustanciales. El parámetro descarta los dos extremos, el congelamiento del entorno y la legitimación de todo cambio por la supervivencia nominal del objeto. También orienta el remedio, con prioridad para la restauración, la sustitución equivalente y la reversión técnica cuando sea viable."}
+{"k": "338863ddc08af1a2", "es": "El parámetro, así, impide dos distorsiones opuestas.<1>p. 731</1>"}
+{"k": "877d95f654416db7", "es": "Al desplazar el foco hacia el núcleo funcional de la experiencia adquirida, vuelve posible priorizar la restauración, la sustitución equivalente, la reversión técnica cuando sea viable u otras formas de recomposición que preserven el sentido práctico del vínculo, en lugar de reducir automáticamente la lesión a una monetización posterior.<1>p. 731</1>"}
+{"k": "bf237789168e5c6a", "es": "<1>La equivalencia de valor funcional, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "39c62a4f08d3449b", "es": "<1>Equivalencia de valor funcional</1> <2>7×</2>"}
+{"k": "597eaf8de5447ebf", "es": "<1>7.1.1.7</1> De los parámetros de teleología abusiva y el ilícito de arquitectura como conducta"}
+{"k": "d4048d2e7ff2705e", "es": "No toda abusividad aparece como cláusula aislada, evento singular o falla puntual. Hay casos en los que la explotación deriva del programa de funcionamiento, y es la coordinación entre varios elementos la que revela la finalidad exploratoria. La arquitectura se trata como conducta, porque organiza acceso, visibilidad, fricción, irreversibilidad, impugnación y saliencia. Los alegatos de eficiencia, equilibrio del sistema o necesidad de actualización no bastan, por sí mismos, para neutralizar el control."}
+{"k": "4a3af2f2c819f16f", "es": "La imputación no nace de la incomodidad con el modelo de negocios. Exige una finalidad funcional objetivamente reconocible, revelada por la articulación entre mecanismos de gobernanza, vulnerabilidad, patrón de opacidad, fricciones y efectos relevantes sobre la autonomía práctica y el disfrute. Reconocida la teleología abusiva, la respuesta puede alcanzar el régimen, con tutela inhibitoria, reconfiguración de flujos, deberes de motivación y mecanismos de reversibilidad más simétricos."}
+{"k": "ad752f1f7fca5eef", "es": "En estos casos, la lesión no puede aprehenderse adecuadamente mediante la descomposición del conflicto en incidentes autónomos, porque es precisamente la coordinación entre múltiples elementos del entorno lo que vuelve cognoscible su finalidad exploratoria.<1>p. 732</1>"}
+{"k": "76b1e38b29d7c4e6", "es": "Resulta pertinente pensar en tutela inhibitoria, en reconfiguración de flujos, en revisión de fricciones selectivas, en deberes de motivación, en mecanismos de reversibilidad más simétricos<1>p. 733</1>"}
+{"k": "d7f074d46ca7d368", "es": "<1>La teleología abusiva y el ilícito de arquitectura, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "a5d6fff8e9eb6619", "es": "<1>Teleología abusiva</1> <2>6×</2>"}
+{"k": "8e0955aa06ed7a20", "es": "<1>7.1.1.8</1> De los parámetros de prueba y distribución dinámica de la carga en un entorno de opacidad estructural"}
+{"k": "3598cf465d116133", "es": "La prueba forma parte del modo en que se gobierna el vínculo. Quien controla logs, historiales, criterios decisorios, versiones, registros de interfaz y vestigios de sanción controla, en gran medida, las condiciones de reconstrucción de lo que ocurrió. Exigir prueba exhaustiva a la parte vulnerable, como si las condiciones fueran simétricas, premia el control privado de la oscuridad. La preservación y la exhibición de registros mínimos integran el deber de conformación legítima del vínculo."}
+{"k": "557285812182ec38", "es": "Se admite la distribución dinámica de la carga siempre que la prueba relevante esté bajo control técnico del proveedor. Cuanto mayor es la concentración privada de registros, mayor es la exigencia de preservación, exhibición delimitada y justificación verificable. Esto no prescinde de la verosimilitud, del encadenamiento argumentativo ni de la delimitación del objeto. La falta injustificada de registros relevantes puede autorizar presunciones favorables al consumidor y reforzar la imputación de inadecuación del suministro."}
+{"k": "629fc2a70fc63566", "es": "El Derecho no puede aceptar que la plataforma administre simultáneamente el disfrute, la narrativa del evento y las condiciones de su verificabilidad, convirtiendo esa triple concentración en una ventaja procesal autolegitimadora.<1>p. 736</1>"}
+{"k": "503f5482c9916099", "es": "La consecuencia de esto es la admisibilidad de la distribución dinámica de la carga probatoria siempre que la prueba relevante esté estructuralmente bajo control técnico del proveedor.<1>p. 735</1>"}
+{"k": "e2b7ec531b39e35a", "es": "Puede autorizar presunciones favorables al consumidor y reforzar la imputación de inadecuación del régimen de suministro.<1>p. 736</1>"}
+{"k": "fd2b54bd7edafb18", "es": "<1>La prueba, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "b6729d673ef96da3", "es": "<1>Auditabilidad abierta</1> <2>1×</2>"}
+{"k": "85a7868dc2a2946e", "es": "<1>7.1.1.9</1> De los parámetros de compatibilización entre el CDC y los derechos de propiedad intelectual a la luz de la primacía de la función social y de los límites constitucionales brasileños"}
+{"k": "7bcc3c36eaae8b7a", "es": "La exclusividad protegida no legitima de forma irrestricta el modo en que se ejerce en la relación de consumo. La protección sigue íntegra en su propio plano, pero no funciona como inmunización contra el control de adecuación, transparencia, lealtad, equivalencia funcional y tutela del disfrute. El titular conserva prerrogativas económicas y técnicas, incluso para organizar el entorno, proteger activos y preservar elementos internos. No conserva la posibilidad de descartar de antemano el control del suministro."}
+{"k": "cd98f34666b4eb9b", "es": "La compatibilización pasa por los filtros del régimen. La auditabilidad abierta no exige la revelación íntegra de secretos, y la equivalencia funcional no niega la prerrogativa de actualizar. Si hay conflicto, la solución viene de la compatibilización funcional de los institutos, bajo los límites constitucionales y la función social."}
+{"k": "29c25debea35f1de", "es": "El titular de la exclusividad conserva, en consecuencia, sus prerrogativas económicas y técnicas, incluso para organizar el ecosistema, proteger sus activos y preservar elementos internos de funcionamiento.<1>p. 738</1>"}
+{"k": "89b6ae69f5a9a74b", "es": "La auditabilidad abierta es plenamente compatible con la propiedad intelectual porque no exige la revelación íntegra de secretos empresariales ni la exposición total de la arquitectura tecnológica<1>p. 738</1>"}
+{"k": "d1d3d1cb19756fa2", "es": "la solución deberá buscarse mediante la compatibilización funcional de los institutos, bajo la primacía de los límites constitucionales brasileños y de la función social que conforma el uso legítimo de las posiciones propietarias.<1>p. 739</1>"}
+{"k": "f856b6f1a3a0c2cd", "es": "<1>La propiedad intelectual, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "0d7281012e062259", "es": "<1>Equivalencia de valor funcional</1> <2>2×</2>"}
+{"k": "d7f27e796a490c52", "es": "<1>7.1.1.10</1> De los parámetros para remedios adecuados a la primacía de la recomposición funcional y la corrección de régimen"}
+{"k": "c94d05aaa179be9a", "es": "La respuesta no parte de la conversión automática de la lesión en dinero. Siempre que sea técnica y jurídicamente viable, la tutela prioritaria es la recomposición funcional y la corrección del régimen. El pago posterior puede dejar intacto el mecanismo lesivo y normalizar la pérdida como costo ordinario del modelo. La recomposición puede implicar la restauración del acceso, la reversión o revisión de sanciones, la preservación del historial, la reactivación de funcionalidades, la sustitución equivalente, la reversibilidad de versiones, la motivación verificable y mecanismos de impugnación."}
+{"k": "4f481e03902dd74d", "es": "La complejidad técnica no equivale a imposibilidad. No se exige el congelamiento del entorno ni la sumisión de las decisiones técnicas a la voluntad individual del consumidor. Cuando la lesión es arquitectural y repetible, se abre la corrección de régimen, y pueden justificarse la tutela inhibitoria, medidas estructurales, providencias colectivas e incluso un compliance obligatorio compatible con la auditabilidad abierta y el control institucional del disfrute. La indemnización sigue siendo legítima, en posición residual o complementaria, para recomponer lo que la tutela específica no alcanza y reconocer daños extrapatrimoniales cuando estén presentes."}
+{"k": "4d52b2f58591b109", "es": "Transformar abusos estructurales en meros gastos operativos es, en la práctica, neutralizar el Derecho por la vía contable.<1>p. 742</1>"}
+{"k": "e0e07e442f99b3c1", "es": "Puede implicar el mantenimiento o la restauración del acceso, la reversión o revisión de sanciones, la preservación del historial, la reactivación de funcionalidades, la sustitución por una posición funcionalmente equivalente, la reversibilidad de versiones cuando sea técnicamente posible, correcciones procedimentales de gobernanza, deberes de motivación verificable, mecanismos inteligibles de impugnación<1>p. 740</1>"}
+{"k": "28a95860f597ce95", "es": "No se exige el congelamiento del ecosistema ni la sumisión de toda decisión técnica del proveedor a la voluntad individual del consumidor.<1>p. 741</1>"}
+{"k": "728a829fdbcb20e7", "es": "Con esto, resulta posible justificar la tutela inhibitoria, medidas estructurales, providencias colectivas e incluso mecanismos de compliance obligatorio compatibles con la auditabilidad abierta y el control institucional del disfrute.<1>p. 741</1>"}
+{"k": "26419e2512a720b4", "es": "Asume naturaleza residual o complementaria siempre que la recomposición funcional sea inviable, insuficiente o incapaz de abarcar íntegramente los<1>p. 741</1>"}
+{"k": "a80422f00e52d7a1", "es": "ya sea para resarcir pérdidas materiales, ya sea para reconocer daños extrapatrimoniales cuando estén presentes.<1>p. 742</1>"}
+{"k": "dd24965b50bc528e", "es": "<1>Los remedios, en el camino del jurista</1> · <2>La situación en el cuadro</2><3> · <4>Leer en el texto íntegro</4></3>"}
+{"k": "1bf57ea2cfed3b5b", "es": "<1>Objeto Inmaterial de Consumo (OIC)</1> <2>5×</2>"}
+{"k": "80909943836b4722", "es": "<1>Recomposición funcional y corrección de régimen</1> <2>7×</2>"}
+{"k": "f06b4ef0c59fd6c0", "es": "<1>Los conceptos</1>"}
+{"k": "bdfe2da4adfa5102", "es": "<1>¿Qué resuelven los parámetros?</1>"}
+{"k": "bfd68da12baf2022", "es": "<1>¿En qué secuencia se aplica?</1>"}
+{"k": "5f18b9be62a861d4", "es": "<1>¿Qué no exigen los filtros de legitimidad?</1>"}
+{"k": "a4798b137bf7aad3", "es": "<1>Cuando lo que se compró depende del entorno que administra la plataforma</1>"}
+{"k": "1a015ea29f312f21", "es": "<1>Cuando el consumidor solo entiende lo que la interfaz le deja entender</1>"}
+{"k": "fec77f9b3dd23a27", "es": "<1>Cuando la información existe, pero se pierde en el exceso</1>"}
+{"k": "4efa43853e0c6c03", "es": "<1>Cuando el escaparate prometió más de lo que se entregó</1>"}
+{"k": "8c2ef00f4fb3d2b9", "es": "<1>Cuando la plataforma cambió las reglas y no dejó rastro</1>"}
+{"k": "1a76385dbc2a4422", "es": "<1>Cuando la actualización le quitó el valor a lo que se compró</1>"}
+{"k": "740a8a662adb46d2", "es": "<1>Cuando la pérdida es rutina del diseño, y no accidente</1>"}
+{"k": "33b055124a1fdfb5", "es": "<1>Cómo probar cuando la prueba está en manos de la plataforma</1>"}
+{"k": "0cff96dc9789a82b", "es": "<1>Cuando la propiedad intelectual se vuelve escudo</1>"}
+{"k": "d3d621eca83e2cda", "es": "<1>Qué pedir, restaurar antes de indemnizar</1>"}
+{"k": "d9a44267e90bc9b1", "es": "<1><2>Parámetros</2><3><4>7.1.1</4> De los enunciados operativos de controlabilidad del OIC</3></1>"}
+{"k": "61f39afac28cf45e", "es": "Los diez parámetros que preparan cada situación de conflicto con plataformas digitales, con lo que controlan, lo que no basta y adónde llevan."}
+{"k": "a91f3a83b49bd5da", "es": "esquema · d2-sequencia"}
+{"k": "a7233ffb3f27b439", "es": "Los parámetros"}
+{"k": "d15af4ad02167508", "es": "Parámetros · Lex Plataformae"}
+{"k": "b6ebd23b35ceac6c", "es": "Legislación citada, con el texto íntegro de los artículos · Lex Plataformae"}
+{"k": "ed985fea35e766a1", "es": "<1>Legislación</1>"}
+{"k": "cc9d1b3be10b5b10", "es": "En la práctica"}
+{"k": "9987ca08abad0c13", "es": "Legislación"}
+{"k": "a12c1a54299c72f6", "es": "Los artículos de ley que usa el sitio, cada uno una sola vez, con el texto vigente en el sitio del Planalto, para que no necesites abrir la ley. Cada artículo lleva de vuelta a las páginas en las que se usa."}
+{"k": "ad3a4f14397e3438", "es": "Por ley"}
+{"k": "3cdd0762b7c1d836", "es": "<1>Código de Defensa del Consumidor</1>"}
+{"k": "f1a87f75794ef958", "es": "<1>Constitución Federal</1>"}
+{"k": "14ebeaf4773e1bd3", "es": "<1>Código Civil</1>"}
+{"k": "15d61830442c8f7d", "es": "<1>Código de Proceso Civil</1>"}
+{"k": "c52b95c3c5f6e7a7", "es": "<1>Ley de la Acción Civil Pública</1>"}
+{"k": "f86f5005b7987ddd", "es": "<1>Decreto del Sistema Nacional de Defensa del Consumidor</1>"}
+{"k": "bb117d9013576c75", "es": "<1>Ley General de Protección de Datos</1>"}
+{"k": "a6740066dfcb1446", "es": "<1>Marco legal de la industria de los videojuegos</1>"}
+{"k": "7158b7d71f7e7668", "es": "<1>Estatuto Digital del Niño y del Adolescente</1>"}
+{"k": "64a48ccebab53fab", "es": "<1>Decreto de la autoridad de protección de niños y adolescentes en entornos digitales</1>"}
+{"k": "c3a6678316ba0c27", "es": "<1>Ley de Propiedad Industrial</1>"}
+{"k": "761d218a83babd1a", "es": "<1>Ley de Derechos de Autor</1>"}
+{"k": "65a644f341106534", "es": "<1>Ley de Software</1>"}
+{"k": "b5fc2ddeb5c38c6a", "es": "Ley n.º 8.078, del 11 de septiembre de 1990"}
+{"k": "9a1089725cd9db04", "es": "art. 1.º"}
+{"k": "6be74f90e9be7aef", "es": "Art. 1.º El presente código establece normas de protección y defensa del consumidor, de orden público e interés social, en los términos de los arts. 5.º, inciso XXXII, 170, inciso V, de la Constitución Federal y art. 48 de sus Disposiciones Transitorias."}
+{"k": "b2f56f139cf78348", "es": "Texto vigente en el <1>sitio del Planalto</1>, consultado el 25/11/2026."}
+{"k": "ad48b7d77de8b202", "es": "Transcrito en la tesis en la nota <1>488</1> (p. 508)."}
+{"k": "9350090229550e6b", "es": "Aparece en <1>El orden constitucional y el marco sectorial</1><2>, <3>José Geraldo Brito Filomeno</3></2>."}
+{"k": "f98a82ff995f27b2", "es": "Citado en <1>6.1.1</1>."}
+{"k": "05fe8edf1b3065eb", "es": "art. 2.º"}
+{"k": "8001cec954cc7344", "es": "Art. 2.º Consumidor es toda persona física o jurídica que adquiere o utiliza un producto o servicio como destinatario final."}
+{"k": "5ed13a4aaf47bb92", "es": "Párrafo único. Se equipara a consumidor la colectividad de personas, aunque sean indeterminables, que haya intervenido en las relaciones de consumo."}
+{"k": "2f4da5613a03de15", "es": "Transcrito en la tesis en la nota <1>598</1> (p. 551)."}
+{"k": "547f35891326e4f9", "es": "Citado en <1>6.2.1</1>."}
+{"k": "59d98cae3e5e88ad", "es": "art. 3.º"}
+{"k": "b026f617610be26e", "es": "Art. 3.º Proveedor es toda persona física o jurídica, pública o privada, nacional o extranjera, así como los entes despersonalizados, que desarrollan actividades de producción, montaje, creación, construcción, transformación, importación, exportación, distribución o comercialización de productos o prestación de servicios."}
+{"k": "dfc8a7859aa7f5c9", "es": "§ 1.º Producto es cualquier bien, mueble o inmueble, material o inmaterial."}
+{"k": "8db55d090ec202be", "es": "§ 2.º Servicio es cualquier actividad suministrada en el mercado de consumo, mediante remuneración, incluso las de naturaleza bancaria, financiera, de crédito y de seguros, salvo las derivadas de las relaciones de carácter laboral."}
+{"k": "4067160bc42426df", "es": "Transcrito en la tesis en las notas <1>1</1> (p. 24), <2>12</2> (p. 34), <3>597</3> (p. 551)."}
+{"k": "2319c3266591dd1d", "es": "Aparece en <1>La empresa dice que solo tengo una licencia. ¿Entonces no compré nada?</1>, <2>¿La ley ya tiene respuesta?</2>, <3>La propiedad intelectual</3>, <4>Cómo extrae valor la plataforma</4>, <5>Cómo leer esta doctrina</5>, <6>Haz de disfrute gobernado</6>, <7>¿Esto ya vale en los tribunales?</7>, <8>Ley de la plataforma</8>, <9>El Objeto Inmaterial de Consumo</9>, <10>Lo que compraste es un producto, aunque no tengas nada en las manos</10>, <11>¿Qué compraste, al final?</11>, <12>Objeto Inmaterial de Consumo (OIC)</12>, <13>Los bienes jurídicos protegidos</13>, <14>Los remedios</14>, <15>Por qué la técnica cambia la pregunta jurídica</15>, <16>Cuando no es relación de consumo</16>, <17>Cuando lo que se compró depende del entorno que administra la plataforma</17>, <18>Vocabulario para impugnar el consumo digital</18><19>, <20>Andrew Feenberg</20>, <21>Dogmática jurídica</21>, <22>Nelson Nery Jr.</22></19>."}
+{"k": "a9b83dd44f6eb005", "es": "Citado en <1>1</1>, <2>3.1.4</2>, <3>3.2.2</3>, <4>5</4>, <5>5.1.2</5>, <6>5.1.2.1</6>, <7>5.1.2.2</7>, <8>6.2.1</8>, <9>6.2.2</9>, <10>6.2.3</10>, <11>7.1.1.1</11>, <12>7.1.2</12>."}
+{"k": "b00723c07b16eca9", "es": "art. 4.º"}
+{"k": "a43fa1636240b2aa", "es": "Art. 4.º La Política Nacional de las Relaciones de Consumo tiene por objetivo la atención de las necesidades de los consumidores, el respeto a su dignidad, salud y seguridad, la protección de sus intereses económicos, la mejora de su calidad de vida, así como la transparencia y armonía de las relaciones de consumo, atendidos los siguientes principios: (Redacción dada por la Ley n.º 9.008, del 21.3.1995)"}
+{"k": "9c1284cd6fb584c8", "es": "I - reconocimiento de la vulnerabilidad del consumidor en el mercado de consumo;"}
+{"k": "62503c402c9e3a6e", "es": "II - acción gubernamental en el sentido de proteger efectivamente al consumidor:"}
+{"k": "5e7c807ed974ec12", "es": "a) por iniciativa directa;"}
+{"k": "790f46f34d4c52f7", "es": "b) por incentivos a la creación y desarrollo de asociaciones representativas;"}
+{"k": "46cf270f4ae695e2", "es": "c) por la presencia del Estado en el mercado de consumo;"}
+{"k": "a39cde5da30e86e4", "es": "d) por la garantía de los productos y servicios con estándares adecuados de calidad, seguridad, durabilidad y desempeño."}
+{"k": "bb00e12a4a627214", "es": "III - armonización de los intereses de los participantes de las relaciones de consumo y compatibilización de la protección del consumidor con la necesidad de desarrollo económico y tecnológico, de modo que se viabilicen los principios en los que se funda el orden económico (art. 170, de la Constitución Federal), siempre con base en la buena fe y el equilibrio en las relaciones entre consumidores y proveedores;"}
+{"k": "d0914530ae61bafb", "es": "IV - educación e información de proveedores y consumidores, en cuanto a sus derechos y deberes, con miras a la mejora del mercado de consumo;"}
+{"k": "fb1f0a36798de5f9", "es": "V - incentivo a la creación por los proveedores de medios eficientes de control de calidad y seguridad de productos y servicios, así como de mecanismos alternativos de solución de conflictos de consumo;"}
+{"k": "c9d82ea6abdbb767", "es": "VI - represión y castigo eficientes de todos los abusos practicados en el mercado de consumo, incluso la competencia desleal y la utilización indebida de inventos y creaciones industriales de las marcas y nombres comerciales y signos distintivos, que puedan causar perjuicios a los consumidores;"}
+{"k": "d06c014895e4df42", "es": "VII - racionalización y mejora de los servicios públicos;"}
+{"k": "5a87b6083f92b42e", "es": "VIII - estudio constante de las modificaciones del mercado de consumo."}
+{"k": "9f5ebc3dc9d8ae3c", "es": "IX - fomento de acciones orientadas a la educación financiera y ambiental de los consumidores; (Incluido por la Ley n.º 14.181, de 2021)"}
+{"k": "32f78712e98d2c25", "es": "X - prevención y tratamiento del sobreendeudamiento como forma de evitar la exclusión social del consumidor. (Incluido por la Ley n.º 14.181, de 2021)"}
+{"k": "2b7a4c29036e66fd", "es": "Transcrito en la tesis en las notas <1>13</1> (p. 34), <2>499</2> (p. 511)."}
+{"k": "37d3ad4b0c47d696", "es": "Aparece en <1>¿La ley ya tiene respuesta?</1>, <2>El orden constitucional y el marco sectorial</2>, <3>La vulnerabilidad semiótica</3>, <4>Cómo extrae valor la plataforma</4>, <5>Cómo leer esta doctrina</5>, <6>Cuando el consumidor solo entiende lo que la interfaz le deja entender</6>."}
+{"k": "2c530fecc211e20e", "es": "Citado en <1>1</1>, <2>3.2.1</2>, <3>3.2.2</3>, <4>6.1.1</4>."}
+{"k": "1549ff6428e59a7c", "es": "art. 6.º"}
+{"k": "45d068fc8fe32238", "es": "Art. 6.º Son derechos básicos del consumidor:"}
+{"k": "aa23a36a238573a7", "es": "I - la protección de la vida, la salud y la seguridad contra los riesgos provocados por prácticas en el suministro de productos y servicios considerados peligrosos o nocivos;"}
+{"k": "c738091233501ee7", "es": "II - la educación y divulgación sobre el consumo adecuado de los productos y servicios, aseguradas la libertad de elección y la igualdad en las contrataciones;"}
+{"k": "982798a7d583e917", "es": "III - la información adecuada y clara sobre los diferentes productos y servicios, con especificación correcta de cantidad, características, composición, calidad, tributos que inciden y precio, así como sobre los riesgos que presenten; (Redacción dada por la Ley n.º 12.741, de 2012) Vigencia"}
+{"k": "af48e82c8a961cdd", "es": "IV - la protección contra la publicidad engañosa y abusiva, métodos comerciales coercitivos o desleales, así como contra prácticas y cláusulas abusivas o impuestas en el suministro de productos y servicios;"}
+{"k": "7a79ea4945f534e1", "es": "V - la modificación de las cláusulas contractuales que establezcan prestaciones desproporcionadas o su revisión en razón de hechos sobrevinientes que las vuelvan excesivamente onerosas;"}
+{"k": "c93dc73fa8ab16c1", "es": "VI - la efectiva prevención y reparación de daños patrimoniales y morales, individuales, colectivos y difusos;"}
+{"k": "aa0e1e21a823216b", "es": "VII - el acceso a los órganos judiciales y administrativos con miras a la prevención o reparación de daños patrimoniales y morales, individuales, colectivos o difusos, asegurada la protección jurídica, administrativa y técnica a los necesitados;"}
+{"k": "1b654cf20e24b3d2", "es": "VIII - la facilitación de la defensa de sus derechos, incluso con la inversión de la carga de la prueba, a su favor, en el proceso civil, cuando, a criterio del juez, sea verosímil la alegación o cuando él sea hiposuficiente, según las reglas ordinarias de la experiencia;"}
+{"k": "c680f2c4764692b6", "es": "X - la adecuada y eficaz prestación de los servicios públicos en general."}
