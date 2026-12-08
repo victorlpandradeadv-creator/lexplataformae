@@ -508,6 +508,7 @@ CSS = """/* Acréscimos da versão hispânica e do seletor de três línguas. 07
   header.topo { column-gap: .75rem; }
 }
 .dedicatoria-pagina .dedicatoria { font-family: Newsreader, serif; font-size: clamp(1.25rem, 1.05rem + .9vw, 1.65rem); line-height: 1.5; font-style: italic; margin: 2.5rem 0 1.5rem; }
+.dedicatoria-pagina .dedicatoria + .dedicatoria { margin-top: 0; font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); }
 .dedicatoria-pagina .dedicatoria-data { font-size: .875rem; opacity: .75; margin: 0; }
 """
 
@@ -553,8 +554,21 @@ def atlas_es():
 
 # A dedicatória, texto do autor da versão hispânica, por ordem de 07/12/2026. Só existe em docs/es/.
 DEDICATORIA_TITULO = "Dedicatoria"
-DEDICATORIA = ("Esta versión en español está dedicada, en agradecimiento, a la profesora "
-               "<b>Dra. Vanessa Corsetti Gonçalves Teixeira</b> y al profesor <b>Dr. Jorge David Barrientos-Parra</b>.")
+DEDICATORIA = [
+    "Esta versión en español está dedicada, en agradecimiento, a la profesora <b>Dra. Vanessa Corsetti Gonçalves Teixeira</b> "
+    "y al profesor <b>Dr. Jorge David Barrientos-Parra</b>, por el lugar que ocuparon en mi formación y porque en ellos mi "
+    "genealogía intelectual encuentra sus lazos más especiales con el pensamiento hispanoamericano.",
+    "Con ellos, la dedico a todos los latinoamericanos usuarios de tecnología y, en especial, a todos los gamers, nerds, geeks, "
+    "otakus y entusiastas de toda clase del entretenimiento digital, de un extremo a otro de nuestra América. A quienes "
+    "aprendieron que lo que se pierde no es solo un ítem, un acceso o una cuenta, sino también tiempo, atención, historia "
+    "acumulada y el espacio donde hoy se forjan algunos de los lazos humanos más importantes.",
+    "La dedico a quienes comprenden que el ciudadano digital es el mismo sujeto reconocido en la figura del ciudadano "
+    "tradicional. La misma dignidad. La misma persona humana. Las mismas vulnerabilidades. El mismo derecho a no ser tratado "
+    "como objeto de manipulación.",
+    "La dedico, por último, a quienes entienden que perder un patrimonio digital puede doler como perder cualquier bien de "
+    "valor afectivo o económico, porque lo digital no sucede fuera de la vida. Es vida en modo mediado. Por eso, lo que "
+    "ocurre, aun dentro de las pantallas, no pide indulgencia. Pide consecuencias.",
+]
 DEDICATORIA_DATA = "7 de diciembre de 2026."
 DEDICATORIA_DESC = "Dedicatoria de la versión en español a la profesora Dra. Vanessa Corsetti Gonçalves Teixeira y al profesor Dr. Jorge David Barrientos-Parra."
 
@@ -601,8 +615,8 @@ def pagina_dedicatoria():
     corpo = sopa.new_tag("div", attrs={"class": "folha-corpo sem-lateral-0 sem-lateral-1 sem-lateral-2 sem-lateral"})
     texto = sopa.new_tag("div", attrs={"class": "folha-texto"})
     sec = sopa.new_tag("section", attrs={"class": "ext"})
-    p = BeautifulSoup(f'<p class="dedicatoria">{DEDICATORIA}</p>', "html.parser")
-    sec.append(p)
+    for par in DEDICATORIA:
+        sec.append(BeautifulSoup(f'<p class="dedicatoria">{par}</p>', "html.parser"))
     d = sopa.new_tag("p", attrs={"class": "dedicatoria-data"})
     d.string = DEDICATORIA_DATA
     sec.append(d)
