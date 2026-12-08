@@ -18,7 +18,7 @@ Quando a conversa com a plataforma não resolve, a lei oferece outros caminhos, 
 
 O primeiro caminho costuma ser a própria empresa, pelo canal de atendimento que ela oferece. Vale reclamar por escrito, ou num canal que gere número de protocolo, e guardar esse número.
 
-Isso tem efeito na lei. A reclamação feita à empresa, quando você consegue provar que fez, segura o prazo para reclamar até a empresa responder com um não claro.
+Isso tem efeito na lei. A reclamação feita à empresa, quando você consegue provar que fez, segura o prazo para reclamar do defeito até a empresa responder com um não claro. Isso vale para os prazos de trinta e noventa dias explicados abaixo, e não para o prazo de indenização.
 
 > § 2° Obstam a decadência: I - a reclamação comprovadamente formulada pelo consumidor perante o fornecedor de produtos e serviços até a resposta negativa correspondente, que deve ser transmitida de forma inequívoca; (p. 558)
 
@@ -31,7 +31,7 @@ Se o problema fica escondido e só aparece depois, o prazo começa quando ele fi
 
 A lei não diz com todas as letras se um item digital é durável ou não. Por isso, o mais seguro é reclamar dentro dos trinta dias e guardar a prova de que reclamou.
 
-Quando o problema causa um dano maior, que atinge você ou o seu patrimônio além do próprio item, o prazo para pedir indenização é de cinco anos. Ele conta de quando você soube do dano e de quem o causou.
+Quando o defeito do produto ou do serviço causa um dano que vai além do próprio item e atinge você ou o seu patrimônio, a lei chama isso de acidente de consumo. Para pedir indenização por esse dano, o prazo é de cinco anos, e ele conta de quando você soube do dano e de quem o causou.
 
 > I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis; II - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis. (p. 558)
 > § 3° Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito. (p. 558)

@@ -52,7 +52,7 @@ Resultado | Aprovada por unanimidade, com distinção e recomendação de public
 
 ### estado 0 O que já vale hoje?
 
-A teoria não inventa direito novo. Ela lê o Código de Defesa do Consumidor, que já vale para todo mundo, e mostra como ele se aplica ao que se compra e se usa numa plataforma.
+A teoria não inventa direito novo. Ela lê o Código de Defesa do Consumidor, que já vale em toda relação de consumo, e mostra como ele se aplica ao que se compra e se usa numa plataforma.
 
 Por isso a sua reclamação não precisa esperar. Ela se apoia nos direitos que a lei do consumidor já garante, e a teoria ajuda a explicar o que aconteceu e a organizar a prova.
 

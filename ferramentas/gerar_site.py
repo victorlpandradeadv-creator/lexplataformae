@@ -24,7 +24,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.28"
+VERSAO = "0.29"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -53,6 +53,7 @@ VERSOES = [
     ("0.26", "04/12/2026", "Na Informação, a lista dos problemas passa a se chamar Aconteceu comigo. A lista de referências passa a trazer a dissertação de mestrado do autor, que é a obra que a tese cita, e a versão inglesa traduz o texto das leis da página de Legislação."),
     ("0.27", "04/12/2026", "A lista dos problemas abre por O que aconteceu com você?. A Doutrina ganha Do fato ao pedido, que leva cada problema às situações e aos capítulos, e sete esquemas novos, com três esquemas reaproveitados em outras páginas."),
     ("0.28", "07/12/2026", "Os problemas e as histórias ganham gravura de abertura, e são refeitas a gravura da lei, no Caminho, e a da lei da plataforma, no Vocabulário."),
+    ("0.29", "08/12/2026", "Correções da auditoria da versão inglesa, com o nome do OIC em inglês, a política das traduções, os prazos de reclamação e a grafia americana."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
@@ -4263,8 +4264,13 @@ def autores_no_trecho(texto, lista=None):
     return [(nome, padrao, chave) for _, nome, padrao, chave in sorted(achados)]
 
 
+# A abertura do capítulo 3 grafa McCraken. A busca usa a grafia da tese, e o site mostra a da lista de referências (correção de 08/12/2026).
+NOME_EXIBIDO = {"Grant McCraken": "Grant McCracken"}
+
+
 def html_autor(nome, padrao, chave, prefixo):
     """Um autor nomeado na abertura de capítulo, com as seções que o citam e as obras na lista de referências."""
+    nome = NOME_EXIBIDO.get(nome, nome)
     onde = citacoes_do_autor(padrao)
     lista_onde = ", ".join(f'<a href="{prefixo}tese/{s["slug"]}/">{esc(s["n"] or s["titulo"].capitalize())}</a> <span class="vezes">{n}×</span>' for s, n in onde)
     refs = "".join(f"<li>{h_ref}</li>" for h_ref in referencias_do_autor(chave))
@@ -4349,7 +4355,7 @@ def gerar_fundamentos():
     desc = "Os capítulos 3 e 4 da tese, organizados pelos autores e funções que a abertura de cada capítulo declara, com as seções em que cada autor é citado e as obras da lista de referências."
     jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Fundamentos · Lex Plataformae", "inLanguage": "pt-BR",
               "url": BASE + "/fundamentos/", "isBasedOn": {"@type": "Thesis", "@id": BASE + "/#tese", "name": TITULO_TESE},
-              "mentions": [{"@type": "Person", "name": nome} for nome in dict.fromkeys(mencionados)]}
+              "mentions": [{"@type": "Person", "name": NOME_EXIBIDO.get(nome, nome)} for nome in dict.fromkeys(mencionados)]}
     pasta = SAIDA / "fundamentos"
     pasta.mkdir(exist_ok=True)
     (pasta / "index.html").write_text(pagina("Fundamentos teóricos · Lex Plataformae", desc, corpo, prefixo, "fundamentos/", jsonld, camada="ciencia", superficie=prefixo), encoding="utf-8")
@@ -5212,7 +5218,7 @@ def gerar_autores():
         itens = "".join(f'<li><a href="{a["slug"]}/">{esc(a["nome"])}</a> ' + (f'<span class="vezes">{a["citacoes"]}</span>' if a.get("citacoes") else "") + '</li>' for a in lista)
         secoes.append(f'<section class="bloco area-autores"{estilo_area(area)}><h2>{esc(AREA_NOME[area])}</h2><ul class="lista-autores">{itens}</ul></section>')
     corpo = ('<article class="folha leitura autores-indice"><header class="folha-cabeca"><h1>Autores</h1>'
-             '<p>Os autores da lista de referências, pela área em que a tese os mobiliza.</p></header>'
+             '<p>Os autores da lista de referências, pela área em que a tese os mobiliza. O número ao lado de cada nome conta os trechos em que a tese cita o autor com nome e ano. Nos Fundamentos e na Dogmática a conta é outra, a das vezes em que o sobrenome aparece em cada seção, no texto e nas notas.</p></header>'
              + "".join(secoes) + "</article>")
     jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "url": BASE + "/autores/", "name": "Autores · Lex Plataformae"}
     (raiz / "index.html").write_text(pagina("Autores citados, por área · Lex Plataformae", "Os autores que a tese cita, por área, com os trechos em que aparecem.",
@@ -5388,7 +5394,7 @@ def gerar_dogmatica():
     desc = "Os capítulos 5 e 6 da tese, pela abertura de cada um, com os autores declarados, os conceitos de cada trecho e o índice dos dispositivos legais citados."
     jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Dogmática · Lex Plataformae", "inLanguage": "pt-BR",
               "url": BASE + "/dogmatica/", "isBasedOn": {"@type": "Thesis", "@id": BASE + "/#tese", "name": TITULO_TESE},
-              "mentions": [{"@type": "Person", "name": nome} for nome in dict.fromkeys(mencionados)]
+              "mentions": [{"@type": "Person", "name": NOME_EXIBIDO.get(nome, nome)} for nome in dict.fromkeys(mencionados)]
               + [{"@type": "Legislation", "name": lei} for lei in leis]}
     pasta = SAIDA / "dogmatica"
     pasta.mkdir(exist_ok=True)

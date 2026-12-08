@@ -674,7 +674,7 @@ Quatro frentes de autores sustentam o regime
 
 ### consumo
 - Semiótica do consumo | Valor, pertencimento e reconhecimento | p. 84
-- Douglas, Isherwood, Appadurai, Kopytoff e McCraken | os regimes de sentido dos objetos
+- Douglas, Isherwood, Appadurai, Kopytoff e McCracken | os regimes de sentido dos objetos
 - Umberto Eco | códigos que tornam legível a prestação
 - Guy Debord | o espetáculo e o desejo
 - Jean Baudrillard | simulacro e eficácia simbólica
@@ -716,7 +716,7 @@ As quatro perguntas valem juntas
 - Dá para piorar sem sumir? | O acesso continua, mas o que você tinha é rebaixado ou esvaziado | p. 429
 
 ### sim
-- O caso entra nessa proteção | A reclamação pode pedir o que este site explica, sozinha ou junto com a de outras pessoas | p. 429
+- O caso cabe nos critérios desta proteção | A reclamação pode pedir o que este site explica, sozinha ou junto com a de outras pessoas, e a prova do caso decide o resultado | p. 429
 
 ### nao
 - A lei continua protegendo você | O caso segue pelas regras gerais do consumidor, como numa cobrança indevida, num defeito pontual ou num anúncio enganoso isolado | p. 433-435
@@ -953,11 +953,11 @@ nenhum
 
 ### linhas
 - O que mede | O prazo do plano que a empresa vendeu | O tempo de vida do serviço
-- O que a empresa deve | Aviso e devolução na medida desse prazo | Tempo para as pessoas se organizarem, maior quanto mais antigo o serviço
+- O que a empresa deve | Aviso e devolução na medida desse prazo | Tempo para as pessoas se organizarem, pesado pela idade do serviço
 - Onde a lei já faz assim | Nos programas de computador, mantidos pelo prazo informado | Nos contratos em que alguém investiu contando com a continuidade
 
 ### nota
-Vale a medida mais protetora que os fatos sustentarem
+Vale a medida mais protetora que os fatos sustentarem, e a lei não fixa um número de meses
 
 ### acrescimo
 04/12/2026 | Esquema acrescentado em 4 de dezembro de 2026.

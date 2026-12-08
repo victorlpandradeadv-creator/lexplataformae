@@ -14,14 +14,14 @@
 {"k": "680fc9983d134e7b", "en": "You did not sign up for an answer. You signed up for an assistant that guides you, and its value lies precisely in your being able to trust what it says enough to act on it."}
 {"k": "1e08765d5fe559a9", "en": "That is why the problem is rarely a wrong sentence. The problem is the whole environment that turns what it says into something you trust."}
 {"k": "64e6e4b20825efe5", "en": "<1>2</1> Is today's assistant the same as yesterday's?"}
-{"k": "164b02cbd6d5bd59", "en": "Not always. The company swaps the model that answers, changes usage limits, cuts features and adjusts the assistant's behaviour behind the screen. The name stays the same, and you keep paying for the same plan."}
+{"k": "164b02cbd6d5bd59", "en": "Not always. The company swaps the model that answers, changes usage limits, cuts features and adjusts the assistant's behavior behind the screen. The name stays the same, and you keep paying for the same plan."}
 {"k": "81121e20f38a4f60", "en": "This variation is not an accident of technology. It is the company's choice, and the lack of clarity about it must have a limit."}
 {"k": "56bc4f390c5fbf1d", "en": "<1>3</1> Why does it sound so sure?"}
 {"k": "73a0ab18e0793633", "en": "Because it was designed to. The assistant states what it knows and what it makes up with the same firmness, and the way the answer appears makes it look complete and reliable."}
 {"k": "30beac9ab4707f8b", "en": "When the appearance of certainty goes beyond what the service delivers, the cost of the error falls on you."}
 {"k": "15ec3eee6f9300fd", "en": "<1>4</1> Does it serve everyone the same way?"}
 {"k": "7c52d4bd459fe1ad", "en": "Not necessarily. Internal filters decide what the assistant agrees to do and what it refuses. When those filters treat equivalent requests differently, some people get what they ask for and others do not, by criteria nobody sees."}
-{"k": "c8e8207fd3f4ebc1", "en": "There is no need to prove that anyone meant to favour one side. It is enough that the design produces the difference and that it cannot be checked."}
+{"k": "c8e8207fd3f4ebc1", "en": "There is no need to prove that anyone meant to favor one side. It is enough that the design produces the difference and that it cannot be checked."}
 {"k": "36890933bd2c3e9d", "en": "<1>5</1> Is the error only in the answer?"}
 {"k": "9ea76dfcf42ace6a", "en": "No. Capability below what was promised, bias and misinformation served with an appearance of certainty arise from the way the service is built. A wrong answer can serve as evidence, but the problem lies in the regime that produced it."}
 {"k": "763cd32d3b354b6f", "en": "So looking only at the wrong sentence is looking in the wrong place."}
@@ -34,7 +34,7 @@
 {"k": "9908dffc1dad2ec1", "en": "Documented case · addition of 17/11/2026"}
 {"k": "446f256654005cb4", "en": "Has this happened before?"}
 {"k": "0d3360742c281baa", "en": "In October 2026, WhatsApp users reported that Meta AI generated posters with \"Flávio 22\" and refused equivalent requests with \"Lula 13\". Newsrooms such as Núcleo, Fast Company Brasil and Tecnoblog repeated the tests and recorded the difference."}
-{"k": "a4a9f96408556565", "en": "Meta acknowledged the failure. It said the filter blocked the candidates' names but did not always recognise a first name followed by the number, that the loophole was fixed on the 14th and that there was no political favouritism. The Superior Electoral Court ordered equal treatment of the two campaigns. What matters here is not intention, which the company denies, but that an invisible filter treated equivalent requests unequally."}
+{"k": "a4a9f96408556565", "en": "Meta acknowledged the failure. It said the filter blocked the candidates' names but did not always recognize a first name followed by the number, that the loophole was fixed on the 14th and that there was no political favoritism. The Superior Electoral Court ordered equal treatment of the two campaigns. What matters here is not intention, which the company denies, but that an invisible filter treated equivalent requests unequally."}
 {"k": "566778017a1cd99d", "en": "In 2025, paying ChatGPT subscribers woke up without the models they used, replaced without notice. After the backlash, OpenAI brought the old model back and promised to give notice before removing models."}
 {"k": "505117dff2e0c80c", "en": "<1>Sources</1>"}
 {"k": "43e3a09ea2d3959b", "en": "<1>Aos Fatos e Núcleo, IA da Meta favorece criação de imagens de Flávio Bolsonaro (2026)</1>"}

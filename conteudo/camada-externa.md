@@ -116,7 +116,7 @@ A pergunta vem da introdução e organiza a pesquisa inteira. Daqui se chega ao 
 
 Você pagou com dinheiro de verdade. A skin está na sua conta, você usa nas partidas e os outros jogadores veem.
 
-Parece sua, e em boa parte é.
+Parece sua. Talvez não seja sua como uma coisa comprada costuma ser, mas o que você pagou não fica sem proteção.
 
 ### cena-mudanca
 
