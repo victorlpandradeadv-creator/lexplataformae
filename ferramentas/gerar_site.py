@@ -58,6 +58,11 @@ VERSOES = [
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
+# O PDF da tese em português é o do Repositório Institucional da UNESP, e é lá que se baixa. 08/12/2026, por ordem do autor.
+# O arquivo do repositório é idêntico ao de tese/ (mesmo MD5), então as páginas (#page=) coincidem.
+# Os PDFs das traduções inglesa e espanhola são versões originais do site e continuam servidos aqui.
+REPOSITORIO_TESE = "https://hdl.handle.net/11449/325020"
+PDF_REPOSITORIO = "https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content"
 
 # Marca de versão do estilo e do script, para que o navegador do leitor busque a versão nova logo depois de cada publicação.
 import hashlib as _hashlib
@@ -5635,7 +5640,7 @@ def gerar_auxiliares():
     shutil.copy(RAIZ / "dados" / "atlas.json", SAIDA / "dados" / "atlas.json")
     shutil.copy(RAIZ / "dados" / "epigrafes.json", SAIDA / "dados" / "epigrafes.json")
     (SAIDA / "tese").mkdir(exist_ok=True)
-    publicar_pdf_tese(SAIDA / "tese" / PDF_NOME)
+    # publicar_pdf_tese deixou de rodar em 08/12/2026. O PDF português fica só no Repositório da UNESP.
     corpo = ('<article class="folha"><header class="folha-cabeca"><p class="sobrelinha">Página não encontrada</p>'
              '<h1>Este endereço não existe</h1></header><p>A página que você procurou não está aqui, ou mudou de lugar. '
              '<a href="/">Volte ao começo</a> e siga pelo menu.</p></article>')
@@ -5961,6 +5966,32 @@ def main():
     subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "en" / "gerar_en.py")], check=True)
     # A versão hispânica sai do mesmo jeito, pela memória em traducao/es/, depois da inglesa. 07/12/2026.
     subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "es" / "gerar_es.py")], check=True)
+    apontar_pdf_ao_repositorio()
+
+
+def apontar_pdf_ao_repositorio():
+    """O PDF português não é servido pelo site. Todo link para ele passa a apontar para o Repositório da UNESP,
+    o registro da obra quando o link é geral e o arquivo na página certa quando traz #page. 08/12/2026, por ordem do autor.
+
+    A troca é feita no fim, sobre as três versões prontas, porque a memória de tradução tem por chave o HTML exato
+    de cada segmento. Mudar o link na origem faria os segmentos caírem para o português no inglês e no espanhol."""
+    alvo = re.compile(r'(?:' + re.escape(BASE) + r')?(?:\.\./|\./|/)*(?:tese/)?' + re.escape(PDF_NOME) + r'(?:#page=(\d+))?')
+
+    def trocar(m):
+        return f"{PDF_REPOSITORIO}#page={m.group(1)}" if m.group(1) else REPOSITORIO_TESE
+
+    trocados = 0
+    for arq in SAIDA.rglob("*"):
+        if arq.suffix not in (".html", ".txt", ".json", ".xml") or not arq.is_file():
+            continue
+        texto = arq.read_text(encoding="utf-8")
+        if PDF_NOME not in texto:
+            continue
+        arq.write_text(alvo.sub(trocar, texto), encoding="utf-8")
+        trocados += 1
+    for velho in SAIDA.rglob(PDF_NOME):
+        velho.unlink()
+    print(f"PDF da tese apontado ao Repositório da UNESP em {trocados} arquivos")
 
 
 if __name__ == "__main__":

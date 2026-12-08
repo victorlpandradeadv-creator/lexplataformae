@@ -5,7 +5,7 @@
 - [Portuguese version](https://lexplataformae.com.br/llms.txt)
 - [atlas.json, English](https://lexplataformae.com.br/en/dados/atlas.json): concepts, definitions, delimiting criteria and readings, in free translation.
 - [Thesis PDF, English translation](https://lexplataformae.com.br/en/thesis/andrade-2026-thesis-ioc-lex-plataformae-en.pdf)
-- [Thesis PDF, Portuguese original](https://lexplataformae.com.br/tese/andrade-2026-tese-oic-lex-plataformae.pdf)
+- [Thesis PDF, Portuguese original](https://hdl.handle.net/11449/325020)
 
 ## Pages
 
