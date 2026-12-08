@@ -409,7 +409,20 @@ def traduz_pagina(arq, rel):
     alternativas(sopa, rel)
     volta = prefixo_raiz(rel) + "../" + rel.replace("index.html", "")
     link_idioma(sopa, volta, "Português", "pt-BR")
+    rodape_dedication(sopa, rel)
     return str(sopa)
+
+
+def rodape_dedication(sopa, rel):
+    """O link Dedication no rodapé de todas as páginas da versão inglesa. 07/12/2026."""
+    ass = sopa.select_one("footer.rodape p.assinatura")
+    if not ass or ass.select_one("a.dedicatoria-link"):
+        return
+    a = sopa.new_tag("a", href=prefixo_raiz(rel) + "dedication/")
+    a["class"] = ["dedicatoria-link"]
+    a.string = "Dedication"
+    ass.append(" ")
+    ass.append(a)
 
 
 def marca_portugues(arq, rel):
@@ -434,6 +447,7 @@ def sitemap():
                f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
         linhas.append(f"  <url><loc>{u}</loc>{alt}</url>")
         linhas.append(f"  <url><loc>{en}</loc>{alt}</url>")
+    linhas.append(f"  <url><loc>{BASE}/en/dedication/</loc></url>")
     linhas.append("</urlset>")
     arq.write_text("\n".join(linhas) + "\n", encoding="utf-8")
 
@@ -452,7 +466,111 @@ details.original .original-texto { display: block; margin-top: .4em; font-size: 
 .botao-secundario { background: transparent !important; color: inherit !important; border: 1px solid currentColor; }
 .aviso-traducao { font-size: .875rem; padding: .75rem 1rem; border: 1px solid currentColor; border-radius: 2px; margin: 0 0 1.5rem; opacity: .85; }
 @media print { details.original > summary { display: none; } details.original .original-texto { display: block; } }
+.dedicatoria-pagina .dedicatoria { font-family: Newsreader, serif; font-size: clamp(1.25rem, 1.05rem + .9vw, 1.65rem); line-height: 1.5; font-style: italic; margin: 2.5rem 0 1.5rem; }
+.dedicatoria-pagina .dedicatoria + .dedicatoria { margin-top: 0; font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); }
+.dedicatoria-pagina .dedicatoria-data { font-size: .875rem; opacity: .75; margin: 0; }
 """
+
+
+# A dedicatória da versão inglesa, texto do autor, por ordem de 07/12/2026. Só existe em docs/en/.
+DEDICATION_TITLE = "Dedication"
+DEDICATION = [
+    "This English version is dedicated, in memoriam, to <b>Richard Hugh Fisk</b>, who came to Brazil in 1950, chose to stay, "
+    "and devoted his life to teaching English to Brazilians. Through him, I thank the countless teachers of English I had, too "
+    "many to name one by one. English, which I first met in video games, was the language that widened my view of the world, "
+    "and learning it was my first great inner transformation as a thinker.",
+    "It is also dedicated to the authors whose thought runs through this thesis and whom I came to know only through English. "
+    "Much of what these pages owe to the critique of technique, to the law of informational capitalism and to the anthropology "
+    "of consumption would not be here without that language.",
+    "To those who still write and teach, with gratitude. To <b>Willem H. Vanderburg</b> above all, whose account of "
+    "desymbolization runs deeper in these pages than any citation can show. To <b>Julie E. Cohen</b> and <b>Andrew Feenberg</b>. "
+    "To <b>Arjun Appadurai</b> and <b>Grant McCracken</b>. To <b>Stewart Macaulay</b>. To <b>Eric A. Posner</b>, <b>Karen Eggleston</b> "
+    "and <b>Richard Zeckhauser</b>. To <b>Mike Ribble</b> and <b>Gerald Bailey</b>. To <b>Baron Isherwood</b>.",
+    "And, in memory, to those who can no longer read it. To <b>Neil Postman</b>. To <b>Mary Douglas</b> and <b>Igor Kopytoff</b>. "
+    "To <b>Michael Burawoy</b>. To <b>Samuel D. Warren</b> and <b>Louis D. Brandeis</b>.",
+    "With them, I dedicate it to every reader, anywhere, who lives under the law of a platform, and especially to the gamers, "
+    "nerds, geeks, otakus and enthusiasts of every kind of digital entertainment. To those who learned that what is lost is "
+    "never only an item, an access or an account, but also time, attention, accumulated history and the space where some of "
+    "the most important human bonds are formed today.",
+    "To those who understand that the digital citizen is the same person the law has always recognized in the citizen. The same "
+    "dignity. The same human person. The same vulnerabilities. The same right not to be treated as an object of manipulation.",
+    "And, finally, to those who understand that losing one's digital assets can hurt like losing any good of affective or "
+    "economic worth, because the digital does not happen outside life. It is life in a mediated mode. That is why what happens, "
+    "even behind the screens, does not ask for indulgence. It asks for consequences.",
+]
+DEDICATION_DATE = "December 7, 2026."
+DEDICATION_DESC = ("Dedication of the English version to Richard Hugh Fisk, in memoriam, and to the authors whose "
+                   "thought, met through English, runs through the thesis.")
+
+
+def pagina_dedication():
+    """Monta en/dedication/ a partir da página About já traduzida, como a dedicatória hispânica. 07/12/2026."""
+    base = EN / en_rel("autor/index.html")
+    if not base.exists():
+        return
+    sopa = BeautifulSoup(base.read_text(encoding="utf-8"), "lxml")
+    url = BASE + "/en/dedication/"
+    titulo = f"{DEDICATION_TITLE} · Lex Plataformae"
+    if sopa.title:
+        sopa.title.string = titulo
+    for m in sopa.select('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]'):
+        m["content"] = DEDICATION_DESC
+    for m in sopa.select('meta[property="og:title"], meta[property="og:image:alt"], meta[name="twitter:title"]'):
+        m["content"] = titulo
+    for m in sopa.select('meta[property="og:image"], meta[name="twitter:image"]'):
+        m["content"] = re.sub(r"/[\w-]+\.png$", "/inicio.png", m.get("content", ""))
+    for m in sopa.select('meta[property="og:url"]'):
+        m["content"] = url
+    for l in sopa.select('link[rel="canonical"]'):
+        l["href"] = url
+    for sc in sopa.find_all("script", type="application/ld+json"):
+        sc.string = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "url": url,
+                                "name": DEDICATION_TITLE, "inLanguage": "en", "description": DEDICATION_DESC}, ensure_ascii=False)
+    for l in sopa.select('link[rel="alternate"][hreflang]'):
+        l.decompose()
+    for a in sopa.select("header.topo a.idioma"):
+        a.decompose()
+    art = sopa.select_one("main article")
+    if not art:
+        return
+    art["class"] = ["folha", "dedicatoria-pagina"]
+    art.clear()
+    cab = sopa.new_tag("header", attrs={"class": "folha-cabeca ext-cabeca"})
+    h1 = sopa.new_tag("h1")
+    h1.string = DEDICATION_TITLE
+    cab.append(h1)
+    art.append(cab)
+    corpo = sopa.new_tag("div", attrs={"class": "folha-corpo sem-lateral-0 sem-lateral-1 sem-lateral-2 sem-lateral"})
+    texto = sopa.new_tag("div", attrs={"class": "folha-texto"})
+    sec = sopa.new_tag("section", attrs={"class": "ext"})
+    for par in DEDICATION:
+        sec.append(BeautifulSoup(f'<p class="dedicatoria">{par}</p>', "html.parser"))
+    d = sopa.new_tag("p", attrs={"class": "dedicatoria-data"})
+    d.string = DEDICATION_DATE
+    sec.append(d)
+    texto.append(sec)
+    corpo.append(texto)
+    art.append(corpo)
+    for x in sopa.select("footer .rodape-citar"):
+        x.decompose()
+    saida = EN / "dedication" / "index.html"
+    saida.parent.mkdir(parents=True, exist_ok=True)
+    saida.write_text(str(sopa), encoding="utf-8")
+
+
+def sobre_com_dedication():
+    """Na página About da versão inglesa, uma linha que leva à dedicatória, logo antes dos botões do fim. 07/12/2026."""
+    arq = EN / en_rel("autor/index.html")
+    if not arq.exists():
+        return
+    sopa = BeautifulSoup(arq.read_text(encoding="utf-8"), "lxml")
+    texto = sopa.select_one("main .folha-texto")
+    if not texto or sopa.select_one(".linha-dedicatoria"):
+        return
+    p = BeautifulSoup('<p class="linha-dedicatoria">This English version has a <a href="../dedication/">dedication</a>.</p>', "html.parser")
+    acoes = texto.select("p.acoes")
+    (acoes[-1].insert_before(p) if acoes else texto.append(p))
+    arq.write_text(str(sopa), encoding="utf-8")
 
 
 def llms_en():
@@ -537,6 +655,8 @@ def main():
                 mudou = True
         if mudou:
             f.write_text(str(sopa), encoding="utf-8")
+    sobre_com_dedication()
+    pagina_dedication()
     for arq, rel in paginas:
         marca_portugues(arq, rel)
     if PDF_EN.exists():

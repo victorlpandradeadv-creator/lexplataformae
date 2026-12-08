@@ -491,8 +491,8 @@ def sitemap():
                f'<xhtml:link rel="alternate" hreflang="es" href="{es}"/>')
         for loc in (u, en, es):
             linhas.append(f"  <url><loc>{loc}</loc>{alt}</url>")
-    ded = BASE + "/es/dedicatoria/"
-    linhas.append(f"  <url><loc>{ded}</loc></url>")
+    for ded in (BASE + "/en/dedication/", BASE + "/es/dedicatoria/"):
+        linhas.append(f"  <url><loc>{ded}</loc></url>")
     linhas.append("</urlset>")
     arq.write_text("\n".join(linhas) + "\n", encoding="utf-8")
 
