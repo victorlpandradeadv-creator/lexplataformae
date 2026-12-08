@@ -5,11 +5,11 @@
 {"k": "0d195f2f4c03e889", "es": "<1>¿Qué pedir cuando la moneda pasó a valer menos?</1>"}
 {"k": "eb261473204e6556", "es": "<1>¿A quién acudir cuando el cambio en la moneda afecta a todo el mundo?</1>"}
 {"k": "e733452a267ef689", "es": "<1>¿Cambiar el precio de la moneda siempre está prohibido?</1>"}
-{"k": "0abeb69661cac22f", "es": "<1>La moneda del servicio pasó a comprar menos. ¿Eso está permitido?</1>"}
+{"k": "0abeb69661cac22f", "es": "<1>La moneda del servicio perdió poder adquisitivo. ¿Eso está permitido?</1>"}
 {"k": "7fccc2cf64ba0b85", "es": "Compraste moneda interna con dinero de verdad, como las monedas de un juego o los créditos de una aplicación, y ahora el mismo ítem cuesta más monedas. La…"}
-{"k": "dfa09ee0cce2b68a", "es": "La moneda del servicio pasó a comprar menos. ¿Eso está permitido?"}
-{"k": "b5fb7fc23af9d5ea", "es": "Le pasó a mucha gente. ¿Se puede resolver de una vez? · Lex Plataformae"}
-{"k": "ecb09737429fa58f", "es": "<1>Le pasó a mucha gente.</1> <2>¿Se puede resolver de una vez?</2>"}
+{"k": "dfa09ee0cce2b68a", "es": "La moneda del servicio perdió poder adquisitivo. ¿Eso está permitido?"}
+{"k": "b5fb7fc23af9d5ea", "es": "Le pasó a mucha gente. ¿Se puede resolver de una sola vez? · Lex Plataformae"}
+{"k": "ecb09737429fa58f", "es": "<1>Le pasó a mucha gente.</1> <2>¿Se puede resolver de una sola vez?</2>"}
 {"k": "609e0cee9a2bc2a7", "es": "El mismo problema afectó a mucha gente en el mismo servicio, y cada persona se quedó por su lado, creyendo que fue mala suerte. Cuando la pérdida nace del propio diseño del servicio, la respuesta puede ser colectiva y cambiar el funcionamiento para todos, pero no basta con que mucha gente reclame por lo mismo."}
 {"k": "3265684ee91138bc", "es": "En entornos de plataforma, la fuente lesiva puede residir en el propio diseño del régimen de suministro, de modo que la unidad del problema no deriva primariamente de la repetición empírica de episodios, sino de la permanencia de una estructura única, reiterable y funcionalmente expansiva de producción de pérdida, opacidad y asimetría. La lesión, entonces, no es solo plural. Es arquitectural.<1>p. 774</1>"}
 {"k": "dc6afdbd4b392132", "es": "¿Cómo saber si el problema viene del diseño y no de cada caso?"}
@@ -47,14 +47,14 @@
 {"k": "6be6882f2a323535", "es": "<1>¿Cuándo no basta con que haya mucha gente afectada para una respuesta colectiva?</1>"}
 {"k": "3c79db7dcc1dda25", "es": "<1>Los registros los tiene la empresa. ¿Cómo pruebo lo que pasó?</1>"}
 {"k": "262f5c28ef978f42", "es": "<1>Reclamo y la respuesta nunca resuelve nada. ¿Qué hago?</1>"}
-{"k": "12619d4dcc8acb9e", "es": "<1>Le pasó a mucha gente. ¿Se puede resolver de una vez?</1>"}
+{"k": "12619d4dcc8acb9e", "es": "<1>Le pasó a mucha gente. ¿Se puede resolver de una sola vez?</1>"}
 {"k": "1498ca881fc03f77", "es": "El mismo problema afectó a mucha gente en el mismo servicio, y cada persona se quedó por su lado, creyendo que fue mala suerte. Cuando la pérdida nace del propio diseño del…"}
 {"k": "e419f61e44aa0f0d", "es": "esquema · i10-quem-age-por-todos"}
-{"k": "40569e4b220cd818", "es": "Le pasó a mucha gente. ¿Se puede resolver de una vez?"}
+{"k": "40569e4b220cd818", "es": "Le pasó a mucha gente. ¿Se puede resolver de una sola vez?"}
 {"k": "8a70cf9439f45c2b", "es": "Confié en quien la aplicación me mostró, y no era quien parecía. ¿La plataforma responde? · Lex Plataformae"}
 {"k": "8d0444335a04bf29", "es": "<1>Tus derechos</1> · <2>Por problema</2> · <3><4>Adición posterior, del </4>02/12/2026<5>Adición posterior, del 2 de diciembre de 2026.</5></3>"}
 {"k": "e98e263d237aa7a0", "es": "<1>Confié en quien la aplicación me mostró, y no era quien parecía.</1> <2>¿La plataforma responde?</2>"}
-{"k": "6d8f9ca3e92547eb", "es": "En una aplicación de citas, en una red social o en una tienda en línea, decides en quién confiar por lo que la plataforma muestra, como la foto, la edad, el sello de verificado o la calificación. Cuando la plataforma elige esas señales y dice que las verifica, la confianza que generan es parte del servicio, y su falla no puede quedar solo de tu lado."}
+{"k": "6d8f9ca3e92547eb", "es": "En una aplicación de citas, en una red social o en una tienda en línea, decides en quién confiar por lo que la plataforma muestra, como la foto, la edad, el distintivo de verificación o la calificación. Cuando la plataforma elige esas señales y dice que las verifica, la confianza que generan es parte del servicio, y su falla no puede quedar solo de tu lado."}
 {"k": "a6e38fb30f886e22", "es": "El riesgo de la frustración del sistema de pago y verificación no puede ser soportado exclusivamente por el consumidor.<1>p. 616</1>"}
 {"k": "a579834f4cfd76de", "es": "¿Cómo saber si la confianza vino de la propia aplicación?"}
 {"k": "0912c9087084c1d5", "es": "No tienes forma de verificar por tu cuenta si la foto es de la persona, si la edad es real o si la calificación fue merecida. Quien puede verificarlo es la plataforma, que guarda los registros, las verificaciones y las denuncias, y por eso su señal pesa."}
@@ -65,7 +65,7 @@
 {"k": "ae28ddfd866f1211", "es": "También ayudan la conversación, las denuncias que hiciste, con fecha y número de protocolo, y cada respuesta de la empresa. El resto, como los datos del registro y lo que comprobó la verificación, lo tiene la plataforma, y cuando la duda depende de esos registros la ley puede ponerle a ella el deber de mostrarlos."}
 {"k": "96b548690a067fa1", "es": "Una imagen íntima de un niño, niña o adolescente es distinta. No se guarda ni se reenvía, ni siquiera como prueba, porque guardarla ya es delito, y el camino es llevar el caso a las autoridades."}
 {"k": "650f7037b3af7ef7", "es": "¿Qué se le puede pedir a quien mostró la señal?"}
-{"k": "a13a876e16679fc7", "es": "Puedes pedir que la empresa explique qué verifica realmente la verificación, con qué frecuencia y qué pasa con las denuncias. No tiene que abrir sus sistemas, pero sí tiene que hacer comprensible el criterio que separa el perfil verificado del resto."}
+{"k": "a13a876e16679fc7", "es": "Puedes pedir que la empresa explique qué comprueba realmente el procedimiento de verificación, con qué frecuencia y qué pasa con las denuncias. No tiene que abrir sus sistemas, pero sí tiene que hacer comprensible el criterio que separa el perfil verificado del resto."}
 {"k": "e52290d9bf57daa6", "es": "Cuando la falla de la señal causó un perjuicio, como una estafa o una exposición, cabe discutir si el servicio ofreció la seguridad que se podía esperar de él. La discusión no se detiene en quien te engañó, porque el riesgo que la plataforma conoce y organiza puede entrar en su cuenta."}
 {"k": "e72edc8ebd06b545", "es": "Si el problema se repite con mucha gente, el pedido puede apuntar a corregir el diseño mismo, para que la verificación pase a verificar de verdad."}
 {"k": "38a8a3e3fb8fce3c", "es": "¿Ante quién presentar el reclamo?"}
@@ -77,30 +77,30 @@
 {"k": "6024ebeec5c2746d", "es": "La plataforma no garantiza la honestidad de cada persona que usa el servicio. Moderar y verificar dentro de un criterio razonable no se vuelve ilícito solo porque alguien logró engañar al sistema."}
 {"k": "2f864515937a7f42", "es": "La pregunta es si la señal que la plataforma mostró y dijo verificar era verificable, si había medios razonables para hacerlo mejor y si actuó cuando se le avisó. Una estafa que nació fuera de la aplicación, sin ninguna señal de ella, tiende a quedar bajo las reglas comunes."}
 {"k": "1822a6f8981a9a80", "es": "En el consumo por plataformas, la opacidad y el lenguaje técnico facilitan tanto la retórica del “no es posible saber” como la retórica del “esto es obviamente abusivo”, y por eso la categoría necesita bloquear ese cortocircuito al imponer criterios verificables. Esos criterios también necesitan llevar un borde negativo inequívoco, ya que la categoría no se activa por preferencias de interfaz, incomodidades ordinarias de uso o simple actualización funcional, y no transforma el ejercicio regular de curaduría o moderación, por sí solo, en ilícito.<1>p. 421</1>"}
-{"k": "26d582fa725259c9", "es": "<1>La tienda en línea esconde quién paga y quién es confiable. ¿Eso cuenta?</1>"}
+{"k": "26d582fa725259c9", "es": "<1>La tienda en línea oculta qué vendedor pagó para aparecer y cuál es confiable. ¿Eso cuenta?</1>"}
 {"k": "6d57cccdb5c0d215", "es": "<1>¿Cómo saber si la confianza vino de la propia aplicación?</1>"}
 {"k": "f27696f826d58570", "es": "<1>¿Qué registros ayudan a mostrar lo que mostraba la aplicación?</1>"}
 {"k": "780ad918495958ed", "es": "<1>¿Qué se le puede pedir a quien mostró la señal?</1>"}
 {"k": "fabd585129f373be", "es": "<1>¿Ante quién presentar el reclamo?</1>"}
 {"k": "6a7d055e1b50db21", "es": "<1>¿Cuándo la plataforma no responde por el perfil engañoso?</1>"}
 {"k": "f54dca0fc6d98825", "es": "<1>Confié en quien la aplicación me mostró, y no era quien parecía. ¿La plataforma responde?</1>"}
-{"k": "aff680a277b1ba23", "es": "<1>La tienda en línea esconde quién paga y quién es confiable. ¿Eso cuenta?</1>"}
+{"k": "aff680a277b1ba23", "es": "<1>La tienda en línea oculta qué vendedor pagó para aparecer y cuál es confiable. ¿Eso cuenta?</1>"}
 {"k": "12ca121c94454476", "es": "En una aplicación de citas, en una red social o en una tienda en línea, decides en quién confiar por lo que la plataforma muestra, como la foto, la edad, el sello de…"}
 {"k": "8c732538beb7ce2d", "es": "Adición posterior, del 2 de diciembre de 2026."}
 {"k": "0dbe1337a4f188f0", "es": "Confié en quien la aplicación me mostró, y no era quien parecía. ¿La plataforma responde?"}
-{"k": "3d28472878eef241", "es": "Un ítem que recibí de regalo fue retirado de mi cuenta. ¿Y ahora? · Lex Plataformae"}
-{"k": "d860557976a97d8d", "es": "<1>Un ítem que recibí de regalo fue retirado de mi cuenta.</1> <2>¿Y ahora?</2>"}
+{"k": "3d28472878eef241", "es": "Me quitaron de la cuenta un ítem que recibí de regalo. ¿Y ahora? · Lex Plataformae"}
+{"k": "d860557976a97d8d", "es": "<1>Me quitaron de la cuenta un ítem que recibí de regalo.</1> <2>¿Y ahora?</2>"}
 {"k": "c89ab9396c965e57", "es": "Recibiste un ítem de regalo por la función oficial del juego, y después desapareció de tu cuenta porque hubo fraude en algún punto del camino. Cuando el fraude pasa por una función que la propia empresa ofrece, el riesgo es parte de su negocio y no puede caer entero sobre quien lo recibió de buena fe."}
 {"k": "33df99516ac197ef", "es": "¿Cómo saber si tu regalo entra en esta situación?"}
 {"k": "4758747ca88b3207", "es": "La situación es la de quien recibió un regalo por un canal oficial, o compró moneda del juego en un sitio que parecía legítimo, y después perdió ítems o tuvo la cuenta suspendida. A veces la cuenta entera vuelve a un estado anterior, lo que se llama rollback, y se lleva también ítems que habías conseguido por vías normales."}
 {"k": "24694dff4e6972b2", "es": "Lo que suele estar detrás es el chargeback, que ocurre cuando alguien desconoce la compra con tarjeta y el banco revierte el pago. La regla de la empresa para estos casos puede sancionar no solo a quien envió el regalo, sino también a quien lo recibió."}
 {"k": "dfe3018ce973f6f3", "es": "Importa mucho saber si la función era oficial. En un caso concreto, enviar regalos era una función regular, dentro del juego y con reglas y límites, de modo que la confianza de quien los recibía la creó la propia empresa."}
 {"k": "777ccb83eb6101c8", "es": "Al mismo tiempo, tiendas externas vendían la moneda del juego como algo seguro y ventajoso, y nadie dejaba claro qué era oficial, tolerado o prohibido. Por eso no se puede presumir que cualquier persona sabría distinguir la reventa legítima del fraude con tarjeta clonada."}
-{"k": "771a1a3203b78593", "es": "La empresa desactivó por un largo período la funcionalidad de regalos en el servidor brasileño, suprimió activos recibidos y operó restauraciones regresivas o bloqueos en cuentas afectadas, sin que se vea, en el plano de la política privada, un esfuerzo equivalente de individualización consistente entre fraude dolosa, error excusable, adquisición por canal aparentemente idóneo y buena fe del destinatario.<1>p. 611</1>"}
+{"k": "771a1a3203b78593", "es": "La empresa desactivó por un largo período la funcionalidad de regalos en el servidor brasileño, suprimió activos recibidos y operó restauraciones regresivas o bloqueos en cuentas afectadas, sin que se vea, en el plano de la política privada, un esfuerzo equivalente de individualización consistente entre fraude doloso, error excusable, adquisición por canal aparentemente idóneo y buena fe del destinatario.<1>p. 611</1>"}
 {"k": "b8e58a10e7ca1b22", "es": "Hay un relato reciente de rollback con desaparición permanente de skins y otros cosméticos que el consumidor afirma haber adquirido legítimamente por diferentes vías ordinarias, en un contexto en el que la reconstrucción del origen de cada ítem se vuelve extremadamente onerosa y fragmentada.<1>p. 616</1>"}
 {"k": "0cb9be7e2447a043", "es": "La función de regalos no operaba al margen de la plataforma, ni constituía una práctica clandestina o intrínsecamente desviada. Al contrario, la propia Riot la presentaba como funcionalidad regular, integrada al client del juego, sometida a requisitos objetivos de elegibilidad, límites cuantitativos, restricciones regionales y flujos estandarizados de envío.<1>p. 610</1>"}
 {"k": "71381e1249af73a9", "es": "El gifting integraba la arquitectura ordinaria del servicio. La confianza del consumidor en la licitud de la circulación de contenido virtual por ese canal no era un capricho subjetivo. Era confianza producida por la propia plataforma y apoyada en una funcionalidad oficialmente ofrecida<1>p. 610</1>"}
-{"k": "1632a638d6034315", "es": "El mercado de Riot Points y de códigos externos estaba atravesado por una zona gris semiótica, en la que materiales promocionales y vitrinas digitales presentaban la compra externa de moneda virtual como práctica ordinaria, segura, ventajosa y compatible con el ecosistema del juego. El lenguaje empleado en esos entornos imitaba legitimidad comercial, profesionalismo visual, integración funcional posterior con el client oficial, promesas plausibles de ahorro y retórica de seguridad. En ese ambiente, no es jurídicamente serio presumir que el consumidor medio siempre distinguiría, con claridad suficiente, socio tolerado, reventa legítima, mercado gris y fraude vinculado a tarjeta clonada. La vulnerabilidad no deriva de una ingenuidad privada, sino de la ausencia de una demarcación comunicacional robusta entre lo que era admitido, tolerado, oficial o prohibido.<1>p. 611-612</1>"}
+{"k": "1632a638d6034315", "es": "El mercado de Riot Points y de códigos externos estaba atravesado por una zona gris semiótica, en la que materiales promocionales y vitrinas digitales presentaban la compra externa de moneda virtual como práctica ordinaria, segura, ventajosa y compatible con el ecosistema del juego. El lenguaje empleado en esos entornos imitaba legitimidad comercial, profesionalismo visual, integración funcional posterior con el client oficial, promesas plausibles de ahorro y retórica de seguridad. En ese ambiente, no es jurídicamente serio presumir que el consumidor medio siempre distinguiría, con claridad suficiente, socio tolerado, reventa legítima, mercado gris y fraude vinculado a tarjeta clonada. La vulnerabilidad no deriva de una ingenuidad del propio consumidor, sino de la ausencia de una demarcación comunicacional robusta entre lo que era admitido, tolerado, oficial o prohibido.<1>p. 611-612</1>"}
 {"k": "ed2d251c69582866", "es": "¿Qué ayuda a probar de dónde vino cada ítem?"}
 {"k": "afd6a7baa9e42059", "es": "Una vez que los ítems desaparecen, te queda a ti la tarea de reconstruir, uno por uno, de dónde vino cada ítem. Por eso valen tanto los correos de las compras, los estados de cuenta de la tarjeta y las capturas de pantalla antiguas del inventario y de los regalos recibidos."}
 {"k": "d928c370ad0cbc9e", "es": "Si la moneda se compró en un sitio externo, ayuda guardar cómo se presentaba, con el anuncio, la promesa de seguridad y la apariencia profesional, porque eso muestra por qué la compra parecía legítima."}
@@ -129,9 +129,9 @@
 {"k": "3b9c33ef06737ad8", "es": "<1>¿Qué se puede pedir de vuelta?</1>"}
 {"k": "7cd8296a255f9a5b", "es": "<1>¿Ante quién llevar el caso cuando mucha gente perdió regalos al mismo tiempo?</1>"}
 {"k": "f320283cc2d0e2a8", "es": "<1>¿Toda compra hecha fuera del juego queda protegida?</1>"}
-{"k": "3e74c8226df1dfee", "es": "<1>Un ítem que recibí de regalo fue retirado de mi cuenta. ¿Y ahora?</1>"}
+{"k": "3e74c8226df1dfee", "es": "<1>Me quitaron de la cuenta un ítem que recibí de regalo. ¿Y ahora?</1>"}
 {"k": "5ae296813741194a", "es": "Recibiste un ítem de regalo por la función oficial del juego, y después desapareció de tu cuenta porque hubo fraude en algún punto del camino. Cuando el fraude…"}
-{"k": "d362f7e1be254ee8", "es": "Un ítem que recibí de regalo fue retirado de mi cuenta. ¿Y ahora?"}
+{"k": "d362f7e1be254ee8", "es": "Me quitaron de la cuenta un ítem que recibí de regalo. ¿Y ahora?"}
 {"k": "491e2a8ba93251a4", "es": "La oferta decía última oportunidad. ¿Me presionaron para comprar? · Lex Plataformae"}
 {"k": "b79fe161ab14c16b", "es": "<1>La oferta decía última oportunidad.</1> <2>¿Me presionaron para comprar?</2>"}
 {"k": "9c25d2c3fffef6d5", "es": "La cuenta regresiva, la edición limitada o el aviso de que el ítem iba a desaparecer te hicieron decidir rápido, tal vez antes de entender todo lo que estabas comprando. Esa prisa pudo haberla armado la propia tienda, y lo que pesa es cuando viene junto con información escondida y sin una posibilidad real de comparar."}
@@ -167,11 +167,11 @@
 {"k": "cac63b954d18ff9d", "es": "<1>¿A quién acudir cuando la última oportunidad vuelve cada semana?</1>"}
 {"k": "8e7327dd2f902885", "es": "<1>¿Toda promoción por tiempo limitado es ilegal?</1>"}
 {"k": "80af49fb8507ca6a", "es": "<1>La oferta decía última oportunidad. ¿Me presionaron para comprar?</1>"}
-{"k": "ee8786345a6431f2", "es": "<1>Mi hijo o mi hija gastó en un juego. ¿Qué dice la ley?</1>"}
+{"k": "ee8786345a6431f2", "es": "<1>Mi hijo o mi hija gastó dinero en un juego. ¿Qué dice la ley?</1>"}
 {"k": "37d7fc2d6a91eb2c", "es": "La cuenta regresiva, la edición limitada o el aviso de que el ítem iba a desaparecer te hicieron decidir rápido, tal vez antes de entender todo lo que estabas…"}
 {"k": "87d5c287ce5da4d6", "es": "La oferta decía última oportunidad. ¿Me presionaron para comprar?"}
-{"k": "fd8903cbbd0244f1", "es": "El servicio exige un programa que se ejecuta en mi equipo. ¿Puedo cuestionarlo? · Lex Plataformae"}
-{"k": "5e1a9b773f62f6be", "es": "<1>El servicio exige un programa que se ejecuta en mi equipo.</1> <2>¿Puedo cuestionarlo?</2>"}
+{"k": "fd8903cbbd0244f1", "es": "El servicio exige un programa que se ejecuta en mi dispositivo. ¿Puedo cuestionarlo? · Lex Plataformae"}
+{"k": "5e1a9b773f62f6be", "es": "<1>El servicio exige un programa que se ejecuta en mi dispositivo.</1> <2>¿Puedo cuestionarlo?</2>"}
 {"k": "fc8e85df0f21c020", "es": "Algunos servicios solo funcionan si instalas un programa que se ejecuta en segundo plano en tu computadora y arranca junto con ella, incluso con el juego cerrado. Combatir las trampas es legítimo, pero la palabra seguridad no cierra la discusión sobre hasta dónde puede mandar la empresa en tu máquina."}
 {"k": "530012d00def2616", "es": "La soberanía privada de la plataforma, en otras palabras, deja de gobernar solo el juego y empieza a disputar las condiciones mínimas de confiabilidad de la propia máquina del usuario. Bajo el vocabulario de la seguridad, esa expansión suele aparecer como si fuera una simple inevitabilidad técnica. Pero el discurso de la seguridad no neutraliza, por sí solo, la relevancia jurídica de la arquitectura adoptada.<1>p. 522</1>"}
 {"k": "ce0be483cefdf18e", "es": "¿Cómo saber si el programa va más allá de lo que el servicio necesita?"}
@@ -213,9 +213,9 @@
 {"k": "579389cade06387f", "es": "<1>¿Qué se le puede exigir a la empresa sobre ese programa?</1>"}
 {"k": "8399ad01cd555bec", "es": "<1>¿A quién preguntarle qué hace el programa en tu computadora?</1>"}
 {"k": "99af57ac036e53e3", "es": "<1>¿Todo programa antitrampas profundo es ilegal?</1>"}
-{"k": "8eeefde5136a505b", "es": "<1>El servicio exige un programa que se ejecuta en mi equipo. ¿Puedo cuestionarlo?</1>"}
+{"k": "8eeefde5136a505b", "es": "<1>El servicio exige un programa que se ejecuta en mi dispositivo. ¿Puedo cuestionarlo?</1>"}
 {"k": "1772d3250d65789d", "es": "Algunos servicios solo funcionan si instalas un programa que se ejecuta en segundo plano en tu computadora y arranca junto con ella, incluso con el juego cerrado. Combatir…"}
-{"k": "4fe77c92f05151d2", "es": "El servicio exige un programa que se ejecuta en mi equipo. ¿Puedo cuestionarlo?"}
+{"k": "4fe77c92f05151d2", "es": "El servicio exige un programa que se ejecuta en mi dispositivo. ¿Puedo cuestionarlo?"}
 {"k": "2df79f7245395654", "es": "Lo que anunciaron no es lo que recibí. ¿Y ahora? · Lex Plataformae"}
 {"k": "e0b27065f6e00b53", "es": "<1>Lo que anunciaron no es lo que recibí.</1> <2>¿Y ahora?</2>"}
 {"k": "eca4d85ad8b6c391", "es": "Compraste después de ver adelantos, cuentas regresivas, sellos de rareza o promesas de protagonismo, y lo que llegó después no corresponde a lo que todo eso te hacía esperar. Cuando el anuncio ayudó a formar lo que entendiste que estabas comprando, pasa a ser parte de la oferta, y la diferencia entre lo prometido y lo entregado se puede exigir."}
@@ -294,7 +294,7 @@
 {"k": "088eb4036e52e361", "es": "<1>¿Quién puede ayudar a sacar la prueba de las manos de la empresa?</1>"}
 {"k": "08bd8cdc6a0647b4", "es": "<1>¿Qué sigue siendo tarea tuya?</1>"}
 {"k": "07ff6724ad296e61", "es": "<1>Los registros los tiene la empresa. ¿Cómo pruebo lo que pasó?</1>"}
-{"k": "293ee6fd0b9162fa", "es": "<1>Le pasó a mucha gente. ¿Se puede resolver de una vez?</1>"}
+{"k": "293ee6fd0b9162fa", "es": "<1>Le pasó a mucha gente. ¿Se puede resolver de una sola vez?</1>"}
 {"k": "c6364a2b0abf4eaf", "es": "En la mayoría de los conflictos con plataformas, quien guarda los registros de lo que pasó es la empresa, y no tú. Por eso la tarea de probar puede…"}
 {"k": "1abae234fd2880c1", "es": "Los registros los tiene la empresa. ¿Cómo pruebo lo que pasó?"}
 {"k": "cee4f03fb959f4c7", "es": "Reclamo y la respuesta nunca resuelve nada. ¿Qué hago? · Lex Plataformae"}
@@ -450,7 +450,7 @@
 {"k": "563d60fe60acd41c", "es": "Las conversaciones que muestran riesgo o abuso piden otro cuidado. Una imagen íntima de un niño, niña o adolescente no se guarda ni se reenvía, ni siquiera como prueba, y el caso va a las autoridades, que pueden pedirle los registros a la empresa."}
 {"k": "6a70449f5fecc9df", "es": "Los registros que más pesan, como la verificación realizada, las denuncias recibidas y el historial de la cuenta, los tiene la empresa. La familia no tiene que reconstruirlos sola."}
 {"k": "d4b6cdb14459cf58", "es": "¿Qué puede exigirle la familia al servicio?"}
-{"k": "8baddf4c98efbaeb", "es": "La familia puede pedir que se cierre la cuenta y que la empresa explique cómo se produjo el ingreso, qué verifica la verificación de edad y qué se hizo con las denuncias. Los datos recogidos para verificar la edad solo pueden servir para eso, y la ley prohíbe usarlos para cualquier otro fin."}
+{"k": "8baddf4c98efbaeb", "es": "La familia puede pedir que se cierre la cuenta y que la empresa explique cómo se produjo el ingreso, qué comprueba el procedimiento de verificación de edad y qué se hizo con las denuncias. Los datos recogidos para verificar la edad solo pueden servir para eso, y la ley prohíbe usarlos para cualquier otro fin."}
 {"k": "338b9153568825a6", "es": "Si hubo daño, el niño o la niña y la familia pueden ser protegidos como consumidores, aunque no hayan contratado nada, porque la ley del consumidor equipara al consumidor a todas las víctimas de un servicio defectuoso. El daño no tiene que ser solo de dinero."}
 {"k": "fded9603f949d660", "es": "Cuando el problema está en la puerta de entrada, afecta a todos los niños y niñas que pasan por ella. Por eso la corrección puede valer para todos, por acción colectiva o por la fiscalización pública."}
 {"k": "573a1255b0484773", "es": "El CDC ya ofrece una gramática suficiente para reconocer que la lesión puede afectar la calidad de vida, la confianza y la integridad práctica de la experiencia de consumo, y no solo el bolsillo en sentido estrecho.<1>p. 539</1>"}
@@ -468,8 +468,8 @@
 {"k": "a928c0431ac3ecf2", "es": "<1>Mi hijo o mi hija entró a un servicio solo para adultos. ¿Qué dice la ley?</1>"}
 {"k": "40a299eec0884e72", "es": "Las aplicaciones de citas, los sitios de apuestas y otros servicios solo para mayores de 18 años dicen que no aceptan menores, pero niños, niñas y adolescentes logran…"}
 {"k": "9e76a830e7c07068", "es": "Mi hijo o mi hija entró a un servicio solo para adultos. ¿Qué dice la ley?"}
-{"k": "2cc26a62e1bdfad0", "es": "El servicio empeoró y el precio sigue siendo el mismo. ¿Puedo reclamar? · Lex Plataformae"}
-{"k": "edb7cfd57fbc6ed9", "es": "<1>El servicio empeoró y el precio sigue siendo el mismo.</1> <2>¿Puedo reclamar?</2>"}
+{"k": "2cc26a62e1bdfad0", "es": "El servicio empeoró y el precio sigue igual. ¿Puedo reclamar? · Lex Plataformae"}
+{"k": "edb7cfd57fbc6ed9", "es": "<1>El servicio empeoró y el precio sigue igual.</1> <2>¿Puedo reclamar?</2>"}
 {"k": "8959c514ecb20c20", "es": "Pagas lo mismo que antes, pero recibes menos, porque el servicio perdió funciones, endureció límites, se volvió más lento o pasó a exigir más para rendir lo mismo. El nombre y el precio siguieron iguales, y lo que se achicó fue la entrega. La ley del consumidor trata como nulo el cambio que la empresa hace por su cuenta en el contenido o en la calidad de lo que vende."}
 {"k": "4aaeb1f9a99ed0c8", "es": "¿Cómo saber si el empeoramiento no es solo impresión tuya?"}
 {"k": "445b2265fb918fcf", "es": "Un curso que recorta la mitad de las clases a mitad del semestre y sigue cobrando el mismo precio hace lo que cualquier persona consideraría incorrecto. En las plataformas el recorte casi nunca viene con ese nombre, y aparece como menor alcance, rendimiento rebajado de a poco, funciones que desaparecen y límites más estrictos."}
@@ -503,9 +503,9 @@
 {"k": "6ceedb0a5f49815a", "es": "<1>¿Qué pedir cuando la entrega se achicó y el cobro no?</1>"}
 {"k": "8b890bfb341e7139", "es": "<1>¿Ante quién llevar el reclamo por un servicio que empeoró para todos?</1>"}
 {"k": "560ab73194619423", "es": "<1>¿Cuándo un cambio en el servicio no da motivo para reclamar?</1>"}
-{"k": "eeefd24fd3ea56e3", "es": "<1>El servicio empeoró y el precio sigue siendo el mismo. ¿Puedo reclamar?</1>"}
+{"k": "eeefd24fd3ea56e3", "es": "<1>El servicio empeoró y el precio sigue igual. ¿Puedo reclamar?</1>"}
 {"k": "7f97321498e2b712", "es": "Pagas lo mismo que antes, pero recibes menos, porque el servicio perdió funciones, endureció límites, se volvió más lento o pasó a exigir más para rendir lo mismo…"}
-{"k": "a79bfe8ec9e231f6", "es": "El servicio empeoró y el precio sigue siendo el mismo. ¿Puedo reclamar?"}
+{"k": "a79bfe8ec9e231f6", "es": "El servicio empeoró y el precio sigue igual. ¿Puedo reclamar?"}
 {"k": "291c717a35b4465e", "es": "La empresa dice que solo tengo una licencia. ¿Entonces no compré nada? · Lex Plataformae"}
 {"k": "c49322f59bb6a4d8", "es": "<1>La empresa dice que solo tengo una licencia.</1> <2>¿Entonces no compré nada?</2>"}
 {"k": "2129744262f6c091", "es": "Los Términos de Servicio de Meta describen un entorno en el que el uso de Facebook se somete a reglas privadas de permanencia, visibilidad, compartición, moderación y organización del contenido circulante, de modo que la experiencia del usuario está mediada por criterios internos de distribución y gestión de la interacción social <1>FACEBOOK</1><2>(Facebook, [202-?])</2>.<3>p. 762</3>"}

@@ -447,6 +447,7 @@ def traduz_pagina(arq, rel):
     alternativas(sopa, rel, linguas if PUBLICA else ())
     seletor_idiomas(sopa, rel, "es", linguas)
     rodape_dedicatoria(sopa, rel)
+    rodape_jurisdicao(sopa)
     return str(sopa)
 
 
@@ -460,6 +461,27 @@ def rodape_dedicatoria(sopa, rel):
     a.string = "Dedicatoria"
     ass.append(" ")
     ass.append(a)
+
+
+# Auditoria editorial de 08/12/2026, por ordem do autor. Quem chega a uma página pelo buscador precisa saber, em
+# qualquer modo, que as categorias valem além do Brasil, mas que a lei, os prazos e os órgãos citados são brasileiros.
+JURISDICAO = ("Esta edición presenta una teoría jurídica desarrollada en Brasil. Sus categorías tienen alcance transnacional, "
+              "pero las referencias normativas, los plazos, los órganos y las orientaciones procesales se basan en el "
+              "ordenamiento jurídico brasileño. Los textos de leyes brasileñas aparecen en traducción informativa, no oficial.")
+
+
+def rodape_jurisdicao(sopa):
+    rod = sopa.select_one("footer.rodape")
+    if not rod or rod.select_one("p.jurisdicao"):
+        return
+    p = sopa.new_tag("p")
+    p["class"] = ["jurisdicao"]
+    p.string = JURISDICAO
+    ass = rod.select_one("p.assinatura")
+    if ass:
+        ass.insert_before(p)
+    else:
+        rod.append(p)
 
 
 def marca_outras(rel):
@@ -509,6 +531,7 @@ CSS = """/* Acréscimos da versão hispânica e do seletor de três línguas. 07
 }
 .dedicatoria-pagina .dedicatoria { font-family: Newsreader, serif; font-size: clamp(1.25rem, 1.05rem + .9vw, 1.65rem); line-height: 1.5; font-style: italic; margin: 2.5rem 0 1.5rem; }
 .dedicatoria-pagina .dedicatoria + .dedicatoria { margin-top: 0; font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); }
+footer.rodape p.jurisdicao { font-size: .875rem; line-height: 1.5; color: var(--tinta-2); margin: 0 0 1rem; }
 .dedicatoria-pagina .dedicatoria-data { font-size: .875rem; opacity: .75; margin: 0; }
 """
 
@@ -559,7 +582,7 @@ DEDICATORIA = [
     "y al profesor <b>Dr. Jorge David Barrientos-Parra</b>, por el lugar que ocuparon en mi formación y porque en ellos mi "
     "genealogía intelectual encuentra sus lazos más especiales con el pensamiento hispanoamericano.",
     "Con ellos, la dedico a todos los latinoamericanos usuarios de tecnología y, en especial, a todos los gamers, nerds, geeks, "
-    "otakus y entusiastas de toda clase del entretenimiento digital, de un extremo a otro de nuestra América. A quienes "
+    "otakus y entusiastas de toda clase de entretenimiento digital, de un extremo a otro de nuestra América. A quienes "
     "aprendieron que lo que se pierde no es solo un ítem, un acceso o una cuenta, sino también tiempo, atención, historia "
     "acumulada y el espacio donde hoy se forjan algunos de los lazos humanos más importantes.",
     "La dedico a quienes comprenden que el ciudadano digital es el mismo sujeto reconocido en la figura del ciudadano "

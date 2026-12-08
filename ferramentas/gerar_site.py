@@ -24,7 +24,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
 BASE = "https://lexplataformae.com.br"
 REPO = "https://github.com/victorlpandradeadv-creator/lexplataformae"
-VERSAO = "0.29"
+VERSAO = "0.30"
 # Histórico das versões. Desde 25/11/2026, por ordem do autor, é registro interno do projeto e não vai mais ao site. Serve à data da citação sugerida.
 VERSOES = [
     ("0.3", "26/10/2026", "Primeira versão publicada, em construção, com o texto integral dividido em seções citáveis e uma página por conceito."),
@@ -54,6 +54,7 @@ VERSOES = [
     ("0.27", "04/12/2026", "A lista dos problemas abre por O que aconteceu com você?. A Doutrina ganha Do fato ao pedido, que leva cada problema às situações e aos capítulos, e sete esquemas novos, com três esquemas reaproveitados em outras páginas."),
     ("0.28", "07/12/2026", "Os problemas e as histórias ganham gravura de abertura, e são refeitas a gravura da lei, no Caminho, e a da lei da plataforma, no Vocabulário."),
     ("0.29", "08/12/2026", "Correções da auditoria da versão inglesa, com o nome do OIC em inglês, a política das traduções, os prazos de reclamação e a grafia americana."),
+    ("0.30", "08/12/2026", "Correções da auditoria da versão hispânica, com a nota de jurisdição, os títulos dos problemas, o vocabulário e as referências, e, nas três línguas, a distinção entre vício e defeito e as custas do Juizado em Como reclamar."),
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"

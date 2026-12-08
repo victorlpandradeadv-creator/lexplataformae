@@ -18,20 +18,20 @@ Quando a conversa com a plataforma não resolve, a lei oferece outros caminhos, 
 
 O primeiro caminho costuma ser a própria empresa, pelo canal de atendimento que ela oferece. Vale reclamar por escrito, ou num canal que gere número de protocolo, e guardar esse número.
 
-Isso tem efeito na lei. A reclamação feita à empresa, quando você consegue provar que fez, segura o prazo para reclamar do defeito até a empresa responder com um não claro. Isso vale para os prazos de trinta e noventa dias explicados abaixo, e não para o prazo de indenização.
+Isso tem efeito na lei. A reclamação feita à empresa, quando você consegue provar que fez, segura o prazo para reclamar do vício até a empresa responder com um não claro. Isso vale para os prazos de trinta e noventa dias explicados abaixo, e não para o prazo de indenização.
 
 > § 2° Obstam a decadência: I - a reclamação comprovadamente formulada pelo consumidor perante o fornecedor de produtos e serviços até a resposta negativa correspondente, que deve ser transmitida de forma inequívoca; (p. 558)
 
 
 ### prazo Quanto tempo você tem para reclamar?
 
-Para um defeito fácil de perceber, o Código de Defesa do Consumidor dá trinta dias quando o serviço ou o produto não é durável, e noventa dias quando é durável. O prazo conta da entrega do produto ou do fim do serviço.
+Alguns problemas deixam o produto ou o serviço inadequado ou abaixo do que se esperava dele, e a lei chama isso de vício. Quando o vício é fácil de perceber, o Código de Defesa do Consumidor dá trinta dias se o serviço ou o produto não é durável, e noventa dias se é durável. O prazo conta da entrega do produto ou do fim do serviço.
 
 Se o problema fica escondido e só aparece depois, o prazo começa quando ele fica evidente. Num serviço que continua no tempo, como um jogo ou uma conta, a perda pode aparecer aos poucos, e a contagem deve acompanhar o momento em que ela pode ser percebida.
 
 A lei não diz com todas as letras se um item digital é durável ou não. Por isso, o mais seguro é reclamar dentro dos trinta dias e guardar a prova de que reclamou.
 
-Quando o defeito do produto ou do serviço causa um dano que vai além do próprio item e atinge você ou o seu patrimônio, a lei chama isso de acidente de consumo. Para pedir indenização por esse dano, o prazo é de cinco anos, e ele conta de quando você soube do dano e de quem o causou.
+Outra coisa é o defeito, que a lei separa do vício. Ele existe quando o produto ou o serviço não oferece a segurança que se podia esperar e por isso causa dano a você ou aos seus outros bens, o que a lei chama de acidente de consumo. O prazo para pedir indenização por esse dano é de cinco anos e conta de quando você soube do dano e de quem o causou. Nem todo pedido de indenização entra nesse prazo.
 
 > I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis; II - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis. (p. 558)
 > § 3° Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito. (p. 558)
@@ -61,7 +61,7 @@ lei: cdc-105, d2181-4
 
 ### juizado Quando vale procurar o Juizado?
 
-O Juizado Especial Cível julga causas de menor complexidade de até quarenta salários mínimos. Entrar com o pedido e chegar à primeira decisão do juiz não custa nada.
+O Juizado Especial Cível julga causas de menor complexidade de até quarenta salários mínimos. Em regra, entrar com o pedido e chegar à primeira decisão do juiz não exige pagar custas. Pode haver custo se você faltar à audiência sem justificativa, se o juiz reconhecer má-fé ou se você contratar um advogado.
 
 Nas causas de até vinte salários mínimos, você pode ir sem advogado. Acima disso, o advogado é obrigatório, e ele também é obrigatório se alguém recorrer da decisão.
 
