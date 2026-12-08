@@ -315,6 +315,12 @@ def traduz_pagina(arq, rel):
                 primeiro.insert_before(n)
             for n in corrida:
                 n.extract()
+    # O sinal da citação sem autor diz "fonte", que o gerador português escreve e a memória nem sempre traduz.
+    # Vira "fuente" em todo sinal, traduzido ou não. 08/12/2026.
+    for s_ in sopa.select(".cita-sinal"):
+        t_ = s_.get_text()
+        if re.search(r"\bfonte\b", t_):
+            s_.string = re.sub(r"\bfonte\b", "fuente", t_)
     # Atributos e metadados
     for el in sopa.find_all(True):
         for a in ATRIBUTOS:
