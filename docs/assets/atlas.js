@@ -807,6 +807,8 @@ document.addEventListener('click', function (ev) {
     a.target = '_blank'; a.rel = 'noopener';
     a.hidden = false;
   });
+  // O regime em uma página, Etapa 3 do plano de 09/12/2026. O botão de imprimir só aparece com script.
+  document.querySelectorAll('.imprimir-botao').forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { window.print(); }); });
   var faixa = document.getElementById('aviso-faixa');
   var fechar = faixa ? faixa.querySelector('.aviso-fechar') : null;
   if (fechar) {
@@ -842,5 +844,77 @@ document.addEventListener('click', function (ev) {
         navigator.clipboard.writeText(url).then(feito, function () { reserva(url); feito(); });
       } else { reserva(url); feito(); }
     });
+  });
+})();
+
+/* Movimento e links, Etapa 3 do plano de 09/12/2026, inspirados no site da CCS por pedido do autor.
+   1. Os nomes que têm página própria viram link na primeira vez que aparecem no texto corrido da página, nas três línguas.
+      O link é feito no navegador para não mudar o texto das páginas nem a memória de tradução. Sem script, o texto fica como está.
+   2. Blocos, cartões e portas entram na tela com um movimento curto quando o leitor chega a eles. Quem pede menos movimento
+      ao sistema não vê animação nenhuma, e sem script tudo já está à vista. */
+(function () {
+  var lang = (document.documentElement.lang || 'pt').slice(0, 2);
+  var C = { pt: '/conceitos/', en: '/en/concepts/', es: '/es/conceptos/' }[lang] || '/conceitos/';
+  var R = { pt: '/', en: '/en/', es: '/es/' }[lang] || '/';
+  var termos = {
+    pt: [['Objeto Imaterial de Consumo', C + 'oic/'], ['objeto imaterial de consumo', C + 'oic/'], ['vulnerabilidade semiótica', C + 'vulnerabilidade-semiotica/'],
+         ['equivalência de valor funcional', C + 'equivalencia-de-valor-funcional/'], ['auditabilidade aberta', C + 'auditabilidade-aberta/'],
+         ['feixe de fruição governada', C + 'feixe-de-fruicao-governada/'], ['ilícito de arquitetura', C + 'ilicito-de-arquitetura/'],
+         ['teleologia abusiva', C + 'teleologia-abusiva/'], ['antecipação hipercuratorial', C + 'antecipacao-hipercuratorial/'],
+         ['autometria', C + 'autometria/'], ['Código de Defesa do Consumidor', R + 'legislacao/'], ['Consumidor.gov.br', R + 'como-reclamar/'],
+         ['Procon', R + 'como-reclamar/'], ['Juizado', R + 'como-reclamar/'], ['Ministério Público', R + 'aviso/']],
+    en: [['Immaterial Object of Consumption', C + 'ioc/'], ['semiotic vulnerability', C + 'semiotic-vulnerability/'],
+         ['functional value equivalence', C + 'functional-value-equivalence/'], ['open auditability', C + 'open-auditability/'],
+         ['governed enjoyment bundle', C + 'governed-enjoyment-bundle/'], ['unlawful act of architecture', C + 'unlawful-act-of-architecture/'],
+         ['abusive teleology', C + 'abusive-teleology/'], ['hypercuratorial anticipation', C + 'hypercuratorial-anticipation/'],
+         ['autometry', C + 'autometry/'], ['Consumer Protection Code', R + 'legislation/'], ['Consumidor.gov.br', R + 'how-to-complain/'],
+         ['Procon', R + 'how-to-complain/'], ['small claims', R + 'how-to-complain/'], ['Public Prosecutor', R + 'notice/']],
+    es: [['Objeto Inmaterial de Consumo', C + 'oic/'], ['objeto inmaterial de consumo', C + 'oic/'], ['vulnerabilidad semiótica', C + 'vulnerabilidad-semiotica/'],
+         ['equivalencia de valor funcional', C + 'equivalencia-de-valor-funcional/'], ['auditabilidad abierta', C + 'auditabilidad-abierta/'],
+         ['haz de disfrute gobernado', C + 'haz-de-disfrute-gobernado/'], ['ilícito de arquitectura', C + 'ilicito-de-arquitectura/'],
+         ['teleología abusiva', C + 'teleologia-abusiva/'], ['anticipación hipercuratorial', C + 'anticipacion-hipercuratorial/'],
+         ['autometría', C + 'autometria/'], ['Código de Defensa del Consumidor', R + 'legislacion/'], ['Consumidor.gov.br', R + 'como-reclamar/'],
+         ['Procon', R + 'como-reclamar/'], ['Juzgado', R + 'como-reclamar/'], ['Ministerio Público', R + 'aviso/']]
+  }[lang] || [];
+  var main = document.querySelector('main');
+  if (main && termos.length) {
+    var aqui = location.pathname.replace(/index\.html$/, '');
+    var pula = 'a, h1, h2, h3, h4, blockquote, .citacao, .expansao, figcaption, label, button, code, .marca-acrescimo, .lei-texto, nav, .ciencia, [translate="no"], .pg';
+    var usados = {};
+    var paragrafos = main.querySelectorAll('p, li, dd');
+    termos.forEach(function (par) {
+      var termo = par[0], href = par[1];
+      if (usados[href] || aqui === href || aqui.indexOf(href) === 0 && href !== R) return;
+      var re = new RegExp('(^|[^\\p{L}])(' + termo.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![\\p{L}])', 'u');
+      for (var i = 0; i < paragrafos.length; i++) {
+        var p = paragrafos[i];
+        if (p.closest(pula) || p.offsetParent === null) continue;
+        var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, null), n;
+        while ((n = w.nextNode())) {
+          if (n.parentElement.closest(pula)) continue;
+          var m = re.exec(n.data);
+          if (!m) continue;
+          var ini = m.index + m[1].length;
+          var depois = n.splitText(ini); depois.splitText(m[2].length);
+          var a = document.createElement('a');
+          a.href = href; a.className = 'termo-link'; a.textContent = m[2];
+          depois.parentNode.replaceChild(a, depois);
+          usados[href] = true;
+          return;
+        }
+      }
+    });
+  }
+  if (!('IntersectionObserver' in window) || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var alvos = document.querySelectorAll('main :is(.porta, .passo-capa, .cartao, .regime-dever, .segunda-porta, .problemas-lista > li, .partes > li, section.ext, .caixa-citacao, figure)');
+  var altura = window.innerHeight;
+  var obs = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('entrou'); obs.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  alvos.forEach(function (el, k) {
+    if (el.getBoundingClientRect().top < altura) return;
+    el.classList.add('vai-entrar');
+    el.style.transitionDelay = (k % 4) * 60 + 'ms';
+    obs.observe(el);
   });
 })();

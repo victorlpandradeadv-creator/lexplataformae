@@ -1641,7 +1641,7 @@ figure.ilustracao figcaption { margin-inline: auto; text-align: center; }
 
 /* Aviso do estado da teoria, 29/11/2026, por ordem do autor. A faixa no alto de cada página, o quadro da página do aviso,
    o cartão da capa e o botão de compartilhar. A faixa diz o que é e leva à página, sem urgência fingida, e o leitor pode fechá-la. */
-.aviso-faixa { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0.9rem 0 0.2rem; padding: 0.65rem 0.6rem 0.7rem 1rem;
+.aviso-faixa { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0.9rem 0 1.5rem; padding: 0.65rem 0.6rem 0.7rem 1rem;
   border-top: 2px solid var(--rubrica); border-bottom: 1px solid var(--linha); background: color-mix(in srgb, var(--rubrica) 5%, var(--papel)); }
 .aviso-faixa[hidden], .aviso-fechar[hidden], .compartilhar-botao[hidden] { display: none !important; }
 .aviso-faixa p { flex: 1; margin: 0; font-family: var(--serifa); font-size: 1rem; line-height: 1.5; color: var(--tinta); }
@@ -1899,3 +1899,41 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .selo-oficial { color: var(--rubrica); font-weight: 600; }
 .relato-responder { margin: .8rem 0 0; font-size: .95rem; }
 .meu-texto { white-space: pre-line; }
+
+/* Etapa 3 do plano de 09/12/2026. A segunda porta da capa, abaixo da pergunta central e sem disputar com ela. */
+.segunda-porta { max-width: none; margin: 0 auto 3.5rem; padding: 1.4rem 1.5rem 1.5rem; border-top: 1px solid var(--rubrica); text-align: center; }
+.segunda-porta h2 { margin: 0 0 0.6rem; font-family: var(--serifa); font-style: italic; font-weight: 400; font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem); line-height: 1.25; color: var(--tinta); }
+.segunda-porta p { margin: 0 0 0.9rem; }
+.segunda-porta .segunda-porta-saidas { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; margin: 0; }
+.segunda-porta-saidas a { font-weight: 600; color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.segunda-porta-saidas a:hover { color: var(--rubrica); }
+/* O regime em uma página. */
+.regime-deveres { padding-left: 1.4rem; }
+.regime-dever h3 { margin: 1.1rem 0 0.25rem; font-size: 1.05rem; }
+.regime-dever h3 a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.regime-dever h3 a:hover { color: var(--rubrica); }
+.regime-dever::marker { color: var(--rubrica); font-weight: 600; }
+.regime-dever p { margin: 0; }
+.imprimir-botao[hidden] { display: none !important; }
+@media print {
+  body:has(.regime-pagina) :is(.chave-mestra, .menu-modo, .topo .idioma, .rodape, .regime-acoes, .saidas, .legenda-desnudo) { display: none !important; }
+  .regime-pagina { font-size: 10.5pt; }
+  .regime-dever { break-inside: avoid; }
+}
+
+/* Movimento, Etapa 3 do plano de 09/12/2026. Entrada curta dos blocos, cartões que sobem sob o mouse e links que respondem. */
+@media (prefers-reduced-motion: no-preference) {
+  .vai-entrar { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease-out, transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .vai-entrar.entrou { opacity: 1; transform: none; }
+  :is(.porta, .cartao, .problemas-lista > li > a, .partes > li > a, .passo-capa) { transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
+  :is(.porta, .cartao, .problemas-lista > li > a, .partes > li > a):hover { transform: translateY(-3px); box-shadow: 0 10px 24px -14px rgb(0 0 0 / 0.35); }
+  main a:not(.botao, .cartao, .pg, .idioma) { transition: color 0.2s ease, text-decoration-color 0.2s ease, text-underline-offset 0.2s ease; }
+  main a:not(.botao, .cartao, .pg, .idioma):hover { text-underline-offset: 5px; }
+  .botao { transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease; }
+  .botao:hover { transform: translateY(-1px); }
+  .porta-mais a::after, .ver-mais a::after, .segunda-porta-saidas a::after { content: "→" / ""; margin-left: 0.3em; display: inline-block; transition: transform 0.2s ease; }
+  .porta-mais a:hover::after, .ver-mais a:hover::after, .segunda-porta-saidas a:hover::after { transform: translateX(4px); }
+}
+.termo-link { color: inherit; text-decoration: underline dotted; text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.termo-link:hover { color: var(--rubrica); text-decoration-style: solid; }
+@media print { .vai-entrar { opacity: 1 !important; transform: none !important; } }

@@ -1,10 +1,8 @@
 /* Acréscimos da versão hispânica e do seletor de três línguas. 07/12/2026. */
 .topo a.idioma + a.idioma { margin-left: .4rem; }
-.topo a.idioma .idioma-curto { display: none; }
-@media (max-width: 600px) {
-  .topo a.idioma .idioma-longo { display: none; }
-  .topo a.idioma .idioma-curto { display: inline; }
-}
+/* Cabeçalho limpo, Etapa 3 do plano de 09/12/2026. As línguas ficam sempre pela sigla, para o cabeçalho caber numa linha. */
+.topo a.idioma .idioma-longo { display: none; }
+.topo a.idioma .idioma-curto { display: inline; }
 @media (max-width: 400px) {
   header.topo { column-gap: .75rem; }
 }

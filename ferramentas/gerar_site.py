@@ -1809,7 +1809,7 @@ if _ACRESCIMOS_LEI.exists():
 
 def faixa_aviso(prefixo, caminho):
     """A chamada para o aviso, no alto de todas as páginas, salvo a do próprio aviso e a de erro. Acréscimo de 29/11/2026, por ordem do autor.
-    O leitor pode fechá-la, e a escolha fica no navegador (lexp-aviso), com a data do aviso. Sem script, a faixa fica à vista e o botão de
+    O leitor pode fechá-la, e a escolha fica no navegador (lexp-aviso), com a data do aviso. Desde a Etapa 3 do plano de 09/12/2026 a faixa aparece uma vez só e se recolhe na página seguinte (lexp-aviso-visto), porque o aviso segue no rodapé e na capa. Sem script, a faixa fica à vista e o botão de
     fechar não aparece. Nada aqui imita urgência. A faixa diz o que é e leva à página."""
     A = AVISO
     if not A or not A["faixa"] or caminho in ("aviso/", "404.html"):
@@ -1824,7 +1824,7 @@ def faixa_aviso(prefixo, caminho):
             '<button type="button" class="aviso-fechar" hidden aria-label="Fechar o aviso" title="Fechar o aviso">'
             '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" '
             'stroke-width="1.8" stroke-linecap="round"/></svg></button></aside>'
-            "<script>try{var a=document.getElementById('aviso-faixa');if(a&&localStorage.getItem('lexp-aviso')===a.getAttribute('data-versao'))a.hidden=true}catch(e){}</script>")
+            "<script>try{var a=document.getElementById('aviso-faixa');if(a){var v=a.getAttribute('data-versao');if(localStorage.getItem('lexp-aviso')===v||localStorage.getItem('lexp-aviso-visto')===v)a.hidden=true;else localStorage.setItem('lexp-aviso-visto',v)}}catch(e){}</script>")
 
 
 def capa_aviso():
@@ -2080,6 +2080,55 @@ def gerar_saida_responsavel():
                "Quem vendeu plano de um ano ou manteve o serviço por anos responde por uma saída na mesma medida, com aviso, transição e devolução.",
                corpo, prefixo, "saida-responsavel/", jsonld, camada="mista", imagem="saida-responsavel"),
         encoding="utf-8")
+
+
+def gerar_autometria():
+    """A entrada própria da autometria no Vocabulário, Etapa 3 do plano de 09/12/2026. Página da Doutrina, como as fichas.
+    Nenhuma frase nasce aqui. A entrada reúne o começo das seções da Saída responsável, com os mesmos trechos, e leva à página inteira.
+    A Informação não usa o nome autometria, e escolher Informação leva à página da Saída responsável."""
+    A = SAIDA_RESP
+    if not A:
+        return
+    prefixo = "../../"
+    sec = {x["campo"]: x for x in A["secoes"]}
+    alvo = f"{prefixo}saida-responsavel/"
+
+    def parte(campo_, rotulo, n=1, modos="modo-1 modo-2", de=0, ident=None):
+        x = sec.get(campo_)
+        if not x:
+            return ""
+        impacto = "".join(f'<aside class="caixa-citacao"><blockquote class="citacao impacto"><p>{esc(q["texto"])}{pg(q["ref"], prefixo, q["texto"])}</p></blockquote></aside>'
+                          for q in x.get("impacto", [])[:1])
+        if de:
+            impacto = ""
+        # Na definição, o trecho da reciprocidade (p. 350) fica para a origem da medida, que é onde ele explica.
+        cits = x["citacoes"][:1] if de else (x["citacoes"][1:3] if campo_ == "criterio" else x["citacoes"][:2])
+        return (f'<section class="ext em-modo {modos} autometria-{campo_}"><h2 id="{ident or campo_}">{esc(rotulo)}</h2>'
+                + "".join(f"<p>{esc(t)}</p>" for t in x["paragrafos"][de:de + n]) + impacto + expansao(cits, prefixo)
+                + (f'<p class="ver-mais"><a href="{alvo}#{campo_}">{esc(x["pergunta"])}</a></p>' if not de else "") + "</section>")
+
+    corpo = (f'<article class="folha autometria-pagina">'
+             f'<p class="sobrelinha-ext"><a href="../">Vocabulário</a> · '
+             + marca_acrescimo("24/11/2026", "Nome acrescentado em 24 de novembro de 2026, fora do texto da tese.") + '</p>'
+             '<header class="folha-cabeca"><h1>Autometria</h1>'
+             '<p class="folha-lema">O critério que mede os deveres do fornecedor pelas escolhas que ele mesmo fez.</p></header>'
+             + parte("criterio", "Definição", 1) + parte("criterio", "De onde vem a medida", 2, de=1, ident="origem")
+             + parte("contratual", "A régua da vinculação contratual") + parte("material", "A régua da vinculação material")
+             + parte("limites", "Limites") + parte("alem", "Além do encerramento")
+             + parte("lugar", "Lugar entre os conceitos", 2, "modo-2") + parte("nome", "O nome", 1, "modo-2")
+             + saidas_html([("A página inteira, com as duas réguas e o texto de lei", alvo),
+                            ("Objeto Imaterial de Fruição Governada", f"{prefixo}alem-do-consumo/"),
+                            ("Vocabulário", "../")])
+             + "</article>")
+    destino = SAIDA / "conceitos" / "autometria"
+    destino.mkdir(parents=True, exist_ok=True)
+    jsonld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Autometria", "inLanguage": "pt-BR",
+              "description": "Critério pelo qual a extensão dos deveres do fornecedor se mede pelas escolhas que ele próprio faz ao organizar a atividade.",
+              "url": f"{BASE}/conceitos/autometria/", "inDefinedTermSet": BASE + "/#atlas", "dateCreated": "2026-11-24"}
+    (destino / "index.html").write_text(
+        pagina("Autometria · os deveres do fornecedor medidos pelas escolhas dele · Lex Plataformae",
+               "Autometria é o critério pelo qual os deveres do fornecedor se medem pelas escolhas que ele próprio faz ao organizar a atividade.",
+               corpo, prefixo, "conceitos/autometria/", jsonld, camada="interna", superficie=alvo), encoding="utf-8")
 
 
 # Casos comentados. Seção de notícias comentadas, acréscimo de 25/11/2026, por ordem do autor, que mandou rascunhar a seção
@@ -2465,6 +2514,54 @@ def gerar_epigrafes():
                jsonld, camada="ciencia", superficie=prefixo, imagem="epigrafes"), encoding="utf-8")
 
 
+def gerar_regime():
+    """O regime em uma página, Etapa 3 do plano de 09/12/2026. Folha curta, para ler em poucos minutos, imprimir e mandar.
+    Nenhuma frase nasce aqui. A página junta textos que o site já tem, de Seus direitos e do aviso, com os mesmos trechos."""
+    prefixo = "../"
+    secoes = {s["campo"]: s for s in (AVISO or {}).get("secoes", []) if 0 in s["modos"]}
+    intro = DIREITOS.get("intro", {"paragrafos": [], "citacoes": []})
+
+    def bloco(ident, titulo, paragrafos, cits):
+        return (f'<section class="ext regime-bloco" aria-labelledby="regime-{ident}"><h2 id="regime-{ident}">{esc(titulo)}</h2>'
+                + "".join(f"<p>{esc(x)}</p>" for x in paragrafos) + expansao(cits, prefixo) + "</section>")
+
+    def dever(l):
+        d = DIREITOS[l]
+        cits = [q for q in d["citacoes"] if "dever" in q["texto"].lower()][:1] or d["citacoes"][:1]
+        return (f'<li class="regime-dever"><h3><a href="{prefixo}direitos/{l}/">{esc(d["titulo"])}</a></h3>'
+                + "".join(f"<p>{esc(x)}</p>" for x in d["deve"][:1]) + expansao(cits, prefixo) + "</li>")
+
+    partes = [bloco("compra", "A compra não termina no clique", intro["paragrafos"][:1], intro["citacoes"][:2])]
+    if "entra" in secoes:
+        s = secoes["entra"]
+        # O parágrafo das quatro perguntas fica de fora, porque o esquema que ele anuncia está só no aviso.
+        partes.append(bloco("entra", s["pergunta"], [x for x in s["paragrafos"] if "Quatro perguntas" not in x], s["citacoes"][:1]))
+    partes.append(f'<section class="ext regime-bloco" aria-labelledby="regime-deveres"><h2 id="regime-deveres">O que a plataforma deve, em onze situações</h2>'
+                  f'<ol class="regime-deveres">{"".join(dever(l) for l in LETRAS_DIREITOS)}</ol></section>')
+    if "fora" in secoes:
+        s = secoes["fora"]
+        partes.append(bloco("fora", s["pergunta"], s["paragrafos"], s["citacoes"][-1:]))
+    if "junto" in secoes:
+        s = secoes["junto"]
+        partes.append(bloco("junto", s["pergunta"], s["paragrafos"][:2], s["citacoes"][:1]))
+    acoes = ('<div class="acoes regime-acoes"><button type="button" class="botao imprimir-botao" hidden>Imprimir esta página</button>'
+             f'<a class="botao" href="{prefixo}como-reclamar/">Como reclamar</a><a class="botao" href="{prefixo}problemas/">{TITULO_PROBLEMAS}</a></div>')
+    corpo = ('<article class="folha regime-pagina"><header class="folha-cabeca ext-cabeca"><h1>O regime em uma página</h1>'
+             '<p class="folha-lema">O essencial, para ler em poucos minutos, imprimir ou mandar a alguém.</p></header>'
+             + "".join(partes) + acoes
+             + saidas_html([("Seus direitos, um por um", f"{prefixo}direitos/"), ("Isso já vale na Justiça?", f"{prefixo}aviso/"),
+                            ("Compartilhe sua experiência", f"{prefixo}conte/"), ("Vocabulário", f"{prefixo}conceitos/")])
+             + "</article>")
+    destino = SAIDA / "regime"
+    destino.mkdir(parents=True, exist_ok=True)
+    jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": "O regime em uma página", "inLanguage": "pt-BR",
+              "url": f"{BASE}/regime/", "isBasedOn": BASE + "/#tese", "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
+    (destino / "index.html").write_text(
+        pagina("O regime em uma página · Seus direitos no digital · Lex Plataformae",
+               "O essencial dos direitos de quem compra e usa dentro de uma plataforma, para ler em poucos minutos, imprimir ou mandar a alguém.",
+               corpo, prefixo, "regime/", jsonld, camada="mista"), encoding="utf-8")
+
+
 def gerar_direitos():
     """Seus direitos. O índice fica em direitos/, e cada direito tem página própria em direitos/<letra>/.
     Revisão de leitor aprovada pelo autor em 13/11/2026."""
@@ -2498,6 +2595,8 @@ def gerar_direitos():
     # A lista inteira dos problemas mora em problemas/. Aqui fica a mesma faixa da página dos problemas, uma só, para a
     # lista não aparecer em duas formas. Revisão de disposição de 12/11/2026.
     problemas = (f'<nav class="ext problemas-curto" aria-label="Por problema"><ul class="partes problemas-lista">'
+                 f'<li><a href="{prefixo}regime/"><span class="parte-titulo">O regime em uma página</span>'
+                 f'<span class="parte-resumo">O essencial desta página e do aviso, para ler em poucos minutos, imprimir ou mandar a alguém.</span></a></li>'
                  f'<li><a href="{prefixo}problemas/"><span class="parte-titulo">{TITULO_PROBLEMAS}</span>'
                  f'<span class="parte-resumo">{len(PROBLEMAS)} problemas comuns, contados do jeito que acontecem, cada um com o que guardar e o que pedir.</span></a></li>'
                  + (f'<li><a href="{prefixo}como-reclamar/"><span class="parte-titulo">{esc(COMO_RECLAMAR["titulo"])}</span>'
@@ -3009,6 +3108,12 @@ def gerar_inicio():
       <div class="acolhimento em-modo modo-2">{ext_html("inicio", "abertura-ciencia", "")}</div>
     </section>
 
+    <section class="segunda-porta em-modo modo-0" aria-labelledby="segunda-porta-titulo">
+      <h2 id="segunda-porta-titulo">{esc(ext_texto("inicio", "segunda-porta"))}</h2>
+      {ext_html("inicio", "segunda-porta-texto", "")}
+      <p class="segunda-porta-saidas"><a href="regime/">O regime em uma página</a> <a href="caminho/">Siga a skin, do clique à perda</a></p>
+    </section>
+
     <section class="mecanismo-capa em-modo modo-0" aria-labelledby="mecanismo-titulo">
       <h2 class="portas-titulo" id="mecanismo-titulo">Como a perda acontece</h2>
       <ol class="passos-capa">{passos_capa}</ol>
@@ -3018,6 +3123,7 @@ def gerar_inicio():
       <h2 id="regime-titulo">O regime em um parágrafo</h2>
       {ext_html("inicio", "doutrina", "")}
       <nav class="ext saidas" aria-label="Por onde entrar"><ul class="partes-curtas">
+        <li><a href="regime/">O regime em uma página, para imprimir e mandar</a></li>
         <li><a href="do-fato-ao-pedido/">Do fato ao pedido, de cada caso às situações</a></li>
         <li><a href="roteiro/">Onze situações, com dever, prova e consequência</a></li>
         <li><a href="doutrina/">Doutrina, em quinze capítulos</a></li>
@@ -3166,7 +3272,7 @@ def ampliacoes_vocabulario(pre):
                       "O gênero civil de que o OIC é a espécie consumerista, para quem depende de uma plataforma sem ser consumidor.",
                       "15/11/2026", "Nome acrescentado em 15 de novembro de 2026."))
     if SAIDA_RESP:
-        itens.append(("Autometria", f"{pre}saida-responsavel/#criterio",
+        itens.append(("Autometria", f"{pre}conceitos/autometria/",
                       "O critério que mede os deveres do fornecedor pelas escolhas que ele mesmo fez.",
                       "24/11/2026", "Nome acrescentado em 24 de novembro de 2026."))
     if not itens:
@@ -5633,7 +5739,7 @@ def gerar_auxiliares():
         "User-agent: *\nAllow: /\n\n"
         + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/"] if SAIDA_RESP else []) + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
+    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
     urls += gerar_projeto.urls(sys.modules[__name__])
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -5998,12 +6104,14 @@ def main():
     gerar_inicio()
     gerar_percurso()
     gerar_direitos()
+    gerar_regime()
     gerar_curso()
     gerar_problemas()
     gerar_fato_pedido()
     gerar_como_reclamar()
     gerar_alem_do_consumo()
     gerar_saida_responsavel()
+    gerar_autometria()
     gerar_aviso()
     gerar_casos()
     gerar_projeto.gerar(sys.modules[__name__])
@@ -6045,7 +6153,22 @@ def main():
     # A versão hispânica sai do mesmo jeito, pela memória em traducao/es/, depois da inglesa. 07/12/2026.
     subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "es" / "gerar_es.py")], check=True)
     apontar_pdf_ao_repositorio()
+    marcar_titulos_busca()
     indexar_busca()
+
+
+def marcar_titulos_busca():
+    """Etapa 3 do plano de 09/12/2026. Quando o título tem uma variante por modo, a busca toma só a primeira, para o resultado
+    não mostrar o título repetido e colado. A marca entra no fim, sobre as três versões prontas, pela mesma razão de
+    apontar_pdf_ao_repositorio, porque a memória de tradução tem por chave o HTML exato de cada segmento."""
+    n = 0
+    for arq in SAIDA.rglob("*.html"):
+        s = arq.read_text(encoding="utf-8")
+        novo = re.sub(r'(<h1[^>]*>)<(span|a) class="em-modo', r'\1<\2 data-pagefind-meta="title" class="em-modo', s, count=1)
+        if novo != s:
+            arq.write_text(novo, encoding="utf-8")
+            n += 1
+    print(f"Busca  título único em {n} páginas")
 
 
 def indexar_busca():

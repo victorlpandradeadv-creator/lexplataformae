@@ -40,7 +40,9 @@ Serviço no ar em 09/12/2026, em https://lexplataformae-mural.lexplataformae.wor
 
 Decisão técnica a tomar no começo da etapa. O site é estático no GitHub Pages, e o formulário e o mural precisam de um lugar para guardar os relatos e moderá-los.
 
-## Etapa 3 · Entradas e leitura
+## Etapa 3 · Entradas e leitura. No ar em 09/12/2026
+
+Feito, com o título repetido da busca corrigido. Detalhes no CLAUDE.md, na entrada de 09/12/2026 da Etapa 3.
 
 1. Cabeçalho limpo. Aviso e instrução de uso aparecem uma vez e depois se recolhem.
 2. Segunda porta na capa. Quanto da sua vida pertence a uma plataforma?, abaixo da pergunta central.
