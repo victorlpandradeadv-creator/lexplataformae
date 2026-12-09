@@ -3168,3 +3168,83 @@ Gerada pelo Claude com o gerador de imagens do ChatGPT, da OpenAI, na conta do a
 ### estado
 
 publicada
+
+## caso-wild-rift-abertura
+
+### pagina
+
+Casos comentados, em casos/wild-rift-partidas/, logo depois do título, na largura da coluna de texto. Exceção ao plano de 04/12/2026, por ordem do autor de 09/12/2026.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+Um rapaz comemora no celular a vitória, sentado na cama, cercado por nove jogadores desenhados só em contorno tracejado, ocos, que ele não olha.
+
+> A autonomia técnica, aqui, reside no deslocamento do procedimento decisório relevante para uma camada não transparente, responsável por definir o que conta como equilíbrio e por ajustar continuamente critérios de pareamento para preservar a estabilidade do ecossistema. (p. 94)
+
+### alt
+
+Um rapaz sentado na cama comemora uma estrela de vitória no celular, cercado por nove jogadores desenhados só em contorno tracejado, como moldes vazios de gente.
+
+### legenda
+
+Nove adversários na tela. Quantos eram gente?
+
+### producao
+
+Pedido do caso comentado do Wild Rift, imagem 1 de 2, guardado na íntegra em `estrutura/pedidos-ilustracoes/caso-wild-rift-partidas.md`. O azul fica na estrela de vitória da tela. O tracejado fica nas nove figuras ocas.
+
+### procedencia
+
+Gerada pelo autor com o gerador de imagens do ChatGPT, da OpenAI, a partir do pedido do caso comentado do Wild Rift, e mandada na conversa em 09/12/2026, em PNG de 1672 por 941. Conferida pelo Claude contra o critério de aceite. Reduzida a 1600 por 900, em WebP de 177 KB, e a versão escura, de 157 KB, saiu do negativo calculado. Publicada em 09/12/2026, por ordem do autor.
+
+### estado
+
+publicada
+
+## caso-wild-rift-oferta
+
+### pagina
+
+Casos comentados, em casos/wild-rift-partidas/, antes da seção Por que isso importa para quem joga?, só na Informação. Exceção ao plano de 04/12/2026, por ordem do autor de 09/12/2026.
+
+### formato
+
+16 x 9
+
+### prioridade
+
+A
+
+### ideia
+
+O mesmo rapaz comemora de pé, de braços erguidos, enquanto um medidor tracejado no alto dispara a vitrine com um presente azul no carrinho, e uma mão de fora segura o fio do medidor.
+
+> A plataforma não administra apenas a experiência presente de fruição. Ela administra, antes dela, o próprio horizonte de expectativa com base no qual o consumidor decide. (p. 630)
+
+### alt
+
+Um rapaz comemora de braços erguidos com o celular na mão. Um medidor tracejado no alto liga o celular a um carrinho de compras com um presente azul, e uma mão de fora segura o fio do medidor.
+
+### legenda
+
+A empolgação medida e a vitrine que chega na hora certa.
+
+### producao
+
+Pedido do caso comentado do Wild Rift, imagem 2 de 2, guardado na íntegra em `estrutura/pedidos-ilustracoes/caso-wild-rift-partidas.md`. O azul fica no item oferecido. O tracejado fica no medidor, nas linhas até a vitrine e no fio até a mão de fora. O item saiu como embrulho com laço, e não como capa dobrada, o que não muda a leitura.
+
+### procedencia
+
+Gerada pelo autor com o gerador de imagens do ChatGPT, da OpenAI, a partir do pedido do caso comentado do Wild Rift, e mandada na conversa em 09/12/2026, em PNG de 1672 por 941. Conferida pelo Claude contra o critério de aceite. Reduzida a 1600 por 900, em WebP de 114 KB, e a versão escura, de 99 KB, saiu do negativo calculado. Publicada em 09/12/2026, por ordem do autor.
+
+### estado
+
+publicada

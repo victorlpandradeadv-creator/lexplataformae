@@ -684,6 +684,17 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
         ident_ab = ("problema-" if m_ab.group(1) == "problemas" else "siga-") + m_ab.group(2)
         if ident_ab in ILUSTRACOES:
             corpo = corpo.replace("</header>", "</header>" + figura(ident_ab, prefixo, classe="figura-abertura"), 1)
+    # Casos comentados com gravura, por ordem do autor de 09/12/2026, exceção ao plano de 04/12/2026. A de abertura vem
+    # logo depois do título. A segunda, quando houver, entra antes da seção que o plano indica, só na Informação.
+    m_caso = re.fullmatch(r"casos/([a-z0-9-]+)/", caminho)
+    if m_caso and m_caso.group(1) in GRAVURAS_CASOS and "</header>" in corpo and "figura-abertura" not in corpo:
+        abertura_caso, segunda_caso = GRAVURAS_CASOS[m_caso.group(1)]
+        corpo = corpo.replace("</header>", "</header>" + figura(abertura_caso, prefixo, classe="figura-abertura"), 1)
+        if segunda_caso:
+            ident2, campo2 = segunda_caso
+            alvo = re.search(r'<section class="ext em-modo [^"]*caso-' + campo2 + r'[ "]', corpo)
+            if alvo:
+                corpo = corpo[:alvo.start()] + '<div class="em-modo modo-0">' + figura(ident2, prefixo, classe="figura-abertura") + "</div>" + corpo[alvo.start():]
     # Situações e Seus direitos têm uma página por situação desde 13/11/2026. Os links antigos para a âncora
     # da letra passam a levar à página dela.
     corpo = re.sub(r'((?:roteiro|direitos)/)#([a-k])"', r'\1\2/"', corpo)
@@ -2703,6 +2714,9 @@ def figura_svg(ident, legenda=""):
     rodape = f'<figcaption>{esc(legenda)} <span class="aviso-ia ciencia">{AVISO_IA}</span></figcaption>' if legenda else \
         f'<figcaption class="ciencia"><span class="aviso-ia">{AVISO_IA}</span></figcaption>'
     return frag[: frag.rindex("</figure>")] + rodape + "</figure>"
+
+
+GRAVURAS_CASOS = {"wild-rift-partidas": ("caso-wild-rift-abertura", ("caso-wild-rift-oferta", "importa"))}
 
 
 def figura(ident, prefixo, destaque=False, decorativa=False, classe=""):
