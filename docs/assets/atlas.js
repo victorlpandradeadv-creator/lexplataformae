@@ -797,6 +797,16 @@ document.addEventListener('click', function (ev) {
    compartilhamento do aparelho e, sem ele, copia o endereço da página. Sem script, a faixa fica à vista e os botões não aparecem. */
 (function () {
   var EN = (document.documentElement.lang || '').indexOf('en') === 0;
+  var ES = (document.documentElement.lang || '').indexOf('es') === 0;
+  // O WhatsApp de cada página, Etapa 1 do plano de 09/12/2026. A mensagem leva o título e o endereço da página na língua em uso.
+  document.querySelectorAll('.whatsapp-link').forEach(function (a) {
+    var c = document.querySelector('link[rel="canonical"]');
+    var u = c ? c.href : location.href;
+    var t = document.title.split(' · ')[0];
+    a.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(t + ' ' + u);
+    a.target = '_blank'; a.rel = 'noopener';
+    a.hidden = false;
+  });
   var faixa = document.getElementById('aviso-faixa');
   var fechar = faixa ? faixa.querySelector('.aviso-fechar') : null;
   if (fechar) {
@@ -825,7 +835,7 @@ document.addEventListener('click', function (ev) {
       }
       var feito = function () {
         if (!status) return;
-        status.textContent = EN ? 'Link copied.' : 'Endereço copiado.';
+        status.textContent = EN ? 'Link copied.' : (ES ? 'Enlace copiado.' : 'Endereço copiado.');
         setTimeout(function () { status.textContent = ''; }, 2600);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {

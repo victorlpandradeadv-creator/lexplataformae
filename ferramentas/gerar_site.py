@@ -371,6 +371,52 @@ MENU_SEGUNDA = [("Do fato ao pedido", "do-fato-ao-pedido/"), ("Situações", "ro
                 ("Plataformas", "plataformas/"), ("Legislação", "legislacao/"), ("Casos", "casos/")]
 
 
+LICENCA_URL = "https://creativecommons.org/licenses/by/4.0/"
+
+
+def gerar_busca():
+    """Busca do site inteiro, pelo Pagefind, que roda depois da geração das três línguas e grava o índice em docs/pagefind/.
+    O índice se divide pela língua de cada página, e a busca da página em uso só procura na língua dela. Etapa 1 do plano de 09/12/2026."""
+    prefixo = "../"
+    corpo = ('<article class="folha busca-pagina">'
+             '<header class="folha-cabeca ext-cabeca"><h1>Buscar no site</h1></header>'
+             '<section class="ext abertura-problema"><p>Procure uma palavra, um problema, um conceito ou um artigo de lei em todas as páginas do site, inclusive no texto integral.</p></section>'
+             '<div id="busca" class="busca-caixa"></div>'
+             '<noscript><p>A busca precisa de JavaScript. Sem ele, o menu e a lista de problemas levam a todas as páginas.</p></noscript>'
+             '</article>')
+    extra = ('<meta name="robots" content="noindex">\n'
+             '<script src="/pagefind/pagefind-ui.js"></script>\n'
+             # O estilo do Pagefind entra pelo script, para não ser a primeira folha de estilo, que os geradores das traduções usam de referência.
+             '<script>(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="/pagefind/pagefind-ui.css";document.head.appendChild(l)})();'
+             'window.addEventListener("DOMContentLoaded",function(){if(window.PagefindUI){new PagefindUI({element:"#busca",showSubResults:true,showImages:false,resetStyles:false});}});</script>\n')
+    destino = SAIDA / "busca"
+    destino.mkdir(parents=True, exist_ok=True)
+    (destino / "index.html").write_text(
+        pagina("Buscar no site · Lex Plataformae", "Busca em todas as páginas do site.", corpo, prefixo, "busca/", camada="externa", meta_extra=extra),
+        encoding="utf-8")
+
+
+def gerar_feed_casos():
+    """Feed RSS dos casos comentados, para quem quer acompanhar o site. Etapa 1 do plano de 09/12/2026."""
+    if not CASOS_CAPA:
+        return
+    from email.utils import format_datetime
+    from datetime import datetime, timezone, timedelta
+    def data_rss(iso):
+        return format_datetime(datetime.fromisoformat(iso).replace(hour=12, tzinfo=timezone(timedelta(hours=-3))))
+    itens = sorted(CASOS, key=lambda c: c["meta"]["data"], reverse=True)
+    corpo = "".join(
+        f'<item><title>{esc(c["titulo"])}</title><link>{BASE}/casos/{c["meta"]["slug"]}/</link>'
+        f'<guid isPermaLink="true">{BASE}/casos/{c["meta"]["slug"]}/</guid><pubDate>{data_rss(c["meta"]["data"])}</pubDate>'
+        f'<description>{esc(c["meta"].get("resumo") or c["abertura"][0])}</description></item>\n'
+        for c in itens)
+    (SAIDA / "casos" / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>\n'
+        f'<title>Lex Plataformae · {esc(CASOS_CAPA["titulo"])}</title><link>{BASE}/casos/</link>\n'
+        '<description>Notícias sobre plataformas lidas pelo direito do consumidor brasileiro.</description><language>pt-BR</language>\n'
+        + corpo + '</channel></rss>\n', encoding="utf-8")
+
+
 def menu_html(prefixo, atual=""):
     def existe(caminho):
         return caminho.startswith("#") or caminho in PAGINAS_PRONTAS
@@ -674,7 +720,17 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     autor = "" if caminho == "autor/" else f'<a href="{prefixo}autor/">Sobre</a>'
     # O aviso do estado da teoria fica também no rodapé, para continuar ao alcance de quem fechou a faixa. 29/11/2026.
     aviso = f'<a href="{prefixo}aviso/">Aviso</a>' if AVISO and caminho not in ("aviso/", "404.html") else ""
-    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, aviso, autor) if x)}</p>' if (reclamar or aviso or autor) else ""
+    # A licença do conteúdo, CC BY 4.0, por decisão do autor de 09/12/2026. Fica à vista em todos os modos.
+    licenca = f'<a rel="license" href="{LICENCA_URL}">Licença CC BY 4.0</a>'
+    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, aviso, autor, licenca) if x)}</p>'
+    # Compartilhar e buscar, Etapa 1 do plano de 09/12/2026. O botão de compartilhar usa o do aparelho e, sem ele, copia o endereço.
+    # O WhatsApp monta a mensagem pelo script, com o título e o endereço da página na língua em uso. Sem script, nada aparece.
+    compartilhar = ("" if caminho in ("404.html", "busca/", "aviso/") else
+                    '<aside class="compartilhar-pagina" aria-label="Compartilhar esta página">'
+                    '<a class="botao whatsapp-link" href="https://api.whatsapp.com/send" hidden>Enviar pelo WhatsApp</a>'
+                    '<button type="button" class="botao compartilhar-botao" hidden>Compartilhar esta página</button>'
+                    '<span class="compartilhar-status" role="status" aria-live="polite"></span></aside>')
+    indexar = "" if caminho in ("404.html", "busca/") else " data-pagefind-body"
     return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -701,6 +757,8 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
 <link rel="apple-touch-icon" href="{prefixo}apple-touch-icon.png">
 <link rel="stylesheet" href="{prefixo}assets/estilo.css?v={VERSAO_ASSETS}">
 <link rel="alternate" type="application/json" href="{prefixo}dados/atlas.json" title="Dados do Atlas">
+<link rel="alternate" type="application/rss+xml" href="{prefixo}casos/feed.xml" title="Casos comentados">
+<link rel="license" href="{LICENCA_URL}">
 {ld}
 </head>
 <body class="{'aberto' if interna else ''}{' desnudo' if minimo > 1 else ''}" data-camada="{camada}" data-minimo="{minimo}" data-superficie="{esc(sup)}">
@@ -716,19 +774,21 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     {menu_html(prefixo, caminho)}
     <a class="integral ciencia" href="{prefixo}tese/">Texto integral</a>
     <button type="button" class="tema" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
+    <a class="busca-link" href="{prefixo}busca/" aria-label="Buscar no site" title="Buscar no site"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12.6 12.6l4.6 4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
   </header>
   {faixa_aviso(prefixo, caminho)}
   <div class="legenda-desnudo" role="note"><p>{esc(legenda)}</p><label for="arq-tudo"><input type="checkbox" id="arq-tudo"> Mostrar toda a arquitetura</label></div>
-  <main id="conteudo-principal" tabindex="-1">
+  <main id="conteudo-principal" tabindex="-1"{indexar}>
 {corpo}
   </main>
+  {compartilhar}
   <footer class="rodape">
     <div class="ciencia rodape-citar" data-arq="como citar · referência pronta desta página na versão atual">
       <p class="rotulo-citar">{"Como citar a tese" if caminho.startswith("tese/") else "Como citar esta página"}</p>
       <p class="referencia citar-pagina">{REFERENCIA_TESE + " Disponível em " + esc(canonico) if caminho.startswith("tese/") else f'ANDRADE, Victor L. P. {esc(titulo.split(" · ")[0])}{"" if titulo.split(" · ")[0].rstrip()[-1:] in "?!." else "."} <i>Lex Plataformae</i>, versão {VERSAO}, {DATA_VERSAO}. Disponível em {esc(canonico)}'}</p>
     </div>
     <div class="ciencia rodape-estudo">
-      <p><a href="{prefixo}tese/{PDF_NOME}">Texto integral em PDF</a>. Todo texto entre aspas é transcrição literal, com a página indicada. Acréscimos posteriores aparecem marcados e datados. Pesquisa realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Código de Financiamento 001. Todos os direitos reservados até a definição da licença do projeto.</p>
+      <p><a href="{prefixo}tese/{PDF_NOME}">Texto integral em PDF</a>. Todo texto entre aspas é transcrição literal, com a página indicada. Acréscimos posteriores aparecem marcados e datados. Pesquisa realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Código de Financiamento 001. O texto do site está sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), e os trechos de terceiros, os textos de lei e as imagens de outras fontes seguem o regime próprio de cada um.</p>
     </div>
     {assinatura}
   </footer>
@@ -5952,6 +6012,8 @@ def main():
     gerar_derivados()
     gerar_autor()
     gerar_legislacao()
+    gerar_busca()
+    gerar_feed_casos()
     gerar_auxiliares()
     gerar_redirecionamentos()
     paginas = len(list(SAIDA.rglob("*.html")))
@@ -5967,6 +6029,19 @@ def main():
     # A versão hispânica sai do mesmo jeito, pela memória em traducao/es/, depois da inglesa. 07/12/2026.
     subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "es" / "gerar_es.py")], check=True)
     apontar_pdf_ao_repositorio()
+    indexar_busca()
+
+
+def indexar_busca():
+    """Índice da busca, pelo Pagefind, sobre as três línguas prontas. Sem Node no computador, a busca fica com o índice anterior."""
+    import subprocess, shutil as _sh
+    if not _sh.which("npx"):
+        print("Busca  npx não encontrado, índice não refeito")
+        return
+    # O índice sai inteiro de novo a cada geração, para não sobrar fragmento de página que mudou.
+    _sh.rmtree(SAIDA / "pagefind", ignore_errors=True)
+    r = subprocess.run(["npx", "-y", "pagefind@1.3.0", "--site", str(SAIDA)], capture_output=True, text=True)
+    print("Busca  " + (r.stdout.strip().splitlines() or ["sem saída"])[-1] if r.returncode == 0 else "Busca  falhou\n" + r.stderr[-2000:])
 
 
 def apontar_pdf_ao_repositorio():

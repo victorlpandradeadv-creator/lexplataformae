@@ -1856,3 +1856,17 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 /* Do fato ao pedido, 04/12/2026. A etiqueta de nome longo quebra em duas linhas no celular. Em bloco, ela entra na régua
    do atlas.js, que escolhe a quebra, e a caixa da etiqueta abraça o texto em vez de sobrar vazia à direita. */
 .fato-lista .termos-lista a { display: block; }
+
+/* Etapa 1 do plano de 09/12/2026. Compartilhar em todas as páginas, a busca no cabeçalho e a página da busca. */
+.whatsapp-link[hidden] { display: none !important; }
+.compartilhar-pagina { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 2.4rem 0 0.4rem; padding-top: 1.2rem; border-top: 1px solid var(--linha); }
+.compartilhar-pagina .compartilhar-status { font-family: var(--f-dado); font-size: 0.8rem; color: var(--tinta-2); }
+.compartilhar-pagina:not(:has(:is(a, button):not([hidden]))) { display: none; }
+.topo .busca-link { display: inline-grid; place-items: center; order: 97; border: 1px solid var(--linha); color: var(--tinta); border-radius: 999px; width: 2rem; height: 2rem; align-self: center; flex: none; text-decoration: none; }
+.topo .busca-link:hover { border-color: var(--rubrica); color: var(--rubrica); }
+.topo .busca-link:focus-visible { outline: 2px solid var(--rubrica); outline-offset: 2px; }
+@media (max-width: 900px) { .topo .busca-link { order: 2; } }
+@media print { .topo .busca-link, .compartilhar-pagina { display: none; } }
+.busca-caixa { margin: 1.6rem 0 3rem; --pagefind-ui-font: var(--f-texto, inherit); --pagefind-ui-primary: var(--rubrica); --pagefind-ui-text: var(--tinta); --pagefind-ui-background: var(--papel); --pagefind-ui-border: var(--linha); --pagefind-ui-tag: var(--papel-2, var(--papel)); --pagefind-ui-border-radius: 4px; }
+.busca-caixa .pagefind-ui__result-link { color: var(--tinta); }
+.busca-caixa mark { background: color-mix(in oklab, var(--rubrica) 22%, transparent); color: inherit; }
