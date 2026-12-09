@@ -694,11 +694,10 @@ body:has(#nivel-0:checked) .esconde-0, body:has(#nivel-1:checked) .esconde-1, bo
   .campo .expansao-nomeada > * { break-inside: avoid-column; margin-bottom: 0.75rem; }
 }
 
-/* Rodapé. O nome de quem assina fica do outro lado, em vez de um texto solto à esquerda. */
-@media (min-width: 900px) {
-  .rodape { grid-template-columns: minmax(0, 1fr) auto; column-gap: 3rem; align-items: start; }
-  .assinatura { grid-column: 2; grid-row: 1; }
-}
+/* Rodapé. Desde 09/12/2026 os links são muitos para uma coluna lateral, e tudo corre na largura da moldura, com os links por último. */
+.rodape { grid-template-columns: minmax(0, 1fr); }
+.rodape > * { grid-column: 1; }
+.rodape .assinatura { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--linha, rgba(0,0,0,.12)); }
 
 /* Doutrina. A prosa é do site, e a citação de impacto conserva a cor do texto. */
 .pilha { display: grid; gap: 2rem; min-width: 0; }
@@ -1168,6 +1167,7 @@ ul.problemas-lista { grid-template-columns: repeat(auto-fill, minmax(min(100%, 2
 .inicio-fecho > .convite { justify-items: center; max-width: none; }
 .inicio-fecho > .secao { text-align: left; }
 body:has(.pagina-inicio) .rodape { text-align: center; }
+body:has(.pagina-inicio) .rodape .assinatura { justify-content: center; }
 body:not(:has(#nivel-2:checked)) .rodape { display: block; }
 body:not(:has(#nivel-2:checked)) .rodape > * { justify-self: auto; }
 .portas .porta ul.partes-curtas > li > a { min-height: 4.4rem; display: flex; align-items: center; box-sizing: border-box; }
