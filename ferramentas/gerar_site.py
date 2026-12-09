@@ -372,6 +372,7 @@ MENU_SEGUNDA = [("Do fato ao pedido", "do-fato-ao-pedido/"), ("Situações", "ro
 
 
 LICENCA_URL = "https://creativecommons.org/licenses/by/4.0/"
+EMAIL_PROJETO = "contato@lexplataformae.com.br"
 
 
 def gerar_busca():
@@ -722,7 +723,9 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     aviso = f'<a href="{prefixo}aviso/">Aviso</a>' if AVISO and caminho not in ("aviso/", "404.html") else ""
     # A licença do conteúdo, CC BY 4.0, por decisão do autor de 09/12/2026. Fica à vista em todos os modos.
     licenca = f'<a rel="license" href="{LICENCA_URL}">Licença CC BY 4.0</a>'
-    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, aviso, autor, licenca) if x)}</p>'
+    # O canal com o projeto, para erros, críticas e manifestações, por ordem do autor de 09/12/2026.
+    contato = f'<a href="mailto:{EMAIL_PROJETO}">Contato</a>'
+    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, aviso, autor, licenca, contato) if x)}</p>'
     # Compartilhar e buscar, Etapa 1 do plano de 09/12/2026. O botão de compartilhar usa o do aparelho e, sem ele, copia o endereço.
     # O WhatsApp monta a mensagem pelo script, com o título e o endereço da página na língua em uso. Sem script, nada aparece.
     compartilhar = ("" if caminho in ("404.html", "busca/", "aviso/") else
