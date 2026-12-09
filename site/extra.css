@@ -2024,3 +2024,38 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 @media (max-width: 900px) { .topo .selo-jurisdicao { order: 2; } }
 @media (max-width: 560px) { .selo-jurisdicao .selo-longo { display: none; } .selo-jurisdicao .selo-curto { display: inline; } .selo-balao { position: fixed; left: 7vw; right: 7vw; top: 4rem; width: auto; } }
 @media print { .selo-jurisdicao { display: none; } }
+/* Etapa 5 do plano de 09/12/2026. Instrumentos para levar. */
+.levar-pagina .levar-acoes { margin-block: 2rem; }
+.form-organizador select, .form-organizador input[type="text"], .form-organizador textarea, .org-saida textarea { width: 100%; font: inherit; }
+.org-saida textarea { font-family: var(--mono, ui-monospace, monospace); font-size: 0.95rem; line-height: 1.5; }
+.org-guardar { border-top: 1px solid var(--linha, currentColor); padding-top: 1rem; margin-top: 1.25rem; }
+.org-titulo { font-family: "Newsreader", serif; font-size: var(--t-rotulo, 1.25rem); margin: 0 0 0.25rem; }
+.ficha-lista, .av-lista { list-style: none; padding: 0; margin: 0; }
+.ficha-item { display: grid; grid-template-columns: auto 1fr; gap: 0.75rem; align-items: start; padding: 0.75rem 0; border-bottom: 1px solid var(--linha, rgba(0,0,0,.15)); }
+.ficha-item input { width: 1.25rem; height: 1.25rem; margin-top: 0.3rem; accent-color: var(--rubrica); }
+.ficha-leitura, .av-leitura { font-weight: 600; border-left: 2px solid var(--rubrica); padding: 0.75rem 1rem; }
+.tabela-rolagem { overflow-x: auto; }
+.matriz-tabela { border-collapse: collapse; width: 100%; font-size: 1rem; }
+.matriz-tabela th, .matriz-tabela td { text-align: left; vertical-align: top; padding: 0.75rem; border-bottom: 1px solid var(--linha, rgba(0,0,0,.15)); }
+.matriz-tabela thead th { font-family: "Newsreader", serif; font-size: 1.1rem; }
+.matriz-tabela tbody th { font-weight: 600; min-width: 12rem; }
+.matriz-tabela p { margin: 0 0 0.5rem; }
+.av-item { padding: 1rem 0; border-bottom: 1px solid var(--linha, rgba(0,0,0,.15)); }
+.av-item h3 { font-family: "Newsreader", serif; font-size: var(--t-rotulo, 1.25rem); margin: 0 0 0.25rem; }
+.av-escolha { border: 0; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+.av-op { display: inline-flex; gap: 0.35rem; align-items: center; }
+.av-op input { accent-color: var(--rubrica); }
+.casos-aula { list-style: none; padding: 0; }
+.casos-aula > li { padding: 1rem 0; border-bottom: 1px solid var(--linha, rgba(0,0,0,.15)); }
+.casos-aula .org-titulo { font-family: "Newsreader", serif; font-size: var(--t-rotulo, 1.25rem); margin: 0 0 0.5rem; }
+@media (max-width: 640px) {
+  .matriz-tabela, .matriz-tabela tbody, .matriz-tabela tr, .matriz-tabela th, .matriz-tabela td { display: block; width: 100%; }
+  .matriz-tabela thead { position: absolute; left: -9999px; }
+  .matriz-tabela tbody th { min-width: 0; padding-bottom: 0.25rem; }
+  .matriz-tabela td { border-bottom: 0; padding-top: 0.25rem; }
+  .matriz-tabela tr { border-bottom: 1px solid var(--linha, rgba(0,0,0,.15)); }
+}
+@media print {
+  .form-organizador, .org-saida .acoes, .levar-acoes, .av-leitura { display: none !important; }
+  .ficha-item input { -webkit-print-color-adjust: exact; }
+}

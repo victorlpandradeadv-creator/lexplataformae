@@ -60,10 +60,13 @@ Achado para a Etapa 7. O caderno ganha uma entrada a cada acréscimo novo. Quand
 2. Objeções e limites, em texto ancorado na tese, com casos em que o regime não incide e casos em que a plataforma tem razão.
 3. Atlas navegável, gerado do `dados/atlas.json`.
 
-## Etapa 5 · Instrumentos para levar
+## Etapa 5 · Instrumentos para levar. No ar em 09/12/2026
+
+Feito. Índice em `para-levar/` e sete instrumentos, gerados por `ferramentas/gerar_para_levar.py`. Detalhes no CLAUDE.md, na entrada de 09/12/2026 da Etapa 5.
+
 
 1. Consumidor. Organizador do ocorrido e reclamação fundamentada adaptável, ligados ao formulário do mural.
-2. Quem opera o direito. Ficha de qualificação do OIC, matriz de provas, roteiro de incidência para o magistrado e matriz de investigação para o Ministério Público.
+2. Quem opera o direito. Ficha de qualificação do OIC, matriz de provas, guia de incidência para o magistrado (roteiro no plano original) e matriz de investigação para o Ministério Público.
 3. Pesquisador e professor. Referências em BibTeX e RIS, dados abertos e casos hipotéticos.
 4. Você constrói plataformas? Autoavaliação de governança, a partir de Quando a plataforma vai embora e ligada ao caminho da plataforma.
 

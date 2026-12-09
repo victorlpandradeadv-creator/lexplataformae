@@ -120,6 +120,10 @@ ARMADILHA = ('<p class="armadilha" aria-hidden="true"><label for="site_pessoal">
 def script_envio(api, voltar):
     """Envio pelo script, com a resposta na própria página. Sem script, o formulário vai ao serviço e volta com o resultado no endereço."""
     return ("<script>(function(){var f=document.querySelector('form.form-mural');if(!f)return;var s=f.querySelector('.form-status');"
+            # O que a pessoa organizou no Organizador do ocorrido (para-levar/organizador/) chega aqui pelo sessionStorage, só
+            # quando ela aperta Levar o relato ao mural, e é apagado logo depois. Etapa 5 do plano de 09/12/2026.
+            "try{var o=JSON.parse(sessionStorage.getItem('lexp-organizador')||'null');if(o&&f.dataset.rota==='/relato'){sessionStorage.removeItem('lexp-organizador');"
+            "Object.keys(o).forEach(function(k){var e=f.elements[k];if(e&&o[k]&&!e.value)e.value=o[k]})}}catch(x){}"
             "var q=new URLSearchParams(location.search);if(q.get('enviado')){mostrar(q.get('enviado'),(location.hash.match(/chave=([a-z0-9]+)/)||[])[1])}"
             "if(q.get('erro')){s.textContent='O envio não foi concluído. Confira os campos e tente de novo.'}"
             "function mostrar(id,chave){f.hidden=true;var ok=document.querySelector('.form-ok');ok.hidden=false;"

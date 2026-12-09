@@ -23,6 +23,7 @@ import simbolo
 import solidos
 import gerar_projeto
 import gerar_ciencia
+import gerar_para_levar
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
@@ -746,8 +747,10 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     # O projeto, o mural e a privacidade, Etapa 2 do plano de 09/12/2026.
     conte = "" if caminho.startswith("conte/") else f'<a href="{prefixo}conte/">Compartilhe sua experiência</a>'
     projeto = "" if caminho == "o-projeto/" else f'<a href="{prefixo}o-projeto/">O projeto</a>'
+    # Instrumentos para levar, Etapa 5 do plano de 09/12/2026.
+    levar = "" if caminho == "para-levar/" else f'<a href="{prefixo}para-levar/">Para levar</a>'
     privacidade = "" if caminho == "privacidade/" else f'<a href="{prefixo}privacidade/">Privacidade</a>'
-    assinatura = f'<p class="assinatura">{" ".join(x for x in (conte, reclamar, aviso, projeto, autor, licenca, privacidade, contato) if x)}</p>'
+    assinatura = f'<p class="assinatura">{" ".join(x for x in (conte, reclamar, levar, aviso, projeto, autor, licenca, privacidade, contato) if x)}</p>'
     # Compartilhar e buscar, Etapa 1 do plano de 09/12/2026. O botão de compartilhar usa o do aparelho e, sem ele, copia o endereço.
     # O WhatsApp monta a mensagem pelo script, com o título e o endereço da página na língua em uso. Sem script, nada aparece.
     compartilhar = ("" if caminho in ("404.html", "busca/", "aviso/") else
@@ -3150,6 +3153,7 @@ def gerar_inicio():
       <nav class="ext saidas" aria-label="Por onde entrar"><ul class="partes-curtas">
         <li><a href="regime/">O regime em uma página, para imprimir e mandar</a></li>
         <li><a href="do-fato-ao-pedido/">Do fato ao pedido, de cada caso às situações</a></li>
+        <li><a href="para-levar/">Instrumentos para levar, com ficha, matrizes e guias</a></li>
         <li><a href="roteiro/">Onze situações, com dever, prova e consequência</a></li>
         <li><a href="doutrina/">Doutrina, em quinze capítulos</a></li>
         <li><a href="legislacao/">Legislação citada, em texto integral</a></li>
@@ -3163,6 +3167,7 @@ def gerar_inicio():
       <nav class="ext saidas" aria-label="Por onde entrar na pesquisa"><ul class="partes-curtas">
         <li><a href="caderno/">Caderno de pesquisa</a></li>
         <li><a href="atlas/">Atlas dos conceitos</a></li>
+        <li><a href="para-levar/pesquisa/">Para pesquisar e ensinar</a></li>
         <li><a href="objecoes/">Objeções e limites</a></li>
         <li><a href="objeto-e-instrumentos/">Objeto e instrumentos</a></li>
         <li><a href="metodo/">Método</a></li>
@@ -5772,6 +5777,7 @@ def gerar_auxiliares():
     urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
     urls += gerar_projeto.urls(sys.modules[__name__])
     urls += gerar_ciencia.urls(sys.modules[__name__])
+    urls += gerar_para_levar.urls(sys.modules[__name__])
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -6151,6 +6157,7 @@ def main():
     gerar_projeto.gerar(sys.modules[__name__])
     # Etapa 4 do plano de 09/12/2026, Ciência em movimento. Caderno de pesquisa, objeções e limites e atlas.
     gerar_ciencia.gerar(sys.modules[__name__])
+    gerar_para_levar.gerar(sys.modules[__name__])
     gerar_siga()
     gerar_epigrafes()
     for c in D["conceitos"]:
