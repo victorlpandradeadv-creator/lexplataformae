@@ -243,6 +243,7 @@ As partes do site, dentro dessas camadas.
 
 ## Arquivos
 
+- `estrutura/plano-acao-2026-12-09.md` é o plano de ação vigente, em oito etapas, aprovado pelo autor em 09/12/2026, com o que cada etapa entrega e o que ficou de achado para as seguintes. A sessão que for tocar o site começa por ele. A Etapa 1 foi concluída em 09/12/2026.
 - `ferramentas/es/continuidade.py` põe cada seção da tese espanhola em texto corrido, com a chave e o original de cada segmento (`ler <seção> --pt`), e grava as correções de cada revisor em `traducao/es/saida/zz-continuidade-<revisor>.jsonl`, que vence a memória dos tradutores porque é lida por último. As instruções da leitura estão em `traducao/es/instrucoes-continuidade.md`. Feito em 08/12/2026.
 - `ferramentas/es/pdf_es.py` monta o PDF espanhol da tese a partir de `docs/es/tesis/`, pelo Chromium, no modo Ciência, e grava em `site/`. Rodar depois de `gerar_es.py` e rodar `gerar_es.py` de novo, para o PDF ir a `docs/es/tesis/`. Feito em 08/12/2026.
 - `estrutura/plano-ilustracoes-2026-12-04.md` é o plano vigente das ilustrações e dos esquemas, com o estado do acervo, o critério, os esquemas novos, os reusos e os deixados de fora, as cenas das gravuras que faltam, o pedido padrão, a integração, os lotes e os pontos que dependem do autor. A sessão que for produzir peça ou esquema começa por ele. Feito em 04/12/2026.
