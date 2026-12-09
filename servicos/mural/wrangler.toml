@@ -11,7 +11,7 @@ ADMIN_EMAIL = "contato@lexplataformae.com.br"
 [[d1_databases]]
 binding = "DB"
 database_name = "lexplataformae-mural"
-database_id = "PREENCHER_DEPOIS_DE_CRIAR"
+database_id = "c34eb578-0762-4c86-99c6-41a530329969"
 
 # Segredos, gravados com `npx wrangler secret put NOME`, nunca neste arquivo.
 # GITHUB_TOKEN  token de acesso fino do GitHub, só neste repositório, com Contents: Read and write.

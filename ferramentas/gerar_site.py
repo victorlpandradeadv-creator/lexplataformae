@@ -378,7 +378,7 @@ LICENCA_URL = "https://creativecommons.org/licenses/by/4.0/"
 EMAIL_PROJETO = "contato@lexplataformae.com.br"
 # Endereço do serviço do mural (servicos/mural/), no Cloudflare Workers. Vazio enquanto o serviço não está no ar,
 # e então os formulários dão lugar ao e-mail do projeto. Etapa 2 do plano de 09/12/2026.
-MURAL_API = os.environ.get("MURAL_API", "").rstrip("/")
+MURAL_API = os.environ.get("MURAL_API", "https://lexplataformae-mural.lexplataformae.workers.dev").rstrip("/")
 
 
 def gerar_busca():

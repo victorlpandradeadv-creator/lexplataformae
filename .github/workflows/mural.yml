@@ -1,6 +1,6 @@
 # Traz do serviço do mural os relatos e manifestações aprovados, refaz a página mural/ e publica.
 # Roda quando o serviço avisa (aprovação, retirada, desfecho) e uma vez por dia, por garantia. Etapa 2 do plano de 09/12/2026.
-# Precisa da variável MURAL_API no repositório (Settings, Secrets and variables, Actions, Variables).
+# O endereço do serviço fica fixo aqui e em MURAL_API, em gerar_site.py.
 name: Atualizar o mural
 
 on:
@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   mural:
-    if: vars.MURAL_API != ''
+
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -33,10 +33,10 @@ jobs:
       - name: Bibliotecas
         run: pip install -r requirements.txt
       - name: Relatos aprovados
-        run: curl -fsS "${{ vars.MURAL_API }}/publicados.json" -o dados/mural.json
+        run: curl -fsS "https://lexplataformae-mural.lexplataformae.workers.dev/publicados.json" -o dados/mural.json
       - name: Refazer o mural
         env:
-          MURAL_API: ${{ vars.MURAL_API }}
+          MURAL_API: https://lexplataformae-mural.lexplataformae.workers.dev
         run: python3 ferramentas/gerar_projeto.py mural
       - name: Gravar
         id: gravar
