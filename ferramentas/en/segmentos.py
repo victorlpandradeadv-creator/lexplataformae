@@ -44,6 +44,9 @@ def unidades(el):
     """Rende (lista de nós, eh_inteiro) para cada segmento sob el."""
     if not isinstance(el, Tag) or el.name in PULAR:
         return
+    # Texto de terceiro que fica na língua em que foi escrito, como os relatos do mural. 09/12/2026.
+    if el.get("translate") == "no":
+        return
     if not tem_bloco(el):
         if el.name in BLOCOS:
             yield el, None
@@ -79,7 +82,7 @@ def segmentos_da_pagina(sopa):
         if s.strip() and tem_texto(s):
             saida.append(("html", s.strip()))
     for el in sopa.find_all(True):
-        if el.name in PULAR:
+        if el.name in PULAR or el.find_parent(attrs={"translate": "no"}) or el.get("translate") == "no":
             continue
         for a in ATRIBUTOS:
             v = el.get(a)

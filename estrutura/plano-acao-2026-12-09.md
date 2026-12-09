@@ -8,7 +8,12 @@ Licença CC BY 4.0, compartilhar em todas as páginas, busca com Pagefind nas tr
 
 Achado para a Etapa 3. Na busca, o título de algumas páginas aparece duas vezes colado (Ser dona da obra não é desculpa para tudoSer dona da obra...), porque o Pagefind junta as variantes do título de cada modo. Resolver marcando o título certo com `data-pagefind-meta="title"`.
 
-## Etapa 2 · Os dois caminhos
+## Etapa 2 · Os dois caminhos. No ar em 09/12/2026, à espera do serviço do mural
+
+Feito. Páginas `o-projeto/`, `conte/` (Compartilhe sua experiência, nome escolhido pelo autor em 09/12/2026), `conte/meu/`, `mural/`, `manifestacao/` e `privacidade/`, nas três línguas, com links no rodapé. Serviço do mural em `servicos/mural/` (Cloudflare Worker com D1, escolha do autor de 09/12/2026), testado localmente, e a ação `.github/workflows/mural.yml`, que traz os aprovados e refaz o mural. Relato publicado sob CC BY 4.0 com aceite, por escolha do autor.
+
+Falta, com o autor. Pôr o serviço no ar na conta Cloudflare dele, pelos passos de `servicos/mural/README.md`, e preencher `MURAL_API`. Até lá, os formulários dão lugar ao e-mail do projeto. A inscrição por e-mail fica para depois, porque pede serviço de envio. O feed RSS dos casos já existe.
+
 
 **Página "O projeto".** Missão, compromisso editorial, como o projeto recebe críticas, como colaborar, como professores usam o material e condições de reuso. Dela partem os dois caminhos.
 

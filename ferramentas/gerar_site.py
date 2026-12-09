@@ -14,11 +14,14 @@ import re
 import shutil
 import unicodedata
 from pathlib import Path
+import os
+import sys
 
 import disposicao
 import esquemas
 import simbolo
 import solidos
+import gerar_projeto
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
@@ -373,6 +376,9 @@ MENU_SEGUNDA = [("Do fato ao pedido", "do-fato-ao-pedido/"), ("Situações", "ro
 
 LICENCA_URL = "https://creativecommons.org/licenses/by/4.0/"
 EMAIL_PROJETO = "contato@lexplataformae.com.br"
+# Endereço do serviço do mural (servicos/mural/), no Cloudflare Workers. Vazio enquanto o serviço não está no ar,
+# e então os formulários dão lugar ao e-mail do projeto. Etapa 2 do plano de 09/12/2026.
+MURAL_API = os.environ.get("MURAL_API", "").rstrip("/")
 
 
 def gerar_busca():
@@ -725,7 +731,11 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
     licenca = f'<a rel="license" href="{LICENCA_URL}">Licença CC BY 4.0</a>'
     # O canal com o projeto, para erros, críticas e manifestações, por ordem do autor de 09/12/2026.
     contato = f'<a href="mailto:{EMAIL_PROJETO}">Contato</a>'
-    assinatura = f'<p class="assinatura">{" ".join(x for x in (reclamar, aviso, autor, licenca, contato) if x)}</p>'
+    # O projeto, o mural e a privacidade, Etapa 2 do plano de 09/12/2026.
+    conte = "" if caminho.startswith("conte/") else f'<a href="{prefixo}conte/">Compartilhe sua experiência</a>'
+    projeto = "" if caminho == "o-projeto/" else f'<a href="{prefixo}o-projeto/">O projeto</a>'
+    privacidade = "" if caminho == "privacidade/" else f'<a href="{prefixo}privacidade/">Privacidade</a>'
+    assinatura = f'<p class="assinatura">{" ".join(x for x in (conte, reclamar, aviso, projeto, autor, licenca, privacidade, contato) if x)}</p>'
     # Compartilhar e buscar, Etapa 1 do plano de 09/12/2026. O botão de compartilhar usa o do aparelho e, sem ele, copia o endereço.
     # O WhatsApp monta a mensagem pelo script, com o título e o endereço da página na língua em uso. Sem script, nada aparece.
     compartilhar = ("" if caminho in ("404.html", "busca/", "aviso/") else
@@ -5624,6 +5634,7 @@ def gerar_auxiliares():
         + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/"] if SAIDA_RESP else []) + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
+    urls += gerar_projeto.urls(sys.modules[__name__])
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -5995,6 +6006,7 @@ def main():
     gerar_saida_responsavel()
     gerar_aviso()
     gerar_casos()
+    gerar_projeto.gerar(sys.modules[__name__])
     gerar_siga()
     gerar_epigrafes()
     for c in D["conceitos"]:

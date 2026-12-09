@@ -1,0 +1,65 @@
+# Traz do serviço do mural os relatos e manifestações aprovados, refaz a página mural/ e publica.
+# Roda quando o serviço avisa (aprovação, retirada, desfecho) e uma vez por dia, por garantia. Etapa 2 do plano de 09/12/2026.
+# Precisa da variável MURAL_API no repositório (Settings, Secrets and variables, Actions, Variables).
+name: Atualizar o mural
+
+on:
+  repository_dispatch:
+    types: [mural]
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  mural:
+    if: vars.MURAL_API != ''
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bibliotecas
+        run: pip install -r requirements.txt
+      - name: Relatos aprovados
+        run: curl -fsS "${{ vars.MURAL_API }}/publicados.json" -o dados/mural.json
+      - name: Refazer o mural
+        env:
+          MURAL_API: ${{ vars.MURAL_API }}
+        run: python3 ferramentas/gerar_projeto.py mural
+      - name: Gravar
+        id: gravar
+        run: |
+          git config user.name "lexplataformae-mural"
+          git config user.email "contato@lexplataformae.com.br"
+          git add dados/mural.json docs/mural
+          if git diff --cached --quiet; then echo "mudou=nao" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Mural atualizado pelo serviço"
+          git push
+          echo "mudou=sim" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.gravar.outputs.mudou == 'sim'
+        with:
+          node-version: 22
+      - name: Índice da busca
+        if: steps.gravar.outputs.mudou == 'sim'
+        run: npx -y pagefind@1.3.0 --site docs
+      - uses: actions/configure-pages@v5
+        if: steps.gravar.outputs.mudou == 'sim'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.gravar.outputs.mudou == 'sim'
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+        if: steps.gravar.outputs.mudou == 'sim'

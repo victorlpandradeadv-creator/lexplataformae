@@ -1870,3 +1870,32 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .busca-caixa { margin: 1.6rem 0 3rem; --pagefind-ui-font: var(--f-texto, inherit); --pagefind-ui-primary: var(--rubrica); --pagefind-ui-text: var(--tinta); --pagefind-ui-background: var(--papel); --pagefind-ui-border: var(--linha); --pagefind-ui-tag: var(--papel-2, var(--papel)); --pagefind-ui-border-radius: 4px; }
 .busca-caixa .pagefind-ui__result-link { color: var(--tinta); }
 .busca-caixa mark { background: color-mix(in oklab, var(--rubrica) 22%, transparent); color: inherit; }
+
+/* Etapa 2 do plano de 09/12/2026. O projeto, o mural, os formulários e a privacidade. */
+.lista-projeto { padding-left: 1.2rem; }
+.lista-projeto li { margin: .35rem 0; }
+.caminhos-projeto { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem; margin-top: 1.25rem; }
+.form-mural, .form-meu { display: grid; gap: .9rem; margin-top: 1rem; }
+.campo-form { display: grid; gap: .3rem; margin: 0; }
+.campo-form label, .escolha-form legend { font-weight: 600; }
+.campo-form .ajuda { font-size: .9rem; color: var(--tinta-2); }
+.campo-form input, .campo-form textarea, .campo-form select {
+  font: inherit; color: var(--tinta); background: var(--papel); border: 1px solid var(--linha); border-radius: var(--raio, 4px); padding: .55rem .7rem; width: 100%; box-sizing: border-box; }
+.campo-form input:focus, .campo-form textarea:focus, .campo-form select:focus { outline: 2px solid var(--rubrica); outline-offset: 1px; }
+.escolha-form { border: 1px solid var(--linha); border-radius: var(--raio, 4px); padding: .6rem 1rem .8rem; margin: 0; }
+.caixa-form { display: flex; gap: .6rem; align-items: flex-start; margin: .35rem 0; }
+.caixa-form input { margin-top: .3rem; flex: none; width: 1.1rem; height: 1.1rem; accent-color: var(--rubrica); }
+.armadilha { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-status { min-height: 1.4em; color: var(--rubrica); margin: 0; }
+.form-ok { border: 1px solid var(--rubrica); border-radius: var(--raio, 4px); padding: 1rem 1.2rem; margin-top: 1rem; }
+.link-secreto { word-break: break-all; }
+.mural-chamada { margin: 1rem 0 1.5rem; }
+.mural-lista { display: grid; gap: 1.25rem; }
+.relato { border: 1px solid var(--linha); border-radius: var(--raio, 4px); padding: 1rem 1.2rem; }
+.relato-meta { font-family: var(--f-dado); font-size: .85rem; color: var(--tinta-2); margin: 0 0 .6rem; }
+.relato-texto { white-space: pre-line; }
+.relato-campo .rotulo-dado { display: block; font-family: var(--f-dado); font-size: .8rem; color: var(--tinta-2); }
+.relato-resposta { border-left: 2px solid var(--rubrica); padding-left: 1rem; margin-top: 1rem; }
+.selo-oficial { color: var(--rubrica); font-weight: 600; }
+.relato-responder { margin: .8rem 0 0; font-size: .95rem; }
+.meu-texto { white-space: pre-line; }

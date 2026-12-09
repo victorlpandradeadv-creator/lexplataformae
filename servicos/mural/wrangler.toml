@@ -1,0 +1,18 @@
+# Serviço do mural do lexplataformae. Etapa 2 do plano de ação de 09/12/2026.
+name = "lexplataformae-mural"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+GITHUB_REPO = "victorlpandradeadv-creator/lexplataformae"
+ADMIN_EMAIL = "contato@lexplataformae.com.br"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lexplataformae-mural"
+database_id = "PREENCHER_DEPOIS_DE_CRIAR"
+
+# Segredos, gravados com `npx wrangler secret put NOME`, nunca neste arquivo.
+# GITHUB_TOKEN  token de acesso fino do GitHub, só neste repositório, com Contents: Read and write.
+# ADMIN_SENHA   senha da moderação, para quando o Cloudflare Access não estiver ligado.
