@@ -66,7 +66,7 @@ Feito. Índice em `para-levar/` e sete instrumentos, gerados por `ferramentas/ge
 
 
 1. Consumidor. Organizador do ocorrido e reclamação fundamentada adaptável, ligados ao formulário do mural.
-2. Quem opera o direito. Ficha de qualificação do OIC, matriz de provas, guia de incidência para o magistrado (roteiro no plano original) e matriz de investigação para o Ministério Público.
+2. Quem opera o direito. Ficha de qualificação do OIC, matriz de provas, guia de incidência para o julgador (roteiro para o magistrado no plano original) e matriz de investigação para o Ministério Público.
 3. Pesquisador e professor. Referências em BibTeX e RIS, dados abertos e casos hipotéticos.
 4. Você constrói plataformas? Autoavaliação de governança, a partir de Quando a plataforma vai embora e ligada ao caminho da plataforma.
 

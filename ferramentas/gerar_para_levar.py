@@ -23,7 +23,7 @@ INSTRUMENTOS = [
     ("organizador", "Organizador do ocorrido", "Põe em ordem o que aconteceu, o que guardar e o que pedir, e monta a reclamação para mandar à empresa ou ao Procon.", "consumidor"),
     ("ficha-oic", "Ficha de qualificação do OIC", "Os quatro elementos que precisam estar presentes juntos e os cinco limites que afastam o regime, para marcar caso a caso.", "direito"),
     ("matriz-de-provas", "Matriz de provas", "As onze situações lado a lado com o que precisa ser demonstrado e onde costuma estar a prova.", "direito"),
-    ("guia-magistrado", "Guia de incidência para o magistrado", "A sequência que torna o conflito decidível e, em cada situação, o fundamento e o que conferir antes de decidir.", "direito"),
+    ("guia-julgador", "Guia de incidência para o julgador", "A sequência que torna o conflito decidível e, em cada situação, o fundamento e o que conferir antes de decidir.", "direito"),
     ("matriz-mp", "Matriz de investigação para o Ministério Público", "O que indica um padrão, que registros pedir e o que uma representação útil leva, situação por situação.", "direito"),
     ("pesquisa", "Para pesquisar e ensinar", "A referência da tese e do site em BibTeX e RIS, os dados abertos e os casos para discutir em aula.", "pesquisa"),
     ("autoavaliacao", "Autoavaliação de governança", "Os deveres de quem governa uma plataforma, um a um, para conferir onde o serviço já atende e onde pode mudar.", "plataforma"),
@@ -88,7 +88,7 @@ def gerar_indice(g):
                               ("Como reclamar", f"{prefixo}como-reclamar/"), ("O projeto", f"{prefixo}o-projeto/")])
              + "</article>")
     _escrever(g, BASE_DIR, "Instrumentos para levar · fichas, matrizes e modelos sobre plataformas digitais · Lex Plataformae",
-              "Organizador do ocorrido, ficha de qualificação, matriz de provas, guias para juízes e para o Ministério Público, referências e autoavaliação.",
+              "Organizador do ocorrido, ficha de qualificação, matriz de provas, guias para julgadores e para o Ministério Público, referências e autoavaliação.",
               corpo, tipo="CollectionPage", irmas=False)
 
 
@@ -242,7 +242,7 @@ def gerar_ficha(g):
              + g.expansao(_cits(cits_a, "filtros subsequentes", n=1), prefixo)
              + f'<p>Fora da categoria, a proteção continua. A relação de consumo segue pelo CDC comum, e quem depende da plataforma sem ser consumidor tem o regime do Código Civil, explicado em <a href="{prefixo}alem-do-consumo/">Além do consumo</a>.</p></section>'
              + _acoes(g, f'<a class="botao" href="{prefixo}roteiro/">As onze situações</a>')
-             + g.saidas_html([("Matriz de provas", "../matriz-de-provas/"), ("Guia de incidência para o magistrado", "../guia-magistrado/"),
+             + g.saidas_html([("Matriz de provas", "../matriz-de-provas/"), ("Guia de incidência para o julgador", "../guia-julgador/"),
                               ("O que você comprou, afinal?", f"{prefixo}doutrina/")])
              + "</article>" + script)
     _escrever(g, BASE_DIR + "ficha-oic/", "Ficha de qualificação do OIC · elementos e limites do regime · Lex Plataformae",
@@ -297,10 +297,10 @@ def gerar_roteiro_magistrado(g):
                       f'<p class="rotulo-dado">{g.esc(g.CAMPOS_OPERAR["fundamento"])}</p>' + "".join(f"<p>{g.esc(x)}</p>" for x in o.get("fundamento", []))
                       + f'<p class="rotulo-dado">{g.esc(g.CAMPOS_OPERAR["cuidados"])}</p>' + "".join(f"<p>{g.esc(x)}</p>" for x in o.get("cuidados", []))
                       + "</li>")
-    corpo = ('<article class="folha levar-pagina guia-magistrado">'
-             + _cabeca(g, "Guia de incidência para o magistrado", "A sequência que torna o conflito decidível, e em cada situação o fundamento e o que conferir.", prefixo)
+    corpo = ('<article class="folha levar-pagina guia-julgador">'
+             + _cabeca(g, "Guia de incidência para o julgador", "A sequência que torna o conflito decidível, e em cada situação o fundamento e o que conferir.", prefixo)
              + '<section class="ext abertura-problema"><p>O guia segue a ordem em que o conflito se torna decidível. Parte do mecanismo de governança predominante e da fricção que ele produz, identifica a vulnerabilidade central, fixa o padrão de prova e aponta a consequência possível. '
-               'O quadro orienta a decisão, mas não a mecaniza.</p>' + g.expansao(seq, prefixo) + "</section>"
+               'O quadro orienta a decisão, mas não a mecaniza. Serve a quem julga no Judiciário e a quem decide nas instâncias administrativas, como o Procon.</p>' + g.expansao(seq, prefixo) + "</section>"
              + '<section class="ext"><h2 class="pergunta-secao" id="portao">O objeto entra no regime?</h2>'
                f'<p>A primeira pergunta é a qualificação, pelos quatro elementos cumulativos e pelos cinco limites da <a href="../ficha-oic/">ficha de qualificação do OIC</a>. '
                'Sem ela, os parâmetros seguintes perdem aderência.</p></section>'
@@ -309,7 +309,7 @@ def gerar_roteiro_magistrado(g):
              + g.saidas_html([("Matriz de provas", "../matriz-de-provas/"), ("Objeções e limites do regime", f"{prefixo}objecoes/"),
                               ("Situações", f"{prefixo}roteiro/")])
              + "</article>")
-    _escrever(g, BASE_DIR + "guia-magistrado/", "Guia de incidência para o magistrado · regime do OIC · Lex Plataformae",
+    _escrever(g, BASE_DIR + "guia-julgador/", "Guia de incidência para o julgador · regime do OIC · Lex Plataformae",
               "A sequência decisória do regime do OIC e, em cada uma das onze situações, o fundamento jurídico e os pressupostos a conferir.", corpo, camada="interna")
 
 
