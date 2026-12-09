@@ -1969,6 +1969,13 @@ AMPLIACOES = [
      "paginas": ["problemas/perfil-falso/", "problemas/servico-adulto/", "problemas/crianca/", "problemas/loja-virtual/",
                  "plataformas/administracao-de-confianca/", "plataformas/infraestrutura-e-intermediacao/", "doutrina/vulnerabilidade/",
                  "doutrina/prova/", "doutrina/remedios/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "siga/selo/"]},
+    {"id": "caso-wild-rift-partidas", "href": "casos/wild-rift-partidas/", "ancora": "", "data": "09/12/2026", "explica": "Caso comentado em 9 de dezembro de 2026.",
+     "leigo": "A vitória fácil depois de uma sequência ruim. Você ganhou, ou deixaram você ganhar?",
+     "nome": "Caso comentado, as partidas e as ofertas do Wild Rift",
+     "frase": "Uma denúncia tratada como hipótese, lida pelo pareamento opaco, pela publicidade enganosa por arquitetura e pela oferta que escolhe a hora.",
+     "paginas": ["problemas/promessa/", "problemas/pressa/", "problemas/prova/", "problemas/sorteio/", "doutrina/informacao/",
+                 "doutrina/auditabilidade/", "doutrina/prova/", "conceitos/antecipacao-hipercuratorial/", "conceitos/vulnerabilidade-semiotica/",
+                 "conceitos/auditabilidade-aberta/", "conceitos/teleologia-abusiva/", "conceitos/publicidade-enganosa-por-arquitetura/"]},
 ]
 
 

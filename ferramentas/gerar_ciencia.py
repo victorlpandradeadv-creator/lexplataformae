@@ -100,7 +100,11 @@ def gerar_caderno(g):
     prefixo = "../"
     rotulos = (("problema", "Problema de origem"), ("acrescimo", "O que entrou"), ("aberto", "O que segue aberto"))
     itens = []
+    vistas = {}
     for e in C["entradas"]:
+        # Duas entradas da mesma data, desde 09/12/2026. A primeira guarda o id da data, e as seguintes ganham -2, -3.
+        vistas[e["data"]] = vistas.get(e["data"], 0) + 1
+        ident = e["data"] if vistas[e["data"]] == 1 else f'{e["data"]}-{vistas[e["data"]]}'
         # A data da entrada é a própria marca de acréscimo, pela orientação de 24/11/2026. A defesa não é acréscimo.
         if e["data"] == DEFESA:
             quando = f'<time datetime="{e["data"]}">{data_longa(e["data"])}</time>'
@@ -112,8 +116,8 @@ def gerar_caderno(g):
             + "".join(f"<p>{g.esc(t)}</p>" for t in e[chave]["p"]) + g.expansao(e[chave]["c"], prefixo) + "</section>"
             for chave, rotulo in rotulos if e[chave]["p"])
         links = "".join(f'<li><a href="{prefixo}{h}">{g.esc(rotulo_destino(g, h))}</a></li>' for h in e["hrefs"])
-        itens.append(f'<li class="caderno-entrada" id="e-{e["data"]}"><p class="caderno-data">{quando}</p>'
-                     f'<h2 id="t-{e["data"]}">{g.esc(e["titulo"])}</h2>{partes}'
+        itens.append(f'<li class="caderno-entrada" id="e-{ident}"><p class="caderno-data">{quando}</p>'
+                     f'<h2 id="t-{ident}">{g.esc(e["titulo"])}</h2>{partes}'
                      f'<ul class="partes-curtas caderno-links" aria-label="Onde está">{links}</ul></li>')
     corpo = ('<article class="folha leitura caderno-pagina">'
              f'<p class="sobrelinha"><a href="{prefixo}metodo/">Método</a> · <a href="{prefixo}referencias/">Referências</a></p>'

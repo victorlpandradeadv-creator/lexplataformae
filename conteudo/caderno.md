@@ -103,6 +103,19 @@ A porta Confiei no que a plataforma me mostrou, dois problemas, o caminho Siga o
 aberto:
 O texto de 2026 não examina aplicativos de encontro, e a responsabilidade penal fica de fora, como ficou nele. A pesquisa do comentário não incluiu decisões judiciais, e a data de início da conferência no Brasil diverge entre a imprensa e a empresa.
 
+### 2026-12-09 | A partida que pode ter sido montada | casos/wild-rift-partidas/
+
+problema:
+Uma denúncia vinda de fora, feita por engenharia reversa e publicada em vídeo curto, diz que o pareamento e a oferta do Wild Rift seriam engrenagens do mesmo programa. O pareamento como camada opaca já estava no texto defendido.
+
+> A autonomia técnica, aqui, reside no deslocamento do procedimento decisório relevante para uma camada não transparente, responsável por definir o que conta como equilíbrio e por ajustar continuamente critérios de pareamento para preservar a estabilidade do ecossistema. (p. 94)
+
+acrescimo:
+O terceiro caso comentado, o primeiro a partir de uma denúncia que ninguém repetiu. A denúncia entra citada e ligada, sem reprodução do vídeo, e todo achado técnico fica como hipótese que precisa de teste.
+
+aberto:
+Nenhuma fonte independente repetiu a análise do código até 9 de dezembro de 2026. O teste que decide é a repetição sobre o aplicativo oficial, com versão e data registradas, e a página fica aberta a quem o fizer, inclusive ao autor do vídeo e à Riot Games.
+
 ### 2026-12-09 | Os dois caminhos | o-projeto/, mural/, manifestacao/
 
 problema:
