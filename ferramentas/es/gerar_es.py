@@ -1,8 +1,9 @@
 """Gera a versão hispânica do site em docs/es/, a partir das páginas portuguesas já geradas em docs/.
 
 Feita em 07/12/2026, por ordem do autor, a partir de ferramentas/en/gerar_en.py, com a mesma lógica.
-A versão hispânica é dedicada à Prof.ª Dr.ª Vanessa Corsetti Gonçalves Teixeira e ao Prof. Dr. Jorge
-David Barrientos-Parra, na página dedicatoria/, que só existe nela.
+A versão hispânica é dedicada à Prof.ª Dr.ª Vanessa Corsetti Gonçalves Teixeira, ao Prof. Dr. Jorge
+David Barrientos-Parra, à professora Natalia Miacci e à memória de José “Pepe” Mujica, na página
+dedicatoria/, que só existe nela.
 
 Uso
     python3 ferramentas/gerar_site.py     # gera docs/, chama gerar_en.py e este script no fim
@@ -543,7 +544,7 @@ footer.rodape p.jurisdicao { font-size: .875rem; line-height: 1.5; color: var(--
 def llms_es():
     """llms.txt da versão hispânica, com cada página pelo título e pela descrição traduzidos. 07/12/2026."""
     linhas = ["# Lex Plataformae (español)", "",
-              "> Versión en español de lexplataformae.com.br, que adapta la tesis doctoral de Victor L. P. Andrade, \"Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae\" (UNESP, Franca, 2026), sobre el régimen jurídico del Objeto Inmaterial de Consumo (OIC) en el derecho del consumidor brasileño. La tesis fue aprobada por unanimidad, con distinción y recomendación de publicación, según el acta de la defensa del 30 de marzo de 2026. Las citas literales aparecen en traducción libre, con el original en portugués al lado. El texto íntegro de la tesis es una traducción automática, revisada en cuanto a continuidad pero todavía no revisada por el autor. La versión en portugués es la auténtica. Esta versión está dedicada a la Prof.ª Dra. Vanessa Corsetti Gonçalves Teixeira y al Prof. Dr. Jorge David Barrientos-Parra.", "",
+              "> Versión en español de lexplataformae.com.br, que adapta la tesis doctoral de Victor L. P. Andrade, \"Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae\" (UNESP, Franca, 2026), sobre el régimen jurídico del Objeto Inmaterial de Consumo (OIC) en el derecho del consumidor brasileño. La tesis fue aprobada por unanimidad, con distinción y recomendación de publicación, según el acta de la defensa del 30 de marzo de 2026. Las citas literales aparecen en traducción libre, con el original en portugués al lado. El texto íntegro de la tesis es una traducción automática, revisada en cuanto a continuidad pero todavía no revisada por el autor. La versión en portugués es la auténtica. Esta versión está dedicada a la Prof.ª Dra. Vanessa Corsetti Gonçalves Teixeira, al Prof. Dr. Jorge David Barrientos-Parra, a la profesora Natalia Miacci y a la memoria de José “Pepe” Mujica.", "",
               f"- [Versión en portugués]({BASE}/llms.txt)", f"- [English version]({BASE}/en/llms.txt)", f"- [PDF de la tesis, original en portugués]({BASE}/tese/andrade-2026-tese-oic-lex-plataformae.pdf)", "", "## Páginas", ""]
     if PDF_ES.exists():
         linhas.insert(7, f"- [PDF de la tesis, traducción al español]({BASE}/es/tesis/{PDF_ES.name})")
@@ -585,6 +586,9 @@ DEDICATORIA = [
     "Esta versión en español está dedicada, en agradecimiento, a la profesora <b>Dra. Vanessa Corsetti Gonçalves Teixeira</b> "
     "y al profesor <b>Dr. Jorge David Barrientos-Parra</b>, por el lugar que ocuparon en mi formación y porque en ellos mi "
     "genealogía intelectual encuentra sus lazos más especiales con el pensamiento hispanoamericano.",
+    "Está dedicada también a la profesora <b>Natalia Miacci</b>, que me enseñó la lengua en la que hoy llega esta obra.",
+    "Y a la memoria de <b>José “Pepe” Mujica</b>, que advirtió que el mundo se iría dividiendo entre los irrelevantes y los "
+    "dueños del conocimiento, y que la respuesta está en la cultura, el conocimiento y el ejemplo. Esta obra es mi parte en esa pelea.",
     "Con ellos, la dedico a todos los latinoamericanos usuarios de tecnología y, en especial, a todos los gamers, nerds, geeks, "
     "otakus y entusiastas de toda clase de entretenimiento digital, de un extremo a otro de nuestra América. A quienes "
     "aprendieron que lo que se pierde no es solo un ítem, un acceso o una cuenta, sino también tiempo, atención, historia "
@@ -597,7 +601,7 @@ DEDICATORIA = [
     "ocurre, aun dentro de las pantallas, no pide indulgencia. Pide consecuencias.",
 ]
 DEDICATORIA_DATA = "7 de diciembre de 2026."
-DEDICATORIA_DESC = "Dedicatoria de la versión en español a la profesora Dra. Vanessa Corsetti Gonçalves Teixeira y al profesor Dr. Jorge David Barrientos-Parra."
+DEDICATORIA_DESC = "Dedicatoria de la versión en español a la profesora Dra. Vanessa Corsetti Gonçalves Teixeira, al profesor Dr. Jorge David Barrientos-Parra, a la profesora Natalia Miacci y a la memoria de José “Pepe” Mujica."
 
 
 def pagina_dedicatoria():
