@@ -2007,3 +2007,20 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
   .atlas-rotulo-movel { display: block; font-family: var(--f-dado); font-size: 0.75rem; color: var(--tinta-2); }
   .atlas-tabela td.atlas-vazio { display: none; }
 }
+
+/* Aviso de origem das versões inglesa e hispânica (selo_jurisdicao). 09/12/2026. */
+.topo .selo-jurisdicao { order: 98; position: relative; align-self: center; margin-left: auto; }
+.topo .selo-jurisdicao ~ .idioma { margin-left: 0; }
+.selo-jurisdicao summary { list-style: none; cursor: pointer; font-size: 0.75rem; font-weight: 500; letter-spacing: .02em; white-space: nowrap; padding: .2rem .5rem; border-radius: 2px; color: var(--rubrica); border: 1px solid color-mix(in oklab, var(--rubrica) 45%, transparent); }
+.selo-jurisdicao summary::-webkit-details-marker { display: none; }
+.selo-jurisdicao summary::before { content: ""; display: inline-block; width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; margin-right: .4rem; vertical-align: .05rem; }
+.selo-jurisdicao[open] summary, .selo-jurisdicao summary:hover { background: color-mix(in oklab, var(--rubrica) 10%, transparent); }
+.selo-jurisdicao .selo-curto { display: none; }
+.selo-balao { position: absolute; right: 0; top: calc(100% + .5rem); z-index: 60; width: min(22rem, 86vw); padding: .9rem 1rem; background: var(--papel, #fff); color: var(--texto, inherit); border: 1px solid var(--rubrica); box-shadow: 0 8px 24px rgba(0,0,0,.14); font-size: .9375rem; line-height: 1.45; text-align: left; }
+.selo-balao p { margin: 0 0 .55rem; }
+.selo-balao p:last-child { margin-bottom: 0; }
+.selo-balao .selo-titulo { font-family: "Newsreader", serif; font-size: 1.125rem; font-weight: 600; }
+.linha-jurisdicao { font-size: 0.75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--rubrica); margin: 0 0 .5rem; }
+@media (max-width: 900px) { .topo .selo-jurisdicao { order: 2; } }
+@media (max-width: 560px) { .selo-jurisdicao .selo-longo { display: none; } .selo-jurisdicao .selo-curto { display: inline; } .selo-balao { position: fixed; left: 7vw; right: 7vw; top: 4rem; width: auto; } }
+@media print { .selo-jurisdicao { display: none; } }

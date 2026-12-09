@@ -6189,8 +6189,72 @@ def main():
     # A versão hispânica sai do mesmo jeito, pela memória em traducao/es/, depois da inglesa. 07/12/2026.
     subprocess.run([_sys.executable, str(RAIZ / "ferramentas" / "es" / "gerar_es.py")], check=True)
     apontar_pdf_ao_repositorio()
+    selo_jurisdicao()
     marcar_titulos_busca()
     indexar_busca()
+
+
+# Aviso de origem das versões traduzidas. 09/12/2026, por ordem do autor. O site é brasileiro, feito sob a lei brasileira
+# e sobre ela, e a tradução não pode ser lida fora desse contexto. Duas peças, nas versões inglesa e hispânica.
+# O selo fica fixo no cabeçalho, ao lado das línguas, e abre o aviso inteiro sem script (details). A linha acima do
+# título acompanha cada página, para quem chega direto pelo link ou recorta o conteúdo. Entra no fim, sobre as páginas
+# prontas, pela mesma razão de apontar_pdf_ao_repositorio.
+SELO_JURISDICAO = {
+    "en": {
+        "selo": "Brazilian law", "curto": "BR",
+        "titulo": "A Brazilian website",
+        "texto": ("This is a Brazilian website. Its content was produced in Brazil, under and about Brazilian law. "
+                  "This version is a translation, and the Portuguese original prevails. "
+                  "Nothing here is legal advice for any other jurisdiction."),
+        "original": "Read the Portuguese original",
+        "linha": "Brazilian legal scholarship · Original in Portuguese",
+    },
+    "es": {
+        "selo": "Derecho brasileño", "curto": "BR",
+        "titulo": "Un sitio web brasileño",
+        "texto": ("Este es un sitio web brasileño. Su contenido fue producido en Brasil, bajo y sobre el derecho brasileño. "
+                  "Esta versión es una traducción, y prevalece el original en portugués. "
+                  "Nada aquí constituye asesoramiento jurídico para otras jurisdicciones."),
+        "original": "Leer el original en portugués",
+        "linha": "Doctrina jurídica brasileña · Original en portugués",
+    },
+}
+
+
+def selo_jurisdicao():
+    from bs4 import BeautifulSoup
+    import html as _h
+    n = 0
+    for lingua, t in SELO_JURISDICAO.items():
+        for arq in (SAIDA / lingua).rglob("*.html"):
+            s = arq.read_text(encoding="utf-8")
+            if "selo-jurisdicao" in s or "<header class=\"topo\"" not in s:
+                continue
+            sopa = BeautifulSoup(s, "lxml")
+            topo = sopa.select_one("header.topo")
+            pt = topo.select_one('a.idioma[hreflang="pt-BR"]')
+            original = pt["href"] if pt else BASE + "/"
+            selo = BeautifulSoup(
+                f'<details class="selo-jurisdicao"><summary title="{_h.escape(t["titulo"])}">'
+                f'<span class="selo-longo">{t["selo"]}</span><span aria-hidden="true" class="selo-curto">{t["curto"]}</span></summary>'
+                f'<div class="selo-balao" role="note"><p class="selo-titulo">{t["titulo"]}</p><p>{_h.escape(t["texto"])}</p>'
+                f'<p><a href="{_h.escape(original)}" hreflang="pt-BR" lang="pt-BR">{t["original"]}</a></p></div></details>',
+                "html.parser")
+            primeiro = topo.select_one("a.idioma")
+            if primeiro:
+                primeiro.insert_before(selo)
+            else:
+                topo.append(selo)
+            h1 = sopa.select_one("main h1")
+            if h1:
+                linha = sopa.new_tag("p")
+                linha["class"] = ["linha-jurisdicao"]
+                linha["data-pagefind-ignore"] = ""
+                linha.string = t["linha"]
+                h1.insert_before(linha)
+            arq.write_text(str(sopa), encoding="utf-8")
+            n += 1
+    print(f"Aviso de origem  {n} páginas traduzidas")
 
 
 def marcar_titulos_busca():

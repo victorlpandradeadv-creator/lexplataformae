@@ -494,7 +494,7 @@ DEDICATION = [
     "the most important human bonds are formed today.",
     "To those who understand that the digital citizen is the same person the law has always recognized in the citizen. The same "
     "dignity. The same human person. The same vulnerabilities. The same right not to be treated as an object of manipulation.",
-    "And, finally, to those who understand that losing one's digital assets can hurt like losing any good of affective or "
+    "And, finally, to those who understand that losing one's digital assets can hurt like losing any good of personal or "
     "economic worth, because the digital does not happen outside life. It is life in a mediated mode. That is why what happens, "
     "even behind the screens, does not ask for indulgence. It asks for consequences.",
 ]
