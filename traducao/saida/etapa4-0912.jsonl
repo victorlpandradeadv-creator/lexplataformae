@@ -1,0 +1,357 @@
+{"k": "a871c5c696d47695", "en": "Atlas of concepts · the three readings and where each concept operates · Lex Plataformae"}
+{"k": "d7fe9cd15ec59f93", "en": "<1>Vocabulary</1> · <2>Object and instruments</2>"}
+{"k": "1ede5282b472deed", "en": "Atlas of concepts"}
+{"k": "b58790416516a741", "en": "Each concept, its place in the three readings of the full text and the way to where it operates on the site."}
+{"k": "af77fbf5f50e63d6", "en": "The concepts are independent and work together under the IOC. The three readings are orders of the text, not a hierarchy among them."}
+{"k": "e060b2321fbd16df", "en": "The whole atlas comes from the site's data file, the same one machines read, and each definition points to the page it comes from."}
+{"k": "e484e25e62fda7e8", "en": "Naming is not poeticizing. Naming is shifting power from a regime of self-evidence to a regime of contestability.<1>p. 792</1>"}
+{"k": "58a66ecd1a4d631a", "en": "<1>The atlas data, in JSON</1>"}
+{"k": "9c4eb8c411caba94", "en": "The three readings side by side"}
+{"k": "dae68cdcf1fc73c0", "en": "Each row is a concept, and each column is one of the three orders in which the full text goes through the concepts. The number gives the concept's position in the reading."}
+{"k": "ebe147e9dd9ced46", "en": "<1>Sort by reading</1>"}
+{"k": "d7531b040c4e06c3", "en": "The consumer's path"}
+{"k": "3ac10c5f646d5591", "en": "The judge's path"}
+{"k": "18b205c1f0d799e0", "en": "Atlas order"}
+{"k": "5eaf23569102c4db", "en": "Concept"}
+{"k": "0fd6d513d0571c14", "en": "<1>The consumer's path</1><2>5.1, <3>p. 394-395</3></2>"}
+{"k": "cfc89822e1db15e2", "en": "<1>The judge's path</1><2>7.1.1, <3>p. 716-717</3></2>"}
+{"k": "c2fe407c428b3ef7", "en": "<1>The regime's path</1><2>Conclusion, <3>p. 800</3></2>"}
+{"k": "726b9217b007f9fa", "en": "<1>Immaterial Object of Consumption (IOC)</1>"}
+{"k": "17bea6d5f5d21c0c", "en": "<1>The consumer's path</1><2>2</2> describes the object"}
+{"k": "e2779c5e4eac8320", "en": "<1>The judge's path</1><2>1</2> qualification of the object and of the regime of enjoyment"}
+{"k": "336bcf60042fc6b3", "en": "<1>The regime's path</1><2>1</2> qualifies the immaterial product"}
+{"k": "47d48eddb941b213", "en": "<1>Governed enjoyment bundle</1>"}
+{"k": "31c4a53a7187328b", "en": "<1>The consumer's path</1><2>2</2> describes the object <3>paired with Immaterial Object of Consumption (IOC)</3>"}
+{"k": "6eb6b9d7fbd1a9d7", "en": "<1>The judge's path</1><2>1</2> qualification of the object and of the regime of enjoyment <3>paired with Immaterial Object of Consumption (IOC)</3>"}
+{"k": "4dd402a6d6ae96de", "en": "<1>The regime's path</1><2>1</2> qualifies the immaterial product <3>paired with Immaterial Object of Consumption (IOC)</3>"}
+{"k": "a5fe64eed072868b", "en": "<1>Hypercuratorial anticipation</1>"}
+{"k": "8709674894437673", "en": "<1>outside this reading</1>"}
+{"k": "83255dc92eff7ffa", "en": "<1>The regime's path</1><2>3</2> reads the governed expectation"}
+{"k": "8b2ad591ece636bd", "en": "<1>Open auditability</1>"}
+{"k": "6b253823b2e1c13e", "en": "<1>The consumer's path</1><2>5</2> operational criterion of verification and restoration"}
+{"k": "f1bbed67560e3365", "en": "<1>The judge's path</1><2>5</2> criterion of verification, containment and attribution"}
+{"k": "05b99c1c478397ae", "en": "<1>The regime's path</1><2>5</2> controls the changes"}
+{"k": "9da8ac30df54ceed", "en": "<1>Functional value equivalence</1>"}
+{"k": "b84a88a12fe1afc6", "en": "<1>The consumer's path</1><2>6</2> operational criterion of verification and restoration"}
+{"k": "1757b9ef404d69c2", "en": "<1>The judge's path</1><2>6</2> criterion of verification, containment and attribution"}
+{"k": "bcda4067d55ea5ad", "en": "<1>The regime's path</1><2>6</2> controls the changes"}
+{"k": "4a710755bc471a36", "en": "<1>Unlawful act of architecture</1>"}
+{"k": "a429051c7665ae77", "en": "<1>The consumer's path</1><2>3</2> describes the unlawful act <3>paired with Abusive teleology</3>"}
+{"k": "5a582e23c92dc32d", "en": "<1>The judge's path</1><2>7</2> criterion of verification, containment and attribution <3>paired with Abusive teleology</3>"}
+{"k": "16c55f1b1f250b25", "en": "<1>The regime's path</1><2>4</2> can identify the unlawful act <3>paired with Abusive teleology</3>"}
+{"k": "26d8f705a19d7073", "en": "<1><2>The law of the platform</2><3>Lex Plataformae</3></1>"}
+{"k": "4dcdd5956500e915", "en": "<1>Abusive teleology</1>"}
+{"k": "fd8ad6bbf4d5618b", "en": "<1>The consumer's path</1><2>3</2> describes the unlawful act"}
+{"k": "829d0cc95527118d", "en": "<1>The judge's path</1><2>7</2> criterion of verification, containment and attribution"}
+{"k": "e7b230fb3846eb00", "en": "<1>The regime's path</1><2>4</2> can identify the unlawful act"}
+{"k": "82abbb0630bb95e7", "en": "<1>Semiotic vulnerability</1>"}
+{"k": "28405adde0d837b9", "en": "<1>The consumer's path</1><2>1</2> describes the condition"}
+{"k": "3cfb923b644e01cd", "en": "<1>The judge's path</1><2>2</2> governance of meaning and of the intelligibility of the bond"}
+{"k": "208c1e2c646dd5b4", "en": "<1>The regime's path</1><2>2</2> locates the relevant asymmetry"}
+{"k": "c7dd9875130e09a9", "en": "<1>Social function of intellectual property</1>"}
+{"k": "7af8aabf5e196986", "en": "<1>The judge's path</1><2>9</2> operational closure. Limit on private exclusivity"}
+{"k": "83ab5b7f0652014e", "en": "<1>The regime's path</1><2>7</2> contains exclusivity"}
+{"k": "8b77ba603a9682cf", "en": "<1>Functional restoration and regime correction</1>"}
+{"k": "e2477b20f7ea7d02", "en": "<1>The judge's path</1><2>10</2> operational closure. Adequate form of response to the conflict"}
+{"k": "71955b674e98d49c", "en": "<1>The regime's path</1><2>8</2> reorganizes the remedies"}
+{"k": "7ea436fddf5e9bc4", "en": "<1>Personal integrity</1>"}
+{"k": "3a2a012b2fbce78e", "en": "<1>The consumer's path</1><2>4</2> describes the protected legal interests"}
+{"k": "d2f0e3c366aee9aa", "en": "<1>Duty to inform</1>"}
+{"k": "36b9fd5e83c61804", "en": "<1>The judge's path</1><2>3</2> organization of expectation, choice and challenge"}
+{"k": "2a480ae1de71abc8", "en": "<1>Advertising and offer</1>"}
+{"k": "eb2c5a96aaeec38d", "en": "<1>The judge's path</1><2>4</2> organization of expectation, choice and challenge"}
+{"k": "5e7cebd8191a15eb", "en": "<1>Evidence and burden</1>"}
+{"k": "455a960f0578ca90", "en": "<1>The judge's path</1><2>8</2> criterion of verification, containment and attribution"}
+{"k": "96e0623da587bec8", "en": "The consumer's path, sets out the concepts from the position of the person who consumes"}
+{"k": "9ffd7fe197ebb7ad", "en": "The judge's path, decides step by step. Each parameter prepares the next"}
+{"k": "ac8a60ed4e31b447", "en": "The statements should not be read as a horizontal inventory of concepts. Their function is to organize a staged decision sequence, in which each parameter prepares the application of the next and limits the field of interpretive variation of the subsequent step.<1>p. 716-717</1>"}
+{"k": "c6b69bb12bd07006", "en": "The regime's path, sums up the whole regime in one sentence, concept by concept"}
+{"k": "b36b5fc63b79ef94", "en": "The regime sets out to coherently articulate the qualification of the immaterial product by the Immaterial Object of Consumption, the location of the relevant asymmetry by semiotic vulnerability, the reading of governed expectation by hypercuratorial anticipation, the identification of the unlawful act by abusive teleology, the control of changes by open auditability and functional value equivalence, the containment of exclusivity by the social function of property and of intellectual property, and the reorganization of remedies around functional restoration and regime correction.<1>p. 800</1>"}
+{"k": "648bad5b3add886f", "en": "Each concept and where it operates"}
+{"k": "51e5db4ba879efd7", "en": "one of the nine"}
+{"k": "2953d43ca21d1e14", "en": "<1>Immaterial Object of Consumption (IOC)</1>"}
+{"k": "ea8a0e38e7cbf3cc", "en": "<1>Paired</1> legally organizes the <2>Governed enjoyment bundle</2>"}
+{"k": "3dccede6c3b7cb26", "en": "Where it operates on the site"}
+{"k": "bdf0f9f1f7633b39", "en": "<1>Situation a, When what was bought depends on the environment the platform administers</1>"}
+{"k": "3ea6e1ab045f438a", "en": "<1>Doctrine, The Immaterial Object of Consumption</1>"}
+{"k": "92179a2299f9dd37", "en": "<1>Your rights, What you bought is a product, even with nothing in your hands</1>"}
+{"k": "18067921569be7c2", "en": "<1>Path, What did you buy, after all?</1>"}
+{"k": "81f7cc1b0feeee12", "en": "<1>Where it lives in the full text</1> 5.1.2 and subsections, 6.2.3, 7.1.1.1."}
+{"k": "c809b1fdd55166cf", "en": "<1>Governed enjoyment bundle</1>"}
+{"k": "27e8d3ea0c8147d8", "en": "<1>Paired</1> legally organizes the <2>Immaterial Object of Consumption (IOC)</2>"}
+{"k": "ff26585c1cc79fd0", "en": "From this operator, the object can be described as a bundle of functionalities and significations administered over the course of the relationship, coupled to permissions and limits of use, to regimes of visibility and ordering, to metrics and signs of recognition, and to mechanisms of curation and enforcement executed by design.<1>p. 426</1>"}
+{"k": "8b77c39c1178caad", "en": "<1>Your rights, If it changes, it must keep the value it had</1>"}
+{"k": "b9c302e7b84548cb", "en": "<1>Where it lives in the full text</1> Abstract and keywords, 5.1.2, 5.1.2.3<2>p. 428-434</2>, 5.1.2.4, 7.1.1.1<3>p. 717</3>."}
+{"k": "f591fcd8116f3f78", "en": "<1>Hypercuratorial anticipation</1>"}
+{"k": "fa49df665f8fac1e", "en": "Hypercuratorial anticipation designates an economic-semiological technique by which the platform produces a consumable future through continuous curation, defining what will come, what will disappear, what will return and what will be elevated to the status of \"event\".<1>p. 313</1>"}
+{"k": "535b5fa2989d4087", "en": "<1>Situation d, When the shop window promised more than was delivered</1>"}
+{"k": "34fc0a93aa62fd4e", "en": "<1>Doctrine, Information, advertising and anticipation</1>"}
+{"k": "8882c9519126ed88", "en": "<1>Your rights, What was promised has to be delivered</1>"}
+{"k": "5178f35b5e0f68b4", "en": "<1>Path, Why is this skin worth so much?</1>"}
+{"k": "b24e00b28d7a1de0", "en": "<1>Where it lives in the full text</1> 4.1.4, where it originates. Then 6.2.5, 7.1.1.4 (p. 725, within the parameter on offer and advertising) and 7.2.7.1."}
+{"k": "00e76412d1e7ef0d", "en": "<1>Open auditability</1>"}
+{"k": "c5913117f6d91197", "en": "Open auditability means the existence of minimum conditions of verifiability regarding relevant aspects of supply, so that protection bodies, the Judiciary, experts and, to a certain extent, consumers themselves can reconstruct the relationship between promise, alteration, sanction, functional impact and the justification presented by the supplier.<1>p. 727</1>"}
+{"k": "c5ae90d9a400b933", "en": "<1>Situation e, When the platform changed the rules and left no trail</1>"}
+{"k": "d922da6c1163b9df", "en": "<1>Doctrine, Open auditability</1>"}
+{"k": "6df881b538a99386", "en": "<1>Your rights, A relevant change has to leave a trail</1>"}
+{"k": "7933e4edf964c878", "en": "<1>Path, What if your skin changes tomorrow?</1>"}
+{"k": "47d5930b55795fd4", "en": "<1>Where it lives in the full text</1> 5.1.5, 6.3.1, 6.3.3, 7.1.1.5, 7.2.5."}
+{"k": "c539f20b64098b83", "en": "<1>Functional value equivalence</1>"}
+{"k": "4325509087754ec7", "en": "What matters is the substantial preservation of the role played by the object in the acquired experience, considering its concrete utility in the ecosystem, its relational insertion in the environment of use and, when legally relevant, its identity or symbolic density.<1>p. 729</1>"}
+{"k": "f93ca407d035f2a2", "en": "<1>Situation f, When the update took away the value of what was bought</1>"}
+{"k": "ccabba9708e83300", "en": "<1>Doctrine, Functional value equivalence</1>"}
+{"k": "cb6196f3f755b0b9", "en": "<1>Where it lives in the full text</1> 5.1.5, 6.3.2, 7.1.1.6."}
+{"k": "96c92749b0ca9875", "en": "<1>Unlawful act of architecture</1>"}
+{"k": "3d1550356e813482", "en": "<1>Paired</1> as a category of <2>Abusive teleology</2>"}
+{"k": "37bd4d41d62d1dc0", "en": "<1>Situation h, When loss is routine in the design, not an accident</1>"}
+{"k": "04c53d7b8f63604c", "en": "<1>Doctrine, Abusive teleology and the unlawful act of architecture</1>"}
+{"k": "44a9ceb3988dd738", "en": "<1>Your rights, When loss is the rule, the problem is the design</1>"}
+{"k": "b771a8d5062d1267", "en": "<1>Path, What if the loss is part of the plan?</1>"}
+{"k": "81fe21053c93ca4b", "en": "<1>Where it lives in the full text</1> 5.1.3, 6.4, 6.4.1, 7.1.1.7, 7.1.2<2>p. 746-747</2>, Conclusion<3>p. 794</3>."}
+{"k": "b963e4f34bd9a03e", "en": "<1><2>The law of the platform</2><3>Lex Plataformae</3></1>"}
+{"k": "c7ade9a32928fdfa", "en": "The expression Lex Plataformae therefore seeks to name not a set of predisposed clauses, but a private ordering that is technically executable, economically oriented and semiotically naturalized.<1>p. 27</1>"}
+{"k": "4070958f24024d05", "en": "<1>Doctrine, The law of the platform</1>"}
+{"k": "9935ccc0715174bc", "en": "<1>Your rights, Punishment needs a reason and a chance to defend yourself</1>"}
+{"k": "ad3083156de1397c", "en": "<1>Path, Who is in charge after the purchase?</1>"}
+{"k": "3ec6ad124bd9847f", "en": "<1>Where it lives in the full text</1> Introduction<2>p. 27-28</2>, 4.2.4, 4.2.5, 5.2.4, 6.1.2."}
+{"k": "1173ccca80d90daa", "en": "<1>Abusive teleology</1>"}
+{"k": "936f5ac4bf38e313", "en": "<1>Paired</1> as a category of <2>Unlawful act of architecture</2>"}
+{"k": "7d976003faeaf239", "en": "Abusive teleology thus describes a situation in which the practical purpose of the supply arrangement departs from legally tolerable limits and comes to orient the environment toward structural exploitation of vulnerability, toward relevant obscuring of enjoyment or toward recurrent conversion of mutability into a technology of capture.<1>p. 732</1>"}
+{"k": "5f4dd88a3ee70329", "en": "<1>Where it lives in the full text</1> 3.2.5, 5.1.3, 6.4, 6.4.1, 7.1.1.7."}
+{"k": "35da8e5b36814a14", "en": "<1>Semiotic vulnerability</1>"}
+{"k": "2579e1d71bec8947", "en": "<1>Situation b, When the consumer only understands what the interface lets them understand</1>"}
+{"k": "f7698978d4beb7b6", "en": "<1>Doctrine, Semiotic vulnerability</1>"}
+{"k": "4d791835f0fa2952", "en": "<1>Your rights, The platform cannot design the experience so that you fail to understand it</1>"}
+{"k": "14f6de9145ba08fb", "en": "<1>Path, Why does all this seem normal?</1>"}
+{"k": "fd83e12d939df492", "en": "<1>Where it lives in the full text</1> 4.1.5, 4.2.6, 5.1.1, 6.2.4 (including 6.2.4.1, the rejection of the term \"digital vulnerability\"), 7.1.1.2."}
+{"k": "7a3b34d75412d13d", "en": "outside the nine · step of the Situations"}
+{"k": "b5f1fd48ee5d8655", "en": "<1>Social function of intellectual property</1>"}
+{"k": "af6a8f192e0ce312", "en": "Intellectual property protects the ecosystem, but it does not absolve its governance.<1>p. 739</1>"}
+{"k": "0edad660d3b84c40", "en": "<1>Situation j, When intellectual property becomes a shield</1>"}
+{"k": "94225650dd3a5ac4", "en": "<1>Doctrine, Intellectual property</1>"}
+{"k": "576047c6d45355ff", "en": "<1>Where it lives in the full text</1> 3.2.4, 6.5 and subsections, 7.1.1.9."}
+{"k": "bbf70d1a642d5f9a", "en": "<1>Functional restoration and regime correction</1>"}
+{"k": "4cd5b26049b66e47", "en": "The priority protection, whenever technically and legally feasible, must seek functional restoration of enjoyment and correction of the regime that made it inadequate.<1>p. 739</1>"}
+{"k": "10d7c249ab34d578", "en": "<1>Situation k, What to ask for, with restoration before compensation</1>"}
+{"k": "c0c412a06ed8598e", "en": "<1>Doctrine, The remedies</1>"}
+{"k": "1f1e0a570ce92b30", "en": "<1>Where it lives in the full text</1> 7.1.1.10, 7.3, Conclusion<2>p. 797-798</2>."}
+{"k": "a192d4d122120d7a", "en": "outside the nine · protected legal interests"}
+{"k": "0e0756a26b86329b", "en": "<1>Personal integrity</1>"}
+{"k": "d7a5d3223b3ca8af", "en": "Personal integrity, in the regime of the Immaterial Object of Consumption, does not designate an emotional state or subjective discomfort arising from ordinary market frustrations. It designates the preservation of minimum conditions of agency, continuity and practical orientation of the consumer within a technical-organizational environment that permanently administers the possibilities of enjoyment.<1>p. 457</1>"}
+{"k": "0f08f42d2c5f4610", "en": "<1>Doctrine, Protected legal interests</1>"}
+{"k": "1e403850ac0de03d", "en": "<1>Where it lives in the full text</1> 5.1.4, 6.1.3, 7.1.4."}
+{"k": "c2dcdb9e1cd50ec0", "en": "statement of the Parameters"}
+{"k": "45403714e47046ab", "en": "<1>Duty to inform</1>"}
+{"k": "60a1c1e02cda5152", "en": "<1>Situation c, When the information exists but gets buried in excess</1>"}
+{"k": "43520cb7e2797b6e", "en": "<1>Where it lives in the full text</1> 7.1.1.3"}
+{"k": "6f53fe53ce7e40e3", "en": "<1>Advertising and offer</1>"}
+{"k": "d7a9630af3bf6d03", "en": "<1>Where it lives in the full text</1> 7.1.1.4"}
+{"k": "15d8d4f484510d5a", "en": "<1>Evidence and burden</1>"}
+{"k": "742f73629de37ee3", "en": "<1>Situation i, How to prove a case when the evidence is in the platform's hands</1>"}
+{"k": "656f658f5770413a", "en": "<1>Where it lives in the full text</1> 7.1.1.8"}
+{"k": "38439716e0643fad", "en": "<1>Objections to the regime and its limits</1>"}
+{"k": "092a3ed41b0865ba", "en": "<1>Research notebook</1>"}
+{"k": "60ee9173598ffec9", "en": "The concepts of the regime in the three readings of the full text, with the definition of each one and the way to the pages where it operates."}
+{"k": "d29923f6f7587819", "en": "Research notebook · what came in after the defense and what remains open · Lex Plataformae"}
+{"k": "f8522fe3170c50b9", "en": "<1>Method</1> · <2>References</2>"}
+{"k": "f61701d9c5cf6531", "en": "Research notebook"}
+{"k": "bcd3a35dd8bb266a", "en": "The research did not end at the defense. This notebook records, in order, what came in after it, where each addition came from and what it still leaves open."}
+{"k": "5d172c5491dfcd2a", "en": "Each entry leads to the page where the addition is published, with the date it came in. What comes from the defended text points to the page of the thesis, and what came later is marked as an addition."}
+{"k": "91634b29846b1e6d", "en": "<1>30 March 2026</1>"}
+{"k": "a08e9cb5b8b5d552", "en": "The defense"}
+{"k": "a8c69dcd88e4dce0", "en": "Problem of origin"}
+{"k": "10ceb632a38f8d42", "en": "The question of the introduction, about when it became normal that time, attention, reputation, collection, bond and property can be captured and undone by design without the consequences they should bring. The unease came from years of academic, teaching and professional practice and became clear in interactive entertainment."}
+{"k": "4034ee6071e84bcf", "en": "When did it become normal that time, attention, reputation, collection, bond and property can be captured and undone by design, without this being named with the weight it deserves and, above all, without producing the consequences it should produce?<1>p. 21</1>"}
+{"k": "72408d51a2382823", "en": "What came in"}
+{"k": "820c8ae8e7a9521f", "en": "The text defended at UNESP, in Franca, on 30 March 2026, with the Immaterial Object of Consumption as a category, the nine concepts and the regime in eleven situations. The examining board approved the work unanimously, with distinction and a recommendation for publication."}
+{"k": "ab1499b1f0a762c7", "en": "What remains open"}
+{"k": "1339864e64504872", "en": "Application by the courts, which has not yet fully come. The move from the case of origin to other sectors, because the empirical scope does not claim to exhaust the industry and the illustrative references do not serve as exhaustive sociological proof."}
+{"k": "1f9ac11d8845df5e", "en": "And the concern the conclusion itself records without developing it, that the platform governs not only the enjoyment of the object but may learn to decipher the subject who enjoys it."}
+{"k": "a8c8c2f0a889f83b", "en": "The illustrative references mobilized throughout the thesis were not used as exhaustive sociological proof, nor as grounds for large-scale empirical generalizations, but as sufficient anchoring to bring out recurring mechanisms of governance by architecture, structural opacity, administration of trust, ordinary mutability and private production of the conditions under which the conflict is perceived.<1>p. 798</1>"}
+{"k": "5d78c81accedde19", "en": "In continuous digital ecosystems, especially in sectoral models analogous to the one studied, the platform not only governs the enjoyment of the acquired object but may progressively learn to decipher the very subject who enjoys it.<1>p. 798</1>"}
+{"k": "9e7c5984e00b5a41", "en": "<1>Full text</1>"}
+{"k": "3b9f549f9ae0328a", "en": "<1><2><3>Later addition, of </3>15 November 2026<4>Addition made after the defense, on 15 November 2026.</4></2></1>"}
+{"k": "e61a78a19077205c", "en": "The Governed Enjoyment Intangible Object"}
+{"k": "bd0071d351f7505b", "en": "Not everyone who depends on a platform is a consumer. The defended text makes part of the regime depend on the acceptance of Article 29 of the CDC<1><2>1</2></1> and recognizes that not every participant in a platform ecosystem will be a deemed consumer, without working through the way out for those left outside."}
+{"k": "df6bcc79fb61c06f", "en": "The civil-law genus of which the IOC is the consumer-law species, with the regime of the Civil Code and Zampier Lacerda's doctrine of digital assets. Every IOC is a GEIO, and not every GEIO is an IOC. The Information mode does not use the name, and the Doctrine mode defines it and shows the civil regime article by article."}
+{"k": "adeea55415ca8485", "en": "Evidence. Under the Civil Code vulnerability is not presumed, Article 421-A presumes civil and business contracts to be between equals until concrete elements rebut the presumption, and the joint liability of the supply chain does not come ready-made. Producing those elements case by case is the work the GEIO leaves ahead."}
+{"k": "6214eec06f3bd3d4", "en": "<1>Beyond consumption</1>"}
+{"k": "634142ef3fdff2d9", "en": "<1><2><3>Later addition, of </3>24 November 2026<4>Addition made after the defense, on 24 November 2026.</4></2></1>"}
+{"k": "ac71d4c8d062e283", "en": "Autometry"}
+{"k": "c39f236c3142dd97", "en": "The defended text denies the supplier the right to annihilate stabilized enjoyment when it shuts down the service, but does not say how to turn that duty of preservation into an obligation that can be measured."}
+{"k": "87ea5a963229c9fc", "en": "The measure comes from the supplier's own choices. The contractual yardstick comes from the duration of the contracts it sells, and the material yardstick comes from the time it keeps the environment running. Autometry is a calibration principle that runs across the nine concepts, not a tenth concept."}
+{"k": "baf272f20299c7c8", "en": "The law sets no coefficient for the transition period. The degree of architectural dependence and the weight of a symbolic loss call for verifiable ranges and indicators that do not yet exist. And a shutdown due to insolvency or technical impossibility still has no regime of its own."}
+{"k": "8f33d183f3f958a2", "en": "<1>If the platform leaves</1>"}
+{"k": "b65b6eb04f8857f9", "en": "<1>Autometry, in the vocabulary</1>"}
+{"k": "e15ceaefe8900061", "en": "<1><2><3>Later addition, of </3>25 November 2026<4>Addition made after the defense, on 25 November 2026.</4></2></1>"}
+{"k": "af0c17e8bf49ea72", "en": "Case commentaries, the HP printer"}
+{"k": "0b977513a046d47e", "en": "A widely shared video about cartridge blocking got the outrage right and mixed up the facts. The regime needed to be tested on cases circulating now, with the confirmed fact separated from the version going around."}
+{"k": "6ac2b4d3057ecf6e", "en": "The Case commentaries section and its first case, read through functional value equivalence and functional tying. The printer is a physical thing and not an IOC, and the reading holds by the structural analogy the 2026 text accepts for firmware updates."}
+{"k": "e1e915352f6ed70a", "en": "The example of updates that degrade accessibility and compatibility in software or firmware helps to visualize the structure of the problem. In these cases, no one seriously argues that every update is unlawful.<1>p. 655</1>"}
+{"k": "d5933ebbec12b4d9", "en": "As of 25 November 2026 no specific Brazilian decision on the blocking had been found, and the offer of Instant Ink and HP+ in Brazil had not been confirmed. The commentary qualifies the structure and does not assert any unlawful act by the company in Brazil."}
+{"k": "46f1b8fe50477465", "en": "<1>Case commentaries</1>"}
+{"k": "f47784dac03bd690", "en": "<1>I bought the printer. Who decides which cartridge it accepts?</1>"}
+{"k": "ff06a16ea6373acd", "en": "<1><2><3>Later addition, of </3>29 November 2026<4>Addition made after the defense, on 29 November 2026.</4></2></1>"}
+{"k": "c1eddcf5beb0cb6a", "en": "Whoever arrives at the site needs to know where the theory stands before acting on it, and the defended text speaks of collective standing holders and administrative bodies without developing the role of each one."}
+{"k": "7f9f379aba9cfe09", "en": "The page on the state of application, with the requirements for the regime to apply, the five limits and collective redress as the preferred route, and the role of the Public Prosecutor's Office and of Procon described as an addition, with the provisions the thesis does not cite."}
+{"k": "acc0de26b045b127", "en": "Full application by the courts. The table of situations does not mechanize the decision, and each case still depends on the evidence and on whoever decides."}
+{"k": "077e8bf8fb04ed63", "en": "<1><2><3>Later addition, of </3>2 December 2026<4>Addition made after the defense, on 2 December 2026.</4></2></1>"}
+{"k": "3956d37bf39af3b5", "en": "The trust the platform produces"}
+{"k": "073b80d204ad0159", "en": "The verified profile, the checked age and the badge the platform shows are also part of what is enjoyed. Trust, there, is produced by design."}
+{"k": "40905cdb656c7305", "en": "The door I trusted what the platform showed me, two problems, the path Follow the badge and the second case commentary, on age checks in a dating app. How often the check is made comes in as a choice of architecture, an addition with no basis of its own in the defended text."}
+{"k": "2a4c0902df4f0d35", "en": "The 2026 text does not examine dating apps, and criminal liability stays out, as it did there. The research for the commentary did not include court decisions, and the start date of the check in Brazil differs between the press and the company."}
+{"k": "05a3428b5b823408", "en": "<1>The app says only adults get in. Who checks the age of the people there?</1>"}
+{"k": "bb8867904325cbcb", "en": "<1>Follow the badge</1>"}
+{"k": "72c4a61003db90e9", "en": "<1><2><3>Later addition, of </3>9 December 2026<4>Addition made after the defense, on 9 December 2026.</4></2></1>"}
+{"k": "0a68c580a570b24e", "en": "The two paths"}
+{"k": "b65b44316ffd57e3", "en": "The research received cases only through what circulated in public. There was no place for people who went through the problem to tell what happened, nor one for the platforms themselves to respond."}
+{"k": "32e06dbd1c6070b8", "en": "The board of accounts, in the format of Article 44 of the CDC<1><2>2</2></1>, published with a name, without a name or sent only to the researcher, and the page for statements by platforms, with the official position seal after the documents are checked."}
+{"k": "e17b9ab0c270f18c", "en": "The site does not check whether each account happened as told. What matters to the research is the pattern the whole set shows, and the board opens with the first approved account."}
+{"k": "a12f5015a822b89e", "en": "<1>Board of accounts</1>"}
+{"k": "6666e5e543bc475a", "en": "<1>Statements by platforms</1>"}
+{"k": "a4e83356f843bac4", "en": "<1>Atlas of concepts</1>"}
+{"k": "99e7eca0e03d0cd0", "en": "Article 44 of the CDC <1>↩</1>"}
+{"k": "25d3070fb2283a08", "en": "<1>The defense</1>"}
+{"k": "f653fa82da15eb02", "en": "<1>The Governed Enjoyment Intangible Object</1>"}
+{"k": "71d3fe2f10d8a210", "en": "<1>Autometry</1>"}
+{"k": "7b4c3ef907d9ca1a", "en": "<1>Case commentaries, the HP printer</1>"}
+{"k": "870ed0538d2debda", "en": "<1>Does this already hold up in court?</1>"}
+{"k": "2124d29289b061ba", "en": "<1>The trust the platform produces</1>"}
+{"k": "ce8b83d23b1c1b13", "en": "<1>The two paths</1>"}
+{"k": "48d8ae71db82574f", "en": "The timeline of the research after the defense, with the problem of origin, the addition and what remains open in each entry."}
+{"k": "84979923529cbdbd", "en": "Where it is"}
+{"k": "2fc357f8a9a12144", "en": "Addition made after the defense, on 15 November 2026."}
+{"k": "0ace5e337e9a600e", "en": "Addition made after the defense, on 24 November 2026."}
+{"k": "2eb7958a4ceb5511", "en": "Addition made after the defense, on 25 November 2026."}
+{"k": "782e2d5946b94f36", "en": "Addition made after the defense, on 29 November 2026."}
+{"k": "44faf991ba0c27f7", "en": "Addition made after the defense, on 2 December 2026."}
+{"k": "bad92a93d555c5af", "en": "Addition made after the defense, on 9 December 2026."}
+{"k": "d5be372816eb549f", "en": "<1>The three readings side by side, in the atlas of concepts</1>"}
+{"k": "ad31400a8c5085fa", "en": "<1><2>When is the platform right?</2><3>What the company may change, moderate and punish, and where protection does not reach.</3></1>"}
+{"k": "68b4f2d459fd7449", "en": "<1>Objections and limits, and when the platform is right</1>"}
+{"k": "7ddb39413d66f642", "en": "<1>Research notebook</1>"}
+{"k": "3fdc25c85a3ae06a", "en": "<1>Atlas of concepts</1>"}
+{"k": "d4ec8be2a32ab0ff", "en": "<1>Objections and limits</1>"}
+{"k": "e0206d06252859c8", "en": "Appears in <1>The company says I only have a license. So I didn't buy anything?</1>, <2>Does Brazilian law already have an answer?</2>, <3>Intellectual property</3>, <4>How the platform extracts value</4>, <5>How to read this doctrine</5>, <6>Governed enjoyment bundle</6>, <7>Does this already hold up in court?</7>, <8>The law of the platform</8>, <9>The Immaterial Object of Consumption</9>, <10>What you bought is a product, even with nothing in your hands</10>, <11>What did you buy, after all?</11>, <12>Immaterial Object of Consumption (IOC)</12>, <13>Protected legal interests</13>, <14>The remedies</14>, <15>Why technology changes the legal question</15>, <16>When it is not a consumer relationship</16>, <17>When what was bought depends on the environment the platform administers</17>, <18>A vocabulary for contesting digital consumption</18><19>, <20>Andrew Feenberg</20>, <21>Atlas of concepts</21>, <22>Legal dogmatics</22>, <23>Nelson Nery Jr.</23></19>."}
+{"k": "a6b7ff0e4e59b9dd", "en": "Appears in <1>Semiotic vulnerability</1>, <2>On deepened finalism and the deemed consumer in platform ecosystems</2>, <3>And when it goes wrong?</3>, <4>Does this already hold up in court?</4>, <5>The Immaterial Object of Consumption</5>, <6>When loss is routine in the design, not an accident</6>, <7>When the platform is right</7>, <8>When it is not a consumer relationship</8>, <9>I sell on a platform. Does Brazilian consumer law protect me?</9><10>, <11>Research notebook</11>, <12>Fernando Costa de Azevedo</12></10>."}
+{"k": "96bbd1ebcf616695", "en": "Appears in <1>Does this already hold up in court?</1><2>, <3>Research notebook</3></2>."}
+{"k": "6116bc39909b218e", "en": "<1>When is the platform right?</1>"}
+{"k": "53c7406b692cab5f", "en": "When the platform is right · objections to the regime of digital purchases and its limits · Lex Plataformae"}
+{"k": "d8e19b9ac341bd65", "en": "<1><2>Your rights</2> · <3>Does this already hold up in court?</3></1><4><5>Situations</5> · <6>Vocabulary</6></4>"}
+{"k": "c3a8017f26d41515", "en": "<1>When is the platform right?</1><2>Objections to the regime and its limits</2>"}
+{"k": "3cc786ec2ca14efe", "en": "This site is on the side of people who lost something to a platform. But not every change is a loss, and not every punishment is unfair."}
+{"k": "e244c86910082c7d", "en": "Here are the cases where the company is right and those that protection does not reach. Knowing this makes the claim of whoever is right stronger."}
+{"k": "53286e3fca707552", "en": "The IOC regime only works if it knows where it stops. A category that absorbs any discomfort of digital use loses its force precisely in the cases where the loss is real."}
+{"k": "79a62055b931eb91", "en": "This page brings together the objections usually raised against the regime, the cases where it does not apply and those where the platform's conduct is legitimate. Each one comes with the answer the regime itself gives."}
+{"k": "2779a115e61c8c03", "en": "Can the platform change what I bought?"}
+{"k": "2198f04f2803d87a", "en": "Yes, it can. A digital service lives on updates, fixes and adjustments, and no one has a right to a version frozen forever. Changing, in itself, is not wrong."}
+{"k": "5531d0360d9bb0c5", "en": "The problem starts when the change takes away from you, in a relevant way, what made the purchase worth it. Then the company has to explain what changed and offer something equivalent in its place."}
+{"k": "83938f44a3595d88", "en": "Functional value equivalence is neither a promise to freeze the supply nor a right to an eternal version of the service.<1>p. 476</1>"}
+{"k": "5c962ae92ff3f78d", "en": "Is a big change always abuse?"}
+{"k": "5f72313a29a12eb2", "en": "No. A company can rewrite how a whole service works without taking anything from anyone. When the overhaul causes no relevant loss and does not force you to pay again to keep using it, it is just an overhaul."}
+{"k": "7429213d2d2417f4", "en": "In one game, for example, the company replaced the whole system of choices made before a match and delivered the new system without charging anything. The change was big, but it turned into neither a charge nor a loss."}
+{"k": "56820e26126d37f2", "en": "The existence of this kind of architecture does not justify concluding that every deep reprogramming of the service constitutes abusive teleology.<1>p. 451</1>"}
+{"k": "d0b3ff5057dc0c84", "en": "Some structural reforms rewrite the environment of enjoyment and yet are not organized as exploitation, precisely because they neither impose a relevant loss nor turn continued use into a new mandatory spending route.<1>p. 451</1>"}
+{"k": "0f92467d3be1fe6f", "en": "Can the platform moderate, punish and block?"}
+{"k": "c0cc8a35378cbdf4", "en": "Yes, it can. Community rules, moderation, fighting fraud and measures against cheaters are part of the normal running of a service, and they are no loss to anyone in themselves."}
+{"k": "7e4ccf8637ecdffd", "en": "What is required is that a punishment that hits what you bought comes with a reason you can understand and challenge. It is punishment without explanation that becomes a problem."}
+{"k": "baba7fc6bc74adc5", "en": "Ordinary updates, regular curation, anti-abuse interventions and changes that do not affect the functional core of the enjoyment bundle remain within the normal field of performance and do not by definition constitute relevant degradation.<1>p. 430</1>"}
+{"k": "623597fa4f0c54df", "en": "The statement of reasons must offer enough elements to reconstruct the link between the change and the affected enjoyment bundle, allowing the consumer to understand what happened, delimit the subject of the conflict and submit the justification to adversarial scrutiny without depending on total technical knowledge of the system.<1>p. 475</1>"}
+{"k": "3d7e0b1c12e283d8", "en": "Does the company have to open up the system's code?"}
+{"k": "b637b89804db1e64", "en": "No. No one can demand that the company hand over its code or its business secrets. What is asked is less and more useful, being able to know what changed, when, why and with what effect."}
+{"k": "ca204b62c762d66d", "en": "The standard does not require exposure of trade secrets as a purifying fetish.<1>p. 636</1>"}
+{"k": "8504b05f1a2b7a7c", "en": "What if only the look changed, or I just didn't like it?"}
+{"k": "69600fd3c1724b73", "en": "As a rule, a change only in appearance stays outside, as do small frustrations, personal taste and a one-day glitch. Protection was not designed for every discomfort."}
+{"k": "1f724e7b51ccb52c", "en": "It applies when the loss is relevant, lasts over time and hits what the purchase promised."}
+{"k": "6de97ef86662a1fe", "en": "It is not a matter of raising the consumer's experience to a psychological parameter, nor of turning trivial frustrations, aesthetic preferences or normal service fluctuations into matters of reinforced protection.<1>p. 467</1>"}
+{"k": "f1cc0334e42d7cb8", "en": "When does this protection not even come in?"}
+{"k": "a45b2910d6cc519d", "en": "When the service ends in the same act, with nothing that continues afterward. When the platform only shows the listing and does not govern what you bought. When the problem is a common one, like an undue charge or a defective product, which consumer law solves the usual way."}
+{"k": "d772e834380fd55e", "en": "In those cases the law still protects you. It just does not need this theory to do so."}
+{"k": "f297aa6fe8d20764", "en": "In these scenarios, ordinary consumer-law dogmatics tends to resolve the dispute with no real gain in mobilizing the IOC.<1>p. 435</1>"}
+{"k": "0ed5cb04e7434182", "en": "Why show the platform's side?"}
+{"k": "3d0049b7cd73ac3e", "en": "Because a protection that serves for everything ends up serving for nothing. Separating what is normal from what is a loss is what gets the claim of the person who lost taken seriously."}
+{"k": "ae94f6c217fcec46", "en": "The negative boundary is not an aesthetic precaution, but a condition for the concept to be operable.<1>p. 435</1>"}
+{"k": "5c6498b35bae3884", "en": "Does the regime freeze the product?"}
+{"k": "79cb7502491483a5", "en": "No. Functional value equivalence does not require identity between before and after, nor does it forbid rebalancing, adjustments, fixes or evolutions of the environment. What it prevents is the use of mutability as a screen for the opportunistic destruction of value."}
+{"k": "98fa12aa8d537622", "en": "The test for the legitimacy of the change is a different one. It may happen when it stays within margins compatible with the substantial preservation of enjoyment, or when it comes with adequate justification, verifiable transparency and fitting restoration if equivalence is broken. Faced with a substantial change in a good acquired under a stable regime of enjoyment, what is required is an institutionally fair way out."}
+{"k": "8d6510f4ebc340ca", "en": "The supplier is not bound to fossilize the service, but neither can it take refuge in the idea of permanent evolution to legitimize any relevant reduction of the utility enjoyed.<1>p. 638</1>"}
+{"k": "5b69e84e5f11ce52", "en": "It does not require absolute identity between before and after, nor does it forbid rebalancing, adjustments, fixes or evolutions of the environment.<1>p. 638</1>"}
+{"k": "03542ebacea4f095", "en": "It neither requires freezing the service nor forbids updates.<1>p. 471</1>"}
+{"k": "28f9bcf153ad0fc8", "en": "It requires an institutionally fair way out when the platform makes a substantial change to a good acquired under a stable regime of enjoyment.<1>p. 471</1>"}
+{"k": "ebbddf21dddb28da", "en": "Is every deep reprogramming abusive teleology?"}
+{"k": "7354650524cccaad", "en": "No. An architecture that allows the environment to be reprogrammed is not enough to qualify a deviation of purpose. Some structural reforms rewrite enjoyment without being organized as exploitation, because they impose no relevant loss and do not turn continued use into a new mandatory route of spending. The overhaul of the Runes in League of Legends, which replaced the pre-game choice system and was made available without a direct charge, falls outside the exploitative core."}
+{"k": "426fc1c44d62ae9b", "en": "Abusive teleology qualifies a verifiable pattern inscribed in the architecture of supply, not a moral condemnation of the business model. That is why no unlawfulness is attributed to technology as such."}
+{"k": "2a02c27819d521cb", "en": "Thus, abusive teleology is justified as the legal qualification of a verifiable pattern inscribed in the architecture of the supply, guided by controllable values and duties of the system, without depending on free moral judgments.<1>p. 447</1>"}
+{"k": "ea862e885efe6fe3", "en": "Nor is it a matter of attributing unlawfulness to technology as such or of replacing dogmatic criteria with moral condemnation of the business model.<1>p. 467</1>"}
+{"k": "49a27c21c0b47d9b", "en": "Are moderation and sanctions enough to bring in the regime?"}
+{"k": "34206a2881072869", "en": "No. The mere existence of moderation, rankings, community rules or interface adjustments does not trigger the IOC. Ordinary updates, regular curation, anti-abuse interventions and changes that do not reach the core of the bundle remain within the normal field of performance, and the fourth limit of exclusion works as a reasonableness clause. Governance is a component of the legally relevant fact without every form of governance turning into abuse."}
+{"k": "7e0e727f442a88ee", "en": "The regime reaches sanctions and restrictions when they substantially affect the utility enjoyed. At that point it is not enough to invoke generalities, and the statement of reasons must make it possible to reconstruct the link between the measure and the bundle affected. The limit of the ordinary is not absolute either. It gives way when the ordinary exceeds its own function and starts to collaborate with the structural exploitation of semiotic vulnerability."}
+{"k": "1e756d8530134a1b", "en": "This makes it possible to treat governance as a component of the legally relevant fact, without turning every form of governance into abuse.<1>p. 430</1>"}
+{"k": "a88b16de0a1d3165", "en": "The mere existence of moderation, rankings, community rules or interface adjustments is not enough to trigger the IOC operator.<1>p. 430</1>"}
+{"k": "828f3b085637c1d4", "en": "This is a protocol limit that, in general terms, introduces a reasonableness clause.<1>p. 434</1>"}
+{"k": "157d201ec2a02d0d", "en": "At the same time, the design of the concept must make it possible to recognize when the ordinary exceeds its own function and starts to collaborate with macrostructures responsible for practices of structural exploitation of the semiotic vulnerability of consumer users.<1>p. 434</1>"}
+{"k": "be85d928f315bd2d", "en": "When the platform alters access rules, reconfigures functionalities, imposes selective frictions, reorganizes visibility regimes, applies sanctions, modifies curation parameters or carries out cumulative restrictions that substantially affect the utility enjoyed, it is not enough to invoke generalities.<1>p. 475</1>"}
+{"k": "18efe478b98b1bfc", "en": "Does open auditability require opening up code and secrets?"}
+{"k": "5b6aed603b5304d1", "en": "No. It does not produce full transparency of the environment, nor does it impose the opening of models, source code, proprietary metrics or trade secrets. It requires a threshold of external intelligibility sufficient to reconstruct, under adversarial scrutiny, the relationship between promise, performance and modulation, that is, what changed, when, why, with what effects and through which records."}
+{"k": "1d3c513007c3d708", "en": "The secret remains protected, but it no longer fully prevents the reconstruction of events that affect enjoyment. That reconstruction is done through preservation orders, limited disclosure, restricted expert examination and a verifiable statement of reasons."}
+{"k": "2dccd8aedcfed046", "en": "Its aim is neither to make the technical and organizational environment fully transparent nor to require full disclosure of models, source code, proprietary metrics or trade secrets.<1>p. 472</1>"}
+{"k": "240ddff6739e4a57", "en": "Structural opacity thus ceases to be a zone naturally immune to legal protection and becomes a legal problem that can be handled through preservation orders, narrowly defined production of documents, restricted expert examination, verifiable reasoning and other instruments consistent with the procedural and administrative rationality of the protective system.<1>p. 729</1>"}
+{"k": "168a7c99928071eb", "en": "Does the regime invent new law for the digital world?"}
+{"k": "b82733f9dd953e0f", "en": "No. The criteria for application are neither a classificatory luxury nor an attempt to create new law. They answer the need to make recurring conflicts decidable in a stable way. The IOC develops a possibility contained in the CDC itself, whose Article 3, paragraph 1, already admits the immaterial product. And the functional downgrading of enjoyment fits within the routes the CDC already offers for the frustration of useful interest."}
+{"k": "3796bd68f7c61834", "en": "The legal system is open and calls for functional concretization when the factual basis shifts. That is what protects the regime from the charge of invention."}
+{"k": "4f27703affbd6057", "en": "Framing the functional downgrading of enjoyment does not require a parallel category, since the CDC already offers the routes of frustration of useful interest and impairment of utility.<1>p. 510</1>"}
+{"k": "2c67e02cb3799869", "en": "This move also protects the construction against the objection of “inventing” law, because the legal system is open and requires functional concretization when the factual basis shifts.<1>p. 481</1>"}
+{"k": "07c171c245d6d437", "en": "Is functional restoration impracticable or too intrusive?"}
+{"k": "4f62041df5df1fe2", "en": "Two reductions are unwarranted. The first treats all specific relief as impracticable just because the environment is complex or mutable, and complexity does not equal impossibility. The second assumes that any restoration would be too intrusive on business freedom. Neither freezing the ecosystem nor subjecting every technical decision of the supplier to the individual will of the consumer is required."}
+{"k": "a2f4655e73db48eb", "en": "What is required is that, in the face of relevant harm, the response does not settle for residual monetization when there are reasonable means of restoring access, functionality, position of use or conditions for challenge. And the criterion is not to reproduce the previous state at any cost, but to restore the experience in a functionally adequate way."}
+{"k": "dec822ffb98c1295", "en": "Complexity does not equal impossibility.<1>p. 741</1>"}
+{"k": "741bbffa0855d8c4", "en": "Neither freezing the ecosystem nor subjecting every technical decision of the supplier to the consumer's individual will is required.<1>p. 741</1>"}
+{"k": "e6e3bfebc90c608a", "en": "The criterion is not the literal reproduction of the past state at any cost, but the functionally adequate restitution of the injured experience, at a level compatible with what the consumer had legitimately built into their sphere of enjoyment.<1>p. 740</1>"}
+{"k": "cdfcae3b91b04c8d", "en": "Isn't symbolic value too subjective?"}
+{"k": "83dca88ee264019d", "en": "The symbolic only comes in when it is part of the core of the utility offered and enjoyed as a position in the ecosystem, that is, when the platform sells recognition, visibility, circulation, reputation, belonging or status as part of the value. Aesthetics, marketing, generic advertising narrative and diffuse satisfaction with no identifiable functional core stay outside."}
+{"k": "1ba778665961a058", "en": "And symbolic value is read as a stabilized cultural correlation, not as a private mental state. The evidence bears on what the environment sells and administers, not on what each person feels."}
+{"k": "f8cbb37692936014", "en": "The dimension does not form part of it when it is a matter of aesthetics, marketing, generic advertising narrative or diffuse satisfaction with no identifiable functional core and no structural link to the sustained position of enjoyment.<1>p. 432</1>"}
+{"k": "53daea3eb3d04b5e", "en": "In Eco, the symbolic dimension of value can be treated as a stabilized cultural correlation, and not as a private mental state.<1>p. 477</1>"}
+{"k": "0c2b93c804ea0eff", "en": "Does every seller or platform partner become a consumer?"}
+{"k": "9730d16913aa9f6c", "en": "No. Not every participant in a platform ecosystem is a deemed consumer, and not every technology-mediated relationship justifies applying the CDC. The category remains demanding. What decides is the real structure of subjection, not the partnership label or the appearance of professionalism."}
+{"k": "1b9958e890cd84d3", "en": "This does not authorize indiscriminate inflation of the category.<1>p. 780</1>"}
+{"k": "34af54a47dc75dea", "en": "Is using the word buy already unlawful?"}
+{"k": "4859a19dd4802152", "en": "No. The word buy, by itself and in isolation, does not make the offer unlawful. Unlawfulness appears when there is no core that respects the minimum stability of the good and the legitimate expectation of enjoyment is broken. The typical expressions of the market are not forbidden. What is required is the auditability of changes and the preservation of equivalent functionality when the change is legitimate."}
+{"k": "74f4e923fdfa1443", "en": "This does not provide grounds for claiming that the use of the word “buy” is, in itself and in isolation, unlawful.<1>p. 402</1>"}
+{"k": "e8c236a4fa9f92a6", "en": "It is not a matter of preventing the use of typical expressions, but of ensuring minimum fulfillment of the expectation by establishing responsibility for the auditability of changes and requiring the preservation of equivalent functionality in case of legitimate change.<1>p. 402</1>"}
+{"k": "679038e2ecbdc6b4", "en": "What about the platform's intellectual property?"}
+{"k": "d8ec80a6c3ac28cf", "en": "Exclusivity remains a legitimate element for organizing the ecosystem. The regime does not dissolve trademark law into consumer law, nor does it deny the owner's distinctive protection. The containment it carries out comes from the social function of intellectual property, not from a rejection of exclusivity."}
+{"k": "d845c6d352bb6ce6", "en": "The step proposed by this thesis does not consist in dissolving trademark law into consumer law, nor in denying the legitimacy of distinctive protection in favor of the holder.<1>p. 690</1>"}
+{"k": "270ced20346f1831", "en": "Where does the regime not apply?"}
+{"k": "9146f45bc5053acb", "en": "There are five limits of exclusion. The regime does not apply to one-off access with no sustained position of enjoyment, when the performance is exhausted in the act. It does not apply, in principle, when the platform works as a channel or shop window and does not govern the utility acquired. The exception is the bundle exploited as a product in the business-to-business market and offered to the seller, if Article 29 of the CDC<1><2>1</2></1> is accepted. It does not apply when the symbolic value is accessory, which is why predominantly aesthetic changes stay outside, as a rule. It does not apply to ordinary variations of the ecosystem. And it does not apply when the core of the conflict is something else, such as a one-off defect, an undue charge, localized misleading advertising or a specific failure to honor an offer, which ordinary consumer-law dogmatics resolves."}
+{"k": "934099c38ab47fc4", "en": "The negative boundary is a condition for the concept to be operable. It keeps the IOC from becoming a language of atmosphere and protects the system from collapse by overreach."}
+{"k": "48d1764fabf5e689", "en": "The second limit is the scenario in which the platform functions as a channel or storefront but does not structurally govern the acquired utility, lacking the infrastructural centrality characteristic of the IOC.<1>p. 434</1>"}
+{"k": "4b4c4b8088498883", "en": "The fifth limit is the case in which the core of the conflict is something else, such as a classic one-off defect, an undue charge, isolated misleading advertising or a specific failure to honor an offer.<1>p. 435</1>"}
+{"k": "f0dff6eccecd5593", "en": "How the page was put together"}
+{"k": "722052ca854defe0", "en": "How was this page put together?"}
+{"k": "11cb642d220a94d5", "en": "The 2026 text does not gather the objections in a section of their own. It answers each one where the corresponding criterion is built, on p. 427-435, 447-451, 471-477, 636-638, 729, 740-741 and 780. This page only brings them together, and each answer points to the page it came from."}
+{"k": "b335cc7e3cb0df8b", "en": "Gathering objections and limits is part of the method. The thesis treats the negative boundary as a dogmatic requirement, with Larenz and Ferraz Jr., so that the system can say what is inside, what comes in, what goes out and what stays outside. And it declares that the regime does not aim to be a total theory of platforms."}
+{"k": "0e447b98fdc86301", "en": "From this perspective, system implies a notion of limit, that is, an abstract line that makes it possible to identify what is inside, what comes in, what goes out and what remains outside <1>Jr.</1><2>(Ferraz Jr., 2003, [p. 172])</2>.<3>p. 435</3>"}
+{"k": "e02d71b78e375a1b", "en": "With this, the aim is not to offer a total theory of platforms, but to prevent conflicts structurally produced by them<1>p. 800</1>"}
+{"k": "a9d1b945ac6cb3ed", "en": "<1>The eleven situations</1>"}
+{"k": "c96f6896d1516cc8", "en": "<1>Can the platform change what I bought?</1>"}
+{"k": "02d6a857c6afd07c", "en": "<1>Is a big change always abuse?</1>"}
+{"k": "9bbd526a16057bce", "en": "<1>Can the platform moderate, punish and block?</1>"}
+{"k": "a93de9928cca04c7", "en": "<1>Does the company have to open up the system's code?</1>"}
+{"k": "74230ae7bad5ac80", "en": "<1>What if only the look changed, or I just didn't like it?</1>"}
+{"k": "04e1581077999d29", "en": "<1>When does this protection not even come in?</1>"}
+{"k": "4756a82792ce1757", "en": "<1>Why show the platform's side?</1>"}
+{"k": "58be6e98b9591203", "en": "<1>Does the regime freeze the product?</1>"}
+{"k": "fe3b6123ee5766af", "en": "<1>Is every deep reprogramming abusive teleology?</1>"}
+{"k": "1f3cbfe55a8a69cd", "en": "<1>Are moderation and sanctions enough to bring in the regime?</1>"}
+{"k": "30d7fbcf43734c3a", "en": "<1>Does open auditability require opening up code and secrets?</1>"}
+{"k": "bd41ebc1012bc7b8", "en": "<1>Does the regime invent new law for the digital world?</1>"}
+{"k": "d72c9acafb7fbcd9", "en": "<1>Is functional restoration impracticable or too intrusive?</1>"}
+{"k": "884d169951dbedbc", "en": "<1>Isn't symbolic value too subjective?</1>"}
+{"k": "786843c300a20b96", "en": "<1>Does every seller or platform partner become a consumer?</1>"}
+{"k": "db301d0f69b713f9", "en": "<1>Is using the word buy already unlawful?</1>"}
+{"k": "f349666da735e7fe", "en": "<1>What about the platform's intellectual property?</1>"}
+{"k": "99ac984963691156", "en": "<1>Where does the regime not apply?</1>"}
+{"k": "296216a75d2c2168", "en": "<1>How was this page put together?</1>"}
+{"k": "1b708f2c58410102", "en": "When the platform may change, moderate and punish, where protection does not reach and how the regime answers the most common objections."}
+{"k": "01c0dcb7882ef57b", "en": "Objections to the regime and its limits"}

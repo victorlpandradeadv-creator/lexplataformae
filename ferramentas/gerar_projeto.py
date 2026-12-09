@@ -197,7 +197,8 @@ def gerar_projeto(g, A, prefixo):
                       f'<li><a href="{prefixo}manifestacao/">Responder ou apresentar a posição da empresa</a></li><li><a href="{prefixo}roteiro/">O que o regime espera de quem governa</a></li></ul></nav></div>')
         secoes.append(secao_html(g, x, prefixo, depois))
     return ('<article class="folha alem-pagina projeto-pagina">' + cabeca(g, A, prefixo, f'<a href="{prefixo}autor/">Sobre</a>') + "".join(secoes)
-            + g.saidas_html([("Compartilhe sua experiência", f"{prefixo}conte/"), ("Política de privacidade", f"{prefixo}privacidade/"), ("Isso já vale na Justiça?", f"{prefixo}aviso/")]) + "</article>")
+            + g.saidas_html([("Compartilhe sua experiência", f"{prefixo}conte/"), ("Quando a plataforma tem razão?", f"{prefixo}objecoes/"),
+                             ("Isso já vale na Justiça?", f"{prefixo}aviso/"), ("Política de privacidade", f"{prefixo}privacidade/")]) + "</article>")
 
 
 def gerar_conte(g, A, prefixo):

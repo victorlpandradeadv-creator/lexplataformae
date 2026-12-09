@@ -22,6 +22,7 @@ import esquemas
 import simbolo
 import solidos
 import gerar_projeto
+import gerar_ciencia
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
@@ -2601,6 +2602,9 @@ def gerar_direitos():
                  f'<span class="parte-resumo">{len(PROBLEMAS)} problemas comuns, contados do jeito que acontecem, cada um com o que guardar e o que pedir.</span></a></li>'
                  + (f'<li><a href="{prefixo}como-reclamar/"><span class="parte-titulo">{esc(COMO_RECLAMAR["titulo"])}</span>'
                     f'<span class="parte-resumo">A própria empresa, o Consumidor.gov.br, o Procon e o Juizado, com o que cada um faz.</span></a></li>' if COMO_RECLAMAR else "")
+                 + (f'<li><a href="{prefixo}objecoes/"><span class="parte-titulo">Quando a plataforma tem razão?</span>'
+                    f'<span class="parte-resumo">O que a empresa pode mudar, moderar e punir, e onde a proteção não chega.</span></a></li>'
+                    if (RAIZ / "conteudo" / "objecoes.md").exists() else "")
                  + '</ul></nav>') if PROBLEMAS else ""
     corpo = (f'<article class="folha direitos-pagina"><header class="folha-cabeca ext-cabeca"><h1>Seus direitos</h1></header>'
              f'<section class="ext">' + "".join(f"<p>{esc(t)}</p>" for t in intro["paragrafos"]) + expansao(intro["citacoes"], prefixo) + "</section>"
@@ -3129,12 +3133,16 @@ def gerar_inicio():
         <li><a href="doutrina/">Doutrina, em quinze capítulos</a></li>
         <li><a href="legislacao/">Legislação citada, em texto integral</a></li>
         <li><a href="conceitos/">Vocabulário, com definição e critérios</a></li>
+        <li><a href="objecoes/">Objeções e limites, e quando a plataforma tem razão</a></li>
       </ul></nav>
     </section>
 
     <section class="cena capa-doutrina em-modo modo-2" aria-labelledby="pesquisa-titulo">
       <h2 id="pesquisa-titulo">A pesquisa por dentro</h2>
       <nav class="ext saidas" aria-label="Por onde entrar na pesquisa"><ul class="partes-curtas">
+        <li><a href="caderno/">Caderno de pesquisa</a></li>
+        <li><a href="atlas/">Atlas dos conceitos</a></li>
+        <li><a href="objecoes/">Objeções e limites</a></li>
         <li><a href="objeto-e-instrumentos/">Objeto e instrumentos</a></li>
         <li><a href="metodo/">Método</a></li>
         <li><a href="fundamentos/">Fundamentos</a></li>
@@ -3252,6 +3260,7 @@ def gerar_inicio():
       </fieldset>
       <ul class="sequencia" id="sequencia" data-base="{base_v}" aria-label="{esc(p["nome"])}" data-arq="leitura · ordem do texto, não hierarquia">{passos_v}</ul>
       <div class="fora" id="fora">{fora_v}</div>
+      <p class="ver-mais"><a href="{pre}atlas/">As três leituras lado a lado, no atlas dos conceitos</a></p>
       <script type="application/json" id="leituras-dados">{json.dumps(dados_v, ensure_ascii=False).replace("</", "<\\/")}</script>
     </section>
 
@@ -5741,6 +5750,7 @@ def gerar_auxiliares():
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
     urls += gerar_projeto.urls(sys.modules[__name__])
+    urls += gerar_ciencia.urls(sys.modules[__name__])
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -5810,7 +5820,10 @@ def gerar_auxiliares():
     linhas += ["", "## Método, fundamentos e dogmática", "",
                f"- [Dogmática]({BASE}/dogmatica/): os capítulos 5 e 6 da tese, pela abertura de cada um, com os autores declarados, os conceitos de cada trecho e o índice dos dispositivos legais citados com o nome da lei.",
                f"- [Fundamentos]({BASE}/fundamentos/): os capítulos 3 e 4 da tese, organizados pelos autores e funções que a abertura de cada capítulo declara, com as seções em que cada autor é citado e as obras da lista de referências.",
-               f"- [Método]({BASE}/metodo/): o desenho metodológico e o protocolo de observação do capítulo 2, em texto literal."]
+               f"- [Método]({BASE}/metodo/): o desenho metodológico e o protocolo de observação do capítulo 2, em texto literal.",
+               f"- [Objeções e limites do regime]({BASE}/objecoes/): as objeções mais comuns ao regime do OIC, os cinco limites de exclusão e os casos em que a conduta da plataforma é legítima, com a resposta ancorada na tese. Em linguagem simples no modo Informação, como Quando a plataforma tem razão?.",
+               f"- [Atlas dos conceitos]({BASE}/atlas/): os conceitos nas três leituras da tese, lado a lado, com a definição de cada um e as páginas do site em que ele opera, gerado do atlas.json. Só no modo Ciência.",
+               f"- [Caderno de pesquisa]({BASE}/caderno/): a linha do tempo da pesquisa depois da defesa, com o problema de origem, o acréscimo e o que segue aberto em cada entrada. Só no modo Ciência."]
     linhas += ["", "## A tese, seção por seção", "", f"- [Sumário, resumo e plano da tese]({BASE}/tese/): texto integral da tese em HTML, com a página impressa marcada e as notas ao fim de cada seção."]
     linhas += [f"- [{rotulo_secao(x)}]({BASE}/tese/{x['slug']}/): p. {x['pagina_inicio']} a {x['pagina_fim']}" for x in SECOES]
     linhas += ["", "## Tese", "", f"- [Tese completa em PDF]({BASE}/tese/{PDF_NOME}): {TITULO_TESE}. Doutorado em Direito, UNESP, 2026.",
@@ -6115,6 +6128,8 @@ def main():
     gerar_aviso()
     gerar_casos()
     gerar_projeto.gerar(sys.modules[__name__])
+    # Etapa 4 do plano de 09/12/2026, Ciência em movimento. Caderno de pesquisa, objeções e limites e atlas.
+    gerar_ciencia.gerar(sys.modules[__name__])
     gerar_siga()
     gerar_epigrafes()
     for c in D["conceitos"]:

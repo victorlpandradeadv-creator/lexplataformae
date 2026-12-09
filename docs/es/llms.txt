@@ -9,6 +9,7 @@
 
 ## Páginas
 
+- [Atlas de los conceptos · las tres lecturas y dónde opera cada concepto · Lex Plataformae](https://lexplataformae.com.br/es/atlas/): Los conceptos del régimen en las tres lecturas del texto íntegro, con la definición de cada uno y el camino hasta las páginas en que opera.
 - [Victor L. P. Andrade · Lex Plataformae](https://lexplataformae.com.br/es/autor/): Acerca del autor. La tesis doctoral de donde viene todo lo que está en el sitio.
 - [Ada Pellegrini Grinover · Autores · Lex Plataformae](https://lexplataformae.com.br/es/autores/ada-pellegrini-grinover/): Ada Pellegrini Grinover en la tesis. Las obras de la lista de referencias.
 - [Adalberto Pasqualotto · Autores · Lex Plataformae](https://lexplataformae.com.br/es/autores/adalberto-pasqualotto/): Adalberto Pasqualotto en la tesis. Las obras de la lista de referencias y los 10 fragmentos en que la tesis lo cita.
@@ -145,6 +146,7 @@
 - [Vulnerabilidad semiótica · Conceptos · Lex Plataformae](https://lexplataformae.com.br/es/conceptos/vulnerabilidad-semiotica/): La desventaja para entender, comprobar e impugnar cuando quien fija el sentido de las cosas ahí dentro es la plataforma.
 - [Comparte tu experiencia · mural de relatos sobre plataformas digitales · Lex Plataformae](https://lexplataformae.com.br/es/conte/): Cuenta el problema que tuviste con una plataforma digital y elige publicar con nombre, sin nombre o enviarlo solo al investigador.
 - [Tu relato · Lex Plataformae](https://lexplataformae.com.br/es/conte/meu/): Sigue, actualiza o retira tu relato del mural.
+- [Cuaderno de investigación · lo que entró después de la defensa y lo que sigue abierto · Lex Plataformae](https://lexplataformae.com.br/es/cuaderno-de-investigacion/): La línea de tiempo de la investigación después de la defensa, con el problema de origen, la adición y lo que sigue abierto en cada entrada.
 - [Dedicatoria · Lex Plataformae](https://lexplataformae.com.br/es/dedicatoria/): Dedicatoria de la versión en español a la profesora Dra. Vanessa Corsetti Gonçalves Teixeira y al profesor Dr. Jorge David Barrientos-Parra.
 - [Del hecho a la pretensión en conflictos con plataformas · Lex Plataformae](https://lexplataformae.com.br/es/del-hecho-a-la-pretension/): Cada problema común con plataformas, llevado a las situaciones en las que encaja, con prueba, fundamento y pretensión, y a los capítulos de la Doctrina.
 - [Lo que compraste es un producto, aunque no tengas nada en las manos · Tus derechos · Lex Plataformae](https://lexplataformae.com.br/es/derechos/a/): Cuando lo que usas depende, de forma estructural, de un entorno que la plataforma administra, ajusta y puede cambiar. Es el caso de la skin que solo funciona…
@@ -189,6 +191,7 @@
 - [Método de la investigación · Lex Plataformae](https://lexplataformae.com.br/es/metodo/): El diseño metodológico y el protocolo de observación de la tesis, capítulo 2, en el texto original. Estrategia, recorte, fuentes, procedimientos de lectura…
 - [Mural de relatos · lo que las plataformas les quitaron a quienes cuentan aquí · Lex Plataformae](https://lexplataformae.com.br/es/mural/): Relatos de quien perdió una cuenta, un ítem, un saldo o el acceso en una plataforma digital, con la respuesta de las empresas mencionadas.
 - [Qué es este proyecto · investigación sobre plataformas digitales, licencia y cómo colaborar · Lex Plataformae](https://lexplataformae.com.br/es/o-projeto/): Para qué sirve este sitio, qué compromisos asume, cómo recibe críticas, cómo colaborar y en qué condiciones se puede reutilizar el contenido.
+- [Cuándo tiene razón la plataforma · objeciones y límites del régimen de las compras digitales · Lex Plataformae](https://lexplataformae.com.br/es/objeciones/): Cuándo la plataforma puede cambiar, moderar y sancionar, adónde no llega la protección y qué responde el régimen a las objeciones más comunes.
 - [Objeto e instrumentos · Lex Plataformae](https://lexplataformae.com.br/es/objeto-e-instrumentos/): El movimiento de la tesis entre el objeto y las lentes de otras áreas, hasta la calificación jurídica y los conceptos de la tesis.
 - [¿Por qué reclamar parece una exageración? · Plataformas · Lex Plataformae](https://lexplataformae.com.br/es/plataformas/administracion-de-confianza/): Una pantalla simpática, respuestas amables, un tono de cuidado y un lenguaje cercano también forman parte del diseño de la plataforma. Y pueden hacer que la…
 - [De la competencia bajo la Lex Plataformae · Plataformas · Lex Plataformae](https://lexplataformae.com.br/es/plataformas/competencia/): La incidencia concurrencial de la tipología del Objeto Inmaterial de Consumo no deriva de un injerto temático externo, sino de la propia lógica del régimen…

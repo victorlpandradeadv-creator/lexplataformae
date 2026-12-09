@@ -1,0 +1,115 @@
+# Caderno de pesquisa
+
+Página da Etapa 4 do plano de ação de 09/12/2026, Ciência em movimento, por ordem do autor. Linha do tempo da pesquisa depois da defesa, começando pela defesa, pelo OIFG e pela autometria. Cada entrada traz o problema de origem, o acréscimo e o que segue aberto, e tudo o que ela diz já está publicado na página de onde vem, sem decisão nova. A página só existe na Ciência.
+
+Formato. `## pagina` com `### titulo` e `### abertura`. Depois `## entradas`, com uma entrada por `### <data AAAA-MM-DD> | <título> | <endereço>[, <endereço>...]`, e dentro dela `problema:`, `acrescimo:` e `aberto:` em linhas próprias, com parágrafos que seguem até o próximo campo, e trechos `> texto (p. n)` conferidos pelo script. Rascunho do Claude, à espera da revisão do autor.
+
+## pagina
+
+### titulo
+
+Caderno de pesquisa
+
+### abertura
+
+A pesquisa não terminou na defesa. Este caderno registra, em ordem, o que entrou depois dela, de onde veio cada acréscimo e o que ele ainda deixa em aberto.
+
+Cada entrada leva à página em que o acréscimo está publicado, com a data em que entrou. O que vem do texto defendido aponta para a página da tese, e o que veio depois fica marcado como acréscimo.
+
+## entradas
+
+### 2026-03-30 | A defesa | tese/, aviso/
+
+problema:
+A pergunta da introdução, a de quando se naturalizou que tempo, atenção, reputação, acervo, vínculo e patrimônio podem ser capturados e desfeitos por desenho sem as consequências que deveriam gerar. O incômodo vinha de anos de prática acadêmica, docente e profissional e ganhou nitidez no entretenimento interativo.
+
+> Em que momento se naturalizou que tempo, atenção, reputação, acervo, vínculo e patrimônio podem ser capturados e desfeitos por desenho, sem que isso seja nomeado com o peso que merece e, sobretudo, sem gerar as consequências que deveria gerar? (p. 21)
+
+acrescimo:
+O texto defendido na UNESP, em Franca, em 30 de março de 2026, com o Objeto Imaterial de Consumo como categoria, os nove conceitos e o regime em onze situações. A banca aprovou o trabalho por unanimidade, com distinção e recomendação de publicação.
+
+aberto:
+A aplicação pelos tribunais, que ainda não veio por inteiro. A passagem do caso de origem a outros setores, porque o recorte empírico não pretende esgotar a indústria e as referências ilustrativas não servem como prova sociológica exaustiva.
+
+E a inquietação que a própria conclusão registra sem desenvolver, a de que a plataforma não governa só a fruição do objeto, mas pode aprender a decifrar o sujeito que frui.
+
+> As referências ilustrativas mobilizadas ao longo da tese não foram utilizadas como prova sociológica exaustiva, nem como fundamento de generalizações empíricas de larga escala, mas como ancoragem suficiente para evidenciar mecanismos recorrentes de governança por arquitetura, opacidade estrutural, administração da confiança, mutabilidade ordinária e produção privada das condições de percepção do conflito. (p. 798)
+> Em ecossistemas digitais contínuos, sobretudo em modelos setoriais análogos ao estudado, a plataforma não apenas governa a fruição do objeto adquirido, mas pode aprender progressivamente a decifrar o próprio sujeito que frui. (p. 798)
+
+### 2026-11-15 | O Objeto Imaterial de Fruição Governada | alem-do-consumo/
+
+problema:
+Nem toda pessoa que depende de uma plataforma é consumidora. O texto defendido condiciona parte do regime ao acolhimento do art. 29 do CDC e reconhece que nem todo participante de ecossistema de plataforma será consumidor equiparado, sem percorrer a saída para quem fica fora.
+
+> Nem todo participante de ecossistema de plataforma será consumidor equiparado. (p. 780)
+
+acrescimo:
+O gênero civil de que o OIC é a espécie consumerista, com o regime do Código Civil e a doutrina dos bens digitais de Zampier Lacerda. Todo OIC é OIFG, e nem todo OIFG é OIC. A Informação não usa o nome, e a Doutrina o define e mostra o regime civil artigo por artigo.
+
+aberto:
+A prova. No Código Civil a vulnerabilidade não se presume, o art. 421-A presume paritários os contratos civis e empresariais até que elementos concretos afastem a presunção, e a solidariedade da cadeia não vem pronta. Produzir esses elementos caso a caso é o trabalho que o OIFG deixa pela frente.
+
+### 2026-11-24 | A autometria | saida-responsavel/, conceitos/autometria/
+
+problema:
+O texto defendido recusa ao fornecedor o direito de aniquilar a fruição estabilizada quando encerra o serviço, mas não diz como converter esse dever de preservação em obrigação que se possa medir.
+
+> Se o encerramento do serviço se impõe, a ordem constitucional exige que ele seja compatibilizado, tanto quanto técnica e juridicamente possível, com soluções de continuidade, portabilidade, recomposição funcional, cessão da operação ou outras medidas idôneas a impedir que a arquitetura privada se converta em instrumento lícito de devastação patrimonial e existencial do consumidor. (p. 709)
+
+acrescimo:
+A medida vem das escolhas do próprio fornecedor. A régua contratual sai da duração dos contratos que ele vende, e a régua material sai do tempo em que ele mantém o ambiente. A autometria é critério de calibragem que atravessa os nove conceitos, e não um décimo conceito.
+
+aberto:
+A lei não fixa coeficiente para o prazo de transição. O grau de dependência arquitetural e o peso de uma perda simbólica pedem faixas e indicadores verificáveis que ainda não existem. E o encerramento por insolvência ou impossibilidade técnica segue sem regime próprio.
+
+### 2026-11-25 | Casos comentados, a impressora da HP | casos/, casos/impressora-hp/
+
+problema:
+Um vídeo de grande circulação sobre o bloqueio de cartuchos acertava a indignação e trocava fatos. O regime precisava ser posto à prova em casos que circulam agora, com o fato confirmado separado da versão que circula.
+
+acrescimo:
+A seção Casos comentados e o primeiro caso, lido pela equivalência de valor funcional e pela venda casada funcional. A impressora é coisa corpórea e não é OIC, e a leitura vale pela analogia de estrutura que o texto de 2026 admite para as atualizações de firmware.
+
+> O exemplo de atualizações que degradam acessibilidade e compatibilidade em software ou firmware ajuda a visualizar a estrutura do problema. Nesses casos, ninguém discute seriamente que toda atualização seja ilícita. (p. 655)
+
+aberto:
+Até 25 de novembro de 2026 não se achou decisão brasileira específica sobre o bloqueio, e a oferta do Instant Ink e do HP+ no Brasil não foi confirmada. O comentário qualifica a estrutura e não afirma ilícito da empresa no Brasil.
+
+### 2026-11-29 | Isso já vale na Justiça? | aviso/
+
+problema:
+Quem chega ao site precisa saber em que pé está a teoria antes de agir com ela, e o texto defendido fala de legitimados coletivos e órgãos administrativos sem desenvolver o papel de cada um.
+
+acrescimo:
+A página do estado da aplicação, com os requisitos de incidência, os cinco limites e a tutela coletiva como via preferencial, e o papel do Ministério Público e do Procon descrito como acréscimo, com os dispositivos que a tese não cita.
+
+> O resultado é uma conclusão institucional forte, mas metodologicamente contida. (p. 777)
+
+aberto:
+A aplicação plena pelos tribunais. O quadro das situações não mecaniza a decisão, e cada caso continua dependendo da prova e de quem decide.
+
+> Esse quadro não pretende mecanizar a decisão nem reduzir a complexidade do ambiente a fórmula rígida. (p. 748)
+
+### 2026-12-02 | A confiança que a plataforma produz | casos/grindr-idade/, siga/selo/, problemas/perfil-falso/
+
+problema:
+O perfil verificado, a idade conferida e o selo que a plataforma mostra também fazem parte do que se frui. A confiança, ali, é produzida pelo desenho.
+
+> Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
+
+acrescimo:
+A porta Confiei no que a plataforma me mostrou, dois problemas, o caminho Siga o selo e o segundo caso comentado, sobre a conferência de idade num aplicativo de encontros. A frequência da conferência entra como escolha de arquitetura, acréscimo sem lastro próprio no texto defendido.
+
+aberto:
+O texto de 2026 não examina aplicativos de encontro, e a responsabilidade penal fica de fora, como ficou nele. A pesquisa do comentário não incluiu decisões judiciais, e a data de início da conferência no Brasil diverge entre a imprensa e a empresa.
+
+### 2026-12-09 | Os dois caminhos | o-projeto/, mural/, manifestacao/
+
+problema:
+A pesquisa recebia casos só pelo que circulava em público. Faltava um lugar para quem passou pelo problema contar o que aconteceu e outro para as próprias plataformas responderem.
+
+acrescimo:
+O mural de relatos, no formato do art. 44 do CDC, com publicação com nome, sem nome ou só ao pesquisador, e a página de manifestação das plataformas, com o selo de posição oficial depois da conferência dos documentos.
+
+aberto:
+O site não confere se cada relato aconteceu como foi contado. O que interessa à pesquisa é o padrão que o conjunto mostra, e o mural abre com o primeiro relato aprovado.

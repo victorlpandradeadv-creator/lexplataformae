@@ -2161,6 +2161,71 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .termo-link:hover { color: var(--rubrica); text-decoration-style: solid; }
 @media print { .vai-entrar { opacity: 1 !important; transform: none !important; } }
 
+/* Etapa 4 do plano de 09/12/2026, Ciência em movimento. Caderno de pesquisa, objeções e limites e atlas dos conceitos. */
+.caderno-linha { list-style: none; margin: 2.5rem 0 0; padding: 0 0 0 1.6rem; border-left: 2px solid var(--linha); }
+.caderno-entrada { position: relative; margin: 0 0 3.25rem; }
+.caderno-entrada::before { content: ""; position: absolute; left: calc(-1.6rem - 7px); top: 0.45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--papel); border: 2px solid var(--rubrica); }
+.caderno-data { margin: 0 0 0.2rem; font-family: var(--f-dado); font-size: 0.85rem; letter-spacing: 0.02em; color: var(--tinta-2); }
+.caderno-data .marca-acrescimo { font-size: inherit; }
+.caderno-entrada > h2 { margin: 0 0 1rem; }
+.caderno-parte h3 { margin: 1.2rem 0 0.35rem; font-family: var(--f-texto); font-size: var(--t-sub, 1.15rem); font-weight: 700; }
+.caderno-parte p { margin: 0 0 0.6rem; }
+.caderno-aberto { border-left: 2px solid var(--rubrica); padding-left: 1rem; margin-top: 1rem; }
+.caderno-aberto h3 { color: var(--rubrica); margin-top: 0.2rem; }
+.caderno-links { margin-top: 1rem; }
+
+.atlas-pagina .folha-cabeca { max-width: none; }
+.atlas-leituras, .atlas-fichas { margin-top: 3rem; }
+.atlas-leituras > h2, .atlas-fichas > h2 { font-family: var(--serifa); font-weight: 400; font-size: var(--t-secao, clamp(1.4rem, 1.1rem + 1vw, 1.75rem)); margin: 0 0 0.6rem; }
+.atlas-ordenar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 1rem 0; }
+.atlas-ordenar[hidden] { display: none; }
+.atlas-ordenar .rotulo-dado { font-family: var(--f-dado); font-size: 0.8rem; color: var(--tinta-2); margin-right: 0.25rem; }
+.atlas-botao { font: inherit; font-size: 0.95rem; color: var(--tinta); background: transparent; border: 1px solid var(--linha); border-radius: 999px; padding: 0.3rem 0.9rem; cursor: pointer; }
+.atlas-botao:hover { border-color: var(--rubrica); color: var(--rubrica); }
+.atlas-botao[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.atlas-botao:focus-visible { outline: 2px solid var(--rubrica); outline-offset: 2px; }
+.atlas-tabela { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.4; }
+.atlas-tabela th, .atlas-tabela td { text-align: left; vertical-align: top; padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--linha); }
+.atlas-tabela thead th { border-bottom: 2px solid var(--tinta); vertical-align: bottom; font-weight: 600; }
+.atlas-tabela thead th:first-child, .atlas-tabela tbody th { width: 22%; }
+.atlas-leitura { display: block; font-family: var(--serifa); font-size: 1.15rem; font-weight: 400; }
+.atlas-onde { display: block; margin-top: 0.2rem; font-family: var(--f-dado); font-size: 0.78rem; font-weight: 400; color: var(--tinta-2); }
+.atlas-tabela tbody th { font-weight: 600; }
+.atlas-tabela tbody th a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.atlas-tabela tbody tr[data-tipo]:not([data-tipo="conceito"]) th a { font-weight: 400; color: var(--tinta-2); }
+.atlas-pos { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5rem; height: 1.5rem; margin-right: 0.35rem; border-radius: 50%; background: var(--rubrica); color: var(--papel); font-family: var(--f-dado); font-size: 0.78rem; font-weight: 600; vertical-align: 0.1em; }
+.atlas-rotulo-movel { display: none; }
+.atlas-par { display: block; margin-top: 0.2rem; font-size: 0.9rem; color: var(--tinta-2); }
+.atlas-vazio { background: color-mix(in oklab, var(--linha) 25%, transparent); }
+.atlas-em-foco { background: color-mix(in oklab, var(--rubrica) 7%, transparent); }
+.atlas-tabela tbody tr:target, .atlas-tabela tbody tr:hover { background: color-mix(in oklab, var(--rubrica) 5%, transparent); }
+.atlas-logica { margin: 0.8rem 0; }
+.atlas-logica summary { cursor: pointer; font-weight: 600; }
+.atlas-nos { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; }
+.atlas-no { border: 1px solid var(--linha); border-top: 2px solid var(--rubrica); padding: 1rem 1.2rem 1.2rem; scroll-margin-top: 6rem; }
+.atlas-no[data-tipo]:not([data-tipo="conceito"]) { border-top-color: var(--tinta-2); }
+.atlas-no:target { outline: 2px solid var(--rubrica); outline-offset: 3px; }
+.atlas-tipo { margin: 0 0 0.3rem; font-family: var(--f-dado); font-size: 0.78rem; color: var(--tinta-2); }
+.atlas-no h3 { margin: 0 0 0.6rem; font-family: var(--serifa); font-weight: 400; font-size: 1.35rem; line-height: 1.2; }
+.atlas-no h3 a { color: var(--tinta); text-decoration-color: var(--rubrica); text-underline-offset: 3px; }
+.atlas-frase { margin: 0 0 0.7rem; }
+.atlas-ligacao, .atlas-vive { font-size: 0.95rem; margin: 0.6rem 0; }
+.atlas-no .rotulo-dado { display: block; font-family: var(--f-dado); font-size: 0.78rem; color: var(--tinta-2); margin: 0.8rem 0 0.3rem; }
+.atlas-ligacao .rotulo-dado, .atlas-vive .rotulo-dado { margin-top: 0; }
+.atlas-no blockquote.canonica { margin: 0.6rem 0; padding-left: 0.9rem; border-left: 2px solid var(--linha); }
+.atlas-no blockquote.canonica p { font-size: 1rem; line-height: 1.5; margin: 0; }
+.atlas-lugares { margin: 0; }
+.atlas-lugares a { font-size: 0.95rem; }
+@media (max-width: 760px) {
+  .atlas-tabela, .atlas-tabela thead, .atlas-tabela tbody, .atlas-tabela tr, .atlas-tabela th, .atlas-tabela td { display: block; width: auto; }
+  .atlas-tabela thead { position: absolute; left: -9999px; }
+  .atlas-tabela tr { border-bottom: 1px solid var(--linha); padding: 0.6rem 0; }
+  .atlas-tabela td, .atlas-tabela th { border: 0; padding: 0.25rem 0; }
+  .atlas-tabela tbody th, .atlas-tabela thead th:first-child { width: auto; }
+  .atlas-rotulo-movel { display: block; font-family: var(--f-dado); font-size: 0.75rem; color: var(--tinta-2); }
+  .atlas-tabela td.atlas-vazio { display: none; }
+}
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

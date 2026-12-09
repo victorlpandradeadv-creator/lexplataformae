@@ -50,7 +50,11 @@ Feito, com o título repetido da busca corrigido. Detalhes no CLAUDE.md, na entr
 4. Autometria no Vocabulário, com entrada própria.
 5. Movimento e links, com animações básicas e a densidade de links do site da CCS.
 
-## Etapa 4 · Ciência em movimento
+## Etapa 4 · Ciência em movimento. No ar em 09/12/2026
+
+Feito. Caderno de pesquisa em `caderno/`, Objeções e limites em `objecoes/` (Quando a plataforma tem razão?, na Informação) e Atlas dos conceitos em `atlas/`. Detalhes no CLAUDE.md, na entrada de 09/12/2026 da Etapa 4.
+
+Achado para a Etapa 7. O caderno ganha uma entrada a cada acréscimo novo. Quando os relatos do mural começarem a originar casos, a entrada dos dois caminhos deve dizer como.
 
 1. Caderno de pesquisa. Linha do tempo pós-defesa, começando pela defesa, pelo OIFG e pela autometria, cada entrada com problema de origem, acréscimo e o que segue aberto.
 2. Objeções e limites, em texto ancorado na tese, com casos em que o regime não incide e casos em que a plataforma tem razão.

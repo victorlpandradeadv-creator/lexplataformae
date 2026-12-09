@@ -20,7 +20,7 @@ ARQS = [Path(a) for a in sys.argv[1:]] or [RAIZ / "conteudo" / "camada-externa.m
                                            RAIZ / "conteudo" / "direitos.md", RAIZ / "conteudo" / "problemas.md",
                                            RAIZ / "conteudo" / "como-reclamar.md",
                                            RAIZ / "conteudo" / "siga.md", RAIZ / "conteudo" / "alem-do-consumo.md", RAIZ / "conteudo" / "saida-responsavel.md",
-                                           RAIZ / "conteudo" / "aviso.md"]
+                                           RAIZ / "conteudo" / "aviso.md", RAIZ / "conteudo" / "objecoes.md"]
 META = 50
 # Campos que guardam endereços, e não texto para o leitor.
 IGNORAR = {"partes", "ideias", "titulo", "blocos", "direitos", "relacionados"}

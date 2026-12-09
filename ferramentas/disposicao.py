@@ -13,10 +13,10 @@ VAZIOS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "m
 CLASSES_DE_MODO = {"interno", "arq", "ciencia", "em-modo", "modo-0", "modo-1", "modo-2"}
 # O que fica de fora do índice. Saídas e navegação já são links, as fichas se repetem item a item e os campos de um direito
 # são perguntas internas do cartão, que o título do cartão já representa.
-FORA_DO_INDICE = {"saidas", "no-percurso", "outros-problemas", "fichas", "direito-partes", "operar", "expansao", "nos-percursos"}
+FORA_DO_INDICE = {"saidas", "no-percurso", "outros-problemas", "fichas", "direito-partes", "operar", "expansao", "nos-percursos", "caderno-parte"}
 LIMITE_INDICE = 30
 # Página cuja lista ocupa a largura toda, por isso não tem coluna lateral.
-SEM_LATERAL = {"percurso-indice", "problemas-pagina", "pagina-404"}
+SEM_LATERAL = {"percurso-indice", "problemas-pagina", "pagina-404", "atlas-pagina"}
 
 
 class No:

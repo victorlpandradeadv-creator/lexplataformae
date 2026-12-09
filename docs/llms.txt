@@ -139,6 +139,9 @@ Dez conceitos que a tese nomeia ao lado dos nove, cada um com página própria n
 - [Dogmática](https://lexplataformae.com.br/dogmatica/): os capítulos 5 e 6 da tese, pela abertura de cada um, com os autores declarados, os conceitos de cada trecho e o índice dos dispositivos legais citados com o nome da lei.
 - [Fundamentos](https://lexplataformae.com.br/fundamentos/): os capítulos 3 e 4 da tese, organizados pelos autores e funções que a abertura de cada capítulo declara, com as seções em que cada autor é citado e as obras da lista de referências.
 - [Método](https://lexplataformae.com.br/metodo/): o desenho metodológico e o protocolo de observação do capítulo 2, em texto literal.
+- [Objeções e limites do regime](https://lexplataformae.com.br/objecoes/): as objeções mais comuns ao regime do OIC, os cinco limites de exclusão e os casos em que a conduta da plataforma é legítima, com a resposta ancorada na tese. Em linguagem simples no modo Informação, como Quando a plataforma tem razão?.
+- [Atlas dos conceitos](https://lexplataformae.com.br/atlas/): os conceitos nas três leituras da tese, lado a lado, com a definição de cada um e as páginas do site em que ele opera, gerado do atlas.json. Só no modo Ciência.
+- [Caderno de pesquisa](https://lexplataformae.com.br/caderno/): a linha do tempo da pesquisa depois da defesa, com o problema de origem, o acréscimo e o que segue aberto em cada entrada. Só no modo Ciência.
 
 ## A tese, seção por seção
 
