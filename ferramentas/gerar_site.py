@@ -762,6 +762,7 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
 <link rel="alternate" type="application/json" href="{prefixo}dados/atlas.json" title="Dados do Atlas">
 <link rel="alternate" type="application/rss+xml" href="{prefixo}casos/feed.xml" title="Casos comentados">
 <link rel="license" href="{LICENCA_URL}">
+<script data-goatcounter="https://lexplataformae.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {ld}
 </head>
 <body class="{'aberto' if interna else ''}{' desnudo' if minimo > 1 else ''}" data-camada="{camada}" data-minimo="{minimo}" data-superficie="{esc(sup)}">
