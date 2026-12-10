@@ -405,16 +405,17 @@ def traduz_pagina(arq, rel):
         tit_es = sopa.title.string.split(" · ")[0].strip()
         fim = "" if tit_es[-1:] in "?!." else "."
         t = cit.get_text(" ")
-        v = re.search(r"(?:versão|versión) ([\d.]+)", t); d = re.search(r"(\d{2})/(\d{2})/(\d{4})", t); u = re.search(r"https://\S+", t)
+        v = re.search(r"(?:versão|versión) ([\d.]+)", t); d = re.search(r"(\d{2})/(\d{2})/(\d{4})", t); u = re.search(r"https://[^\s]+?(?=\.?(?:\s|$))", t)
         MESES = ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sept.", "oct.", "nov.", "dic."]
         data = f"{int(d.group(1))} {MESES[int(d.group(2)) - 1]} {d.group(3)}" if d else ""
+        acesso = f'Consultado el: <span class="acesso-data" title="Fecha de consulta. Verifíquela antes de citar.">{data}</span>.'
         t = (f'<p class="{" ".join(cit.get("class", []))}">ANDRADE, Victor L. P. {html.escape(tit_es)}{fim} <i>Lex Plataformae</i>, '
-             f'versión {v.group(1) if v else ""}, {data}. Disponible en {html.escape(u.group(0)) if u else ""}</p>')
+             f'versión {v.group(1) if v else ""}, {data}. Disponible en: {html.escape(u.group(0)) if u else ""}. {acesso}</p>')
         # No texto integral a citação é a da tese, que fica em português, como toda referência. 22/11/2026.
         if t_cru := cit.decode_contents():
             if t_cru.startswith("ANDRADE, Victor Luiz Pereira de."):
-                ref = re.sub(r"\s*(?:Disponível em|Disponible en) \S+\s*$", "", t_cru)
-                t = f'<p class="{" ".join(cit.get("class", []))}">{ref} Disponible en {html.escape(u.group(0)) if u else ""}</p>'
+                ref = re.sub(r"\s*(?:Disponível em|Disponible en):? \S+.*$", "", t_cru)
+                t = f'<p class="{" ".join(cit.get("class", []))}">{ref} Disponible en: {html.escape(u.group(0)) if u else ""}. {acesso}</p>'
         cit.replace_with(BeautifulSoup(t, "html.parser"))
     # Os metadados do Google Acadêmico ficam só na página portuguesa da tese, para que a obra apareça uma vez. 22/11/2026.
     for m in sopa.select('meta[name^="citation_"]'):

@@ -2061,3 +2061,5 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
   .form-organizador, .org-saida .acoes, .levar-acoes, .av-leitura { display: none !important; }
   .ficha-item input { -webkit-print-color-adjust: exact; }
 }
+/* Data de acesso do Como citar em vermelho, para quem cita conferir. 09/12/2026. */
+.rodape-citar .acesso-data { color: #c0392b; font-weight: 700; }

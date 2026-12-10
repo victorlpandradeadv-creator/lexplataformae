@@ -63,6 +63,12 @@ VERSOES = [
 ]
 DATA_VERSAO = VERSOES[-1][1]
 PDF_NOME = "andrade-2026-tese-oic-lex-plataformae.pdf"
+# Como citar no padrão ABNT (NBR 6023): "Disponível em:" e "Acesso em:". A data de acesso vem em vermelho,
+# com a da versão como reserva, e o atlas.js troca pela data do dia de quem lê. 09/12/2026, por ordem do autor.
+_MESES_ABNT = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
+_d, _m, _a = DATA_VERSAO.split("/")
+ACESSO_HTML = (f'Acesso em: <span class="acesso-data" title="Data de acesso. Confira antes de citar.">'
+               f'{int(_d)} {_MESES_ABNT[int(_m) - 1]} {_a}</span>.')
 # O PDF da tese em português é o do Repositório Institucional da UNESP, e é lá que se baixa. 08/12/2026, por ordem do autor.
 # O arquivo do repositório é idêntico ao de tese/ (mesmo MD5), então as páginas (#page=) coincidem.
 # Os PDFs das traduções inglesa e espanhola são versões originais do site e continuam servidos aqui.
@@ -814,7 +820,7 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
   <footer class="rodape">
     <div class="ciencia rodape-citar" data-arq="como citar · referência pronta desta página na versão atual">
       <p class="rotulo-citar">{"Como citar a tese" if caminho.startswith("tese/") else "Como citar esta página"}</p>
-      <p class="referencia citar-pagina">{REFERENCIA_TESE + " Disponível em " + esc(canonico) if caminho.startswith("tese/") else f'ANDRADE, Victor L. P. {esc(titulo.split(" · ")[0])}{"" if titulo.split(" · ")[0].rstrip()[-1:] in "?!." else "."} <i>Lex Plataformae</i>, versão {VERSAO}, {DATA_VERSAO}. Disponível em {esc(canonico)}'}</p>
+      <p class="referencia citar-pagina">{REFERENCIA_TESE + " Disponível em: " + esc(canonico) + ". " + ACESSO_HTML if caminho.startswith("tese/") else f'ANDRADE, Victor L. P. {esc(titulo.split(" · ")[0])}{"" if titulo.split(" · ")[0].rstrip()[-1:] in "?!." else "."} <i>Lex Plataformae</i>, versão {VERSAO}, {DATA_VERSAO}. Disponível em: {esc(canonico)}. {ACESSO_HTML}'}</p>
     </div>
     <div class="ciencia rodape-estudo">
       <p><a href="{prefixo}tese/{PDF_NOME}">Texto integral em PDF</a>. Todo texto entre aspas é transcrição literal, com a página indicada. Acréscimos posteriores aparecem marcados e datados. Pesquisa realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Código de Financiamento 001. O texto do site está sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), e os trechos de terceiros, os textos de lei e as imagens de outras fontes seguem o regime próprio de cada um.</p>

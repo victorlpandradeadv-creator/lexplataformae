@@ -918,3 +918,14 @@ document.addEventListener('click', function (ev) {
     obs.observe(el);
   });
 })();
+
+// Como citar: a data de acesso passa a ser a do dia de quem lê, no formato de cada língua. 09/12/2026.
+(function () {
+  var l = (document.documentElement.lang || 'pt').slice(0, 2), h = new Date(), d = h.getDate(), m = h.getMonth(), a = h.getFullYear();
+  var M = { pt: ['jan.', 'fev.', 'mar.', 'abr.', 'maio', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'],
+            es: ['ene.', 'feb.', 'mar.', 'abr.', 'may.', 'jun.', 'jul.', 'ago.', 'sept.', 'oct.', 'nov.', 'dic.'],
+            en: ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'] };
+  var t = l === 'en' ? M.en[m] + ' ' + d + ', ' + a : d + ' ' + (M[l] || M.pt)[m] + ' ' + a;
+  var els = document.querySelectorAll('.acesso-data');
+  for (var i = 0; i < els.length; i++) els[i].textContent = t;
+})();
