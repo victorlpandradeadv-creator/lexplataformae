@@ -12,7 +12,7 @@ Achado para a Etapa 3. Na busca, o título de algumas páginas aparece duas veze
 
 Feito. Páginas `o-projeto/`, `conte/` (Compartilhe sua experiência, nome escolhido pelo autor em 09/12/2026), `conte/meu/`, `mural/`, `manifestacao/` e `privacidade/`, nas três línguas, com links no rodapé. Serviço do mural em `servicos/mural/` (Cloudflare Worker com D1, escolha do autor de 09/12/2026), testado localmente, e a ação `.github/workflows/mural.yml`, que traz os aprovados e refaz o mural. Relato publicado sob CC BY 4.0 com aceite, por escolha do autor.
 
-Serviço no ar em 09/12/2026, em https://lexplataformae-mural.lexplataformae.workers.dev. Falta, com o autor, gravar ADMIN_SENHA e GITHUB_TOKEN no painel do worker. A inscrição por e-mail fica para depois, porque pede serviço de envio. O feed RSS dos casos já existe.
+Serviço no ar em 09/12/2026, em https://lexplataformae-mural.lexplataformae.workers.dev. ADMIN_SENHA e GITHUB_TOKEN gravados pelo autor no painel do worker, conferidos no painel em 09/12/2026. A permissão de escrita do token se confirma no primeiro relato aprovado. A inscrição por e-mail fica para depois, porque pede serviço de envio. O feed RSS dos casos já existe.
 
 
 **Página "O projeto".** Missão, compromisso editorial, como o projeto recebe críticas, como colaborar, como professores usam o material e condições de reuso. Dela partem os dois caminhos.
