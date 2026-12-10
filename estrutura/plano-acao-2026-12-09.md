@@ -70,7 +70,9 @@ Feito. Índice em `para-levar/` e sete instrumentos, gerados por `ferramentas/ge
 3. Pesquisador e professor. Referências em BibTeX e RIS, dados abertos e casos hipotéticos.
 4. Você constrói plataformas? Autoavaliação de governança, a partir de Quando a plataforma vai embora e ligada ao caminho da plataforma.
 
-## Etapa 6 · Demonstração interativa
+## Etapa 6 · Demonstração interativa. No ar em 10/12/2026
+
+Feito. Página `demonstracao/`, gerada por `ferramentas/gerar_demonstracao.py`. Detalhes no CLAUDE.md, na entrada de 10/12/2026.
 
 A loja fictícia com as duas perspectivas, a do consumidor e a da plataforma, depois equivalência de valor funcional e custo de saída.
 

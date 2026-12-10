@@ -5,7 +5,7 @@
 - [Portuguese version](https://lexplataformae.com.br/llms.txt)
 - [atlas.json, English](https://lexplataformae.com.br/en/dados/atlas.json): concepts, definitions, delimiting criteria and readings, in free translation.
 - [Thesis PDF, English translation](https://lexplataformae.com.br/en/thesis/andrade-2026-thesis-ioc-lex-plataformae-en.pdf)
-- [Thesis PDF, Portuguese original](https://lexplataformae.com.br/tese/andrade-2026-tese-oic-lex-plataformae.pdf)
+- [Thesis PDF, Portuguese original](https://hdl.handle.net/11449/325020)
 
 ## Pages
 
@@ -134,6 +134,7 @@
 - [Share your experience · board of accounts about digital platforms · Lex Plataformae](https://lexplataformae.com.br/en/conte/): Tell us the problem you had with a digital platform and choose to publish with your name, without it, or send it only to the researcher.
 - [Your account · Lex Plataformae](https://lexplataformae.com.br/en/conte/meu/): Follow, update or withdraw your account from the board.
 - [Dedication · Lex Plataformae](https://lexplataformae.com.br/en/dedication/): Dedication of the English version to Richard Hugh Fisk, in memoriam, and to the authors whose thought, met through English, runs through the thesis.
+- [What happens on the other side of the screen? · Demonstration of the fictitious store · Lex Plataformae](https://lexplataformae.com.br/en/demo/): A make-believe store to play with. The purchase seen from both sides, the update that swaps the function and keeps the name, and the cost of leaving.
 - [Open auditability · The jurist's path · Lex Plataformae](https://lexplataformae.com.br/en/doctrine/auditability/): Open auditability is the minimum threshold of external verifiability that makes it possible to reconstruct what the supplier changed, when, why and with…
 - [The constitutional order and the sectoral framework · part two · The jurist's path · Lex Plataformae](https://lexplataformae.com.br/en/doctrine/constitutional-order/2/): Platform governance is the exercise of private economic power over positions of continued enjoyment, and the jurist needs to know on what basis the order…
 - [The constitutional order and the sectoral framework · The jurist's path · Lex Plataformae](https://lexplataformae.com.br/en/doctrine/constitutional-order/): Platform governance is the exercise of private economic power over positions of continued enjoyment, and the jurist needs to know on what basis the order…

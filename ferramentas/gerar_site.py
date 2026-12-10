@@ -24,6 +24,7 @@ import solidos
 import gerar_projeto
 import gerar_ciencia
 import gerar_para_levar
+import gerar_demonstracao
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
@@ -1953,6 +1954,13 @@ def gerar_aviso():
 # Revisão integral de 24/11/2026, por ordem do autor, depois de ele não achar a autometria no vocabulário.
 # Na Informação o link leva o título leigo da página. Na Doutrina e na Ciência leva o nome e uma frase.
 AMPLIACOES = [
+    # Demonstração interativa, Etapa 6 do plano de 09/12/2026.
+    {"id": "demonstracao", "href": "demonstracao/", "ancora": "", "data": "10/12/2026", "explica": "Acréscimo posterior, de 10 de dezembro de 2026.",
+     "leigo": "O que acontece do outro lado da tela?",
+     "nome": "Demonstração, a loja fictícia",
+     "frase": "A compra vista pela vitrine e pelo painel, a atualização que guarda o nome e troca a função, e o custo de sair.",
+     "paginas": ["problemas/item-alterado/", "problemas/sair/", "caminho/a-mudanca/", "conceitos/equivalencia-de-valor-funcional/",
+                 "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "doutrina/equivalencia/", "objecoes/"]},
     {"id": "oifg", "href": "alem-do-consumo/", "ancora": "#o-que-e", "data": "15/11/2026", "explica": "Acréscimo posterior, de 15 de novembro de 2026.",
      "leigo": "Quando não é relação de consumo, a lei continua protegendo?",
      "nome": "Objeto Imaterial de Fruição Governada (OIFG)",
@@ -5784,6 +5792,7 @@ def gerar_auxiliares():
     urls += gerar_projeto.urls(sys.modules[__name__])
     urls += gerar_ciencia.urls(sys.modules[__name__])
     urls += gerar_para_levar.urls(sys.modules[__name__])
+    urls += gerar_demonstracao.urls(sys.modules[__name__])
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -6164,6 +6173,8 @@ def main():
     # Etapa 4 do plano de 09/12/2026, Ciência em movimento. Caderno de pesquisa, objeções e limites e atlas.
     gerar_ciencia.gerar(sys.modules[__name__])
     gerar_para_levar.gerar(sys.modules[__name__])
+    # Etapa 6 do plano de 09/12/2026, demonstração interativa.
+    gerar_demonstracao.gerar(sys.modules[__name__])
     gerar_siga()
     gerar_epigrafes()
     for c in D["conceitos"]:

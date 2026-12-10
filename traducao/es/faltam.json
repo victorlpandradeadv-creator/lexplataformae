@@ -1,303 +1,9 @@
 [
 {
-"k": "19ff6222b50f1357",
-"tipo": "html",
-"pt": "<a href=\"https://hdl.handle.net/11449/325020\">Texto integral em PDF</a>. Todo texto entre aspas é transcrição literal, com a página indicada. Acréscimos posteriores aparecem marcados e datados. Pesquisa realizada com apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Código de Financiamento 001. O texto do site está sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), e os trechos de terceiros, os textos de lei e as imagens de outras fontes seguem o regime próprio de cada um.",
-"pagina": "404.html"
-},
-{
-"k": "0c21e9f85b364566",
-"tipo": "attr",
-"pt": "Data de acesso. Confira antes de citar.",
-"pagina": "404.html"
-},
-{
-"k": "ffbc7f59152ce49e",
-"tipo": "html",
-"pt": "<a class=\"botao\" href=\"https://hdl.handle.net/11449/325020\">Ler a tese completa em PDF</a> <a href=\"../tese/\">Ler seção por seção</a>",
-"pagina": "autor/index.html"
-},
-{
-"k": "f0897bc1a3d4abaf",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Por que esperar pelo próximo lançamento também custa?</span><span class=\"em-modo modo-1\">Antecipação hipercuratorial</span>",
-"pagina": "conceitos/antecipacao-hipercuratorial/index.html"
-},
-{
-"k": "cc3236df98e7508b",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Dá para conferir o que mudou?</span><span class=\"em-modo modo-1\">Auditabilidade aberta</span>",
-"pagina": "conceitos/auditabilidade-aberta/index.html"
-},
-{
-"k": "08c780efada56eee",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">E quando uma atualização tira o que você comprou?</span><span class=\"em-modo modo-1\">Equivalência de valor funcional</span>",
-"pagina": "conceitos/equivalencia-de-valor-funcional/index.html"
-},
-{
-"k": "c003791a3b4fa311",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">O que exatamente você comprou?</span><span class=\"em-modo modo-1\">Feixe de fruição governada</span>",
-"pagina": "conceitos/feixe-de-fruicao-governada/index.html"
-},
-{
-"k": "5b9a878b908ba1b4",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Uma infração pode estar no desenho de um aplicativo?</span><span class=\"em-modo modo-1\">Ilícito de arquitetura</span>",
-"pagina": "conceitos/ilicito-de-arquitetura/index.html"
-},
-{
-"k": "2114c7201c1aa792",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Quem faz as regras dentro de uma plataforma?</span><span class=\"em-modo modo-1\"><span class=\"em-modo modo-0 modo-1\">Lei da plataforma</span><span class=\"em-modo modo-2\">Lex Plataformae</span></span>",
-"pagina": "conceitos/lex-plataformae/index.html"
-},
-{
-"k": "6bf91cf87cbd719c",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">O que você recebe quando paga por algo digital?</span><span class=\"em-modo modo-1\">Objeto Imaterial de Consumo (OIC)</span>",
-"pagina": "conceitos/oic/index.html"
-},
-{
-"k": "622b5750ca916b0f",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">E se o funcionamento do serviço apontar para explorar quem usa?</span><span class=\"em-modo modo-1\">Teleologia abusiva</span>",
-"pagina": "conceitos/teleologia-abusiva/index.html"
-},
-{
-"k": "595af4047abfc794",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Por que ler os termos de uso não resolve?</span><span class=\"em-modo modo-1\">Vulnerabilidade semiótica</span>",
-"pagina": "conceitos/vulnerabilidade-semiotica/index.html"
-},
-{
-"k": "47f160f5829d8ffe",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">O que você comprou é produto, mesmo sem nada nas mãos</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/a/\" title=\"A situação inteira, para quem vai operar\">O que você comprou é produto, mesmo sem nada nas mãos</a>",
-"pagina": "direitos/a/index.html"
-},
-{
-"k": "5881a3eb4312e1d7",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">A plataforma não pode montar a experiência para você não entender</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/b/\" title=\"A situação inteira, para quem vai operar\">A plataforma não pode montar a experiência para você não entender</a>",
-"pagina": "direitos/b/index.html"
-},
-{
-"k": "4a66b1afbbc7a763",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">A informação precisa servir para alguma coisa</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/c/\" title=\"A situação inteira, para quem vai operar\">A informação precisa servir para alguma coisa</a>",
-"pagina": "direitos/c/index.html"
-},
-{
-"k": "88af237924051e84",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">O que foi prometido precisa ser entregue</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/d/\" title=\"A situação inteira, para quem vai operar\">O que foi prometido precisa ser entregue</a>",
-"pagina": "direitos/d/index.html"
-},
-{
-"k": "7d6b5ee0cec898c1",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Mudança relevante precisa deixar rastro</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/e/\" title=\"A situação inteira, para quem vai operar\">Mudança relevante precisa deixar rastro</a>",
-"pagina": "direitos/e/index.html"
-},
-{
-"k": "1aab920387d4d5df",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Mudou, tem que manter o que valia</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/f/\" title=\"A situação inteira, para quem vai operar\">Mudou, tem que manter o que valia</a>",
-"pagina": "direitos/f/index.html"
-},
-{
-"k": "c9a82bf7d0df64a8",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Punição precisa de motivo e de chance de defesa</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/g/\" title=\"A situação inteira, para quem vai operar\">Punição precisa de motivo e de chance de defesa</a>",
-"pagina": "direitos/g/index.html"
-},
-{
-"k": "db65afc795828849",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Quando a perda é regra, o problema é o desenho</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/h/\" title=\"A situação inteira, para quem vai operar\">Quando a perda é regra, o problema é o desenho</a>",
-"pagina": "direitos/h/index.html"
-},
-{
-"k": "929bbabf152b5217",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">A prova que está com a plataforma tem que aparecer</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/i/\" title=\"A situação inteira, para quem vai operar\">A prova que está com a plataforma tem que aparecer</a>",
-"pagina": "direitos/i/index.html"
-},
-{
-"k": "672d0a51c2cc1085",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Ser dona da obra não é desculpa para tudo</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/j/\" title=\"A situação inteira, para quem vai operar\">Ser dona da obra não é desculpa para tudo</a>",
-"pagina": "direitos/j/index.html"
-},
-{
-"k": "820126f4b31799d3",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">A resposta deve recompor o que você perdeu</span><a class=\"em-modo modo-1 modo-2\" href=\"../../roteiro/k/\" title=\"A situação inteira, para quem vai operar\">A resposta deve recompor o que você perdeu</a>",
-"pagina": "direitos/k/index.html"
-},
-{
-"k": "a3171cd1bd40e947",
-"tipo": "html",
-"pt": "Abre a tese, como epígrafe geral · <a href=\"../tese/\">O texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=12\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "22edc1674ff2ad9d",
-"tipo": "html",
-"pt": "Abre 1 Introdução · <a href=\"../tese/1/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=22\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "e7dfd7c1ec655a55",
-"tipo": "html",
-"pt": "Abre 2 Do desenho metodológico e do protocolo de observação · <a href=\"../tese/2/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=46\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "489fe0cf4c13a777",
-"tipo": "html",
-"pt": "Abre 3 Tecnologia, plataformas e a ordem econômica tecno-midiática do consumo digital · <a href=\"../tese/3/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=84\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "0fa18676d68e0168",
-"tipo": "html",
-"pt": "Abre 4 Semiótica e governança de fruição no consumo imaterial contínuo · <a href=\"../tese/4/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=262\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "ad7e596e9c9e01df",
-"tipo": "html",
-"pt": "Abre 5 Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae · <a href=\"../tese/5/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=392\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "aa0b826a1af68df5",
-"tipo": "html",
-"pt": "Abre 6 Da tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil · <a href=\"../tese/6/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=502\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "013d379264214151",
-"tipo": "html",
-"pt": "Abre 7 Da tipologia dos modelos de incidência do Objeto Imaterial de Consumo em diferentes categorias funcionais de plataforma · <a href=\"../tese/7/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=714\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "dde8faf99d34915d",
-"tipo": "html",
-"pt": "Abre 8 Conclusão · <a href=\"../tese/8/\">A seção no texto integral</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=792\">Ler a epígrafe no PDF</a>",
-"pagina": "epigrafes/index.html"
-},
-{
-"k": "8e203305a9437f51",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\"><span class=\"chamada-linha\">O que a plataforma tomou de você?</span></span><span class=\"em-modo modo-1\"><span class=\"chamada-linha\">Por que a compra digital não termina na entrega?</span></span><span class=\"em-modo modo-2\"><span class=\"chamada-linha\">Em que momento isso passou a parecer normal?</span></span>",
-"pagina": "index.html"
-},
-{
-"k": "37610693b95526ba",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Palavras que vêm de outros campos</span><span class=\"em-modo modo-1 modo-2\">Conceitos por área do conhecimento</span>",
-"pagina": "instrumentos/index.html"
-},
-{
-"k": "fa4be643197943ca",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0\" data-pagefind-meta=\"title\">Quando a plataforma tem razão?</span><span class=\"em-modo modo-1 modo-2\">Objeções e limites do regime</span>",
-"pagina": "objecoes/index.html"
-},
-{
-"k": "77b9ac7ecc551a4a",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Por que reclamar parece exagero?</span><span class=\"em-modo modo-1\">Administração de confiança à neutralização de conflitos por arquitetura</span>",
-"pagina": "plataformas/administracao-de-confianca/index.html"
-},
-{
-"k": "53f7c01d2c961c5d",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-1\" data-pagefind-meta=\"title\">Concorrência sob a lei da plataforma</span><span class=\"em-modo modo-2\">Da concorrência sob a Lex Plataformae</span>",
-"pagina": "plataformas/concorrencia/index.html"
-},
-{
-"k": "d47956cd4dc7247b",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-1\" data-pagefind-meta=\"title\">Finalismo aprofundado e o consumidor equiparado em ecossistemas de plataforma</span><span class=\"em-modo modo-2\">Do finalismo aprofundado e o consumidor equiparado em ecossistemas de plataforma</span>",
-"pagina": "plataformas/consumidor-equiparado/index.html"
-},
-{
-"k": "659d44b69ff7fe9c",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">E quando o assistente que você usa muda de comportamento?</span><span class=\"em-modo modo-1\">OICs de funcionalidade cognitiva e regime de informação</span>",
-"pagina": "plataformas/funcionalidade-cognitiva/index.html"
-},
-{
-"k": "0e355c92edaa5a4c",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Em que outras plataformas isso acontece?</span><span class=\"em-modo modo-1\">Plataformas</span>",
-"pagina": "plataformas/index.html"
-},
-{
-"k": "26308d36517c269f",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Quem decide o que você vê numa loja virtual ou numa rede social?</span><span class=\"em-modo modo-1\">OICs de infraestrutura e intermediação</span>",
-"pagina": "plataformas/infraestrutura-e-intermediacao/index.html"
-},
-{
-"k": "d5729bc22504251c",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-2\" data-pagefind-meta=\"title\">Quem manda no trabalho feito por aplicativo?</span><span class=\"em-modo modo-1\">OICs de produtividade sob a gig economy</span>",
-"pagina": "plataformas/produtividade-gig-economy/index.html"
-},
-{
-"k": "f37fca52cafd1d60",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-1\" data-pagefind-meta=\"title\">Tutela coletiva sob auditabilidade aberta</span><span class=\"em-modo modo-2\">Da tutela coletiva sob auditabilidade aberta</span>",
-"pagina": "plataformas/tutela-coletiva/index.html"
-},
-{
-"k": "de36be9645cd2b01",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-1\" data-pagefind-meta=\"title\">Diretrizes de controle</span><span class=\"em-modo modo-2\">Das diretrizes para controle de arquitetura e governança</span>",
-"pagina": "roteiro/diretrizes/index.html"
-},
-{
-"k": "45fb9937a5e501fa",
-"tipo": "html",
-"pt": "<span class=\"em-modo modo-0 modo-1\" data-pagefind-meta=\"title\">Limites ao poder da plataforma</span><span class=\"em-modo modo-2\">Da cidadania digital e limites ao poder privado de plataforma</span>",
-"pagina": "roteiro/limites/index.html"
-},
-{
-"k": "51892f1987615460",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=23\">Ver esta seção no PDF</a>",
-"pagina": "tese/1/index.html"
-},
-{
-"k": "9e000d57c72f958b",
-"tipo": "html",
-"pt": "Lorde, <cite>The Love Club</cite> (2012). <a href=\"../../epigrafes/#epigrafe-2\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=22\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/1/index.html"
-},
-{
 "k": "5f356c97a3d27e1f",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/1/index.html"
-},
-{
-"k": "a7ddb51bc2413068",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=47\">Ver esta seção no PDF</a>",
-"pagina": "tese/2/index.html"
-},
-{
-"k": "ee55d069f305d381",
-"tipo": "html",
-"pt": "Danni Carlos, <cite>Coisas Que Eu Sei</cite> (2008). <a href=\"../../epigrafes/#epigrafe-3\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=46\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/2/index.html"
 },
 {
 "k": "2e9aef07b1623cd6",
@@ -306,22 +12,10 @@
 "pagina": "tese/2/index.html"
 },
 {
-"k": "78832f1c793cb220",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=49\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-1/index.html"
-},
-{
 "k": "a9855a6874b5034f",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/2-1/index.html"
-},
-{
-"k": "cf962a27801531a0",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=56\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-2/index.html"
 },
 {
 "k": "25398942b4c09a22",
@@ -330,22 +24,10 @@
 "pagina": "tese/2-2/index.html"
 },
 {
-"k": "6d0a725a19a503ca",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=58\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-3/index.html"
-},
-{
 "k": "001d5c8ab6e98ffa",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/2-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/2-3/index.html"
-},
-{
-"k": "31e82a4b64e524e8",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=61\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-4/index.html"
 },
 {
 "k": "70361660196be7dc",
@@ -354,22 +36,10 @@
 "pagina": "tese/2-4/index.html"
 },
 {
-"k": "8808ef43436ef823",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=63\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-4-1/index.html"
-},
-{
 "k": "81531a8bc86ca814",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/2-4-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/2-4-1/index.html"
-},
-{
-"k": "af89a1d2b6b6f451",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=65\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-4-2/index.html"
 },
 {
 "k": "4749e298648f9a7f",
@@ -378,22 +48,10 @@
 "pagina": "tese/2-4-2/index.html"
 },
 {
-"k": "ea165d38a188e914",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=68\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-4-3/index.html"
-},
-{
 "k": "d0abe4e660a484c1",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/2-4-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/2-4-3/index.html"
-},
-{
-"k": "e0d0abb6edd57a43",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=72\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-5/index.html"
 },
 {
 "k": "8b48c478a221b9de",
@@ -402,22 +60,10 @@
 "pagina": "tese/2-5/index.html"
 },
 {
-"k": "751803e0710b1cdb",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=75\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-6/index.html"
-},
-{
 "k": "bd6839a68776204e",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/2-6/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/2-6/index.html"
-},
-{
-"k": "f1e34d9d4113269f",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=80\">Ver esta seção no PDF</a>",
-"pagina": "tese/2-7/index.html"
 },
 {
 "k": "ada118a168d5222a",
@@ -426,28 +72,10 @@
 "pagina": "tese/2-7/index.html"
 },
 {
-"k": "bc8252a626acd103",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=85\">Ver esta seção no PDF</a>",
-"pagina": "tese/3/index.html"
-},
-{
-"k": "8ee5d44e52b11913",
-"tipo": "html",
-"pt": "Christina Aguilera, <cite>Birds of Prey</cite> (2010). <a href=\"../../epigrafes/#epigrafe-4\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=84\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/3/index.html"
-},
-{
 "k": "037ad63bb81dd26f",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3/index.html"
-},
-{
-"k": "f07fc94e9f64a09b",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=87\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-1/index.html"
 },
 {
 "k": "ebc79be6852efc6e",
@@ -456,22 +84,10 @@
 "pagina": "tese/3-1/index.html"
 },
 {
-"k": "9a264726a9bf95d9",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=94\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-1-1/index.html"
-},
-{
 "k": "0d74bfeae3008937",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3-1-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3-1-1/index.html"
-},
-{
-"k": "2f46afee6abbcb09",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=100\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-1-2/index.html"
 },
 {
 "k": "5193e36541ae3a44",
@@ -480,22 +96,10 @@
 "pagina": "tese/3-1-2/index.html"
 },
 {
-"k": "c28018642292bc76",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=106\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-1-3/index.html"
-},
-{
 "k": "df3303a8fc29615e",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3-1-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3-1-3/index.html"
-},
-{
-"k": "b0da564017a5d891",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=122\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-1-4/index.html"
 },
 {
 "k": "ae6c9e6922030bd7",
@@ -504,22 +108,10 @@
 "pagina": "tese/3-1-4/index.html"
 },
 {
-"k": "601b8c94604bfb96",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=139\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-1-5/index.html"
-},
-{
 "k": "e3fb3c47a1807efa",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3-1-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3-1-5/index.html"
-},
-{
-"k": "34cbea2e336f5625",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=141\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2/index.html"
 },
 {
 "k": "8979f0e04c9b1d03",
@@ -528,22 +120,10 @@
 "pagina": "tese/3-2/index.html"
 },
 {
-"k": "edf83467724ef539",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=147\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2-1/index.html"
-},
-{
 "k": "5db0335b0eed0c91",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3-2-1/index.html"
-},
-{
-"k": "69c7ef77d3792e2a",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=185\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2-2/index.html"
 },
 {
 "k": "dedd32a781e939ad",
@@ -552,22 +132,10 @@
 "pagina": "tese/3-2-2/index.html"
 },
 {
-"k": "956c9b14a81e0f7d",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=210\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2-3/index.html"
-},
-{
 "k": "d1a63153651657fa",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3-2-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3-2-3/index.html"
-},
-{
-"k": "6e1ee2b26307fa7c",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=234\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2-4/index.html"
 },
 {
 "k": "3aeb73a7b6d6b371",
@@ -576,22 +144,10 @@
 "pagina": "tese/3-2-4/index.html"
 },
 {
-"k": "8a29cac38e33640c",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=245\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2-5/index.html"
-},
-{
 "k": "364c4cab08f5f411",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/3-2-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/3-2-5/index.html"
-},
-{
-"k": "6d1252550d240a87",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=249\">Ver esta seção no PDF</a>",
-"pagina": "tese/3-2-6/index.html"
 },
 {
 "k": "48f7870a7c326dd9",
@@ -600,28 +156,10 @@
 "pagina": "tese/3-2-6/index.html"
 },
 {
-"k": "a644fd7516d4906a",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=263\">Ver esta seção no PDF</a>",
-"pagina": "tese/4/index.html"
-},
-{
-"k": "ac55ce8e211cde93",
-"tipo": "html",
-"pt": "MARINA, <cite>Oh No!</cite> (2010). <a href=\"../../epigrafes/#epigrafe-5\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=262\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/4/index.html"
-},
-{
 "k": "179650af04d8179d",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4/index.html"
-},
-{
-"k": "7d01cac66d81f9a9",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=266\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-1/index.html"
 },
 {
 "k": "b29d6336d6aae380",
@@ -630,22 +168,10 @@
 "pagina": "tese/4-1/index.html"
 },
 {
-"k": "2a017aee05c1b4b4",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=268\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-1-1/index.html"
-},
-{
 "k": "0364bd6cfceada4d",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4-1-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4-1-1/index.html"
-},
-{
-"k": "1603a4fac557c796",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=283\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-1-2/index.html"
 },
 {
 "k": "cfb7ca97fa16cb95",
@@ -654,22 +180,10 @@
 "pagina": "tese/4-1-2/index.html"
 },
 {
-"k": "d59d22dd602ab545",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=297\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-1-3/index.html"
-},
-{
 "k": "efe7c92c55063e4c",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4-1-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4-1-3/index.html"
-},
-{
-"k": "a034061091febd81",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=315\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-1-4/index.html"
 },
 {
 "k": "2c7d06c12edfd929",
@@ -678,22 +192,10 @@
 "pagina": "tese/4-1-4/index.html"
 },
 {
-"k": "dac5b9fce4f7c009",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=322\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-1-5/index.html"
-},
-{
 "k": "40c0e317105e16ef",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4-1-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4-1-5/index.html"
-},
-{
-"k": "980df7d159cb9c88",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=332\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2/index.html"
 },
 {
 "k": "c6e09c4a02b6f35c",
@@ -702,22 +204,10 @@
 "pagina": "tese/4-2/index.html"
 },
 {
-"k": "898225fbc60a81be",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=336\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2-1/index.html"
-},
-{
 "k": "248df50cafa89a80",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4-2-1/index.html"
-},
-{
-"k": "7de74b3773445a28",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=349\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2-2/index.html"
 },
 {
 "k": "414b3a1d41d5090a",
@@ -726,22 +216,10 @@
 "pagina": "tese/4-2-2/index.html"
 },
 {
-"k": "2243953392b70454",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=353\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2-3/index.html"
-},
-{
 "k": "a4d2cefa6e599231",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4-2-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4-2-3/index.html"
-},
-{
-"k": "0de05d9a78dbaf1f",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=365\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2-4/index.html"
 },
 {
 "k": "3ea20f80c0cf9916",
@@ -750,22 +228,10 @@
 "pagina": "tese/4-2-4/index.html"
 },
 {
-"k": "d891367473a92c87",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=381\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2-5/index.html"
-},
-{
 "k": "b1e30ed037833ac4",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/4-2-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/4-2-5/index.html"
-},
-{
-"k": "38ba3165a03e8afd",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=388\">Ver esta seção no PDF</a>",
-"pagina": "tese/4-2-6/index.html"
 },
 {
 "k": "b94855bdd950c4e8",
@@ -774,28 +240,10 @@
 "pagina": "tese/4-2-6/index.html"
 },
 {
-"k": "9daaa129d67f76db",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=393\">Ver esta seção no PDF</a>",
-"pagina": "tese/5/index.html"
-},
-{
-"k": "0bec142b071bee85",
-"tipo": "html",
-"pt": "K/DA, <cite>Villain</cite> (2020), em diálogo com Scarlet Envy, <cite>RuPaul’s Drag Race: All Stars 6 Promo</cite> (2021). <a href=\"../../epigrafes/#epigrafe-6\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=392\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/5/index.html"
-},
-{
 "k": "654a250f33091d21",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5/index.html"
-},
-{
-"k": "dcc7a673ac75e761",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=396\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1/index.html"
 },
 {
 "k": "37fb1b5d89f7bfd7",
@@ -804,22 +252,10 @@
 "pagina": "tese/5-1/index.html"
 },
 {
-"k": "868e9caa344ca0c4",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=397\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-1/index.html"
-},
-{
 "k": "53d9c3def5ac1080",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-1-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-1-1/index.html"
-},
-{
-"k": "80da8d75e0deff44",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=409\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-2/index.html"
 },
 {
 "k": "f69160f2e878ef6a",
@@ -828,22 +264,10 @@
 "pagina": "tese/5-1-2/index.html"
 },
 {
-"k": "18e1578ddb7ae61f",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=413\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-2-1/index.html"
-},
-{
 "k": "77fe718b87be553c",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-1-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-1-2-1/index.html"
-},
-{
-"k": "31aad2e12dcce692",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=425\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-2-2/index.html"
 },
 {
 "k": "d73edd97b1aed8d3",
@@ -852,22 +276,10 @@
 "pagina": "tese/5-1-2-2/index.html"
 },
 {
-"k": "8668e51ff9afe8b0",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=429\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-2-3/index.html"
-},
-{
 "k": "915b954bda041c16",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-1-2-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-1-2-3/index.html"
-},
-{
-"k": "0d4de03dabeb2a21",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=437\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-2-4/index.html"
 },
 {
 "k": "310669a7c30d4975",
@@ -876,22 +288,10 @@
 "pagina": "tese/5-1-2-4/index.html"
 },
 {
-"k": "cf302252cf18ab23",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=446\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-3/index.html"
-},
-{
 "k": "c12e8e99f7cdaabf",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-1-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-1-3/index.html"
-},
-{
-"k": "93690788017e8d71",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=458\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-4/index.html"
 },
 {
 "k": "e0f04164f4004b42",
@@ -900,22 +300,10 @@
 "pagina": "tese/5-1-4/index.html"
 },
 {
-"k": "f80fda16a532e03d",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=471\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-1-5/index.html"
-},
-{
 "k": "0bdba6feadf22a1d",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-1-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-1-5/index.html"
-},
-{
-"k": "eaf7c35fec3ee61f",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=484\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-2/index.html"
 },
 {
 "k": "d299ffed8ac612c6",
@@ -924,22 +312,10 @@
 "pagina": "tese/5-2/index.html"
 },
 {
-"k": "ccf4647c0739ae45",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=487\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-2-1/index.html"
-},
-{
 "k": "dfe14a0079f76a07",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-2-1/index.html"
-},
-{
-"k": "b306d4cbf7391b16",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=490\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-2-2/index.html"
 },
 {
 "k": "4a5d6151c602b71c",
@@ -948,22 +324,10 @@
 "pagina": "tese/5-2-2/index.html"
 },
 {
-"k": "57dab4a7f9445760",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=495\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-2-3/index.html"
-},
-{
 "k": "8d199c37b5333c98",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/5-2-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/5-2-3/index.html"
-},
-{
-"k": "9c881d85b65b4da6",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=499\">Ver esta seção no PDF</a>",
-"pagina": "tese/5-2-4/index.html"
 },
 {
 "k": "48c78e28555bd776",
@@ -972,28 +336,10 @@
 "pagina": "tese/5-2-4/index.html"
 },
 {
-"k": "c2c7e6ff8fbba359",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=503\">Ver esta seção no PDF</a>",
-"pagina": "tese/6/index.html"
-},
-{
-"k": "f5b3521547540d04",
-"tipo": "html",
-"pt": "Zélia Duncan, <cite>Diz Nos Meus Olhos (Inclemência)</cite> (2005). <a href=\"../../epigrafes/#epigrafe-7\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=502\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/6/index.html"
-},
-{
 "k": "392681e5e526f295",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6/index.html"
-},
-{
-"k": "23f2bee3e7382a20",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=504\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-1/index.html"
 },
 {
 "k": "2d52718e9f853c19",
@@ -1002,22 +348,10 @@
 "pagina": "tese/6-1/index.html"
 },
 {
-"k": "eec47b08999bd3fc",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=506\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-1-1/index.html"
-},
-{
 "k": "e91f156a902d5ad7",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-1-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-1-1/index.html"
-},
-{
-"k": "ffe0362169560a10",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=514\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-1-2/index.html"
 },
 {
 "k": "467fafc27d20ce4c",
@@ -1026,22 +360,10 @@
 "pagina": "tese/6-1-2/index.html"
 },
 {
-"k": "358c6c96235f860d",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=522\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-1-2-1/index.html"
-},
-{
 "k": "40a83d9baca29a96",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-1-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-1-2-1/index.html"
-},
-{
-"k": "2cf8a4eac175419c",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=536\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-1-3/index.html"
 },
 {
 "k": "7806572cc09fd9d5",
@@ -1050,22 +372,10 @@
 "pagina": "tese/6-1-3/index.html"
 },
 {
-"k": "4bd8fc80dc4988aa",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=545\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-1-4/index.html"
-},
-{
 "k": "c6cd5446b0cad351",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-1-4/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-1-4/index.html"
-},
-{
-"k": "cbbfdf80e6c84733",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=551\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2/index.html"
 },
 {
 "k": "589d6b22f1ad10cb",
@@ -1074,22 +384,10 @@
 "pagina": "tese/6-2/index.html"
 },
 {
-"k": "1b20349c60701d70",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=552\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-1/index.html"
-},
-{
 "k": "0a5cb1e87af24bcb",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-1/index.html"
-},
-{
-"k": "9a2c63604d796ec5",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=559\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-1-1/index.html"
 },
 {
 "k": "b1e4806f2b91f26a",
@@ -1098,22 +396,10 @@
 "pagina": "tese/6-2-1-1/index.html"
 },
 {
-"k": "875fbdf80ff7fb09",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=567\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-2/index.html"
-},
-{
 "k": "c8ac5da4074bd82d",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-2/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-2/index.html"
-},
-{
-"k": "441ad7613c6b4372",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=576\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-3/index.html"
 },
 {
 "k": "2f5e09ee03731e5d",
@@ -1122,22 +408,10 @@
 "pagina": "tese/6-2-3/index.html"
 },
 {
-"k": "f42642c57fa4edab",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=581\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4/index.html"
-},
-{
 "k": "ee754764f722c20f",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-4/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-4/index.html"
-},
-{
-"k": "6d709318a2ae511e",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=586\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-1/index.html"
 },
 {
 "k": "c47be54173b5b669",
@@ -1146,22 +420,10 @@
 "pagina": "tese/6-2-4-1/index.html"
 },
 {
-"k": "813748b1f08510a7",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=592\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-1-1/index.html"
-},
-{
 "k": "0fab5e7f45055cec",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-4-1-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-4-1-1/index.html"
-},
-{
-"k": "3b2ed20bbcde9be7",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=603\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-2/index.html"
 },
 {
 "k": "27cb79296c99c19f",
@@ -1170,22 +432,10 @@
 "pagina": "tese/6-2-4-2/index.html"
 },
 {
-"k": "928339507ebefbb4",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=607\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-3/index.html"
-},
-{
 "k": "c442afdd01ecad7a",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-4-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-4-3/index.html"
-},
-{
-"k": "34156a8d12339bd0",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=611\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-3-1/index.html"
 },
 {
 "k": "8491151cbf09e7e9",
@@ -1194,22 +444,10 @@
 "pagina": "tese/6-2-4-3-1/index.html"
 },
 {
-"k": "e511933c469b2396",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=620\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-4/index.html"
-},
-{
 "k": "afe8eaaa1f314264",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-4-4/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-4-4/index.html"
-},
-{
-"k": "5584ce7be5b871e2",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=625\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-4-5/index.html"
 },
 {
 "k": "43a52b9ff7051022",
@@ -1218,22 +456,10 @@
 "pagina": "tese/6-2-4-5/index.html"
 },
 {
-"k": "052746217cc3a09c",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=631\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-2-5/index.html"
-},
-{
 "k": "63c6e59a8dc077e1",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-2-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-2-5/index.html"
-},
-{
-"k": "b04507a1223c58d3",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=637\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-3/index.html"
 },
 {
 "k": "4a0021207509ac63",
@@ -1242,22 +468,10 @@
 "pagina": "tese/6-3/index.html"
 },
 {
-"k": "f977aef62ad73d38",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=641\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-3-1/index.html"
-},
-{
 "k": "8cf61aac759c140d",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-3-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-3-1/index.html"
-},
-{
-"k": "fbbbea4dd2b8cf81",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=650\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-3-2/index.html"
 },
 {
 "k": "d0180fec0ff36a88",
@@ -1266,22 +480,10 @@
 "pagina": "tese/6-3-2/index.html"
 },
 {
-"k": "8061fff8e6c103fb",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=658\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-3-3/index.html"
-},
-{
 "k": "457175fdc2bb6c8b",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-3-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-3-3/index.html"
-},
-{
-"k": "ce5ca619b9d6a7d4",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=665\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-4/index.html"
 },
 {
 "k": "b5855b2b8051e183",
@@ -1290,22 +492,10 @@
 "pagina": "tese/6-4/index.html"
 },
 {
-"k": "29fe448db4e32a69",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=667\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-4-1/index.html"
-},
-{
 "k": "1528ccb237c5521c",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-4-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-4-1/index.html"
-},
-{
-"k": "d4f0b8d86d643441",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=671\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-4-2/index.html"
 },
 {
 "k": "a9cc919a87c74817",
@@ -1314,22 +504,10 @@
 "pagina": "tese/6-4-2/index.html"
 },
 {
-"k": "d07828c8fa83d6cb",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=676\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-4-3/index.html"
-},
-{
 "k": "1fe9aacd92d53f4b",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-4-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-4-3/index.html"
-},
-{
-"k": "c06f4e428b66f5de",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=681\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-5/index.html"
 },
 {
 "k": "48dacf7d79675a31",
@@ -1338,22 +516,10 @@
 "pagina": "tese/6-5/index.html"
 },
 {
-"k": "e6556eccb1067910",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=683\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-5-1/index.html"
-},
-{
 "k": "abea732bad6e3f74",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-5-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-5-1/index.html"
-},
-{
-"k": "e8d3861a482de9d3",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=697\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-5-2/index.html"
 },
 {
 "k": "17ca4673d0a03061",
@@ -1362,28 +528,10 @@
 "pagina": "tese/6-5-2/index.html"
 },
 {
-"k": "57bd00584a50d9ff",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=705\">Ver esta seção no PDF</a>",
-"pagina": "tese/6-5-3/index.html"
-},
-{
 "k": "8cbff15d3a365b65",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/6-5-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/6-5-3/index.html"
-},
-{
-"k": "70ac9e26e1faf858",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=715\">Ver esta seção no PDF</a>",
-"pagina": "tese/7/index.html"
-},
-{
-"k": "88327214669e9689",
-"tipo": "html",
-"pt": "Marisa Monte, <cite>Infinito Particular</cite> (2006). <a href=\"../../epigrafes/#epigrafe-8\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=714\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/7/index.html"
 },
 {
 "k": "bc11303678c9679a",
@@ -1392,22 +540,10 @@
 "pagina": "tese/7/index.html"
 },
 {
-"k": "775d023646408225",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=716\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1/index.html"
-},
-{
 "k": "fe692886cc4b3f0c",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1/index.html"
-},
-{
-"k": "5fab8fb2ed362da8",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=718\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1/index.html"
 },
 {
 "k": "b5f5df41dcc35820",
@@ -1416,22 +552,10 @@
 "pagina": "tese/7-1-1/index.html"
 },
 {
-"k": "d3916fa6ea3a92a4",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=719\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-1/index.html"
-},
-{
 "k": "311272ea1151d29b",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-1-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-1-1/index.html"
-},
-{
-"k": "ebef777ad4c23299",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=741\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-10/index.html"
 },
 {
 "k": "15b8dabe3068498f",
@@ -1440,22 +564,10 @@
 "pagina": "tese/7-1-1-10/index.html"
 },
 {
-"k": "83cac00d4fd8584b",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=721\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-2/index.html"
-},
-{
 "k": "87aa822609ed2dff",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-1-2/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-1-2/index.html"
-},
-{
-"k": "6ff17453af755ddc",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=724\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-3/index.html"
 },
 {
 "k": "5e3bd31c6f731379",
@@ -1464,22 +576,10 @@
 "pagina": "tese/7-1-1-3/index.html"
 },
 {
-"k": "fe205cc45b0e34cd",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=726\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-4/index.html"
-},
-{
 "k": "1f4bc9576c0f0b55",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-1-4/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-1-4/index.html"
-},
-{
-"k": "7ebfa791019cfe70",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=728\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-5/index.html"
 },
 {
 "k": "dc1a6f31af32eb2d",
@@ -1488,22 +588,10 @@
 "pagina": "tese/7-1-1-5/index.html"
 },
 {
-"k": "05260072c350d394",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=731\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-6/index.html"
-},
-{
 "k": "8626d27d97b56d55",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-1-6/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-1-6/index.html"
-},
-{
-"k": "ae8e6327d80fec80",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=733\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-7/index.html"
 },
 {
 "k": "7c06b03aa917ff6a",
@@ -1512,22 +600,10 @@
 "pagina": "tese/7-1-1-7/index.html"
 },
 {
-"k": "08fcfcc93272d863",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=736\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-8/index.html"
-},
-{
 "k": "689c33055772f0f7",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-1-8/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-1-8/index.html"
-},
-{
-"k": "b5674122549202cf",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=739\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-1-9/index.html"
 },
 {
 "k": "2e600003cb4f93b6",
@@ -1536,22 +612,10 @@
 "pagina": "tese/7-1-1-9/index.html"
 },
 {
-"k": "2780a055f477f137",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=744\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-2/index.html"
-},
-{
 "k": "5b314bc76836f9e0",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-2/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-2/index.html"
-},
-{
-"k": "715ced1403eee6f8",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=750\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-3/index.html"
 },
 {
 "k": "1e9f6ff382772a23",
@@ -1560,22 +624,10 @@
 "pagina": "tese/7-1-3/index.html"
 },
 {
-"k": "d29ab76f6087cac5",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=754\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-1-4/index.html"
-},
-{
 "k": "da25bc9cecb15ec4",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-1-4/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-1-4/index.html"
-},
-{
-"k": "4824dd6bcf4557e8",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=757\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2/index.html"
 },
 {
 "k": "d892ca5932a49367",
@@ -1584,22 +636,10 @@
 "pagina": "tese/7-2/index.html"
 },
 {
-"k": "6e300dbc29fb1855",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=759\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-1/index.html"
-},
-{
 "k": "9f0569b03c870acd",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-2-1/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-2-1/index.html"
-},
-{
-"k": "54f1940504fbc222",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=762\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-2/index.html"
 },
 {
 "k": "2e889eb19518d530",
@@ -1608,22 +648,10 @@
 "pagina": "tese/7-2-2/index.html"
 },
 {
-"k": "5cf5109c1b44975a",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=767\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-3/index.html"
-},
-{
 "k": "19ca63e520c244dd",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-2-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-2-3/index.html"
-},
-{
-"k": "dc63696ddee4c18f",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=771\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-4/index.html"
 },
 {
 "k": "02da718ebf99441c",
@@ -1632,22 +660,10 @@
 "pagina": "tese/7-2-4/index.html"
 },
 {
-"k": "2aea5a9054c4890b",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=775\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-5/index.html"
-},
-{
 "k": "c92f243bdf8ea55b",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-2-5/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-2-5/index.html"
-},
-{
-"k": "efee6d832c34921e",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=779\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-6/index.html"
 },
 {
 "k": "47a98d4312faf9dc",
@@ -1656,22 +672,10 @@
 "pagina": "tese/7-2-6/index.html"
 },
 {
-"k": "264fa8d668f68c72",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=782\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-7/index.html"
-},
-{
 "k": "ca3763d0b61958a7",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-2-7/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-2-7/index.html"
-},
-{
-"k": "db59fc11dac69dc3",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=785\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-2-7-1/index.html"
 },
 {
 "k": "74af46591de2ff4f",
@@ -1680,28 +684,10 @@
 "pagina": "tese/7-2-7-1/index.html"
 },
 {
-"k": "70df03e62fcad352",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=789\">Ver esta seção no PDF</a>",
-"pagina": "tese/7-3/index.html"
-},
-{
 "k": "61c269215407bc60",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/7-3/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/7-3/index.html"
-},
-{
-"k": "a1fa38a72f329c80",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=793\">Ver esta seção no PDF</a>",
-"pagina": "tese/8/index.html"
-},
-{
-"k": "e05fd00b00c53027",
-"tipo": "html",
-"pt": "Pitty, <cite>Temporal</cite> (2003). <a href=\"../../epigrafes/#epigrafe-9\">O que ela anuncia</a> · <a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=792\">Ler a epígrafe no PDF</a>.",
-"pagina": "tese/8/index.html"
 },
 {
 "k": "eec484baceb7e217",
@@ -1710,22 +696,10 @@
 "pagina": "tese/8/index.html"
 },
 {
-"k": "c404890ffc007c3e",
-"tipo": "html",
-"pt": "<a class=\"botao\" href=\"https://hdl.handle.net/11449/325020\">Baixar o texto integral em PDF</a>",
-"pagina": "tese/index.html"
-},
-{
 "k": "fc74660fbb1e4b55",
 "tipo": "html",
 "pt": "ANDRADE, Victor Luiz Pereira de. <b>Do regime jurídico do Objeto Imaterial de Consumo (OIC) sob a Lex Plataformae</b>: a tutela da vulnerabilidade semiótica do consumidor à luz da ordem constitucional e econômica do Brasil. 2026. 829p. Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026. Disponível em: https://lexplataformae.com.br/tese/. Acesso em: <span class=\"acesso-data\" title=\"Data de acesso. Confira antes de citar.\">8 dez. 2026</span>.",
 "pagina": "tese/index.html"
-},
-{
-"k": "92af3f9b3fea64c1",
-"tipo": "html",
-"pt": "<a href=\"https://repositorio.unesp.br/server/api/core/bitstreams/7e8ceb0c-1025-4ba6-8a76-bef944888d36/content#page=805\">Ver esta seção no PDF</a>",
-"pagina": "tese/referencias/index.html"
 },
 {
 "k": "7ade691fc5dea012",

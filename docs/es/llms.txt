@@ -4,7 +4,7 @@
 
 - [Versión en portugués](https://lexplataformae.com.br/llms.txt)
 - [English version](https://lexplataformae.com.br/en/llms.txt)
-- [PDF de la tesis, original en portugués](https://lexplataformae.com.br/tese/andrade-2026-tese-oic-lex-plataformae.pdf)
+- [PDF de la tesis, original en portugués](https://hdl.handle.net/11449/325020)
 - [PDF de la tesis, traducción al español](https://lexplataformae.com.br/es/tesis/andrade-2026-tesis-oic-lex-plataformae-es.pdf)
 
 ## Páginas
@@ -150,6 +150,7 @@
 - [Cuaderno de investigación · lo que entró después de la defensa y lo que sigue abierto · Lex Plataformae](https://lexplataformae.com.br/es/cuaderno-de-investigacion/): La línea de tiempo de la investigación después de la defensa, con el problema de origen, la adición y lo que sigue abierto en cada entrada.
 - [Dedicatoria · Lex Plataformae](https://lexplataformae.com.br/es/dedicatoria/): Dedicatoria de la versión en español a la profesora Dra. Vanessa Corsetti Gonçalves Teixeira, al profesor Dr. Jorge David Barrientos-Parra, a la profesora Natalia Miacci y a la memoria de José “Pepe” Mujica.
 - [Del hecho a la pretensión en conflictos con plataformas · Lex Plataformae](https://lexplataformae.com.br/es/del-hecho-a-la-pretension/): Cada problema común con plataformas, llevado a las situaciones en las que encaja, con prueba, fundamento y pretensión, y a los capítulos de la Doctrina.
+- [¿Qué pasa del otro lado de la pantalla? · Demostración de la tienda ficticia · Lex Plataformae](https://lexplataformae.com.br/es/demostracion/): Una tienda de mentira para probar. La compra vista desde los dos lados, la actualización que cambia la función y conserva el nombre, y el costo de irse.
 - [Lo que compraste es un producto, aunque no tengas nada en las manos · Tus derechos · Lex Plataformae](https://lexplataformae.com.br/es/derechos/a/): Cuando lo que usas depende, de forma estructural, de un entorno que la plataforma administra, ajusta y puede cambiar. Es el caso de la skin que solo funciona…
 - [La plataforma no puede armar la experiencia para que no entiendas · Tus derechos · Lex Plataformae](https://lexplataformae.com.br/es/derechos/b/): Casi todo lo que sabes sobre lo que compraste pasa por pantallas, avisos, íconos y recorridos que diseña la plataforma. Es por ellos que descubres cuánto…
 - [La información tiene que servir para algo · Tus derechos · Lex Plataformae](https://lexplataformae.com.br/es/derechos/c/): Cuando la plataforma cambia la claridad por exceso de texto, dispersa la información en lugares distintos, corta el camino de quien intenta entender o hace…
