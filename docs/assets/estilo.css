@@ -2347,6 +2347,16 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .convite-jurista h2 { font-size: var(--t-secao); }
 .pagina-inicio .cena > p.linha-jurisdicao, .linha-jurisdicao { font-size: .8rem; }
 
+/* Passagem integral da obra citada no balão, do banco conferido pelo autor. 10/12/2026. */
+.balao-autores.com-trecho { width: min(34rem, calc(100vw - 2rem)); max-height: min(70vh, 32rem); overflow-y: auto; overscroll-behavior: contain; }
+.balao-trecho { display: block; margin: 0.35rem 0 0.15rem; font-family: var(--f-texto); font-size: 0.95rem; line-height: 1.45; font-style: normal; color: inherit; white-space: normal; }
+.balao-trecho + .balao-trecho { margin-top: 0.55rem; }
+.balao-trecho-pg { display: block; margin-top: 0.15rem; font-family: var(--f-dado); font-size: 0.75rem; opacity: 0.8; }
+.passagens { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1.1rem; }
+.passagens blockquote.passagem { margin: 0; padding: 0 0 0 0.9rem; border-left: 2px solid var(--area, var(--rubrica)); }
+.passagens blockquote.passagem p { margin: 0; }
+.passagens .passagem-pg { margin: 0.3rem 0 0 0.9rem; font-family: var(--f-dado); font-size: 0.75rem; opacity: 0.85; }
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

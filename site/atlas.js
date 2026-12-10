@@ -54,8 +54,10 @@
   /* O balão de referência. Fora de Ciência a página não fica à vista. Ao passar o mouse, tocar ou chegar pelo teclado,
      o balão mostra a referência e oferece copiar o trecho com ela. O botão diz o que leva, e nada é acrescentado à cópia sem o clique. */
   var EN = (document.documentElement.lang || '').indexOf('en') === 0;
-  var TX = EN ? { copiado: 'Copied', copiarRef: 'Copy with reference', copiarSo: 'Copy reference', autor: 'See the author', referencia: 'See the reference', trecho: 'Go to the passage', fonte: 'Source', livre: ' (free translation)' }
-              : { copiado: 'Copiado', copiarRef: 'Copiar com referência', copiarSo: 'Copiar referência', autor: 'Ver o autor', referencia: 'Ver a referência', trecho: 'Ir ao trecho', fonte: 'Fonte', livre: '' };
+  var ES = (document.documentElement.lang || '').indexOf('es') === 0;
+  var TX = EN ? { copiado: 'Copied', copiarRef: 'Copy with reference', copiarSo: 'Copy reference', autor: 'See the author', referencia: 'See the reference', trecho: 'Go to the passage', fonte: 'Source', livre: ' (free translation)', original: ' · original in Portuguese' }
+         : ES ? { copiado: 'Copiado', copiarRef: 'Copiar con referencia', copiarSo: 'Copiar referencia', autor: 'Ver el autor', referencia: 'Ver la referencia', trecho: 'Ir al pasaje', fonte: 'Fuente', livre: ' (traducción libre)', original: ' · original en portugués' }
+              : { copiado: 'Copiado', copiarRef: 'Copiar com referência', copiarSo: 'Copiar referência', autor: 'Ver o autor', referencia: 'Ver a referência', trecho: 'Ir ao trecho', fonte: 'Fonte', livre: '', original: '' };
   var REFERENCIA = 'Victor L. P. Andrade, Do regime jurídico do Objeto Imaterial de Consumo sob a Lex Plataformae, 2026';
   var conteineres = [];
   document.querySelectorAll('[data-ref], [data-cita]').forEach(function (el) { conteineres.push(el); });
@@ -64,6 +66,15 @@
     if (c && !c.hasAttribute('data-ref') && conteineres.indexOf(c) < 0) conteineres.push(c);
   });
   var aberto = null, fechar = null;
+  // As passagens integrais das obras citadas ficam em dados/trechos.json, na raiz, por obra e página. 10/12/2026.
+  var TRECHOS = null;
+  (function () {
+    if (!document.querySelector('[data-cita]') || !window.fetch) return;
+    var s = document.querySelector('script[src*="assets/atlas.js"]');
+    if (!s) return;
+    var raiz = s.getAttribute('src').replace(/assets\/atlas\.js.*$/, '');
+    fetch(raiz + 'dados/trechos.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { TRECHOS = d; }).catch(function () {});
+  })();
   function dadosDe(c) {
     if (c.hasAttribute('data-cita')) {
       try { return { itens: JSON.parse(c.getAttribute('data-cita')) }; } catch (e) { return {}; }
@@ -108,9 +119,20 @@
       var a = document.createElement('span'); a.className = 'balao-autoria'; a.textContent = i.autoria || TX.fonte;
       var o = document.createElement('span'); o.className = 'balao-citacao'; o.textContent = (i.obra || '') + (i.pagina ? ', ' + i.pagina : '') + '.';
       var v = document.createElement('a'); v.href = i.url; v.textContent = /autores\/|autor\//.test(i.url) ? TX.autor : TX.referencia;
-      l.appendChild(a); l.appendChild(o); l.appendChild(v);
+      l.appendChild(a); l.appendChild(o);
+      // Passagem integral da obra citada, do banco conferido pelo autor. Acréscimo de 10/12/2026.
+      var trechos = ((TRECHOS && TRECHOS.c[(i.obra || '') + '|' + (i.pagina || '')]) || []).map(function (n) { return { pagina: TRECHOS.t[n][0], texto: TRECHOS.t[n][1] }; });
+      trechos.forEach(function (t) {
+        var q = document.createElement('span'); q.className = 'balao-trecho'; q.setAttribute('lang', 'pt');
+        q.textContent = '\u201c' + t.texto + '\u201d';
+        var p = document.createElement('span'); p.className = 'balao-trecho-pg'; p.textContent = t.pagina + (EN || ES ? TX.original : '');
+        q.appendChild(p); l.appendChild(q);
+      });
+      l.appendChild(v);
       b.appendChild(l);
+      if (trechos.length) b.classList.add('com-trecho');
       linhas.push((i.obra || '') + (i.pagina ? ', ' + i.pagina : '') + '.');
+      trechos.forEach(function (t) { linhas.push('\u201c' + t.texto + '\u201d (' + (i.obra || '') + ', ' + t.pagina + ').'); });
     });
     var acoes = document.createElement('span'); acoes.className = 'balao-acoes';
     var botao = document.createElement('button'); botao.type = 'button'; botao.textContent = TX.copiarSo;

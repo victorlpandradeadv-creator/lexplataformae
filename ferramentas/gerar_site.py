@@ -98,6 +98,8 @@ CORRECOES_TEXTO = [
     ("não configura ornamento se aproxima", "não configura ornamento se aproxima", "não configura ornamento e se aproxima"),
     ("Cédric Duran em", "Cédric Duran em", "Cédric Durand em"),
     ("A epígrafe abre o a seção", "abre o a seção", "abre a seção", "12/11/2026"),
+    # Achado pela conferência das citações diretas contra o banco de notas e referências conferido pelo autor (Warat, 1984, p. 15).
+    ("“production social dos sentidos”", "production", "produção", "10/12/2026"),
 ]
 
 
@@ -5236,6 +5238,47 @@ def unidades_citacao(conteudo, nome_antes=None):
     return achados
 
 
+_TRECHOS = {}
+TRECHOS_USADOS = {}
+
+
+def _paginas_citadas(txt):
+    ps = []
+    for a, b in re.findall(r"(\d+)(?:\s*[-–]\s*(\d+))?", txt or ""):
+        a = int(a); b = int(b) if b else a
+        if b < a and len(str(b)) < len(str(a)):
+            b = int(str(a)[: len(str(a)) - len(str(b))] + str(b))
+        ps.extend(range(a, min(b, a + 30) + 1))
+    return ps
+
+
+def trechos_banco():
+    """As passagens integrais das obras citadas, do banco de notas e referências conferido pelo autor
+    (`estrutura/acervo/trechos-banco.json`, saído de `ferramentas/extrair_banco.py`), por entrada da lista de referências.
+    A obra se resolve pela mesma regra das citações do texto, com o ano da lista da tese. Feito em 10/12/2026."""
+    if _TRECHOS:
+        return _TRECHOS
+    arq = RAIZ / "estrutura" / "acervo" / "trechos-banco.json"
+    if not arq.exists():
+        _TRECHOS[None] = []
+        return _TRECHOS
+    for t in json.loads(arq.read_text(encoding="utf-8"))["trechos"]:
+        achados = unidades_citacao(f'{t["autores"]}, {t["ano"]}, {t["pagina"]}')
+        if not achados or achados[0]["entrada"].get("incerta"):
+            continue
+        _TRECHOS.setdefault(achados[0]["entrada"]["id"], []).append(t)
+    return _TRECHOS
+
+
+def _trechos_para(e, pagina):
+    lista = trechos_banco().get(e["id"]) or []
+    ps = set(_paginas_citadas(pagina))
+    if not ps:
+        return []
+    return [{"pagina": t["pagina"], "texto": t["texto"]}
+            for t in lista if ps & set(t["paginas"])]
+
+
 def _dados_cita(achados, prefixo):
     itens = []
     for a in achados:
@@ -5248,6 +5291,11 @@ def _dados_cita(achados, prefixo):
         else:
             url = f'{prefixo}referencias/#{e["id"]}'
         obra = ", ".join(x for x in (e["autoria"], e["titulo"]) if x)
+        # As passagens não entram no data-cita, para não mudar as chaves da memória de tradução. Vão a dados/trechos.json,
+        # pela obra e pela página, e o script as põe no balão. 10/12/2026.
+        trechos = _trechos_para(e, a["pagina"])
+        if trechos:
+            TRECHOS_USADOS[f'{obra}|{a["pagina"]}'] = trechos
         itens.append({"autoria": e["autoria"], "obra": obra, "pagina": a["pagina"], "url": url, "area": e["area"], "pessoa": bool(e["pessoa"])})
     return itens
 
@@ -5369,6 +5417,30 @@ def ficha_citacao(c, nome, area, prefixo, autoria=None, obra=None):
             f'<p class="ref"><a href="{prefixo}tese/{c["slug"]}/{c["ancora"]}">{esc(c["ref"])} · {esc(c["secao"])}</a></p></figure>')
 
 
+def _primeira_pagina(t):
+    return t["paginas"][0] if t["paginas"] else 0
+
+
+def passagens_do_autor(a):
+    """As passagens integrais das obras do autor que a tese cita, do banco conferido pelo autor, por obra e página.
+    Ficam em português nas três línguas (translate="no"), porque são texto de terceiro. Acréscimo de 10/12/2026."""
+    blocos = []
+    for e in a["entradas"]:
+        lista = sorted(trechos_banco().get(e["id"]) or [], key=_primeira_pagina)
+        if not lista:
+            continue
+        obra = esc(", ".join(x for x in (e["autoria"], e["titulo"]) if x))
+        itens = "".join(f'<li><blockquote class="passagem" lang="pt" translate="no"><p>“{esc(t["texto"])}”</p></blockquote>'
+                        f'<p class="passagem-pg" translate="no">{obra}, {esc(t["pagina"])}.</p></li>' for t in lista)
+        # Texto de terceiro não ganha nota de lei nem conta como uso do artigo na Legislação.
+        blocos.append(f'<!--sem-lei--><ol class="passagens">{itens}</ol><!--/sem-lei-->')
+    if not blocos:
+        return ""
+    return (f'<section class="bloco"><h2>As passagens citadas</h2>'
+            f'<p class="nota-camada">Cada passagem é a que a tese usa, conferida na obra, inteira. Os mesmos trechos abrem no balão de cada citação. {marca_acrescimo("10/12/2026", "Passagens integrais acrescentadas depois da tese, a partir do banco de notas e referências conferido pelo autor.")}</p>'
+            + "".join(blocos) + '</section>')
+
+
 def gerar_autores():
     """As páginas de autor, em Ciência. Uma por primeiro autor pessoa da lista de referências, com as obras e cada trecho que o cita."""
     autores = autores_pessoas()
@@ -5439,6 +5511,7 @@ def gerar_autores():
                  f'<header class="folha-cabeca"><p class="sobrelinha">{chip_area(a["area"])}</p><h1>{esc(a["nome"])}</h1>{abertura_autor}{declarado}</header>'
                  + papel +
                  f'<section class="bloco"><h2>Na lista de referências</h2><ul class="refs-autor">{obras}</ul></section>'
+                 + passagens_do_autor(a) +
                  f'<section class="bloco"><h2>Onde aparece no texto integral</h2><p class="nota-camada">Na ordem da tese{f", todos de {esc(autoria_unica)}" if autoria_unica else ""}.</p>'
                  f'<div class="fichas">{"".join(fichas)}</div></section></article>')
         jsonld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": f'{BASE}/autores/{a["slug"]}/',
@@ -6215,6 +6288,18 @@ def main():
     print(f"Ilustrações  {len(ILUSTRACOES)} previstas, {prontas} com arquivo, {len(ILUSTRACOES_USADAS)} com lugar no site")
     for i in sorted(set(ILUSTRACOES) - ILUSTRACOES_USADAS):
         print(f"Ilustração sem lugar no site  {i}")
+    (SAIDA / "dados").mkdir(exist_ok=True)
+    # Cada passagem uma vez (t), e cada citação (c) com os índices das suas passagens.
+    unicos, idx, cits = [], {}, {}
+    for chave, lista in TRECHOS_USADOS.items():
+        for t in lista:
+            k = (t["pagina"], t["texto"])
+            if k not in idx:
+                idx[k] = len(unicos)
+                unicos.append([t["pagina"], t["texto"]])
+            cits.setdefault(chave, []).append(idx[k])
+    (SAIDA / "dados" / "trechos.json").write_text(json.dumps({"t": unicos, "c": cits}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Passagens integrais  {len(TRECHOS_USADOS)} citações com o trecho da obra no balão")
     gerar_cobertura()
     # A versão inglesa sai das páginas portuguesas prontas, pela memória de tradução em traducao/. 10/11/2026.
     import subprocess, sys as _sys
