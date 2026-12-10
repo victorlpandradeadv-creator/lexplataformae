@@ -2319,6 +2319,23 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .demo-conta b { color: var(--rubrica); font-size: 1.4rem; }
 .demo-texto h3 { margin-top: 1.75rem; }
 
+/* Observatório dos casos, Etapa 7 do plano de 09/12/2026 (10/12/2026). A tabela corre de lado no celular. */
+.obs-tabela{overflow-x:auto;margin:1rem 0 1.5rem}
+.obs-tabela table{border-collapse:collapse;width:100%;font-size:1rem}
+.obs-tabela caption{text-align:left;font-size:.875rem;opacity:.75;padding-bottom:.5rem}
+.obs-tabela th,.obs-tabela td{border-bottom:1px solid color-mix(in oklab,currentColor 18%,transparent);padding:.55rem .5rem;vertical-align:middle}
+.obs-tabela thead th{font-weight:500;font-size:.875rem;text-align:center;line-height:1.25;min-width:5.5rem}
+.obs-tabela thead th:first-child,.obs-tabela tbody th{text-align:left;min-width:14rem}
+.obs-tabela td{text-align:center}
+.obs-tabela tfoot td,.obs-tabela tfoot th{font-weight:700;border-bottom:0}
+.obs-sim{color:var(--rubrica);font-size:1.1rem}
+.obs-data{display:block;font-size:.8125rem;opacity:.7;font-weight:400}
+.obs-legenda{list-style:none;padding:0;columns:2 22rem;font-size:.9375rem}
+.obs-legenda li{break-inside:avoid;margin:.25rem 0}
+.obs-legenda b{color:var(--rubrica);display:inline-block;width:1.25rem}
+.obs-pagina,.obs-pagina .ext{min-width:0}
+.obs-tabela{max-width:100%;position:relative}
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

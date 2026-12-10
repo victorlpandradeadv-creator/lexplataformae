@@ -125,4 +125,15 @@ acrescimo:
 O mural de relatos, no formato do art. 44 do CDC, com publicação com nome, sem nome ou só ao pesquisador, e a página de manifestação das plataformas, com o selo de posição oficial depois da conferência dos documentos.
 
 aberto:
-O site não confere se cada relato aconteceu como foi contado. O que interessa à pesquisa é o padrão que o conjunto mostra, e o mural abre com o primeiro relato aprovado.
+O site não confere se cada relato aconteceu como foi contado. O que interessa à pesquisa é o padrão que o conjunto mostra, e o mural abre com o primeiro relato aprovado. Um relato só vira caso comentado quando a conduta se confirma por fonte independente dele, e então entra no observatório.
+
+### 2026-12-10 | O observatório | observatorio/
+
+problema:
+Os casos comentados ficavam numa lista, cada um por si. Faltava ver o que se repete de uma empresa para outra.
+
+acrescimo:
+A matriz dos casos pelas sete portas e pelas onze situações, montada a partir dos problemas que cada comentário já liga ao caso, com a meta de um caso novo por mês. Os relatos do mural entram como indício e as respostas das plataformas como dado sobre o modo de governar.
+
+aberto:
+Com poucos casos, a matriz mostra onde cada um cai, mas ainda não mede frequência.

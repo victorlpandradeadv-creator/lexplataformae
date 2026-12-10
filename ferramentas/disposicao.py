@@ -16,7 +16,7 @@ CLASSES_DE_MODO = {"interno", "arq", "ciencia", "em-modo", "modo-0", "modo-1", "
 FORA_DO_INDICE = {"saidas", "no-percurso", "outros-problemas", "fichas", "direito-partes", "operar", "expansao", "nos-percursos", "caderno-parte"}
 LIMITE_INDICE = 30
 # Página cuja lista ocupa a largura toda, por isso não tem coluna lateral.
-SEM_LATERAL = {"percurso-indice", "problemas-pagina", "pagina-404", "atlas-pagina"}
+SEM_LATERAL = {"percurso-indice", "problemas-pagina", "pagina-404", "atlas-pagina", "obs-pagina"}
 
 
 class No:
