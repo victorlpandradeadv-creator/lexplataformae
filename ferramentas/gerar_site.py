@@ -3121,6 +3121,8 @@ def gerar_inicio():
         fid = FAMILIA_ID[i]
         nome, slugs = FAMILIAS_PROBLEMAS[i]
         n = len([s for s in slugs if s in PROBLEMAS])
+        # 10/12/2026. A contagem do botão inclui a página extra que a família traz em problemas/, para bater com o destino.
+        n += {"decide": bool(ALEM), "acesso": bool(SAIDA_RESP), "comum": bool(AVISO)}.get(fid, 0)
         # 17/11/2026, por ordem do autor. A mesma porta nos três modos. Na Doutrina e na Ciência ela mostra também as
         # situações do regime que os problemas dela acionam, para a capa ser a mesma casa com mais luzes acesas.
         letras = sorted({l for s in slugs if s in PROBLEMAS for l in PROBLEMAS[s].get("direitos", []) if re.fullmatch(r"[a-k]", l)})
