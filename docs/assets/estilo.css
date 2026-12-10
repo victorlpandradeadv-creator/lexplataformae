@@ -2239,6 +2239,8 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .selo-balao p:last-child { margin-bottom: 0; }
 .selo-balao .selo-titulo { font-family: "Newsreader", serif; font-size: 1.125rem; font-weight: 600; }
 .linha-jurisdicao { font-size: 0.75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--rubrica); margin: 0 0 .5rem; }
+/* Na capa, a linha não herda o corpo de parágrafo da cena e fica afastada do título. 09/12/2026. */
+.pagina-inicio .cena > p.linha-jurisdicao { font-family: inherit; font-size: 0.72rem; line-height: 1.4; letter-spacing: .08em; margin: 0 0 2.75rem; opacity: .85; }
 @media (max-width: 900px) { .topo .selo-jurisdicao { order: 2; } }
 @media (max-width: 560px) { .selo-jurisdicao .selo-longo { display: none; } .selo-jurisdicao .selo-curto { display: inline; } .selo-balao { position: fixed; left: 7vw; right: 7vw; top: 4rem; width: auto; } }
 @media print { .selo-jurisdicao { display: none; } }
