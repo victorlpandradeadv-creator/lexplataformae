@@ -78,7 +78,7 @@ A loja fictícia com as duas perspectivas, a do consumidor e a da plataforma, de
 
 ## Etapa 7 · Observatório e acervo
 
-Itens 1 e 2 no ar em 10/12/2026, na página `observatorio/` e no caderno. Os itens 3 e 4 esperam material do autor, as colunas Tecnolegal e as decisões a arquivar.
+Itens 1 e 2 no ar em 10/12/2026, na página `observatorio/` e no caderno. Item 3 no ar em 10/12/2026, em `colunas/`, com as 55 colunas do PDF mandado pelo autor. O item 4 saiu do plano, porque o autor mandou deixar a jurisprudência de fora.
 
 1. Observatório. Os casos comentados classificados pelas situações de a a k e pelas sete perdas, com cadência mensal.
 2. Relatos como indício. Relatos do mural podem originar casos depois de conferidos. As respostas das plataformas entram como dado sobre o mecanismo de governança.

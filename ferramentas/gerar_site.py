@@ -26,6 +26,7 @@ import gerar_ciencia
 import gerar_para_levar
 import gerar_demonstracao
 import gerar_observatorio
+import gerar_colunas
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
@@ -2309,7 +2310,7 @@ def gerar_casos():
              f'<p class="sobrelinha-ext">' + marca_acrescimo("25/11/2026", "Seção acrescentada em 25 de novembro de 2026.") + '</p>'
              f'<header class="folha-cabeca ext-cabeca"><h1>{esc(A["titulo"])}</h1></header>'
              f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in A["abertura"]) + '</section>'
-             + lista + (f'<p class="ext"><a class="ver-direitos" href="{prefixo}observatorio/">Ver todos os casos juntos, no observatório</a></p>' if CASOS else "")
+             + lista + (f'<p class="ext"><a class="ver-direitos" href="{prefixo}observatorio/">Ver todos os casos juntos, no observatório</a></p><p class="ext"><a class="ver-direitos" href="{prefixo}colunas/">Ler as colunas do autor no Jornal RS Connect</a></p>' if CASOS else "")
              + "".join(_secao_caso(x, prefixo) for x in A["secoes"])
              + saidas_html([("Todos os problemas", f"{prefixo}problemas/"), (COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")])
              + "</article>")
@@ -5798,6 +5799,7 @@ def gerar_auxiliares():
     urls += gerar_para_levar.urls(sys.modules[__name__])
     urls += gerar_demonstracao.urls(sys.modules[__name__])
     urls += gerar_observatorio.urls(sys.modules[__name__])
+    urls += gerar_colunas.urls(sys.modules[__name__])
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -6181,6 +6183,7 @@ def main():
     # Etapa 6 do plano de 09/12/2026, demonstração interativa.
     gerar_demonstracao.gerar(sys.modules[__name__])
     gerar_observatorio.gerar(sys.modules[__name__])
+    gerar_colunas.gerar(sys.modules[__name__])
     gerar_siga()
     gerar_epigrafes()
     for c in D["conceitos"]:

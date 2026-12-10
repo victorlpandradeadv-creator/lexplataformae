@@ -2336,6 +2336,9 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .obs-pagina,.obs-pagina .ext{min-width:0}
 .obs-tabela{max-width:100%;position:relative}
 
+/* Colunas do Jornal RS Connect (10/12/2026). */
+.coluna-onde{font-size:.9375rem;opacity:.8;margin-top:-.25rem}
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

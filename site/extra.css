@@ -2117,3 +2117,6 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .obs-legenda b{color:var(--rubrica);display:inline-block;width:1.25rem}
 .obs-pagina,.obs-pagina .ext{min-width:0}
 .obs-tabela{max-width:100%;position:relative}
+
+/* Colunas do Jornal RS Connect (10/12/2026). */
+.coluna-onde{font-size:.9375rem;opacity:.8;margin-top:-.25rem}
