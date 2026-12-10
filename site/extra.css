@@ -1554,7 +1554,8 @@ figure.ilustracao figcaption { text-align: center; }
   margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; text-align: center;
   border-radius: 50%; background: var(--tinta); color: var(--papel); padding: 1rem 1.6rem; text-decoration: none; box-sizing: border-box; }
 .mapa-centro b { font-family: var(--f-texto); font-size: clamp(1.1rem, 2.2cqi, 1.6rem); font-weight: 600; line-height: 1.1; }
-.mapa-centro span { font-size: clamp(.78rem, 1.15cqi, .92rem); line-height: 1.35; opacity: .85; }
+/* O trecho que a régua cria (.qf-trecho) herda o corpo da pergunta. Antes ele pegava o corpo do subtítulo e a pergunta caía para 13,8px. 10/12/2026. */
+.mapa-centro > span:not(.qf-trecho) { font-size: clamp(.78rem, 1.15cqi, .92rem); line-height: 1.35; opacity: .85; }
 a.mapa-centro:hover, a.mapa-centro:focus-visible { background: var(--rubrica); color: #fff; }
 .mapa-nos { list-style: none; margin: 0; padding: 0; }
 .mapa-no { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%); width: 23%; }
@@ -1562,7 +1563,7 @@ a.mapa-centro:hover, a.mapa-centro:focus-visible { background: var(--rubrica); c
   background: var(--papel); color: var(--tinta); text-decoration: none; box-shadow: 0 1px 0 var(--linha); transition: border-color .15s, transform .15s; }
 .mapa-no a b { font-family: var(--f-display); font-size: clamp(.95rem, 1.45cqi, 1.1rem); font-weight: 750; line-height: 1.2; }
 .mapa-no a b::after { content: " →"; color: var(--rubrica); }
-.mapa-no a span { font-size: clamp(.8rem, 1.15cqi, .92rem); line-height: 1.35; color: var(--tinta-2); }
+.mapa-no a span:not(.qf-trecho) { font-size: clamp(.8rem, 1.15cqi, .92rem); line-height: 1.35; color: var(--tinta-2); }
 .mapa-no a:hover, .mapa-no a:focus-visible { border-color: var(--rubrica); transform: translateY(-2px); }
 @container (max-width: 54rem) {
   .mapa-palco { aspect-ratio: auto; display: grid; gap: 0; justify-items: center; }
@@ -2120,3 +2121,10 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 
 /* Colunas do Jornal RS Connect (10/12/2026). */
 .coluna-onde{font-size:.9375rem;opacity:.8;margin-top:-.25rem}
+
+/* Revisão de tipos da capa, por ordem do autor de 10/12/2026. A pergunta do mapa é título de seção e fica no corpo de Comece pelo que aconteceu, com a elipse maior para caber. Os passos, o convite ao jurista, as histórias no celular e a linha de jurisdição seguem a escala de 03/12/2026. */
+.mapa-centro { width: 30%; font-size: clamp(1.5rem, 2.9cqi, 2.4rem); line-height: 1.12; padding: 1rem 2rem; }
+@container (max-width: 54rem) { .mapa-centro { width: min(100%, 26rem); font-size: clamp(1.6rem, 6.5cqi, 2rem); padding: 1.3rem 1.8rem; } .mapa-no a { font-size: 1.0625rem; } }
+.passo-capa h3 { font-size: var(--t-sub); }
+.convite-jurista h2 { font-size: var(--t-secao); }
+.pagina-inicio .cena > p.linha-jurisdicao, .linha-jurisdicao { font-size: .8rem; }
