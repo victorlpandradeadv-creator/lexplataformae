@@ -1,6 +1,6 @@
 # Os bens protegidos
 
-abertura: Os bens protegidos são aquilo que a lesão atinge quando a plataforma rebaixa, sanciona ou apaga a posição de fruição de um OIC, inclusive quando o acesso formal continua aberto, e se chamam integridade pessoal, identidade simbólica e continuidade biográfica. Eles se definem por critérios públicos e se ligam à personalidade civil, e é por isso que a perda de um histórico ou de um título pode ir além da perda de um item.
+abertura: Quando a plataforma rebaixa, sanciona ou apaga a posição de fruição de um OIC, mesmo com o acesso formal aberto, a lesão pode atingir três bens, a integridade pessoal, a identidade simbólica e a continuidade biográfica. Eles se definem por critérios públicos e se ligam à personalidade civil, e é por isso que a perda de um histórico ou de um título pode ir além da perda de um item.
 secoes: 5.1.4, 6.1.3
 
 ## O que se perde quando o acesso continua aberto?

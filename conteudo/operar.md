@@ -42,7 +42,7 @@ O art. 3º, § 1º, do CDC já admite produto imaterial. Sempre que a utilidade 
 
 ### cuidados
 
-Os quatro campos do portão de entrada são cumulativos. Ficam de fora o acesso pontual, a plataforma que funciona só como canal ou vitrine, a alteração predominantemente estética quando o simbólico é acessório e as variações ordinárias do serviço. Também há conflitos que o CDC já resolve sem ganho em mobilizar o OIC, como cobrança indevida, vício pontual ou descumprimento específico de oferta, quando esse é o núcleo do caso. A qualificação abre os filtros seguintes e não decide o caso sozinha. Discutir se o caso é de produto ou de serviço não resolve a questão. A distinção continua útil para calibrar consequências específicas, mas não define o regime inteiro. O Marco Legal dos Jogos Eletrônicos, a Lei nº 14.852/2024, reconhece o setor como atividade econômica e cultural, mas o enquadramento setorial ajuda a ver o mercado e não basta para controlar a governança, de modo que não substitui o CDC. A regra de leitura é que a entrega inicial não esgota o cumprimento, e a execução continuada não apaga o objeto.
+Os quatro requisitos de entrada precisam estar presentes ao mesmo tempo. Ficam de fora o acesso pontual, a plataforma que funciona só como canal ou vitrine, a alteração predominantemente estética quando o simbólico é acessório e as variações ordinárias do serviço. Também há conflitos que o CDC já resolve sem ganho em mobilizar o OIC, como cobrança indevida, vício pontual ou descumprimento específico de oferta, quando esse é o núcleo do caso. A qualificação abre os filtros seguintes e não decide o caso sozinha. Discutir se o caso é de produto ou de serviço não resolve a questão. A distinção continua útil para calibrar consequências específicas, mas não define o regime inteiro. O Marco Legal dos Jogos Eletrônicos, a Lei nº 14.852/2024, reconhece o setor como atividade econômica e cultural, mas o enquadramento setorial ajuda a ver o mercado e não basta para controlar a governança, de modo que não substitui o CDC. A regra de leitura é que a entrega inicial não esgota o cumprimento, e a execução continuada não apaga o objeto.
 
 > A prova mínima exigível recai sobre a demonstração da dependência estrutural da utilidade em relação ao ecossistema governado, da forma de disponibilização da experiência e da posição concreta do consumidor no vínculo. (p. 743)
 > A consequência institucional possível consiste na abertura dos filtros subsequentes do regime, impedindo que a controvérsia seja neutralizada pela alegação de mera prestação de serviço ou de simples licenciamento formal (p. 743)
@@ -118,7 +118,7 @@ Excesso textual, dispersão estratégica, fragmentação de trajetórias informa
 
 ### demonstrar
 
-O que foi mostrado, em que momento, com qual saliência e por quais canais, e se essa organização permitia compreender o que era relevante para aderir, permanecer ou reagir.
+O que foi mostrado, em que momento, com que destaque e por quais canais, e se essa organização permitia compreender o que era relevante para aderir, permanecer ou reagir.
 
 ### fundamento
 
@@ -265,7 +265,7 @@ Acesso, permanência, visibilidade ou contestação condicionados por sanções 
 
 ### demonstrar
 
-Registros de sanção, fluxo de contestação, critérios mobilizados, dificuldades estruturais de reversão e impactos concretos da medida sobre a continuidade da experiência. A exibição pode alcançar a categoria e o motivo da sanção aplicada.
+Registros de sanção, fluxo de contestação, a regra e o fato que a plataforma invocou, dificuldades estruturais de reversão e impactos concretos da medida sobre a continuidade da experiência. A exibição pode alcançar a categoria e o motivo da sanção aplicada.
 
 ### fundamento
 

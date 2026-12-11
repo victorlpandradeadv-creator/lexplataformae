@@ -387,7 +387,7 @@ Os parâmetros não formam um inventário de conceitos. Formam uma sequência de
 
 ### Isto é um objeto imaterial de consumo?
 
-A entrada no regime exige quatro campos, todos presentes. O primeiro é o objeto prometido, identificado pelas funções centrais que organizam a expectativa legítima de fruição. O segundo é a posição de fruição sustentada, porque a aquisição inaugura um lugar no ecossistema, e não uma entrega que se esgota num instante. O terceiro é a governança infraestrutural, com critérios internos e mecanismos executivos que conformam a experiência e distribuem consequências, sem que baste a mediação técnica trivial. O quarto é a possibilidade típica de degradação relevante sem ruptura total, em que a fruição continua existindo no papel, mas é rebaixada, esvaziada ou reconfigurada.
+O regime se aplica quando quatro requisitos estão presentes ao mesmo tempo. O primeiro é o objeto prometido, identificado pelas funções centrais que organizam a expectativa legítima de fruição. O segundo é a posição de fruição sustentada, porque a aquisição inaugura um lugar no ecossistema, e não uma entrega que se esgota num instante. O terceiro é a governança infraestrutural, com critérios internos e mecanismos executivos que conformam a experiência e distribuem consequências, sem que baste a mediação técnica trivial. O quarto é a possibilidade típica de degradação relevante sem ruptura total, em que a fruição continua existindo no papel, mas é rebaixada, esvaziada ou reconfigurada.
 
 A incidência se decide por esses elementos verificáveis, e não por intuição tecnológica nem por deferência automática ao contrato. Os critérios também não dependem de acesso integral a algoritmo, logs e regras internas. O que se demonstra é a governança relevante para a utilidade adquirida e a estabilidade suficiente para produzir padrões de fruição e de degradação.
 
@@ -443,7 +443,7 @@ Quando a legibilidade é substituída por excesso textual, dispersão estratégi
 ### Dever de fornecimento
 Prestar informação materialmente adequada, útil para a decisão e verificável depois, em caso de controvérsia.
 ### Prova mínima
-O que foi mostrado, quando, com qual saliência, por quais canais e em que medida isso permitia compreender o relevante para aderir, permanecer ou reagir.
+O que foi mostrado, quando, com que destaque, por quais canais e em que medida isso permitia compreender o relevante para aderir, permanecer ou reagir.
 ### Qualificação jurídica
 Vício de qualidade informacional, prática abusiva por obscurecimento funcional e, conforme o caso, invalidade de cláusulas ou limitações incompatíveis com a expectativa formada.
 ### Consequência institucional
@@ -920,7 +920,7 @@ Nem toda plataforma reproduz, com a mesma intensidade, a mesma vulnerabilidade, 
 
 ### Em que sequência se examina cada família?
 
-Em quatro passos constantes. Primeiro, o mecanismo de governança que organiza a fruição e produz a fricção característica. Depois, a vulnerabilidade central que ele ativa e o modo como promessas, expectativas e perdas são administradas. Em seguida, as evidências e exigências probatórias compatíveis, com os pontos de cegueira que dificultam traduzir o conflito. Só então, a consequência dogmática possível. Essa consequência deriva sempre, de modo reconhecível, da grade operativa já consolidada.
+Em quatro passos constantes. Primeiro, o que a plataforma decide e como essa decisão organiza o uso e cria o atrito típico daquela família. Depois, a vulnerabilidade central que ele ativa e o modo como promessas, expectativas e perdas são administradas. Em seguida, as evidências e exigências probatórias compatíveis, com os pontos de cegueira que dificultam traduzir o conflito. Só então, a consequência dogmática possível. Essa consequência deriva sempre, de modo reconhecível, da grade operativa já consolidada.
 
 > Para manter essa comparabilidade, a exposição seguirá sequência constante. (p. 756)
 > Na etapa seguinte, fixam-se as evidências adequadas e as exigências probatórias compatíveis com a forma específica do conflito, inclusive os pontos de cegueira que costumam dificultar sua tradução institucional. (p. 756)
@@ -1236,7 +1236,7 @@ Distingue as camadas de informação, para que cada dado pese conforme o que pre
 ### Nessa chave, a opção
 Explica por que os conceitos de outras áreas são usados como ferramenta, sem reconstruir o debate de origem.
 ### O consumo digital contemporâneo
-Abre o capítulo com o deslocamento do consumo para a permanência em ambiente governado.
+Abre o capítulo com a passagem da compra pontual para uma relação que continua enquanto a pessoa usa o que comprou, dentro de um ambiente que a plataforma governa.
 ### Essa ambiência
 Liga esse ambiente à arquitetura econômica, em que plataformas organizam mercados e extraem valor de forma contínua.
 ### Para descrever esse pano
@@ -1266,7 +1266,7 @@ Declara o objetivo do capítulo, que é tornar juridicamente visíveis perdas qu
 ### A base normativa
 Fixa a base normativa, com a Constituição e o Código de Defesa do Consumidor no centro.
 ### O problema jurídico do consumo
-Abre o capítulo com a tarefa dogmática, que é tornar operacional a tutela sem depender de analogias materiais.
+Abre o capítulo com a pergunta de como proteger algo que pode perder a função e continuar na conta, sem depender de analogias com coisas físicas.
 ### Nesse registro, consolida-se
 Liga o OIC ao produto imaterial previsto na lei.
 ### A reconstrução consumerista

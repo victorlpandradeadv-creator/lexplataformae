@@ -6,7 +6,7 @@ Primeiro caso comentado, de 25/11/2026, por ordem do autor. Motivado por um víd
 
 data: 2026-11-25
 slug: impressora-hp
-resumo: A HP atualiza impressoras para recusar cartuchos que antes funcionavam. O que aconteceu, o que a versão das redes troca e o que a lei brasileira diz.
+resumo: A HP atualiza impressoras para recusar cartuchos que antes funcionavam. O que aconteceu, em que a história das redes diverge dos registros e o que a lei brasileira diz.
 problemas: programa-no-aparelho, servico-piorou
 
 ## pagina
@@ -17,7 +17,7 @@ Comprei a impressora. Quem decide que cartucho ela aceita?
 
 ### abertura
 
-Desde 2016, impressoras da HP recebem atualizações que passam a recusar cartuchos de outras marcas que funcionavam até a véspera. A empresa já foi multada, fez acordos e pediu desculpas, mas manteve o sistema.
+Desde 2016, depois de certas atualizações, impressoras da HP passam a recusar cartuchos de outras marcas que funcionavam até a véspera. A empresa já foi multada, fez acordos e pediu desculpas, mas manteve o sistema.
 
 O caso voltou a circular em novembro de 2026, com alguns fatos trocados. Aqui ficam o que as fontes confirmam, o que não é bem assim e o que a lei brasileira tem a dizer.
 

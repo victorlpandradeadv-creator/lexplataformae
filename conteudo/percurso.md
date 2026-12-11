@@ -20,7 +20,7 @@ O botão diz comprar, o contrato diz licença, e a diferença aparece no dia em 
 
 ### texto
 
-A cena mais comum é esta. Você abriu a loja do jogo, escolheu uma skin e apertou o botão que diz comprar. O dinheiro saiu do seu cartão e, poucos segundos depois, a skin apareceu no seu inventário, ao lado das outras que você já tinha.
+A cena mais comum é esta. Você abriu a loja do jogo, escolheu uma skin e apertou o botão que diz comprar. A compra apareceu no cartão e, poucos segundos depois, a skin apareceu no seu inventário, ao lado das outras que você já tinha.
 
 A palavra do botão não está ali por acaso. No português de todo dia, e também no Código Civil, comprar é trocar dinheiro por uma coisa que passa a ser sua. Quem compra espera que a coisa fique, que não desapareça sem motivo e que sirva para alguma coisa. Isso vale mesmo quando você sabe que o item é digital, porque a palavra desperta essa expectativa sozinha, como um atalho que a cabeça toma sem pensar.
 
@@ -62,7 +62,7 @@ Isso ajuda a provar que o que você tem existe e pode ser identificado. O contra
 
 Talvez você pense que a culpa é sua, por não ter lido. Não é esse o ponto. O que acontece é que o próprio jogo conduz a sua decisão com uma palavra que promete aquisição, enquanto guarda no contrato um regime que não corresponde ao sentido comum de comprar.
 
-E não adianta dizer que a informação estava lá. Uma informação pode existir no contrato e mesmo assim não orientar ninguém, quando é a tela que conduz a experiência na hora da escolha. Você decide pela gramática da compra, mas usa o que comprou pela gramática da licença revogável.
+E não adianta dizer que a informação estava lá. Uma informação pode existir no contrato e mesmo assim não orientar ninguém, quando é a tela que conduz a experiência na hora da escolha. Na hora de decidir, tudo diz compra. Depois, na hora de usar, o que vale é uma licença que a empresa pode revogar.
 
 > O ponto não é afirmar que o consumidor “não leu” ou “não entendeu”, mas reconhecer que o próprio ecossistema organiza a decisão por um signo que enquadra a relação como contrato típico, enquanto reserva, no plano jurídico, um regime que não coincide com o sentido ordinário do verbo “comprar”. (p. 401)
 > A assimetria relevante não é apenas falta de informação, pois a informação pode existir e, ainda assim, não operar como orientação prática quando a linguagem da interface governa a experiência e estabiliza expectativas em tempo real. (p. 401)
@@ -271,7 +271,7 @@ Visto de dentro, faz sentido, porque lá a skin é um sinal que todo mundo sabe 
 
 É por isso que a sua frustração, quando a skin muda, não é capricho. Uma atualização pode alterar a aparência dela, os efeitos, a raridade que todo mundo enxergava ou o lugar dela na economia do jogo. A skin continua na sua conta, com o mesmo nome, mas deixa de encaixar no mundo do jogo do jeito que encaixava. E era esse encaixe que dava valor a todo o tempo, dinheiro e atenção que você colocou ali.
 
-O direito pode olhar para isso de dois jeitos. Pode tratar como um desgosto pessoal, coisa de quem se apega demais, ou pode tratar como a piora de algo cujo centro é feito de sentido e de relação com os outros. Essa segunda leitura é a que permite levar a perda a sério.
+O direito pode olhar para isso de dois jeitos. Pode tratar como um desgosto pessoal, coisa de quem se apega demais, ou pode tratar como a piora de algo que vale pelo que significa e pelo que os outros reconhecem nele. Essa segunda leitura é a que permite levar a perda a sério.
 
 > Quando uma atualização altera aparência, efeitos, raridade percebida ou inserção econômica, pode se desfazer a compatibilidade entre experiência, narrativa e reconhecimento. A promessa de distinção permanece nominalmente na conta, mas deixa de encontrar, no mundo do jogo, o encaixe que conferia valor ao investimento de tempo, dinheiro e atenção. (p. 104)
 > Quando a plataforma reescreve esses signos, a permanência nominal do objeto na conta pode conviver com o esvaziamento daquilo que ele significava e entregava. (p. 105)
@@ -431,7 +431,7 @@ Quem vende a skin também é dono do lugar onde ela vale, da moeda e do relógio
 
 ### texto
 
-Quem montou a loja é a mesma empresa que controla o jogo, as regras, as atualizações e o que aparece para os outros jogadores. A skin continua na sua conta, e no papel ela é sua, mas quem decide quanto ela serve, quanto ela brilha e até quando ela vale é a plataforma.
+Quem montou a loja é a mesma empresa que controla o jogo, as regras, as atualizações e o que aparece para os outros jogadores. A skin continua na sua conta, e no papel ela é sua, mas é a plataforma que decide onde ela funciona, que efeitos os outros jogadores veem e até quando ela continua valendo.
 
 Isso muda o que custa estar ali. Ficar não custa só o próximo pagamento, porque custa também atenção, adaptação, perda de equivalência quando as coisas mudam e uma dependência que não acaba. E a empresa não ganha só no momento da compra. Ganha administrando o lugar todos os dias, com raridade inventada, ciclos de atualização e mudanças de sentido que empurram você para mais uma rodada de gastos.
 
@@ -731,7 +731,7 @@ Os termos de uso ainda admitem que a empresa monitore o uso dos serviços no seu
 
 Então você não é só cliente. É consumidor, porque comprou e tem uma expectativa legítima de usar o que comprou. Mas a sua presença lá dentro depende de regras de pertencimento e de continuidade que outro fixa, e de punições que mudam a sua posição.
 
-Por isso se diz que você também é cidadão, num sentido bem preciso. Não cidadão de um país, com nacionalidade e Constituição, e sim participante de um ambiente governado por regras, desenho e punições. Quando a empresa muda essas condições sozinha, ela muda, na prática, aquilo que você está usando.
+Por isso se diz que você também é cidadão, num sentido bem preciso. Não cidadão de um país, com nacionalidade e Constituição, e sim participante de um lugar com regras, telas e punições que a empresa define. Quando a empresa muda essas condições sozinha, ela muda, na prática, aquilo que você está usando.
 
 > Consumidor-cidadão é o sujeito que adquire OICs cuja utilidade se realiza como permanência funcional em um ecossistema, e não como entrega isolada de um bem transferido. (p. 379)
 > É consumidor porque existe aquisição e expectativa legítima de fruição. (p. 379)
@@ -1234,11 +1234,11 @@ A lei já tem resposta?
 
 ### resumo
 
-Mais do que parece, porque o espaço estava aberto desde 1990.
+Mais do que parece, porque o Código de Defesa do Consumidor, de 1990, já admite que um produto não tenha corpo.
 
 ### texto
 
-Talvez você esteja pensando que falta uma lei nova, só para jogos e plataformas digitais. Não é bem assim. O que falta, na maior parte dos casos, é ler a lei que já existe com os olhos certos.
+Talvez você esteja pensando que falta uma lei nova, só para jogos e plataformas digitais. Não é bem assim. O que falta, na maior parte dos casos, é aplicar a lei que já existe a uma compra que a empresa continua controlando depois da venda.
 
 O OIC não pede um sistema à parte, com regras próprias para o mundo digital. Ele é uma atualização da leitura que já cabe dentro do Código de Defesa do Consumidor e dos princípios da Constituição que dão base a ele. Em outras palavras, a lei já tinha as ferramentas, e faltava apontá-las para o lugar certo.
 
@@ -1370,7 +1370,7 @@ Antes do dinheiro, devolver o que foi tirado.
 
 ### texto
 
-Digamos que a sua skin perdeu o que tinha. Ou que a sua conta foi fechada por um motivo que você não consegue entender. O primeiro problema que aparece é a prova.
+Digamos que uma atualização tirou justamente a animação que fez você comprar a skin. Ou que a sua conta foi fechada por um motivo que você não consegue entender. O primeiro problema que aparece é a prova.
 
 Os registros do sistema, as versões antigas das telas, os critérios usados para punir, o histórico das mudanças e as conversas internas do suporte estão todos do lado de lá. Em conflitos desse tipo, essa é a situação normal, e não uma exceção. Quando a prova nasce e fica sob o controle da plataforma, o processo não pode fingir que as duas partes estão em pé de igualdade.
 
@@ -1587,7 +1587,7 @@ Por que dar nome a tudo isso?
 
 ### resumo
 
-Porque o que tem nome pode ser cobrado.
+Porque a perda que tem nome pode ser descrita, provada e levada a um pedido.
 
 ### texto
 

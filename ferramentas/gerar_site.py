@@ -336,9 +336,9 @@ def conceitos_do_atlas():
 
 
 LEGENDA = {
-    "mista": ("Cada peça da página diz o que é e de onde vem, quando o mouse passa sobre ela, no toque ou no foco do teclado. "
+    "mista": ("Para ver o que é cada trecho e de onde ele vem, passe o mouse sobre ele, toque nele ou chegue até ele pelo teclado. "
               "As caixas com números de página levam ao trecho exato do texto integral."),
-    "interna": "Cada peça da página diz o que é e de onde vem, quando o mouse passa sobre ela, no toque ou no foco do teclado.",
+    "interna": "Para ver o que é cada trecho e de onde ele vem, passe o mouse sobre ele, toque nele ou chegue até ele pelo teclado.",
 }
 
 # A chave se chama Modo e tem três posições, com os nomes indicados pelo autor em 27/10/2026.
@@ -1227,7 +1227,7 @@ CAMPOS_OPERAR = {"fatos": "Quais fatos precisam ser examinados?", "demonstrar": 
 # Perguntas próprias para o guia de cada situação. Revisão de rótulos de 05/11/2026.
 PERGUNTAS_OPERAR = {
     "a": {"fatos": "Que fatos indicam um produto que depende do ambiente?", "demonstrar": "Como demonstrar a dependência do ambiente?",
-          "fundamento": "Em que norma o produto imaterial se apoia?", "cuidados": "O que fica fora do portão de entrada?"},
+          "fundamento": "Em que norma o produto imaterial se apoia?", "cuidados": "O que fica fora do regime?"},
     "b": {"fatos": "Que fatos mostram o sentido governado pelo fornecedor?", "demonstrar": "Como reconstruir a jornada do consumidor?",
           "fundamento": "Que normas tratam a vulnerabilidade e a informação?", "cuidados": "A vulnerabilidade semiótica se presume?"},
     "c": {"fatos": "Que fatos mostram informação que existe, mas não orienta?", "demonstrar": "Como demonstrar que o sentido não era cognoscível?",
@@ -1248,7 +1248,7 @@ PERGUNTAS_OPERAR = {
           "fundamento": "Que normas redistribuem o ônus da prova?", "cuidados": "A redistribuição dispensa a verossimilhança?"},
     "j": {"fatos": "Que fatos mostram a exclusividade usada como escudo?", "demonstrar": "Como separar a proteção do ativo da imunização da governança?",
           "fundamento": "Que normas ligam a exclusividade ao interesse social?", "cuidados": "A propriedade intelectual é veto geral ao CDC?"},
-    "k": {"fatos": "Que perdas pedem recomposição?", "demonstrar": "Como ligar a governança à perda funcional?",
+    "k": {"fatos": "Que perdas pedem recomposição?", "demonstrar": "Que decisão da plataforma causou a perda?",
           "fundamento": "Que normas sustentam a tutela específica?", "cuidados": "A indenização sai de cena?"},
 }
 
@@ -1421,7 +1421,7 @@ def lista_problemas(slugs, prefixo, classe="partes-curtas"):
 FAMILIAS_PROBLEMAS = [
     ("Perdi o acesso", ["conta-bloqueada", "presente-retirado", "jogo-encerrado"]),
     ("O que comprei mudou", ["item-alterado", "servico-piorou", "so-licenca", "exclusivo-voltou", "moeda", "promessa", "programa-no-aparelho"]),
-    ("Fui empurrado a pagar", ["sorteio", "pressa", "regras-escondidas", "crianca"]),
+    ("Fui pressionado a comprar", ["sorteio", "pressa", "regras-escondidas", "crianca"]),
     ("Quero sair e levar o que é meu", ["sair", "historia-perdida"]),
     ("A plataforma decide sobre mim sem explicar", ["rede-social", "assistente", "trabalho-por-app", "vendo-na-plataforma"]),
     # Porta acrescentada em 02/12/2026, por ordem do autor, para os sinais de confiança que a plataforma produz e diz conferir.
@@ -1494,7 +1494,7 @@ def gerar_fato_pedido():
             secoes.append(f'<section class="fato-familia"><h2 id="porta-{fid}">{esc(nome)}</h2><ul class="fato-lista">{"".join(itens)}</ul></section>')
     corpo = ('<article class="folha leitura fato-pedido">'
              '<header class="folha-cabeca"><h1>Do fato ao pedido</h1>'
-             '<p class="abertura-pagina">O conflito chega como fato, e cada fato desta página leva às situações em que entra. '
+             '<p class="abertura-pagina">O conflito chega como fato. Para cada fato desta página, você encontra as situações jurídicas em que ele pode entrar. '
              'Em cada situação estão a prova mínima, o fundamento e o que pedir, e cada capítulo da Doutrina traz o raciocínio que os sustenta.</p>'
              '</header>'
              + "".join(secoes)
@@ -2429,7 +2429,7 @@ def mapa_siga(prefixo, pergunta="Qual destas é a sua história?", titulo_id=Non
 def convite_jurista(prefixo):
     """Depois do mapa, a pergunta a quem trabalha com Direito, com as quatro entradas da Doutrina."""
     return (f'<section class="convite-jurista" aria-labelledby="jurista-titulo"><p class="porta-rotulo">Trabalho com Direito</p>'
-            f'<h2 id="jurista-titulo">Você vai operar o regime?</h2>'
+            f'<h2 id="jurista-titulo">Como levar isso a um caso concreto?</h2>'
             '<p>Os mesmos problemas aparecem tratados como doutrina, com dever, prova e consequência, para quem advoga, julga ou estuda.</p>'
             '<ul class="partes-curtas">'
             f'<li><a href="{prefixo}doutrina/" data-modo="1">O caminho do jurista, em quinze capítulos</a></li>'
@@ -2948,7 +2948,7 @@ def mapa_percurso(base, contexto):
             f'<ol class="partes">{itens}</ol></section>')
 
 
-ROTULO_NO_PERCURSO = "Onde o caminho conta mais?"
+ROTULO_NO_PERCURSO = "Onde o Caminho trata disso"
 
 
 def no_percurso(cid, prefixo):
@@ -3771,7 +3771,7 @@ SITUACOES = {
     "h": "Quando a perda é rotina do desenho, e não acidente",
     "i": "Como provar quando a prova está com a plataforma",
     "j": "Quando a propriedade intelectual vira escudo",
-    "k": "O que pedir, restaurar antes de indenizar",
+    "k": "O que pedir, e por que recompor vem antes de indenizar",
 }
 
 PARTES_ROTEIRO = [
@@ -3975,7 +3975,7 @@ def gerar_roteiro():
         '<article class="folha leitura roteiro">'
         '<header class="folha-cabeca"><p class="sobrelinha ciencia">Situações · 7.1.2 da tese</p><h1>Situações</h1>'
         '<p class="abertura-pagina">Onze situações em que o regime se aplica a um conflito com a plataforma. '
-        'Cada uma traz o guia para operar e o quadro, com o que incide, o que se deve, o que provar e o que pedir.</p>'
+        'Cada uma tem duas partes. O guia explica como analisar o caso, e o quadro reúne quando a situação incide, o que se deve, o que provar e o que pedir.</p>'
         '</header>'
         + nav_roteiro("7.1.2", prefixo)
         + doutrina_html("situacoes abertura", prefixo)
@@ -4435,7 +4435,7 @@ def gerar_metodo():
         '<article class="folha leitura metodo">'
         f'<header class="folha-cabeca"><p class="sobrelinha">Capítulo 2 da tese · p. {cap["pagina_inicio"]} a {POR_NUMERO["2.7"]["pagina_fim"]}</p><h1>Método</h1>'
         '<p class="abertura-pagina">Como a tese foi feita, para que cada passo possa ser refeito por quem lê. '
-        'A página traz a distinção entre objeto e instrumentos e cada parte do protocolo de observação, pelo primeiro parágrafo da sua seção.</p>'
+        'A página traz a distinção entre objeto e instrumentos e cada parte do protocolo de observação, cada uma com o parágrafo que abre a sua seção.</p>'
         + (citado(auditavel, cap, prefixo, classe="citacao") if auditavel else "")
         + f'<p class="ler-pdf"><a href="{prefixo}tese/{cap["slug"]}/">Ler a abertura do capítulo na tese</a></p></header>'
         + (f'<section class="bloco"><h2>Objeto e instrumentos</h2>{citado(objeto, cap, prefixo)}'
@@ -5531,7 +5531,7 @@ def gerar_autores():
         itens = "".join(f'<li><a href="{a["slug"]}/">{esc(a["nome"])}</a> ' + (f'<span class="vezes">{a["citacoes"]}</span>' if a.get("citacoes") else "") + '</li>' for a in lista)
         secoes.append(f'<section class="bloco area-autores"{estilo_area(area)}><h2>{esc(AREA_NOME[area])}</h2><ul class="lista-autores">{itens}</ul></section>')
     corpo = ('<article class="folha leitura autores-indice"><header class="folha-cabeca"><h1>Autores</h1>'
-             '<p>Os autores da lista de referências, pela área em que a tese os mobiliza. O número ao lado de cada nome conta os trechos em que a tese cita o autor com nome e ano. Nos Fundamentos e na Dogmática a conta é outra, a das vezes em que o sobrenome aparece em cada seção, no texto e nas notas.</p></header>'
+             '<p>Os autores da lista de referências, pela área em que a tese os mobiliza. O número ao lado de cada nome conta os trechos em que a tese cita o autor com nome e ano. Nos Fundamentos e na Dogmática o número mede outra coisa. Ali ele conta cada vez que o sobrenome aparece na seção, no texto e nas notas.</p></header>'
              + "".join(secoes) + "</article>")
     jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "url": BASE + "/autores/", "name": "Autores · Lex Plataformae"}
     (raiz / "index.html").write_text(pagina("Autores citados, por área · Lex Plataformae", "Os autores que a tese cita, por área, com os trechos em que aparecem.",
@@ -5614,8 +5614,8 @@ def gerar_objeto_instrumentos():
     corpo = (
         '<article class="folha leitura objeto-instrumentos">'
         '<header class="folha-cabeca"><h1>Objeto e instrumentos</h1>'
-        '<p class="abertura-pagina">O movimento de método da tese, em uma página. O objeto é o regime da plataforma visto no laboratório, '
-        'e cada área do conhecimento entra como lente para lê-lo, até chegar à qualificação jurídica.</p>' + ROTULO_LITERAL + trechos + '</header>'
+        '<p class="abertura-pagina">O que a pesquisa estuda e como chega às conclusões, em uma página. O ponto de partida é o regime da plataforma observado dentro de um jogo, '
+        'e cada área do conhecimento ajuda a ler o que se vê ali, antes da qualificação jurídica.</p>' + ROTULO_LITERAL + trechos + '</header>'
         '<div class="movimento-geral" aria-label="O movimento">'
         f'<div{estilo_area("laboratorio")}><small>Objeto</small><b>O regime da plataforma, visto no laboratório</b></div>'
         '<div style="--area:var(--a-economia)"><small>Lente</small><b>A área que o lê</b></div>'
@@ -5623,7 +5623,7 @@ def gerar_objeto_instrumentos():
         '<div style="--area:var(--tese-linha)"><small>Conceito</small><b>O nome que o regime dá ao fenômeno</b></div></div>'
         f'<section class="bloco etapa"{estilo_area("laboratorio")}><h2>O objeto</h2>'
         f'<p>O laboratório de origem e as famílias de plataforma estão em <a href="{prefixo}plataformas/">Plataformas</a>. '
-        f'A palavra do próprio objeto que o caminho usa é</p><ul class="termos-lista">{termo_link("Nerf")}</ul>'
+        f'Um termo vem do próprio jogo. Nerf é como os jogadores chamam a mudança que enfraquece um personagem, uma habilidade ou um item.</p><ul class="termos-lista">{termo_link("Nerf")}</ul>'
         f'<p class="rotulo-ext">Fontes do laboratório</p><ul class="autores-lista">{autores_da_area("laboratorio", 8)}</ul></section>'
         f'<section class="bloco etapa"><h2>As lentes</h2><div class="lentes">{"".join(lentes)}</div></section>'
         f'<section class="bloco etapa"{estilo_area("direito")}><h2>A qualificação</h2><p class="rotulo-ext">Categorias jurídicas no caminho</p>'

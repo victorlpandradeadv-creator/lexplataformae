@@ -32,7 +32,7 @@ Resultado | Aprovada por unanimidade, com distinção e recomendação de public
 
 ### faixa
 
-0 Esta teoria é recém-defendida, e a sua reclamação ajuda a levá-la aos tribunais.
+0 Esta leitura da lei é nova nos tribunais, e reclamar junto com outras pessoas dá mais força ao seu pedido.
 1 O regime do OIC é doutrina recém-defendida, e a via coletiva ajuda a levá-lo aos tribunais.
 
 ### faixa-link
@@ -47,7 +47,7 @@ Resultado | Aprovada por unanimidade, com distinção e recomendação de public
 
 ### capa
 
-0 Quando a perda vem do jeito como o serviço foi montado, a reclamação que fala por todos é a que alcança a fonte. O Procon e o Ministério Público podem levá-la adiante.
+0 Quando a perda vem do jeito como o serviço foi montado, resolver uma conta deixa o problema intacto nas outras. A reclamação coletiva é a que alcança a origem, e o Procon e o Ministério Público podem levá-la adiante.
 1 A página reúne os requisitos de incidência do regime do OIC, a preferência pela tutela coletiva e o papel do Ministério Público e do Procon.
 
 ### estado 0 O que já vale hoje?

@@ -25,7 +25,7 @@ Em dezembro de 2026, um vídeo no Instagram disse ter aberto o código do aplica
 
 O autor do vídeo diz ter feito a engenharia reversa do aplicativo. Segundo ele, há no código uma lista de 54 tipos de partida aquecida, preenchida com robôs, e um desses tipos teria nove robôs numa partida de dez, de modo que o único humano seria você.
 
-Ele diz também que existem tipos para a partida ranqueada, inclusive nas ligas mais altas, e que um modelo calcula a chance de a sua próxima partida ser aquecida e quantos robôs ela terá. A vitória fácil depois de uma sequência ruim já estaria na conta.
+Ele diz também que existem tipos para a partida ranqueada, inclusive nas ligas mais altas, e que um modelo calcularia a chance de pôr você numa partida com robôs, que ele chama de aquecida, e quantos robôs ela teria. A vitória fácil depois de uma sequência ruim já estaria na conta.
 
 Os robôs, segundo o vídeo, ganham conta, histórico de ranqueada e até horário de trabalho, para parecerem gente. Cada jogador da sala teria duas marcas, uma que diz se ele é robô e outra que diz se isso deve ser mostrado.
 

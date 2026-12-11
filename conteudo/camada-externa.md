@@ -46,20 +46,20 @@ O que você comprou ou assinou continua lá, mas deixou de fazer o que fazia qua
 
 ### porta-empurrado
 
-A oferta apressou, as chances ou o custo real ficaram escondidos, ou a regra que pesou contra você estava enterrada nos termos de uso.
+O anúncio dizia que a oferta ia acabar, você não sabia a chance de ganhar nem o custo total, ou a regra que pesou contra você estava enterrada nos termos de uso.
 
 > Ela tende a emergir como programa de funcionamento, isto é, como articulação entre múltiplos mecanismos que comprimem tempo de reflexão, reorganizam expectativa, aumentam custo de saída, dificultam reversão e tornam a fruição progressivamente dependente do próprio ambiente que a governa. (p. 670)
 
 ### porta-sair
 
-Sair parece livre, mas custa o histórico, a reputação, o que você comprou e as pessoas que você conheceu ali. Esse custo também conta.
+Você pode fechar a conta quando quiser. O difícil é deixar para trás o histórico, a reputação, o que você comprou e as pessoas que só encontra ali, e esse custo também conta.
 
 > O poder não se estabiliza só por preço, mas por custo de saída. (p. 217)
 > Sair significa abandonar histórico, reputação, biblioteca, itens, progressão, investimentos afetivos, redes de sociabilidade e, em certos casos, a própria capacidade de participar de comunidades que se organizam dentro daquele ecossistema. (p. 217)
 
 ### porta-decide
 
-O alcance caiu, a regra do aplicativo mudou ou a loja puniu sem dizer por quê. Vale para quem compra, e também para quem vende ou trabalha ali.
+Suas publicações passaram a alcançar menos gente, o aplicativo mudou a regra das corridas ou a loja suspendeu seus anúncios sem dizer por quê. Vale para quem compra, e também para quem vende ou trabalha ali.
 
 > A alteração de regra, o rebaixamento de alcance ou a suspensão sequer se transformam em objeto verificável e disputável no próprio sistema. (p. 381)
 > O que decide é a estrutura real da sujeição, não a aparência contratual de horizontalidade. (p. 780)
@@ -72,7 +72,7 @@ O perfil, o selo de verificado, a nota ou a ordem da vitrine fizeram você confi
 
 ### porta-comum
 
-Seja qual for a porta, chega a hora de provar o que aconteceu e de reclamar onde a resposta conta.
+Seja qual for a porta, chega a hora de provar o que aconteceu e de reclamar a quem pode resolver.
 
 ### passo-pagou
 
@@ -106,7 +106,7 @@ Por que a compra digital não termina na entrega?
 
 ### abertura-doutrina
 
-Quando o que se vende é uma posição de uso sustentada por uma plataforma, a relação de consumo continua depois do pagamento. O fornecedor segue governando o objeto, e é essa governança contínua que pede critérios próprios de dever, prova e consequência.
+Quando o que se vende é uma posição de uso sustentada por uma plataforma, a relação de consumo continua depois do pagamento. O fornecedor continua controlando o que vendeu, e esse controle pede respostas próprias sobre o que ele deve preservar, como se prova a perda e o que se faz para repará-la.
 
 > O que se afirma é que, sempre que a utilidade consumida se apresente como posição de fruição sustentada por governança privada contínua, haverá produto imaterial em sentido juridicamente relevante para a incidência do art. 3º, § 1º, do CDC. (p. 718)
 > O critério, portanto, não é a materialidade do suporte nem a nomenclatura empregada pelo fornecedor, mas a dependência estrutural da fruição em relação a um ambiente governado. (p. 719)
@@ -146,7 +146,7 @@ Não é só nos jogos. Um assistente de inteligência artificial, uma loja virtu
 
 ### portas
 
-Nesses lugares nada fica parado. Muitas mudanças são normais e fazem parte da vida do serviço. Outras não são, e o tempo, a atenção, a reputação e o dinheiro que você colocou ali não aparecem em nota fiscal nenhuma. Em que momento isso passou a parecer normal?
+Nesses lugares nada fica parado. Muitas mudanças são normais e fazem parte da vida do serviço. Outras não são. A nota fiscal registra o preço, mas não mostra o tempo, a atenção e a reputação que você colocou ali. Em que momento isso passou a parecer normal?
 
 > Ela permite reconhecer o óbvio sofisticado: serviços digitais contínuos mudam, mas não podem mudar de qualquer jeito (p. 655)
 > Atualizações ordinárias, curadoria regular, intervenções antiabuso e mudanças que não atingem o núcleo funcional do feixe de fruição permanecem no campo normal de execução e não constituem degradação relevante por definição. (p. 430)
@@ -177,7 +177,7 @@ A lei brasileira já tinha deixado espaço para ele em 1990, quando o Código de
 
 ### mapa
 
-No caminho aparecem nove conceitos próprios e outros que vêm de outros campos do saber, cada um respondendo por uma parte do problema. Lidos isoladamente, seriam rótulos. Juntos, falam a mesma língua, e o centro dessa língua é o OIC, porque sem ele as outras perdem o chão.
+No caminho aparecem nove conceitos próprios e outros que vêm de outros campos do saber, cada um respondendo por uma parte do problema. Lidos isoladamente, seriam rótulos. Juntos, falam a mesma língua, e o centro dessa língua é o OIC, porque é ele que diz o que a pessoa adquiriu, e os outros conceitos partem daí.
 
 > Sem essa articulação interna, cada categoria poderia ser lida isoladamente, como rótulo conceitual de um problema específico, e perderia a capacidade de operar como linguagem unificada para abusos por desenho, degradações relevantes e respostas proporcionais. (p. 394)
 > Sem a correta qualificação do objeto como fruição imaterial governada, os parâmetros subsequentes tendem a perder aderência (p. 719)
@@ -201,7 +201,7 @@ Por que nove canções?
 
 ### abertura
 
-São nove aberturas, sob o método exposto na seção 2.6. A primeira abre a tese inteira, cada uma das outras oito abre uma das seções de 1 a 8, e a sexta põe duas vozes em diálogo. As canções não servem de ornamento nem de autoridade e não provam o argumento. Cada abertura condensa, em linguagem artística, o movimento que o capítulo realiza em linguagem jurídica.
+São nove aberturas, e a seção 2.6 explica o método que as escolheu. A primeira abre a tese inteira, cada uma das outras oito abre uma das seções de 1 a 8, e a sexta põe duas vozes em diálogo. As canções não servem de ornamento nem de autoridade e não provam o argumento. Cada abertura condensa, em linguagem artística, o movimento que o capítulo realiza em linguagem jurídica.
 
 > As epígrafes não comparecem como ornamento, nem como autoridade substitutiva do método científico, tampouco como prova empírica do argumento. (p. 73)
 > A argumentação não se funda no excerto, nem dele extrai sua cadeia de validação. (p. 74)
@@ -368,7 +368,7 @@ Quando o padrão de funcionamento do serviço aponta para explorar quem o usa, s
 
 ### vulnerabilidade-semiotica
 
-A desvantagem de entender, conferir e contestar quando quem fixa o sentido das coisas lá dentro é a plataforma.
+A desvantagem de quem precisa entender, conferir e contestar o que compra usando só os sinais que a plataforma escolhe.
 
 > [...] como a condição objetiva de exposição do consumidor a uma desigualdade estrutural de inteligibilidade e de agência em ecossistemas de fruição governados por plataforma, nos quais a produção de sentido e a atribuição de valor dependem de códigos, métricas e regimes de visibilidade administrados pelo próprio ambiente (p. 396)
 > uma desigualdade estrutural de inteligibilidade e de agência (p. 396)
@@ -497,7 +497,7 @@ Tudo isso junto é o que você comprou. E cada uma dessas partes depende de regr
 
 ### nome
 
-Feixe de fruição governada. Feixe é um conjunto de fios amarrados juntos, e fruição é o uso e o proveito que você tira de alguma coisa. O nome descreve o conjunto de usos, de sinais e de posições que um produto desse tipo oferece, todos administrados pela plataforma enquanto a relação durar.
+Feixe de fruição governada. Feixe é um conjunto de fios amarrados, e fruição é o uso e o proveito que você tira de alguma coisa. O nome descreve o conjunto de usos, de sinais e de posições que um produto desse tipo oferece, todos administrados pela plataforma enquanto a relação durar.
 
 O feixe anda colado ao OIC, que é o nome jurídico do que você comprou, e esse produto é, ele mesmo, um feixe de fruição sustentado no tempo. Por isso, das quatro perguntas que mostram se um caso é desse tipo, a primeira é qual feixe foi prometido.
 
@@ -733,7 +733,7 @@ E se o funcionamento do serviço apontar para explorar quem usa?
 
 Às vezes o problema não é um erro, uma falha ou um caso isolado. É o próprio jeito como o serviço funciona.
 
-Escassez encenada, urgência fabricada, promessa de progresso, ameaça de perder o que você juntou e pequenos rebaixamentos de utilidade parecem banais quando vistos um a um. Juntos, eles apertam o seu tempo de pensar, aumentam o custo de ir embora, dificultam voltar atrás e deixam você cada vez mais preso ao lugar. A exploração quase nunca aparece numa cláusula escandalosa. Aparece como programa de funcionamento, e a perda vira rotina.
+Escassez encenada, urgência fabricada, promessa de progresso, ameaça de perder o que você juntou e o item que perde um pouco a cada atualização parecem banais quando vistos um a um. Juntos, eles apertam o seu tempo de pensar, aumentam o custo de ir embora, dificultam voltar atrás e deixam você cada vez mais preso ao lugar. A exploração quase nunca aparece numa cláusula escandalosa. Aparece como programa de funcionamento, e a perda vira rotina.
 
 > O que ocorre, com mais frequência, é a combinação entre escassez encenada, urgência fabricada, promessa de progressão, ameaça difusa de perda, rebaixamentos graduais de utilidade e ancoragem simbólica da permanência (p. 670)
 > Em ecossistemas de OIC, a exploração raramente se apresenta sob a forma limpa de uma cláusula escandalosa ou de uma publicidade isoladamente mentirosa. Ela tende a emergir como programa de funcionamento (p. 670)
@@ -862,7 +862,7 @@ O que pesa nesses casos não é uma frase isolada, e sim o jeito como as escolha
 
 ### importa O Código de Defesa do Consumidor já basta?
 
-Isso não pede uma lei nova nem um direito à parte para plataformas. O Código de Defesa do Consumidor já tem a gramática para enxergar o problema, desde que se olhe para o programa do serviço, e não só para o texto do contrato.
+Isso não pede uma lei nova nem um direito à parte para plataformas. O Código de Defesa do Consumidor já tem os conceitos para enxergar o problema, desde que se olhe para o programa do serviço, e não só para o texto do contrato.
 
 E a resposta pode chegar à fonte. Quando a perda nasce do desenho, consertar um caso por vez não basta. Cabe pedir a correção do próprio desenho, mais transparência, mudança nos caminhos do serviço e medidas que alcancem todo mundo que passa pelo mesmo problema.
 
@@ -1246,7 +1246,7 @@ Guarde o que puder enquanto ainda está acessível, como capturas de tela, conve
 
 **Achar que o aviso de que o sistema pode errar resolve tudo.** Um aviso genérico não basta, sozinho, para afastar qualquer problema com a informação que você recebeu.
 
-**Achar que a variação é coisa da técnica, como o tempo que muda.** O comportamento do assistente é governado pela empresa, e por isso a falta de clareza sobre ele precisa ter um limite.
+**Achar que a variação é coisa da técnica, como o tempo que muda.** O comportamento do assistente é decidido pela empresa, e por isso a falta de clareza sobre ele precisa ter um limite.
 
 > O primeiro é a tendência de reduzir o conflito à frase emitida, ignorando a arquitetura semiótica que a tornou confiável ou operacional. (p. 760)
 > O segundo é a tendência de presumir que avisos genéricos sobre limitações do sistema bastariam, por si, para neutralizar qualquer problema de adequação informacional. (p. 760)
@@ -1622,7 +1622,7 @@ A confiança não precisa vir como garantia formal para ter efeito. Basta que el
 
 **O atendimento escuta, mas não resolve.** Mensagens de proximidade, respostas que parecem explicar e circuitos de atendimento feitos para receber a queixa sem reconstruir o problema vão tirando a sua força para contestar.
 
-O conflito não desaparece. Ele só é governado antes de virar reclamação formal ou processo, e assim a perda vira ruído tolerável.
+O conflito não desaparece. Ele só é abafado antes de virar reclamação formal ou processo, e assim a perda vira um incômodo que se tolera.
 
 > A perda deixa de aparecer como evento excepcional e passa a ser metabolizada como parte do normal funcionamento do sistema. (p. 781)
 > Em vez de desencadear prontamente uma leitura de inadequação ou abusividade, ele pode ser reconfigurado pela plataforma como ajuste técnico, limitação temporária, inconveniente compreensível, medida de segurança, atualização necessária ou simples etapa do uso. (p. 781)

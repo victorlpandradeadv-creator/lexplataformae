@@ -31,7 +31,7 @@ Segundo a empresa, toda foto de perfil passa pela moderação antes de aparecer,
 
 No Brasil, a conferência por selfie em vídeo começou em 20 de fevereiro de 2026, para contas novas e antigas, e o uso fica bloqueado até ela terminar. A mudança tinha sido anunciada para março, mês que a página de ajuda da empresa registra.
 
-A tecnologia é da empresa FaceTec. Ela confere se há uma pessoa real diante da câmera e estima, pelo rosto, se ela parece ter 18 anos ou mais, e quando essa etapa falha pode ser pedido um documento.
+A tecnologia é da empresa FaceTec. Segundo a empresa, ela confere se há uma pessoa real diante da câmera e usa o rosto para estimar se a pessoa tem pelo menos 18 anos. Quando a estimativa não basta, pode ser pedido um documento.
 
 A empresa avisa que a estimativa pode errar, que não usa reconhecimento facial nem comparação biométrica e que não guarda a selfie nem o vídeo. A conferência pode ser pedida também quando denúncias ou sistemas de segurança indicam sinais de uso por menor.
 

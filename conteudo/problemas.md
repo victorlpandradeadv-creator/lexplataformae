@@ -14,7 +14,7 @@ Minha conta foi bloqueada ou banida. E o que eu comprei?
 
 ### abertura
 
-Quando a conta é bloqueada ou banida, que é a expulsão definitiva, você perde também o acesso a tudo o que estava nela, inclusive o que comprou. A empresa pode punir, mas a punição precisa de um motivo verificável e de um caminho real de defesa.
+Quando a conta é bloqueada, ou banida de vez, você perde também o acesso a tudo o que estava nela, inclusive o que comprou. A empresa pode punir, mas a punição precisa de um motivo verificável e de um caminho real de defesa.
 
 > Se a conta é encerrada, perde-se acesso não apenas ao “jogo”, mas ao conjunto de dados e conteúdos virtuais que estruturavam a experiência, além de se afirmar ausência de reembolso em hipóteses de justa causa (p. 375)
 > Em ecossistemas de plataforma, sanções não operam apenas como resposta disciplinar pontual a uma conduta atribuída ao usuário. Elas podem afetar acesso, permanência, visibilidade, reputação, inserção relacional e continuidade da fruição. Por isso, devem ser controladas por critérios mais densos do que a simples existência formal de poder sancionatório. Exigem motivação verificável, coerência decisória e vias inteligíveis de contestação. (p. 749)
@@ -123,7 +123,7 @@ Uma atualização, que é a mudança que a empresa faz no programa depois da ven
 
 ### caso Como saber se a atualização passou de um simples ajuste?
 
-O caso típico é o do item que segue no inventário, com o mesmo nome, mas ficou fraco demais. Ele pode também ter perdido uma função importante ou o lugar que tinha entre os outros jogadores. Também entram a tela refeita de um jeito que atrapalha o uso de todo dia e a regra nova que rebaixa o que tinha sido prometido como equivalente.
+O caso típico é o do item que segue no inventário, com o mesmo nome, mas ficou fraco demais. Ele pode também ter perdido uma função importante ou o efeito pelo qual os outros jogadores o reconheciam. Também entram a tela refeita de um jeito que atrapalha o uso de todo dia e a regra nova que rebaixa o que tinha sido prometido como equivalente.
 
 > A força do critério aparece com nitidez em hipóteses como remoções de funcionalidades relevantes, nerfs que esvaziam utilidade adquirida, mudanças de interface que desorganizam o uso ordinário, redefinições de regras que rebaixam a equivalência do que foi prometido (p. 637)
 
@@ -220,7 +220,7 @@ Um curso que corta metade das aulas no meio do semestre e continua cobrando o me
 
 > Ao comentar o art. 51, XIII, Nunes pergunta, de modo deliberadamente frontal, como seria possível alterar unilateralmente um contrato e, ainda assim, conferir validade jurídica à alteração (Nunes, 2018, [p. 508-509]). O exemplo que ele oferece, do fornecedor que reduz aulas mantendo o mesmo preço (Nunes, 2018, [p. 508-509]), funciona como régua objetiva para plataformas. (p. 479-480)
 
-Isso vale para qualquer serviço que dura no tempo, como assinaturas, aplicativos e programas. Vale até para aparelhos que recebem atualização do firmware, que é o programa interno que faz o aparelho funcionar. O que aproxima esses casos não é o setor, e sim o jeito como cada serviço organiza o acesso e o que você espera dele.
+Isso vale para os serviços que você continua usando depois de pagar e que mudam durante o uso, como assinaturas, aplicativos e programas. Vale até para aparelhos que recebem atualização do firmware, que é o programa interno que faz o aparelho funcionar. O que aproxima esses casos não é o setor, e sim o jeito como cada serviço organiza o acesso e o que você espera dele.
 
 > O exemplo de atualizações que degradam acessibilidade e compatibilidade em software ou firmware ajuda a visualizar a estrutura do problema. Nesses casos, ninguém discute seriamente que toda atualização seja ilícita. O que se discute é se, sob o pretexto de melhoria, a atualização compromete de modo relevante o uso, o desempenho ou a compatibilidade de bens ainda dentro da durabilidade esperada, sem informação adequada, sem consentimento efetivo e sem vias mitigatórias. (p. 655)
 > O que importa não é se a plataforma se apresenta como ferramenta cognitiva, infraestrutura de mercado, ambiente produtivo ou sistema de reputação, mas como ela organiza acesso, modula expectativas, distribui riscos e condiciona a possibilidade de reconstrução institucional do conflito. (p. 756)
@@ -307,7 +307,7 @@ Você recebeu um item de presente pela função oficial do jogo, e depois ele su
 
 ### caso Como saber se o seu presente entra nessa situação?
 
-A situação é a de quem recebeu um presente por um canal oficial, ou comprou moeda do jogo num site que parecia legítimo, e depois perdeu itens ou teve a conta suspensa. Às vezes a conta inteira volta a um estado anterior, o que se chama rollback, e leva junto itens que você tinha conseguido por caminhos normais.
+A situação é a de quem recebeu um presente por um canal oficial, ou comprou moeda do jogo num site que parecia legítimo, e depois perdeu itens ou teve a conta suspensa. Às vezes a conta inteira volta a um estado anterior, o que se chama rollback, e leva junto até os itens que você conseguiu jogando depois daquela data, sem relação com o que foi contestado.
 
 > A empresa desativou por longo período a funcionalidade de presentes no servidor brasileiro, suprimiu ativos recebidos e operou restaurações regressivas ou bloqueios em contas atingidas, sem que se veja, no plano da política privada, esforço equivalente de individualização consistente entre fraude dolosa, erro escusável, aquisição por canal aparentemente idôneo e boa-fé do destinatário. (p. 611)
 > Há relato recente de rollback com desaparecimento permanente de skins e outros cosméticos que o consumidor afirma ter adquirido legitimamente por diferentes vias ordinárias, em contexto no qual a reconstrução da origem de cada item se torna extremamente onerosa e fragmentada. (p. 616)
@@ -405,7 +405,7 @@ O serviço vai acabar. O que acontece com o que eu comprei?
 
 ### abertura
 
-A empresa anunciou que vai encerrar o jogo, o aplicativo ou o serviço, ou desligar os servidores, que são os computadores dela onde tudo funciona. Ela pode encerrar o negócio, mas esse direito não inclui apagar tudo sem nenhum cuidado com quem estava lá dentro.
+A empresa anunciou que vai encerrar o jogo, o aplicativo ou o serviço, ou desligar os servidores, sem os quais a sua conta não abre e os seus itens não carregam. Ela pode encerrar o negócio, mas esse direito não inclui apagar tudo sem nenhum cuidado com quem estava lá dentro.
 
 > O valor de uso do feixe, nessa condição, não é estoque, é fluxo. Ele exige continuidade de servidores, conectividade institucional e manutenção do ambiente. (p. 409)
 > O direito de explorar, encerrar ou reorganizar atividade econômica não se confunde com um suposto direito de aniquilar, sem deveres de transição, preservação ou transferência, a fruição funcional já estabilizada na esfera do consumidor. (p. 709)
@@ -491,7 +491,7 @@ A empresa diz que eu só tenho uma licença. Então eu não comprei nada?
 
 ### abertura
 
-Você pagou, o botão dizia comprar, e o contrato chama o que você recebeu de licença, que é uma permissão de uso que pode ser retirada. O nome que o contrato dá não decide sozinho a sua proteção, porque a lei do consumidor trata como produto também o que não tem corpo.
+Você pagou, o botão dizia comprar, e o contrato chama o que você recebeu de licença, uma autorização de uso que a empresa diz poder limitar depois. O nome que o contrato dá não decide sozinho a sua proteção, porque a lei do consumidor trata como produto também o que não tem corpo.
 
 > Os Termos de Serviço descrevem os mesmos itens como “Conteúdo Virtual” oferecido sob licença de acesso vinculada à conta (Riot Games, 2024e). A consequência é que aquilo que a interface apresenta como “compra”, o instrumento contratual requalifica como acesso condicionado e institucionalmente administrado. (p. 401)
 > A lei não condiciona o produto à corporeidade, nem o prende à imagem da coisa tangível entregue de uma vez por todas. (p. 574)
@@ -557,7 +557,7 @@ Afastar o argumento da licença também não resolve tudo. Ele abre a porta, mas
 
 > Mas, mesmo depois de barrar esse truque, ainda resta o problema central do OIC: como controlar, no interior de uma fruição que continua existindo, as mutações ordinárias que corroem sua integridade funcional e simbólica? (p. 573)
 
-Nem todo bem digital entra nessa categoria. Antes de tudo, é preciso mostrar que aquilo que você usa depende de verdade de um ambiente governado pela plataforma, e não é só um arquivo digital qualquer.
+Nem todo bem digital entra nessa categoria. Antes de tudo, é preciso mostrar que aquilo que você usa só funciona dentro da plataforma, sob regras que ela controla, e não é só um arquivo digital qualquer.
 
 > O ponto, todavia, é que a aplicação dessa taxonomia a controvérsias de consumo em plataforma exige passo metodológico prévio, e esse passo é a verificação de que o objeto em causa não é apenas ativo digital genericamente considerado, mas Objeto Imaterial de Consumo sob fruição governada. (p. 571)
 
@@ -682,7 +682,7 @@ Um item digital pode ser copiado quase sem custo e vendido a todo mundo, para se
 > Em objetos digitais, o custo marginal de reprodução tende a cair drasticamente e, em tese, a disponibilidade poderia expandir-se sem exigir capacidade produtiva comparável à fábrica, à logística e à extração de insumos. (p. 209)
 > Por isso, quando se observa nesses mercados um regime persistente de indisponibilidade, exclusividade e última chance, não se está diante de condição natural do objeto, mas de escolha institucional deliberada, de modo que a escassez não aparece como fato, mas como projeto. (p. 209)
 
-É o seu caso quando a exclusividade foi apresentada como motivo do preço e o item voltou depois por bem menos. Ele pode ter voltado numa loja alternativa, numa moeda especial ou numa promoção forte. O que define o problema é que ninguém informou, de um jeito claro na hora da compra, que a exclusividade tinha prazo.
+É o seu caso quando a exclusividade foi apresentada como motivo do preço e o item voltou depois por bem menos. Ele pode ter voltado numa loja alternativa, numa moeda especial ou com um grande desconto. O que define o problema é que ninguém informou, de um jeito claro na hora da compra, que a exclusividade tinha prazo.
 
 > Se, passado um período, o mesmo item reaparece em loja alternativa, em moeda especial, em promoção agressiva ou por preço significativamente inferior, e se a limitação temporal da exclusividade não foi informada de modo adequado e compreensível no momento da aquisição, ocorre reconfiguração retroativa do valor entregue, com frustração de expectativa legítima e violação de transparência. (p. 214)
 
@@ -762,7 +762,7 @@ Você pagou para tentar a sorte, numa caixa de recompensa ou num sorteio de iten
 
 ### caso Como saber se o sorteio virou o único caminho até o item?
 
-A caixa de recompensa, também chamada de loot box, é a compra de um resultado sorteado, e não de um item escolhido. O valor do que você leva passa a depender de regras internas de distribuição, de disponibilidade e de raridade que só a empresa define, muitas vezes junto com janelas de tempo e sinais de escassez.
+A caixa de recompensa, também chamada de loot box, é a compra de um resultado sorteado, e não de um item escolhido. O valor do que você leva passa a depender de regras internas de distribuição, de disponibilidade e de raridade que só a empresa define. Muitas vezes o jogo também limita os dias em que dá para tentar, e a chance de ganhar e o prazo para decidir são duas informações diferentes.
 
 > O ponto de maior sensibilidade aparece quando a monetização se apoia em mecanismos aleatórios de obtenção de itens, frequentemente tratados no debate público como caixas de recompensa. Nesses casos, utilidade e valor do adquirido passam a depender de regimes internos de distribuição, de critérios de disponibilidade e de limites definidos pela plataforma, além de se articularem a sinais de escassez, janelas temporais e regimes de raridade que tornam decisões mais dependentes de antecipação, urgência e expectativa. (p. 494)
 > Nesse contexto, a Lei nº 15.211/2025 (Brasil, [2025]c) oferece ancoragem normativa suficiente para situar o ponto focal ao disciplinar, sob o enfoque de proteção de crianças e adolescentes, a funcionalidade de caixas de recompensa como mecanismo de obtenção aleatória mediante pagamento. (p. 495)
@@ -854,7 +854,7 @@ Você comprou moeda interna com dinheiro de verdade, como as moedas de um jogo o
 
 ### caso Como saber se a mudança na moeda mexeu com o que você tinha?
 
-A perda pode vir de vários jeitos. O item passa a custar mais moedas, os preços mudam por região e os bônus na compra de moeda vão e voltam. E certas moedas de evento simplesmente expiram depois de uma data.
+A perda pode vir de vários jeitos. O item passa a custar mais moedas, os preços mudam por região e o pacote que antes trazia moedas de bônus passa a trazer menos, de modo que o mesmo dinheiro compra menos. E certas moedas de evento simplesmente expiram depois de uma data.
 
 > No mesmo sentido, a instabilidade do custo real não se limita ao desenho interno da loja. Ela também aparece quando a plataforma ajusta parâmetros econômicos por região e opera bônus que reconfiguram, por janela, a percepção de vantagem na compra de moeda paga. (p. 398)
 > Assim, ao adotar por procedimento a criação de múltiplas moedas que não se confundem e possuem múltiplos prazos de duração dentro do ecossistema, inclusive expirando integralmente quando findado seu período previsto, a plataforma se destaca por asseverar ainda mais a dificuldade do usuário em compreender o real valor daquilo que é capaz de adquirir, ensejando e mobilizando, sobretudo, o fear of missing out em seus usuários. (p. 398)
@@ -943,7 +943,7 @@ Um item digital poderia ser vendido a todo mundo, a qualquer hora, sem acabar. Q
 
 > Em objetos digitais, o custo marginal de reprodução tende a cair drasticamente e, em tese, a disponibilidade poderia expandir-se sem exigir capacidade produtiva comparável à fábrica, à logística e à extração de insumos. Por isso, quando se observa nesses mercados um regime persistente de indisponibilidade, exclusividade e última chance, não se está diante de condição natural do objeto, mas de escolha institucional deliberada, de modo que a escassez não aparece como fato, mas como projeto (p. 209)
 
-A pressa também pode vir em série, com passes, metas por prazo, eventos em etapas e recompensas que dependem de voltar sempre. Nesse arranjo, desistir deixa de ser só parar e passa a significar perder o que você acumulou e cair de posição diante dos outros.
+Às vezes o prazo se renova toda semana, com passes, metas por prazo, eventos em etapas e recompensas que dependem de voltar sempre. Nesse arranjo, desistir deixa de ser só parar e passa a significar perder o que você acumulou e cair de posição diante dos outros.
 
 > Teasers, pré-vendas, progressões condicionadas, passes, recompensas seriadas e metas temporárias constroem uma trajetória em que o valor deixa de residir apenas no objeto e passa a residir no custo de “ficar para trás”. O efeito jurídico relevante é a conversão da fruição em percurso dirigido, no qual a desistência deixa de significar mera interrupção do consumo e passa a representar perda de valor acumulado, regressão de posição e descontinuidade de expectativa já instalada. (p. 670-671)
 > Perder uma janela, falhar em um marco ou ignorar um ciclo não equivale a “perder uma chance”, mas a cair de posição no regime público de comparação que o ecossistema atualiza em tempo real. (p. 318)
@@ -1030,7 +1030,7 @@ A informação pode falhar de três jeitos. Pode haver texto demais, de modo que
 
 > A inadequação informacional, assim, pode assumir a forma de excesso, dispersão e arquitetura de fluxo. Excesso, quando a sobrecarga textual torna impraticável distinguir o essencial do acessório. Dispersão, quando os elementos relevantes do vínculo são pulverizados em múltiplos documentos, telas e caminhos sem integração suficiente. (p. 722)
 
-O terceiro jeito é o próprio caminho da tela, que destaca o que atrai e empurra o que pesa contra você para lugares onde quase ninguém olha. Nos três casos a regra existe, mas não informa.
+O terceiro jeito é a ordem das telas, que destaca o que atrai e deixa o que pesa contra você em menus onde quase ninguém olha. Nos três casos a regra existe, mas não informa.
 
 > A inadequação informacional, assim, pode assumir a forma de excesso, dispersão e arquitetura de fluxo. Excesso, quando a sobrecarga textual torna impraticável distinguir o essencial do acessório. Dispersão, quando os elementos relevantes do vínculo são pulverizados em múltiplos documentos, telas e caminhos sem integração suficiente. Arquitetura de fluxo, quando a experiência informacional é desenhada para valorizar o atrativo, simplificar o favorável e deslocar o oneroso, o contingente ou o restritivo para zonas de baixa visibilidade, menor saliência ou leitura improvável. (p. 722-723)
 
@@ -1110,7 +1110,7 @@ Os registros estão com a empresa. Como eu provo o que aconteceu?
 
 ### abertura
 
-Na maior parte dos conflitos com plataformas, quem guarda os registros do que aconteceu é a empresa, e não você. Por isso o trabalho de provar pode ser dividido de acordo com o acesso de cada um, sem dispensar você de contar com coerência o que viveu.
+Na maior parte dos conflitos com plataformas, quem guarda os registros do que aconteceu é a empresa, e não você. Por isso o trabalho de provar pode ser dividido de acordo com o acesso de cada um, e a sua parte é contar o que aconteceu na ordem em que aconteceu e dizer o que conseguiu guardar.
 
 > Em litígios sobre OICs, essa é precisamente a configuração normal: logs, trilhas de interface, históricos de alteração, critérios de sanção, comunicações internas de suporte e registros técnicos relevantes ficam concentrados no fornecedor. (p. 659)
 > Quando a plataforma administra a experiência e simultaneamente concentra os vestígios necessários à sua prova, a preservação desses elementos deixa de ser questão periférica de cooperação e passa a constituir condição de controlabilidade institucional. A consequência disso é a admissibilidade de distribuição dinâmica do ônus probatório sempre que a prova relevante estiver estruturalmente sob controle técnico do fornecedor. (p. 735)
@@ -1215,7 +1215,7 @@ O atendimento é gentil, responde rápido e pede para aguardar, mas o problema c
 
 ### caso Como saber se o atendimento está resolvendo ou só acalmando?
 
-Há sinais que se repetem. A resposta parece explicar, mas não diz o que houve, e o tom é de amigo, mas nenhum caminho de contestação se abre.
+Há sinais que se repetem. A resposta parece explicar, mas não diz o que houve, e o tom é de amigo, mas não há como responder nem pedir que alguém reveja a decisão.
 
 > A plataforma pode, por exemplo, oferecer sensação de transparência sem entregar inteligibilidade real, produzir impressão de escuta sem abrir vias efetivas de contestação, mobilizar tom humano sem assumir deveres proporcionais de motivação ou justificação e distribuir signos de cuidado que funcionam menos como informação adequada e mais como amortecimento semiótico da crítica. (p. 782)
 
@@ -1290,7 +1290,7 @@ Você pensa em largar o jogo, a rede ou o serviço, mas sair significa perder o 
 
 ### caso Como saber se o custo de sair passou a prender você?
 
-Sair de um serviço comum é trocar de fornecedor. Aqui é diferente, porque o histórico, o ranque, os sinais de prestígio e os vínculos que você fez ficam com a empresa e só valem lá dentro. Ir embora interrompe a sua existência reconhecível naquele mundo.
+Sair de um serviço comum é trocar de fornecedor. Aqui é diferente, porque o histórico, o ranque, os sinais de prestígio e os vínculos que você fez ficam com a empresa e só valem lá dentro. Ao ir embora, você deixa de ser encontrado por quem jogava com você, e as conquistas pelas quais o seu grupo o reconhecia não vão junto.
 
 > A barreira de saída pode ser descrita como uma forma de morte social no interior do ecossistema. A expressão não opera como dramatização moral, mas como descrição funcional do efeito produzido quando a plataforma concentra os registros que sustentam pertencimento e relevância, isto é, histórico, repertório, posição ranqueada, sinais de prestígio, vínculos comunitários e rastros de participação. Abandonar o ambiente, nessas condições, não se assemelha a migrar de um serviço para outro, porque implica interromper a própria existência socialmente reconhecível naquele mundo, com perda de continuidade simbólica e apagamento prático de marcas de trajetória que se tornaram condição de comensurabilidade pública. (p. 359)
 
@@ -1380,7 +1380,7 @@ Um banimento, que é a expulsão definitiva da conta, uma redefinição de progr
 
 ### caso Como saber se a perda foi além de um item?
 
-O que fica na conta ao longo dos anos não é só acesso, mas histórico, memória, reconhecimento e o lugar que você ocupa ali. Essa trajetória foi construída por você, com escolhas, desempenho, tempo e compras, ainda que dentro das regras da empresa, e por isso apagá-la não é uma simples variação técnica.
+O que fica na conta ao longo dos anos não é só acesso, mas histórico, memória, reconhecimento e o lugar que você ocupa ali. Essa trajetória foi construída por você, com escolhas, desempenho, tempo e compras, ainda que dentro das regras da empresa, e por isso apagá-la não é um ajuste técnico. Uma conta nova devolve o acesso, mas não devolve as temporadas, as conquistas e a reputação ligadas ao seu nome.
 
 > Em ecossistemas governados por plataforma, o que o consumidor mantém ao longo do tempo não é apenas acesso funcional a uma prestação digital, mas uma posição de fruição que incorpora histórico, memória, reconhecimento, projeção identitária e continuidade prática de presença no ambiente. (p. 534)
 > A trajetória do consumidor não é mero “registro” passivo mantido pela plataforma, nem depósito informacional sem sujeito. Ela é resultado biográfico produzido por escolhas reiteradas, desempenho, investimento de tempo, aquisição, cooperação, acúmulo de sinais de pertencimento e permanência no ecossistema. Ainda que essa construção ocorra sob mediação da Lex Plataformae, continua sendo atribuível ao consumidor como expressão de continuidade biográfica no interior do regime de fornecimento. (p. 537)
@@ -1465,7 +1465,7 @@ O serviço exige um programa que roda no meu aparelho. Posso questionar?
 
 ### abertura
 
-Alguns serviços só funcionam se você instalar um programa que roda no fundo do seu computador e liga junto com ele, mesmo com o jogo fechado. Combater trapaça é legítimo, mas a palavra segurança não encerra a discussão sobre até onde a empresa pode mandar na sua máquina.
+Alguns serviços só funcionam se você instalar um programa que inicia junto com o computador e continua ativo mesmo com o jogo fechado. Combater trapaça é legítimo, mas a palavra segurança não encerra a discussão sobre até onde a empresa pode mandar na sua máquina.
 
 > O que está em jogo é a redefinição das fronteiras materiais de soberania do usuário sobre seu próprio equipamento. (p. 521)
 > A soberania privada da plataforma, em outras palavras, deixa de governar apenas o jogo e começa a disputar as condições mínimas de confiabilidade da própria máquina do usuário. Sob o vocabulário da segurança, essa expansão costuma aparecer como se fosse simples inevitabilidade técnica. Mas o discurso da segurança não neutraliza, por si só, a relevância jurídica da arquitetura adotada. (p. 522)
@@ -1569,7 +1569,7 @@ Seu filho ou sua filha gastou dinheiro num jogo, em compras pequenas e repetidas
 
 ### caso Como o jogo pesa nas compras de uma criança ou de um adolescente?
 
-Nos jogos que continuam sendo atualizados e vendendo coisas depois de instalados, a compra raramente é uma só. Ela vem em pedaços, puxada por ciclos de retorno, avisos de urgência, promessas de progresso, comparação com os amigos e incentivos postos no próprio jogo.
+Nos jogos que continuam sendo atualizados e vendendo coisas depois de instalados, a compra raramente é uma só. Ela vem em pedaços, puxada pela recompensa que faz voltar ao jogo, pela oferta que vence naquele dia, promessas de progresso, comparação com os amigos e incentivos postos no próprio jogo.
 
 > Em jogos operados como serviço, decisões de consumo tendem a ser fragmentadas ao longo do tempo, mediadas por ciclos de retorno, sinais de urgência, promessas de progressão, comparação social e incentivos embutidos no próprio desenho de fruição. (p. 494)
 
@@ -1659,7 +1659,7 @@ O assistente de inteligência artificial mudou ou errou. O que posso exigir?
 
 ### abertura
 
-Você usou um assistente de inteligência artificial, que é o programa que conversa, resume e orienta, e a resposta se mostrou errada ou o serviço passou a funcionar de outro jeito. O problema vai além da frase errada, porque esse serviço vale pela confiança que pede de você e pela chance de reconstruir o que aconteceu.
+Você usou um assistente de inteligência artificial, que é o programa que conversa, resume e orienta, e a resposta se mostrou errada ou o serviço passou a funcionar de outro jeito. O problema vai além da frase errada, porque você confiou no tom seguro das respostas para decidir, e importa conseguir recuperar a conversa e ver se havia aviso sobre aquela limitação.
 
 > O serviço vale não apenas porque responde, mas porque induz o usuário a tratar a resposta como ponto relevante de orientação. (p. 758)
 > O que está em jogo não é apenas o conteúdo emitido, mas o regime de confiança funcional em que esse conteúdo é recebido, utilizado e convertido em conduta. (p. 758)
@@ -1752,7 +1752,7 @@ A loja não só aproxima quem compra de quem vende. Ela escolhe o que aparece pr
 > O que se oferece, em termos juridicamente relevantes, é uma infraestrutura de visibilidade, reputação, curadoria, intermediação e logística sem a qual o objeto final não se torna economicamente legível, socialmente hierarquizável ou praticamente acessível nos termos em que a própria plataforma o apresenta. (p. 761)
 > Plataformas dessa natureza não apenas conectam. Elas selecionam, hierarquizam, destacam, ocultam, aproximam, retardam, priorizam e reorganizam a forma pela qual a realidade do ambiente se torna perceptível ao usuário. (p. 761)
 
-Pesam o destaque de um produto, a aparência de confiança de um vendedor, o jeito de mostrar as avaliações e a diferença entre o anúncio pago e o que apareceu sem pagamento. Também pesam a forma de pagar, a entrega, a organização das categorias e a maneira de expor as alternativas.
+Pesam o destaque de um produto, o selo e as notas que fazem um vendedor parecer confiável, o jeito de mostrar as avaliações e a diferença entre o anúncio pago e o que apareceu sem pagamento. Também pesam a forma de pagar, a entrega, a organização das categorias e a maneira de expor as alternativas.
 
 > A posição de destaque de um item, a aparência de confiabilidade de um seller, a forma como avaliações são exibidas, a distinção entre produto patrocinado e organicamente priorizado, a integração com meios de pagamento e logística, a organização das categorias e a forma de exposição das alternativas são todos elementos que interferem materialmente na experiência de consumo. (p. 762)
 
@@ -1799,7 +1799,7 @@ Nem toda forma de organizar a vitrine é ilegal, e nem todo problema de intermed
 
 > A consequência institucional possível não é afirmar que todo problema de intermediação se resolve automaticamente pelo CDC, nem que toda governança de interface configura, por si, ilícito concorrencial. (p. 773)
 
-Também fica de fora, em princípio, a loja que só vende espaço de anúncio e de busca de clientes, sem mandar de verdade nas vendas que vêm depois. Comprar pela internet, sozinho, não transforma qualquer produto num objeto digital governado pela plataforma.
+Também fica de fora, em princípio, a loja que só vende espaço de anúncio e de busca de clientes, sem mandar de verdade nas vendas que vêm depois. Comprar pela internet, sozinho, não faz de qualquer produto um objeto que só funciona sob o controle da plataforma.
 
 > O segundo limite é a hipótese em que a plataforma funciona como canal ou vitrine, mas não governa, em termos estruturais, a utilidade adquirida, faltando-lhe a centralidade infraestrutural característica do OIC. É o caso que afasta, em princípio, o marketplace que presta serviços de posicionamento e captação de clientela por via publicitária, mas não exerce ingerência material relevante sobre a governança efetiva das operações comerciais subsequentes. (p. 434)
 > Curadoria, ranqueamento, reputação, políticas de disputa, critérios de exibição, parâmetros de entrega e mecanismos de verificação estruturam a possibilidade de encontrar, comparar, contratar e validar o adquirido. Não se afirma, com isso, que toda mediação digital converta automaticamente qualquer bem em OIC. (p. 487)
@@ -1835,7 +1835,7 @@ Numa rede social, o que você vê e quantas pessoas veem o que você publica, o 
 
 ### caso Como saber se a queda de alcance ou a punição passou do ponto?
 
-Toda rede ajusta o que aparece, e mudar não é problema por si. Pode haver problema quando a mudança mexe na lógica de visibilidade, nos critérios de reputação ou nas regras de circulação. Isso conta quando ela rebaixa de modo relevante o que a rede oferecia como lugar de alcance e de reconhecimento, sem nada que recomponha a perda.
+Toda rede ajusta o que aparece, e mudar não é problema por si. Pode haver problema quando a mudança mexe na lógica de visibilidade, nos critérios de reputação ou nas regras de circulação. Isso conta quando ela rebaixa de modo relevante o alcance e o reconhecimento que a rede oferecia, sem nada que recomponha a perda.
 
 > A mutabilidade, por si, não é ilícita. (p. 729)
 > A equivalência funcional, por sua vez, incide quando alterações do regime de intermediação, da lógica de visibilidade, dos critérios reputacionais ou das regras de circulação degradam de modo relevante a utilidade legitimamente incorporada ao vínculo, sem recomposição compatível. Isso pode ocorrer tanto no comércio eletrônico quanto na circulação social de conteúdo, sempre que a plataforma altere substancialmente o papel funcional da infraestrutura que oferecia como ambiente de troca, alcance ou reconhecimento. (p. 764)
@@ -1920,7 +1920,7 @@ Quem distribui as chamadas, calcula o ganho, dá a nota, decide a prioridade e a
 > A plataforma organiza acesso à demanda, distribuição de chamadas, previsibilidade mínima de remuneração, permanência no fluxo produtivo, critérios reputacionais, padrões de priorização, regras de aceitação e mecanismos de sanção. (p. 765)
 > A renda não nasce fora do ambiente e apenas passa por ele. Ela depende materialmente da arquitetura do ambiente. (p. 766)
 
-Mudanças nos critérios de distribuir chamadas, no preço, nas regras para continuar habilitado, nos incentivos ou no peso das avaliações podem manter a conta e o nome de parceria. Mesmo assim, podem esvaziar de modo relevante o ganho que justificava ficar.
+Mudanças nos critérios de distribuir chamadas, no preço, nas regras para continuar habilitado, nos incentivos ou no peso das avaliações podem deixar o cadastro ativo e o contrato ainda chamando você de parceiro. Mesmo assim, podem esvaziar de modo relevante o ganho que justificava ficar.
 
 > Mudanças em critérios de distribuição de chamadas, em parâmetros de precificação, em regras de elegibilidade, em modelos de incentivo ou em pesos reputacionais podem manter o nome do programa, a aparência da parceria e até a existência formal da conta, mas esvaziar de modo relevante a utilidade econômica que justificava a adesão e sustentava a continuidade da fruição produtiva. (p. 767)
 
@@ -1966,7 +1966,7 @@ Quando a mesma mudança atinge todos os que trabalham no aplicativo, a resposta 
 
 ### limite Até onde essa proteção vai para quem trabalha por aplicativo?
 
-Essa leitura não decide se existe vínculo de emprego, nem transforma a relação automaticamente em contrato de trabalho. Ela olha para o ambiente que o aplicativo fornece e para o jeito como ele é governado.
+Essa leitura não decide se existe vínculo de emprego, nem transforma a relação automaticamente em contrato de trabalho. Ela olha para o que o aplicativo põe à sua disposição e para quem decide as regras de uso.
 
 > O ponto central não está apenas em afirmar subordinação algorítmica em abstrato, nem em reclassificar automaticamente toda a relação sob categorias tradicionais do contrato de trabalho. O foco, para os fins desta tipologia, está no regime de fornecimento. (p. 766)
 
@@ -1995,7 +1995,7 @@ Vendo numa plataforma. A lei do consumidor me protege?
 
 ### abertura
 
-Você vende numa loja virtual ou usa a plataforma para ganhar dinheiro, e ouviu que a lei do consumidor não vale para você porque você tem um negócio. Ter renda pela plataforma não tira, por si, essa proteção. Mas ela só chega até você em certas condições, que dependem do quanto a plataforma manda no seu lugar ali dentro.
+Você vende numa loja virtual ou usa a plataforma para ganhar dinheiro, e ouviu que a lei do consumidor não vale para você porque você tem um negócio. Ter renda pela plataforma não tira, por si, essa proteção. Mas ela só chega até você em certas condições, que dependem do quanto a plataforma controla a sua presença nas buscas, os pedidos que chegam e a chance de contestar uma suspensão.
 
 > O seller que depende de ranking, reputação, visibilidade e regras opacas de priorização não se torna imune à tutela consumerista apenas porque vende. (p. 778)
 > A existência de interesse econômico do usuário não elimina, por si, a vulnerabilidade decorrente da governança do ecossistema. (p. 779)
@@ -2095,7 +2095,7 @@ O mesmo problema atingiu muita gente no mesmo serviço, e cada pessoa ficou do s
 
 ### caso Como saber se o problema vem do desenho e não de cada caso?
 
-O sinal é uma origem única, que se repete e faz parte do jeito normal de o serviço funcionar. Os casos não precisam ser iguais, porque o que se repete é a fonte do problema.
+O sinal é uma mesma regra que atinge muita gente e faz parte do jeito normal de o serviço funcionar. Os prejuízos não precisam ser iguais, porque o que se repete é a regra que os causa.
 
 > A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
 > A tipologia revela justamente que certos danos são programáticos. Não porque todos os casos sejam iguais, mas porque a fonte de sua produção permanece estruturalmente a mesma. (p. 776)
@@ -2162,7 +2162,7 @@ Confiei em quem o aplicativo me mostrou, e não era quem parecia. A plataforma r
 
 ### abertura
 
-Num aplicativo de encontros, numa rede ou numa loja virtual, você decide em quem confiar pelo que a plataforma mostra, como a foto, a idade, o selo de verificado ou a nota. Quando a plataforma escolhe esses sinais e diz que os confere, a confiança que eles criam faz parte do serviço, e a falha deles não pode ficar só com você.
+Num aplicativo de encontros, numa rede ou numa loja virtual, você decide em quem confiar pelo que a plataforma mostra, como a foto, a idade, o selo de verificado ou a nota. Quando a plataforma escolhe esses sinais e diz que os confere, a confiança que eles criam faz parte do serviço. Importa saber o que o selo dizia conferir, porque conferir a foto é diferente de conferir a idade.
 
 > O usuário não consome apenas acesso, utilidade, conteúdo ou desempenho. Consome um ambiente que se apresenta como inteligível, assistivo, responsivo e, em alguma medida, digno de crédito prático. Essa confiança não precisa assumir a forma solene de garantia expressa para produzir efeitos jurídicos relevantes. (p. 781)
 > O CDC protege também a confiança despertada pelo modo de organização do serviço, pelas funcionalidades colocadas à disposição do mercado e pelas expectativas legítimas criadas em torno da adequação do sistema. (p. 615)

@@ -26,7 +26,7 @@ Você passou anos montando um grupo, uma página ou um perfil, e milhares de pes
 
 ### parte 1 O que você construiu ali?
 
-Você criou o grupo, escreveu as regras, aceitou membros, apagou brigas e manteve a conversa viva. As pessoas não vieram pela rede. Vieram por causa do lugar que você montou e do jeito como cuidou dele.
+Você criou o grupo, escreveu as regras, aceitou membros, mediou as brigas e manteve a conversa viva. As pessoas não vieram pela rede. Vieram por causa do lugar que você montou e do jeito como cuidou dele.
 
 Isso tem valor, e não só para você. Uma comunidade ativa traz atenção, gente nova e conversa todos os dias, e é exatamente disso que a rede vive.
 
@@ -197,7 +197,7 @@ Você confia num assistente de inteligência artificial. Quem decide o que ele f
 
 ### abertura
 
-Você usa um assistente de inteligência artificial para estudar, trabalhar, escrever ou decidir. Ele fala com segurança, e você passou a confiar nele como se fosse uma orientação.
+Você usa um assistente de inteligência artificial para estudar, trabalhar, escrever ou decidir. Ele fala com segurança, e você passou a usar as respostas dele para tomar decisões.
 
 ### parte 1 O que você contratou?
 
@@ -292,7 +292,7 @@ Você faz entregas ou corridas pelo aplicativo e ouviu que é livre para trabalh
 
 Parece que ele só paga por corrida ou entrega. Mas o que ele fornece é o próprio lugar onde o seu trabalho se torna possível, com a demanda, as chamadas, a nota, a prioridade e as regras para continuar ali.
 
-Sem esse lugar, você não trabalha. É por isso que as mudanças nele pesam tanto.
+Sem o aplicativo, as corridas e entregas que chegavam por ele param de chegar. É por isso que as mudanças nele pesam tanto.
 
 > O que se fornece, em termos funcionais, é uma infraestrutura privada de possibilidade econômica. (p. 765)
 
@@ -333,7 +333,7 @@ O aplicativo pode desligar parceiros. O que não pode é fazer isso sem motivo v
 
 Está, mas o caminho depende do caso. A lei do consumidor pode alcançar quem usa o aplicativo para ter renda, quando ele concentra o controle sobre a sua permanência, a sua visibilidade e a sua chance de contestar. Quando ela não alcança, entra o Código Civil, com mais cuidado na prova.
 
-Nada disso decide se existe vínculo de emprego. O que se olha é o ambiente que o aplicativo fornece e o jeito como ele é governado.
+Nada disso decide se existe vínculo de emprego. O que se olha é o que o aplicativo põe à sua disposição e quem decide as regras de uso.
 
 > Essa incidência não dissolve o subtipo em trabalhismo indiferenciado, mas também não se deixa neutralizar por autodescrições contratuais de autonomia formal. (p. 768)
 
@@ -457,7 +457,7 @@ Você confiou num perfil com selo de verificado. Quem conferiu?
 
 Num aplicativo de encontros, numa rede social ou numa loja virtual, você escolheu em quem confiar pelo que a tela mostrava, a foto, a idade, o selo e a nota.
 
-Do outro lado estava outra pessoa, de outra idade ou com outra intenção, e a plataforma disse que não tinha nada com isso.
+Do outro lado estava outra pessoa, ou alguém de outra idade, e a plataforma disse que não tinha nada com isso.
 
 ### parte 1 O que o selo prometia?
 
@@ -569,7 +569,7 @@ Cada um desses problemas tem a sua página. Esta trata do que acontece com a rec
 
 ### parte 2 Por que o atendimento é tão gentil?
 
-Porque a gentileza também é desenhada. O tom próximo, as desculpas prontas e o pedido para aguardar fazem você se sentir ouvido. Nada disso é errado por si.
+Porque a empresa pode programar uma resposta acolhedora para qualquer reclamação. O tom próximo, as desculpas prontas e o pedido para aguardar fazem você se sentir ouvido. Nada disso é errado por si.
 
 O problema começa quando esse cuidado serve para acalmar a queixa, e não para resolvê-la.
 
@@ -603,7 +603,7 @@ Quando você desiste, o conflito não desaparece. Ele continua existindo, mas fi
 
 Impede que a perda vire um problema que alguém de fora examine. Uma reclamação que se dissolve no atendimento não vira número no Procon, não vira processo e não mostra que muita gente passou pela mesma coisa.
 
-Assim o conflito é governado antes de virar caso.
+Assim o conflito se dissolve antes de virar caso.
 
 > Em ecossistemas governados por plataforma, o conflito não começa quando o usuário decide litigar, reclamar ou formalizar inconformidade. (p. 780)
 > A contestação pode ser adiada, desmobilizada ou dissolvida antes de ganhar forma institucional. (p. 782)

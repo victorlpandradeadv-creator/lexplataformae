@@ -80,7 +80,7 @@ def gerar_indice(g):
         grupos.append(f'<section class="familia levar-grupo{modo}"><h2 class="rotulo-ext" id="{pub}">{g.esc(nome)}</h2>'
                       f'<ul class="partes problemas-lista">{itens}</ul></section>')
     corpo = ('<article class="folha levar-pagina">'
-             + _cabeca(g, "Instrumentos para levar", "Peças prontas para usar fora do site, em casa, no escritório, na sala de aula ou na empresa.", prefixo, sobre=False)
+             + _cabeca(g, "Instrumentos para levar", "Materiais prontos para usar fora do site, em casa, no escritório, na sala de aula ou na empresa.", prefixo, sobre=False)
              + '<section class="ext abertura-problema"><p>Cada instrumento junta o que o site já explica numa forma que se imprime, se copia ou se preenche. '
                'Nenhum substitui a leitura da página de onde vem, e cada um leva a ela.</p></section>'
              + "".join(grupos)
@@ -416,7 +416,7 @@ def gerar_pesquisa(g):
     corpo = ('<article class="folha levar-pagina pesquisa-pagina">'
              + _cabeca(g, "Para pesquisar e ensinar", "A referência pronta, os dados abertos e casos para discutir em aula.", prefixo)
              + '<section class="ext abertura-problema"><p>O texto do site está sob a licença CC BY 4.0 e pode ser reutilizado com crédito. '
-               'A tese se baixa no repositório da UNESP, que é onde ela foi publicada.</p></section>'
+               'A tese pode ser baixada no repositório da UNESP, onde foi publicada.</p></section>'
              + '<section class="ext"><h2 class="pergunta-secao" id="referencias">Como citar?</h2>'
                f'<p>{g.REFERENCIA_TESE} Disponível em: <a href="https://hdl.handle.net/11449/325020">https://hdl.handle.net/11449/325020</a>.</p>'
                '<div class="acoes"><a class="botao" href="lexplataformae.bib" download>Baixar em BibTeX</a><a class="botao" href="lexplataformae.ris" download>Baixar em RIS</a>'

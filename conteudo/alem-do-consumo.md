@@ -14,7 +14,7 @@ Quando não é relação de consumo, a lei continua protegendo?
 
 Nem toda pessoa que depende de uma plataforma é consumidora. Quem vende numa loja virtual, trabalha por aplicativo ou monta uma rede de clientes dentro do sistema de outra empresa também pode perder o que construiu.
 
-Quando a lei do consumidor não alcança o caso, a lei continua protegendo. As regras passam a ser as do Código Civil, e a prova pede mais cuidado.
+Quando a lei do consumidor não alcança o caso, a lei continua protegendo. As regras passam a ser as do Código Civil, e cabe mostrar qual obrigação a plataforma assumiu, o que ela fez e como isso afetou a sua atividade.
 
 ### tem 0 O que você tem, quando não é consumidor?
 

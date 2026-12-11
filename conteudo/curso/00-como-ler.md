@@ -1,6 +1,6 @@
 # Como ler esta doutrina
 
-abertura: O consumo digital contínuo põe diante do jurista um conflito que a gramática do vício e do acidente alcança mal, porque a perda costuma chegar como normalidade técnica, e não como evento. Daí o problema e a hipótese que organizam os capítulos seguintes, o recorte normativo em que eles operam, a escolha de um jogo como laboratório e o peso de cada tipo de prova.
+abertura: A conta continua aberta e o item continua no inventário, mas perdeu o uso depois de uma atualização apresentada como manutenção comum. As categorias do vício e do acidente alcançam mal esse conflito, porque a perda chega como rotina técnica, e não como um evento. Daí o problema e a hipótese que organizam os capítulos seguintes, o recorte normativo em que eles operam, a escolha de um jogo como laboratório e o peso de cada tipo de prova.
 secoes: 1, 2, 2.1, 2.2, 2.3, 2.4, 2.4.1, 2.4.2, 2.4.3, 2.5, 2.7
 
 ## Que conflito o jurista precisa aprender a enxergar?

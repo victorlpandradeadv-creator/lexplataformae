@@ -22,7 +22,7 @@ Cada caso separa o fato confirmado da versão que circula, mostra o que a lei br
 
 Só entra como fato o que as fontes confirmam, com o endereço de cada uma ao lado. Quando a versão que circula nas redes troca ou exagera um fato, o texto diz onde está a troca e de onde vem a correção.
 
-O comentário qualifica o que aconteceu e não acusa ninguém além do que as decisões já disseram. Quando um caso muda, a novidade entra com a data dela, e o texto anterior não some sem aviso.
+O comentário qualifica o que aconteceu e não acusa ninguém além do que as decisões já disseram. Quando surge informação nova, a atualização vem datada, com o que mudou no relato, e o texto anterior não some sem aviso.
 
 ### doutrina 1 O que os casos trazem para quem opera o direito?
 

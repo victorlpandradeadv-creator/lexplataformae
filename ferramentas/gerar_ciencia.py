@@ -319,7 +319,7 @@ def gerar_atlas(g):
     corpo = ('<article class="folha leitura atlas-pagina">'
              f'<p class="sobrelinha"><a href="{prefixo}conceitos/">Vocabulário</a> · <a href="{prefixo}objeto-e-instrumentos/">Objeto e instrumentos</a></p>'
              '<header class="folha-cabeca"><h1>Atlas dos conceitos</h1>'
-             '<p class="folha-lema">Cada conceito, o lugar dele nas três leituras do texto integral e o caminho até onde ele opera no site.</p></header>'
+             '<p class="folha-lema">Cada conceito, o lugar dele nas três leituras do texto integral e as páginas do site em que ele é aplicado.</p></header>'
              '<section class="abertura-problema"><p>Os conceitos são independentes e funcionam integrados sob o OIC. As três leituras são ordens do texto, e não hierarquia entre eles.</p>'
              '<p>O atlas sai inteiro do arquivo de dados do site, o mesmo que as máquinas leem, e cada definição aponta para a página de onde vem.</p>'
              f'<blockquote class="citacao"><p>{g.esc(ab["texto"])}{g.pg(ab["ref"], prefixo, ab["texto"])}</p></blockquote>'

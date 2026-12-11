@@ -10,9 +10,9 @@ Regras. As mesmas da camada externa. Segunda pessoa, nada de dois pontos, ponto 
 
 ### texto
 
-Quando o que você compra só existe dentro de uma plataforma, a venda não termina no clique. A empresa continua mantendo, mudando e controlando aquilo que você usa, e é por isso que fica com deveres que acompanham a compra enquanto ela durar. O centro da relação deixa de ser o contrato que você aceitou num dia e passa a ser o uso que você faz, todos os dias, daquilo que comprou.
+Quando o que você compra só existe dentro de uma plataforma, a venda não termina no clique. A empresa continua mantendo, mudando e controlando aquilo que você usa, e é por isso que continua com deveres enquanto controla o que você comprou. O centro da relação deixa de ser o contrato que você aceitou num dia e passa a ser o uso que você faz, todos os dias, daquilo que comprou.
 
-A seguir estão os principais deveres, um por situação. Em cada um você encontra quando ele aparece, o que a plataforma deve, o que ajuda a mostrar o problema, o que você pode pedir e até onde isso vai.
+A seguir estão os principais deveres, um por situação. Em cada um você encontra quando ele aparece, o que a plataforma deve, o que ajuda a mostrar o problema, o que você pode pedir e quais são os limites desse pedido.
 
 Antes, um cuidado. Nada disso é fórmula pronta nem garantia de resultado, porque cada caso depende do que aconteceu, do que se consegue provar e de como quem vai decidir lê os fatos. O que muda é a forma de contar o conflito, que deixa de ser um episódio solto e passa a ser o jeito como a plataforma fornece o que vendeu.
 
@@ -118,7 +118,7 @@ A informação precisa servir para alguma coisa
 
 ### quando
 
-Quando a plataforma troca a clareza por excesso de texto, espalha as informações por lugares diferentes, quebra o caminho de quem tenta entender ou faz uma transparência só de fachada. É o caso de regras importantes enterradas num contrato enorme, em perguntas frequentes que ninguém acha ou em notas de atualização que ninguém consegue ligar ao que aconteceu com o seu item.
+Quando a plataforma troca a clareza por excesso de texto, espalha as informações por lugares diferentes, obriga você a abrir vários menus para achar o que muda a sua decisão ou faz uma transparência só de fachada. É o caso de regras importantes enterradas num contrato enorme, em perguntas frequentes que ninguém acha ou em notas de atualização que ninguém consegue ligar ao que aconteceu com o seu item.
 
 ### deve
 
@@ -198,7 +198,7 @@ Mudança relevante precisa deixar rastro
 
 ### quando
 
-Quando a plataforma muda algo importante no seu acesso, no desempenho do item, na utilidade dele ou nas regras do jogo, ou quando aplica uma punição. E faz isso sem guardar o mínimo de registro para reconstituir o que aconteceu. É o caso do item que perde força numa atualização sem explicação verificável, ou da conta suspensa sem que se saiba com base em quê.
+Quando a plataforma muda algo importante no seu acesso, no desempenho do item, na utilidade dele ou nas regras do jogo, ou quando aplica uma punição. O problema aparece se ela não guarda registro suficiente para reconstituir o que mudou e quando. É o caso do item que perde força numa atualização sem explicação verificável, ou da conta suspensa sem que se saiba com base em quê.
 
 ### deve
 
@@ -244,7 +244,7 @@ Mudou, tem que manter o que valia
 
 ### quando
 
-Quando a plataforma muda a experiência de um jeito que piora, esvazia ou desvia de verdade a função que levou você a comprar. É o item que, depois de um ajuste, continua no inventário, mas ficou tão fraco que perdeu a razão de existir, ou o recurso que deixava você fazer algo e foi retirado.
+Quando a plataforma muda a experiência de um jeito que piora, esvazia ou desvia a função que levou você a comprar, a ponto de o item não servir mais para aquilo. É o item que, depois de um ajuste, continua no inventário, mas ficou tão fraco que perdeu a razão de existir, ou o recurso que deixava você fazer algo e foi retirado.
 
 Você pode continuar dentro do serviço, com a conta, vendo o item e entrando quando quiser, e mesmo assim ter perdido o principal. Manter funcionando não é o mesmo que manter o valor.
 
@@ -333,7 +333,7 @@ Quando a perda é regra, o problema é o desenho
 
 ### quando
 
-Quando várias pequenas coisas funcionam juntas para tirar proveito da sua fragilidade ou para piorar a sua experiência como rotina do serviço. São pequenos atritos que cansam, perdas que todo mundo já acha normais e urgências fabricadas. São também a escassez artificial, a falta de clareza que trabalha a favor da empresa e as equivalências que mudam conforme a conveniência.
+Quando várias pequenas coisas funcionam juntas para tirar proveito da sua fragilidade, como a etapa a mais toda vez que você tenta sair e a oferta prestes a vencer toda vez que volta. São pequenos atritos que cansam, perdas que todo mundo já acha normais e urgências fabricadas. São também a escassez artificial, a falta de clareza que trabalha a favor da empresa e as equivalências que mudam conforme a conveniência.
 
 Você não precisa provar que alguém quis prejudicar você. O que importa é a finalidade que aparece no próprio funcionamento do ambiente. Ela se vê pelo padrão que se repete, pela coerência entre as peças e pelo efeito que se produz de novo e de novo.
 
@@ -464,7 +464,7 @@ A resposta deve recompor o que você perdeu
 
 ### quando
 
-Quando o problema atinge o seu acesso, a continuidade do que você usa ou a equivalência do que comprou. Ou quando atinge o seu histórico, a sua posição diante das outras pessoas ou o peso que aquilo tinha para você.
+Quando o problema atinge o seu acesso, a continuidade do que você usa ou a equivalência do que comprou, e devolver o último pagamento não resolve. Ou quando atinge o seu histórico, a sua posição diante das outras pessoas ou o peso que aquilo tinha para você.
 
 ### deve
 
