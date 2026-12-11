@@ -2357,6 +2357,44 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .passagens blockquote.passagem p { margin: 0; }
 .passagens .passagem-pg { margin: 0.3rem 0 0 0.9rem; font-family: var(--f-dado); font-size: 0.75rem; opacity: 0.85; }
 
+/* Vida. 10/12/2026, por ordem do autor. Cartões inteiros como link, zoom leve nas imagens e a miragem da capa. */
+
+/* O cartão inteiro é o link do seu título. Os outros links e as citações do cartão ficam por cima e continuam clicáveis e selecionáveis. */
+:is(.porta, .aviso-capa, .regime-dever) { position: relative; }
+:is(.porta h3, .aviso-capa h2, .regime-dever h3) > a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+:is(.porta, .aviso-capa, .regime-dever) :is(a, button, summary, blockquote, details, .ciencia):not(:is(.porta h3, .aviso-capa h2, .regime-dever h3) > a) { position: relative; z-index: 2; }
+:is(.porta, .aviso-capa) { transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease; }
+:is(.porta, .aviso-capa):has(:is(h2, h3) > a:focus-visible) { outline: 2px solid var(--rubrica); outline-offset: 3px; }
+:is(.porta, .aviso-capa):has(:is(h2, h3) > a:focus-visible) :is(h2, h3) > a { outline: none; }
+
+@media (any-hover: hover) and (any-pointer: fine) {
+  :is(.porta, .aviso-capa, .regime-dever) { cursor: pointer; }
+  :is(.porta, .aviso-capa):hover { border-color: var(--rubrica); transform: translateY(-2px); }
+  :is(.porta, .aviso-capa):hover :is(h2, h3) > a, .regime-dever:hover h3 > a { color: var(--rubrica); }
+  .porta:hover .porta-mais a::after { transform: translateX(3px); }
+
+  /* Zoom leve nas imagens. A moldura segura a imagem, que cresce por dentro. */
+  .ilustracao picture { display: block; overflow: hidden; border-radius: var(--raio); }
+  .ilustracao img { transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); will-change: transform; }
+  .ilustracao:hover img, :is(.porta, .cartao):hover .ilustracao img { transform: scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.porta, .aviso-capa):hover { transform: none; }
+  .ilustracao:hover img, :is(.porta, .cartao):hover .ilustracao img { transform: none; }
+}
+
+/* A miragem. Só onde há cursor de verdade, computador, notebook e tablet com mouse. No toque o texto já nasce à vista.
+   O texto está sempre inteiro no HTML. Só a aparência muda, e o leitor de tela lê tudo desde o começo.
+   Se o script falhar, a animação de segurança revela tudo em poucos segundos. */
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html.js .pagina-inicio :where(.cena-titulo .chamada, .cena-titulo .acolhimento > p, .segunda-porta > h2, .segunda-porta > p) {
+    opacity: 0.1; filter: blur(3px); animation: miragem-seguranca 1.2s ease-out 9s forwards;
+  }
+  html.js .pagina-inicio .miragem { animation: none; transition: none; }
+  html.js .pagina-inicio .miragem.firme { opacity: 1; filter: none; transition: opacity 0.5s ease, filter 0.5s ease; }
+}
+@keyframes miragem-seguranca { to { opacity: 1; filter: none; } }
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

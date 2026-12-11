@@ -951,3 +951,104 @@ document.addEventListener('click', function (ev) {
   var els = document.querySelectorAll('.acesso-data');
   for (var i = 0; i < els.length; i++) els[i].textContent = t;
 })();
+
+// A miragem da capa. 10/12/2026, por ordem do autor.
+// O texto das duas perguntas de abertura tremula como calor sobre o asfalto e ganha nitidez conforme o cursor se aproxima.
+// Só onde há cursor de verdade (computador, notebook e tablet com mouse) e sem pedido de movimento reduzido.
+// Cada peça se firma quando o cursor a alcança, e a seguinte só se abre depois da anterior.
+// Quem não mexe o mouse, rola a página ou navega pelo teclado recebe o texto inteiro, sem esperar.
+(function () {
+  if (!window.matchMedia || !matchMedia('(any-hover: hover) and (any-pointer: fine)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var inicio = document.querySelector('.pagina-inicio');
+  if (!inicio) return;
+  var sel = ['.cena-titulo .chamada', '.cena-titulo .acolhimento > p', '.segunda-porta > h2', '.segunda-porta > p'];
+  var pecas = [];
+  sel.forEach(function (s) {
+    inicio.querySelectorAll(s).forEach(function (el) { pecas.push(el); });
+  });
+  if (!pecas.length) return;
+  var NS = 'http://www.w3.org/2000/svg';
+  var svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('focusable', 'false');
+  svg.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
+  document.body.appendChild(svg);
+  var defs = document.createElementNS(NS, 'defs'); svg.appendChild(defs);
+  var R = 240;
+  var estado = pecas.map(function (el, i) {
+    var f = document.createElementNS(NS, 'filter');
+    f.setAttribute('id', 'miragem-' + i);
+    f.setAttribute('x', '-5%'); f.setAttribute('y', '-20%'); f.setAttribute('width', '110%'); f.setAttribute('height', '140%');
+    var t = document.createElementNS(NS, 'feTurbulence');
+    t.setAttribute('type', 'fractalNoise'); t.setAttribute('numOctaves', '2'); t.setAttribute('seed', String(3 + i));
+    t.setAttribute('baseFrequency', '0.012 0.09'); t.setAttribute('result', 'ruido');
+    var d = document.createElementNS(NS, 'feDisplacementMap');
+    d.setAttribute('in', 'SourceGraphic'); d.setAttribute('in2', 'ruido');
+    d.setAttribute('xChannelSelector', 'R'); d.setAttribute('yChannelSelector', 'G'); d.setAttribute('scale', '14');
+    f.appendChild(t); f.appendChild(d); defs.appendChild(f);
+    el.classList.add('miragem');
+    return { el: el, t: t, d: d, v: 0, firme: false, i: i };
+  });
+  // Cadeias. A pergunta abre o acolhimento. A segunda pergunta só desperta depois da primeira, e abre o próprio texto.
+  function anterior(e) {
+    var el = e.el;
+    if (el.matches('.cena-titulo .chamada')) return null;
+    if (el.matches('.cena-titulo .acolhimento > p')) return estado.filter(function (x) { return x.el.matches('.cena-titulo .chamada'); })[0];
+    var alvo = el.matches('.segunda-porta > h2') ? '.cena-titulo .chamada' : '.segunda-porta > h2';
+    return estado.filter(function (x) { return x.el.matches(alvo); })[0] || null;
+  }
+  estado.forEach(function (e) { e.ant = anterior(e); });
+
+  var mx = -1e4, my = -1e4, mexeu = false, rodando = true, t0 = performance.now();
+  function desenhar(e, v) {
+    var s = e.el.style;
+    s.opacity = (0.1 + 0.9 * v).toFixed(3);
+    var borrao = (1 - v) * 3;
+    s.filter = v > 0.985 ? 'none' : 'url(#miragem-' + e.i + ') blur(' + borrao.toFixed(2) + 'px)';
+    e.d.setAttribute('scale', ((1 - v) * 14).toFixed(2));
+  }
+  function firmar(e) {
+    if (e.firme) return;
+    e.firme = true; e.v = 1;
+    e.el.style.opacity = ''; e.el.style.filter = '';
+    e.el.classList.add('firme');
+  }
+  function firmarTudo() { estado.forEach(firmar); }
+  function distancia(r) {
+    var dx = Math.max(r.left - mx, 0, mx - r.right), dy = Math.max(r.top - my, 0, my - r.bottom);
+    return Math.sqrt(dx * dx + dy * dy);
+  }
+  function quadro(agora) {
+    var vivas = 0, tempo = (agora - t0) / 1000;
+    estado.forEach(function (e) {
+      if (e.firme) return;
+      if (e.el.offsetParent === null) { return; }
+      vivas++;
+      var r = e.el.getBoundingClientRect();
+      if (r.bottom < 0) { firmar(e); return; }
+      var aberta = !e.ant || e.ant.firme || e.ant.el.offsetParent === null;
+      var alvo = 0;
+      if (aberta && mexeu) alvo = Math.max(0, 1 - distancia(r) / R);
+      e.v += (alvo - e.v) * (alvo > e.v ? 0.09 : 0.04);
+      if (aberta && alvo >= 0.999 && e.v > 0.93) { firmar(e); return; }
+      var fx = 0.010 + 0.004 * Math.sin(tempo * 0.9 + e.i), fy = 0.08 + 0.025 * Math.sin(tempo * 1.7 + e.i * 2);
+      e.t.setAttribute('baseFrequency', fx.toFixed(4) + ' ' + fy.toFixed(4));
+      desenhar(e, e.v);
+    });
+    if (vivas && rodando) requestAnimationFrame(quadro);
+  }
+  estado.forEach(function (e) { desenhar(e, 0); });
+  requestAnimationFrame(quadro);
+  window.addEventListener('pointermove', function (ev) {
+    if (ev.pointerType && ev.pointerType !== 'mouse' && ev.pointerType !== 'pen') { firmarTudo(); return; }
+    mexeu = true; mx = ev.clientX; my = ev.clientY;
+  }, { passive: true });
+  // Toque numa tela de notebook ou tablet com mouse revela tudo, porque o toque não tem como pairar.
+  window.addEventListener('touchstart', firmarTudo, { passive: true, once: true });
+  window.addEventListener('keydown', function (ev) { if (ev.key === 'Tab' || ev.key === ' ' || ev.key.indexOf('Arrow') === 0 || ev.key.indexOf('Page') === 0) firmarTudo(); });
+  window.addEventListener('scroll', function () { if (window.scrollY > window.innerHeight * 0.6) firmarTudo(); }, { passive: true });
+  // Quem não mexe o mouse em sete segundos recebe o texto, sem esperar.
+  setTimeout(function () { if (!mexeu) firmarTudo(); }, 7000);
+  // A troca de modo mostra outra pergunta. Ela nasce à vista, porque o leitor já está no texto.
+  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.chave-mestra, .degraus')) setTimeout(firmarTudo, 0); });
+})();
