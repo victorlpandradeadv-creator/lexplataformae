@@ -952,20 +952,23 @@ document.addEventListener('click', function (ev) {
   for (var i = 0; i < els.length; i++) els[i].textContent = t;
 })();
 
-// A miragem da capa. 10/12/2026, por ordem do autor.
-// O texto das duas perguntas de abertura tremula como calor sobre o asfalto e ganha nitidez conforme o cursor se aproxima.
+// A miragem da capa. 10/12/2026, por ordem do autor, estendida no mesmo dia à página inteira.
+// Cada bloco de texto e cada imagem da capa nasce como vestígio tremulante, como calor sobre o asfalto,
+// e ganha nitidez conforme o cursor se aproxima. Quando o cursor o alcança, o bloco se firma.
+// A pergunta abre o acolhimento, e a segunda pergunta só desperta depois da primeira.
 // Só onde há cursor de verdade (computador, notebook e tablet com mouse) e sem pedido de movimento reduzido.
-// Cada peça se firma quando o cursor a alcança, e a seguinte só se abre depois da anterior.
-// Quem não mexe o mouse, rola a página ou navega pelo teclado recebe o texto inteiro, sem esperar.
+// Bloco que fica seis segundos à vista sem ser alcançado se firma sozinho. Teclado e toque revelam tudo.
 (function () {
   if (!window.matchMedia || !matchMedia('(any-hover: hover) and (any-pointer: fine)').matches) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var inicio = document.querySelector('.pagina-inicio');
   if (!inicio) return;
-  var sel = ['.cena-titulo .chamada', '.cena-titulo .acolhimento > p', '.segunda-porta > h2', '.segunda-porta > p'];
+  var SEL = 'h1.chamada, h2, h3, p, figure, .mapa-no, li:not(:has(p, h2, h3, figure, li))';
   var pecas = [];
-  sel.forEach(function (s) {
-    inicio.querySelectorAll(s).forEach(function (el) { pecas.push(el); });
+  inicio.querySelectorAll(SEL).forEach(function (el) {
+    if (el.parentElement && el.parentElement.closest(SEL) && inicio.contains(el.parentElement.closest(SEL))) return;
+    if (el.closest('.ciencia, .so-leitor, .leis-pagina')) return;
+    pecas.push(el);
   });
   if (!pecas.length) return;
   var NS = 'http://www.w3.org/2000/svg';
@@ -974,37 +977,34 @@ document.addEventListener('click', function (ev) {
   svg.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
   document.body.appendChild(svg);
   var defs = document.createElementNS(NS, 'defs'); svg.appendChild(defs);
-  var R = 240;
+  var R = 240, ESPERA = 6000;
   var estado = pecas.map(function (el, i) {
     var f = document.createElementNS(NS, 'filter');
     f.setAttribute('id', 'miragem-' + i);
     f.setAttribute('x', '-5%'); f.setAttribute('y', '-20%'); f.setAttribute('width', '110%'); f.setAttribute('height', '140%');
     var t = document.createElementNS(NS, 'feTurbulence');
-    t.setAttribute('type', 'fractalNoise'); t.setAttribute('numOctaves', '2'); t.setAttribute('seed', String(3 + i));
+    t.setAttribute('type', 'fractalNoise'); t.setAttribute('numOctaves', '2'); t.setAttribute('seed', String(3 + i % 40));
     t.setAttribute('baseFrequency', '0.012 0.09'); t.setAttribute('result', 'ruido');
     var d = document.createElementNS(NS, 'feDisplacementMap');
     d.setAttribute('in', 'SourceGraphic'); d.setAttribute('in2', 'ruido');
     d.setAttribute('xChannelSelector', 'R'); d.setAttribute('yChannelSelector', 'G'); d.setAttribute('scale', '14');
     f.appendChild(t); f.appendChild(d); defs.appendChild(f);
     el.classList.add('miragem');
-    return { el: el, t: t, d: d, v: 0, firme: false, i: i };
+    return { el: el, t: t, d: d, v: 0, firme: false, i: i, visto: 0 };
   });
-  // Cadeias. A pergunta abre o acolhimento. A segunda pergunta só desperta depois da primeira, e abre o próprio texto.
-  function anterior(e) {
-    var el = e.el;
-    if (el.matches('.cena-titulo .chamada')) return null;
-    if (el.matches('.cena-titulo .acolhimento > p')) return estado.filter(function (x) { return x.el.matches('.cena-titulo .chamada'); })[0];
-    var alvo = el.matches('.segunda-porta > h2') ? '.cena-titulo .chamada' : '.segunda-porta > h2';
-    return estado.filter(function (x) { return x.el.matches(alvo); })[0] || null;
-  }
-  estado.forEach(function (e) { e.ant = anterior(e); });
-
-  var mx = -1e4, my = -1e4, mexeu = false, rodando = true, t0 = performance.now();
+  function achar(sel) { return estado.filter(function (x) { return x.el.matches(sel); })[0] || null; }
+  var chamada = achar('.cena-titulo .chamada'), segunda = achar('.segunda-porta > h2');
+  estado.forEach(function (e) {
+    if (e.el.matches('.cena-titulo .acolhimento > p')) e.ant = chamada;
+    else if (e === segunda) e.ant = chamada;
+    else if (e.el.closest('.segunda-porta')) e.ant = segunda;
+    else e.ant = null;
+  });
+  var mx = -1e4, my = -1e4, mexeu = false, t0 = performance.now();
   function desenhar(e, v) {
     var s = e.el.style;
     s.opacity = (0.1 + 0.9 * v).toFixed(3);
-    var borrao = (1 - v) * 3;
-    s.filter = v > 0.985 ? 'none' : 'url(#miragem-' + e.i + ') blur(' + borrao.toFixed(2) + 'px)';
+    s.filter = v > 0.985 ? 'none' : 'url(#miragem-' + e.i + ') blur(' + ((1 - v) * 3).toFixed(2) + 'px)';
     e.d.setAttribute('scale', ((1 - v) * 14).toFixed(2));
   }
   function firmar(e) {
@@ -1019,23 +1019,27 @@ document.addEventListener('click', function (ev) {
     return Math.sqrt(dx * dx + dy * dy);
   }
   function quadro(agora) {
-    var vivas = 0, tempo = (agora - t0) / 1000;
+    var vivas = 0, tempo = (agora - t0) / 1000, alto = window.innerHeight;
     estado.forEach(function (e) {
       if (e.firme) return;
-      if (e.el.offsetParent === null) { return; }
       vivas++;
+      if (e.el.offsetParent === null && getComputedStyle(e.el).position !== 'fixed') { e.visto = 0; return; }
       var r = e.el.getBoundingClientRect();
-      if (r.bottom < 0) { firmar(e); return; }
+      if (r.bottom < -alto || r.top > alto * 2) { e.visto = 0; return; }
       var aberta = !e.ant || e.ant.firme || e.ant.el.offsetParent === null;
+      var aVista = r.bottom > 0 && r.top < alto;
+      if (aberta && aVista) { if (!e.visto) e.visto = agora; else if (agora - e.visto > ESPERA) { firmar(e); return; } }
+      else e.visto = 0;
       var alvo = 0;
       if (aberta && mexeu) alvo = Math.max(0, 1 - distancia(r) / R);
       e.v += (alvo - e.v) * (alvo > e.v ? 0.09 : 0.04);
       if (aberta && alvo >= 0.999 && e.v > 0.93) { firmar(e); return; }
+      if (!aVista) return;
       var fx = 0.010 + 0.004 * Math.sin(tempo * 0.9 + e.i), fy = 0.08 + 0.025 * Math.sin(tempo * 1.7 + e.i * 2);
       e.t.setAttribute('baseFrequency', fx.toFixed(4) + ' ' + fy.toFixed(4));
       desenhar(e, e.v);
     });
-    if (vivas && rodando) requestAnimationFrame(quadro);
+    if (vivas) requestAnimationFrame(quadro);
   }
   estado.forEach(function (e) { desenhar(e, 0); });
   requestAnimationFrame(quadro);
@@ -1043,12 +1047,9 @@ document.addEventListener('click', function (ev) {
     if (ev.pointerType && ev.pointerType !== 'mouse' && ev.pointerType !== 'pen') { firmarTudo(); return; }
     mexeu = true; mx = ev.clientX; my = ev.clientY;
   }, { passive: true });
-  // Toque numa tela de notebook ou tablet com mouse revela tudo, porque o toque não tem como pairar.
   window.addEventListener('touchstart', firmarTudo, { passive: true, once: true });
-  window.addEventListener('keydown', function (ev) { if (ev.key === 'Tab' || ev.key === ' ' || ev.key.indexOf('Arrow') === 0 || ev.key.indexOf('Page') === 0) firmarTudo(); });
-  window.addEventListener('scroll', function () { if (window.scrollY > window.innerHeight * 0.6) firmarTudo(); }, { passive: true });
-  // Quem não mexe o mouse em sete segundos recebe o texto, sem esperar.
-  setTimeout(function () { if (!mexeu) firmarTudo(); }, 7000);
-  // A troca de modo mostra outra pergunta. Ela nasce à vista, porque o leitor já está no texto.
+  window.addEventListener('keydown', function (ev) { if (ev.key === 'Tab' || ev.key === ' ' || ev.key.indexOf('Arrow') === 0 || ev.key.indexOf('Page') === 0 || ev.key === 'End') firmarTudo(); });
+  // Busca no navegador e impressão pedem o texto inteiro.
+  window.addEventListener('beforeprint', firmarTudo);
   document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.chave-mestra, .degraus')) setTimeout(firmarTudo, 0); });
 })();

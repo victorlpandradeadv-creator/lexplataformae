@@ -2383,11 +2383,11 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
   .ilustracao:hover img, :is(.porta, .cartao):hover .ilustracao img { transform: none; }
 }
 
-/* A miragem. Só onde há cursor de verdade, computador, notebook e tablet com mouse. No toque o texto já nasce à vista.
+/* A miragem, na capa inteira desde 10/12/2026. Só onde há cursor de verdade, computador, notebook e tablet com mouse. No toque o texto já nasce à vista.
    O texto está sempre inteiro no HTML. Só a aparência muda, e o leitor de tela lê tudo desde o começo.
    Se o script falhar, a animação de segurança revela tudo em poucos segundos. */
 @media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
-  html.js .pagina-inicio :where(.cena-titulo .chamada, .cena-titulo .acolhimento > p, .segunda-porta > h2, .segunda-porta > p) {
+  html.js .pagina-inicio :where(h1.chamada, h2, h3, p, figure, .mapa-no, li:not(:has(p, h2, h3, figure, li))):not(:where(.ciencia, .so-leitor, .leis-pagina) *, :where(h2, h3, p, figure, .mapa-no, li:not(:has(p, h2, h3, figure, li))) *) {
     opacity: 0.1; filter: blur(3px); animation: miragem-seguranca 1.2s ease-out 9s forwards;
   }
   html.js .pagina-inicio .miragem { animation: none; transition: none; }
