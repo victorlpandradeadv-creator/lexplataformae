@@ -15,10 +15,10 @@ A primeira vista do site conta a tese inteira a partir da compra de uma skin, em
 - [Por que tudo isso parece normal?](https://lexplataformae.com.br/caminho/o-normal/): A técnica parece neutra, mas tem dono e direção.
 - [E se a sua skin mudar amanhã?](https://lexplataformae.com.br/caminho/a-mudanca/): Ela continua na conta, mas já não é a mesma.
 - [E se a perda fizer parte do plano?](https://lexplataformae.com.br/caminho/o-desenho/): Quando a perda vira rotina, o problema está no desenho.
-- [A lei já tem resposta?](https://lexplataformae.com.br/caminho/a-lei/): Mais do que parece, porque o espaço estava aberto desde 1990.
+- [A lei já tem resposta?](https://lexplataformae.com.br/caminho/a-lei/): Mais do que parece, porque o Código de Defesa do Consumidor, de 1990, já admite que um produto não tenha corpo.
 - [E quando dá errado?](https://lexplataformae.com.br/caminho/a-resposta/): Antes do dinheiro, devolver o que foi tirado.
 - [Isso só acontece nos jogos?](https://lexplataformae.com.br/caminho/alem-do-jogo/): Não, o jogo só mostra tudo mais nítido.
-- [Por que dar nome a tudo isso?](https://lexplataformae.com.br/caminho/o-nome/): Porque o que tem nome pode ser cobrado.
+- [Por que dar nome a tudo isso?](https://lexplataformae.com.br/caminho/o-nome/): Porque a perda que tem nome pode ser descrita, provada e levada a um pedido.
 
 ## Seus direitos
 
@@ -91,7 +91,7 @@ Acréscimos feitos depois da defesa, marcados e datados no site. Não estão no 
 - [Casos comentados](https://lexplataformae.com.br/casos/): notícias sobre plataformas e aparelhos conectados, com o fato confirmado separado da versão que circula e a leitura pelo direito brasileiro. Seção de 25/11/2026.
   - [A vitória fácil depois de uma sequência ruim. Você ganhou, ou deixaram você ganhar?](https://lexplataformae.com.br/casos/wild-rift-partidas/): Um vídeo diz ter achado no código do Wild Rift partidas com robôs e ofertas calibradas pela empolgação. O que se confirma, o que é hipótese e o que a lei diria. Caso de 09/12/2026.
   - [O aplicativo diz que só entra adulto. Quem confere a idade de quem está lá?](https://lexplataformae.com.br/casos/grindr-idade/): O Grindr confere a idade no Brasil desde 2026, uma vez por conta. O que a empresa diz que faz, o que fica em aberto e o que a lei exige. Caso de 02/12/2026.
-  - [Comprei a impressora. Quem decide que cartucho ela aceita?](https://lexplataformae.com.br/casos/impressora-hp/): A HP atualiza impressoras para recusar cartuchos que antes funcionavam. O que aconteceu, o que a versão das redes troca e o que a lei brasileira diz. Caso de 25/11/2026.
+  - [Comprei a impressora. Quem decide que cartucho ela aceita?](https://lexplataformae.com.br/casos/impressora-hp/): A HP atualiza impressoras para recusar cartuchos que antes funcionavam. O que aconteceu, em que a história das redes diverge dos registros e o que a lei brasileira diz. Caso de 25/11/2026.
 - [Onde reclamar quando a plataforma não resolve?](https://lexplataformae.com.br/como-reclamar/): Procon, consumidor.gov.br, Juizado e prazos, com o texto das leis. Acréscimo de 08/11/2026.
 - [Qual destas é a sua história?](https://lexplataformae.com.br/siga/): caminhos por objeto de cada família de plataforma, com casos documentados depois da tese. Acréscimo de 17/11/2026, com o caminho do selo de verificado acrescentado em 03/12/2026.
 
