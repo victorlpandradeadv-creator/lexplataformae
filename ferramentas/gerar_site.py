@@ -6095,15 +6095,16 @@ def gerar_autor():
         'Tese (Doutorado em Direito) - Universidade Estadual Paulista “Júlio de Mesquita Filho”, Faculdade de Ciências Humanas e Sociais, Franca, 2026.</p>'
         f'<p class="acoes"><a class="botao" href="{prefixo}tese/{PDF_NOME}">Ler a tese completa em PDF</a> <a href="{prefixo}tese/">Ler seção por seção</a></p></section>'
         + doutrina_html("autor", prefixo)
-        + '<section class="ext financiamento">'
-          # Por ordem do autor de 25/11/2026, sem a fórmula O presente trabalho. O crédito, o código e o processo continuam.
-          # Texto do autor, de 25/11/2026.
-          '<p>A pesquisa, realizada de 2022 a 2026, contou com o apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES). '
-          'Processo nº 88887.670298/2022-00.</p></section>'
-        + # Uso de IA, por ordem do autor de 25/11/2026, que pediu um parágrafo mais abrangente.
-        '<section class="ext"><p>Este site foi construído com uso supervisionado de inteligência artificial, das ilustrações conceituais '
-        'à organização do texto, à tradução para o inglês e ao código que monta as páginas. O conteúdo parte da tese, e o que veio depois dela aparece marcado como acréscimo. '
-        'O site está em revisão e melhoria constantes, e cada versão corrige e amplia a anterior.</p></section>'
+        # Sobre este projeto, texto aprovado pelo autor em 10/12/2026. Substitui o parágrafo do financiamento e o do uso de IA.
+        # O financiamento da CAPES vale só para a pesquisa da tese. O site é custeado pelo próprio pesquisador.
+        + '<section class="ext financiamento"><h2>Sobre este projeto</h2>'
+          '<p>O Lex Plataformae é um projeto autoral e independente. Não há instituição, empresa ou equipe por trás dele. '
+          'O site é concebido, escrito e mantido pelo próprio pesquisador e custeado exclusivamente com recursos próprios, sem financiamento externo.</p>'
+          '<p>A tese de doutorado que deu origem ao site foi defendida na UNESP em 2026 e contou com financiamento da CAPES. '
+          'Esse apoio se limitou à pesquisa. O site não tem vínculo com a UNESP nem com a CAPES, que não respondem por seu conteúdo ou manutenção.</p>'
+          '<p>O projeto foi executado com auxílio de ferramentas de inteligência artificial no desenvolvimento do código, na tradução, '
+          'na revisão textual e no apoio editorial. A concepção do projeto, a seleção do conteúdo e todas as afirmações jurídicas '
+          'são de responsabilidade exclusiva do pesquisador.</p></section>'
         # Por ordem do autor de 25/11/2026, sem o título Fim do caminho e sem frases. Só os dois botões.
         + '<section class="ext fim-percurso">'
         f'<p class="acoes"><a class="botao" href="{AUTOR_LATTES}" rel="me noopener">Currículo Lattes</a> '
