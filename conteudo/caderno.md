@@ -137,3 +137,16 @@ A matriz dos casos pelas sete portas e pelas onze situações, montada a partir 
 
 aberto:
 Com poucos casos, a matriz mostra onde cada um cai, mas ainda não mede frequência.
+
+### 2026-12-11 | A janela que reabria | casos/last-chaos-pet/
+
+problema:
+Um golpe entre jogadores, num jogo dos anos 2000, parecia assunto só de quem enganou e de quem foi enganado. O caso dos presentes irregulares, no texto defendido, já tratava a fraude entre usuários que corre por uma funcionalidade oficial da plataforma.
+
+> O consumidor passa a funcionar como amortecedor da falha sistêmica do ambiente. (p. 613)
+
+acrescimo:
+O quarto caso comentado, o primeiro histórico. A janela de troca entra como escolha de desenho, a prova exigida pela empresa como inversão do lugar dos registros e a montaria perdida como função a recompor.
+
+aberto:
+As fontes documentam o golpe na comunidade e as regras do fórum europeu, e não um caso de vítima. Não se sabe se a operadora brasileira exigia a mesma prova, nem como a interface mostrava o nível na época.

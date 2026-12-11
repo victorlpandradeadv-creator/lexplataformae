@@ -2008,6 +2008,13 @@ AMPLIACOES = [
      "paginas": ["problemas/promessa/", "problemas/pressa/", "problemas/prova/", "problemas/sorteio/", "doutrina/informacao/",
                  "doutrina/auditabilidade/", "doutrina/prova/", "conceitos/antecipacao-hipercuratorial/", "conceitos/vulnerabilidade-semiotica/",
                  "conceitos/auditabilidade-aberta/", "conceitos/teleologia-abusiva/", "conceitos/publicidade-enganosa-por-arquitetura/"]},
+    {"id": "caso-last-chaos-pet", "href": "casos/last-chaos-pet/", "ancora": "", "data": "11/12/2026", "explica": "Caso comentado em 11 de dezembro de 2026.",
+     "leigo": "Você conferiu a troca, confirmou e recebeu outro animal. A culpa era só de quem enganou você?",
+     "nome": "Caso comentado, o golpe do pet no Last Chaos",
+     "frase": "Um golpe entre jogadores lido pela janela de troca que a empresa desenhou, pela prova que ela guardava e pela função que se recompõe.",
+     "paginas": ["problemas/loja-virtual/", "problemas/prova/", "problemas/muita-gente/", "doutrina/prova/",
+                 "conceitos/vulnerabilidade-semiotica/", "conceitos/ilicito-de-arquitetura/", "conceitos/auditabilidade-aberta/",
+                 "conceitos/equivalencia-de-valor-funcional/"]},
 ]
 
 
