@@ -146,7 +146,7 @@ Um golpe entre jogadores, num jogo dos anos 2000, parecia assunto só de quem en
 > O consumidor passa a funcionar como amortecedor da falha sistêmica do ambiente. (p. 613)
 
 acrescimo:
-O quarto caso comentado, o primeiro histórico. A janela de troca entra como escolha de desenho, a prova exigida pela empresa como inversão do lugar dos registros e a montaria perdida como função a recompor.
+O quarto caso comentado, o primeiro histórico. A janela de troca entra como escolha de desenho, a prova exigida pela empresa como inversão do lugar dos registros e o item perdido como função a recompor.
 
 aberto:
 As fontes documentam o golpe na comunidade e as regras do fórum europeu, e não um caso de vítima. Não se sabe se a operadora brasileira exigia a mesma prova, nem como a interface mostrava o nível na época.
