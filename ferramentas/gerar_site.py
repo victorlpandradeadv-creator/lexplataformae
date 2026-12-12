@@ -3167,7 +3167,6 @@ def gerar_inicio():
     <section class="segunda-porta em-modo modo-0" aria-labelledby="segunda-porta-titulo">
       <h2 id="segunda-porta-titulo">{esc(ext_texto("inicio", "segunda-porta"))}</h2>
       {ext_html("inicio", "segunda-porta-texto", "")}
-      <p class="segunda-porta-saidas"><a href="regime/">O regime em uma página</a> <a href="caminho/">Siga a skin, do clique à perda</a></p>
     </section>
 
     <section class="mecanismo-capa em-modo modo-0" aria-labelledby="mecanismo-titulo">

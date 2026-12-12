@@ -12,25 +12,25 @@ Rascunho do Claude, de 27/10/2026, refeito no mesmo dia para ficar mais explicad
 
 ### chamada
 
-O que a plataforma tomou de você?
+Quanto da sua vida pertence a uma plataforma?
 
 ### acolhimento
+
+Talvez nada tenha dado errado com você ainda. Mesmo assim, as fotos, as conversas, o histórico, o que você comprou e a reputação que construiu moram num ambiente que a empresa governa e pode mudar. Vale saber o que é seu ali dentro antes de precisar.
+
+> O que antes era meio tornou-se condição de possibilidade do viver, do consumir e, muitas vezes, do próprio pertencer. (p. 21)
+
+### segunda-porta
+
+O que a plataforma tomou de você?
+
+### segunda-porta-texto
 
 Não foi descuido seu. A mesma empresa que vende o acesso escreve as regras, aplica as punições, guarda as provas e pode mudar tudo depois da compra. Comece pelo que aconteceu com você.
 
 > A vulnerabilidade não decorre de ingenuidade privada, mas da ausência de demarcação comunicacional robusta entre o que era admitido, tolerado, oficial ou proibido. (p. 612)
 
 > [...] a Lex Plataformae designa um tipo de ordenação privada centrada em uma plataforma enquanto núcleo institucional que define regras, visibilidades, sanções e regimes de prova por meio de arquitetura e atualização contínuas (p. 27)
-
-### segunda-porta
-
-Quanto da sua vida pertence a uma plataforma?
-
-### segunda-porta-texto
-
-Talvez nada tenha dado errado com você ainda. Mesmo assim, as fotos, as conversas, o histórico, o que você comprou e a reputação que construiu moram num ambiente que a empresa governa e pode mudar. Vale saber o que é seu ali dentro antes de precisar.
-
-> O que antes era meio tornou-se condição de possibilidade do viver, do consumir e, muitas vezes, do próprio pertencer. (p. 21)
 
 ### porta-acesso
 
