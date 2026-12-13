@@ -294,11 +294,27 @@ def gerar_mural(g, A=None, prefixo="../", so_lista=False):
         posicoes = ('<section class="ext mural-posicoes"><h2 class="pergunta-secao" id="posicoes">O que as empresas disseram fora dos relatos?</h2>'
                     + "".join(relato_html(g, {"id": m["id"], "nome": m["nome"], "empresa": m["empresa"], "ocorrido": m["texto"], "publicado_em": m.get("publicado_em")}, [], prefixo).replace("Responder a este relato", "")
                               for m in gerais) + "</section>")
+    # Os relatos ficam fora dos buscadores, por ordem do autor de 13/12/2026. Só a página do mural se indexa.
+    # O texto deles vai para mural/relatos.txt, que o robots.txt bloqueia, e a página o carrega no navegador.
+    # Robô que respeita o robots.txt não baixa o arquivo, e por isso não vê os relatos nem ao renderizar a página.
+    # A extensão .txt deixa o arquivo fora também do índice da busca interna, que só lê .html.
+    lista_abs = ('<section class="ext mural-lista" aria-label="Relatos publicados">' + "".join(relato_html(g, r, por_relato.get(r["id"], []), "/") for r in relatos) + "</section>") if relatos else ""
+    fragmento = lista_abs + posicoes.replace('href="../', 'href="/')
+    destino = g.SAIDA / "mural"
+    destino.mkdir(parents=True, exist_ok=True)
+    (destino / "relatos.txt").write_text(fragmento, encoding="utf-8")
+    vazio = secao_html(g, sec["vazio"], prefixo) if "vazio" in sec else ""
+    trecho = ("<!--mural-->" + '<div class="mural-relatos" id="mural-relatos" aria-live="polite"></div>' + vazio
+              + "<script>(function(){var c=document.getElementById('mural-relatos');if(!c||!window.fetch)return;"
+                "fetch('/mural/relatos.txt',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){if(!t.trim())return;"
+                "c.innerHTML=t;var v=document.querySelector('.projeto-vazio');if(!v)return;v.hidden=true;v.style.display='none';var h=v.querySelector('[id]');"
+                "if(h){var ls=document.querySelectorAll('.lateral-indice a');for(var i=0;i<ls.length;i++)if(ls[i].getAttribute('href')=='#'+h.id)ls[i].parentNode.style.display='none'}})})()</script>"
+              + "<!--/mural-->")
     if so_lista:
-        return "<!--mural-->" + lista + posicoes + "<!--/mural-->", len(relatos)
+        return trecho, len(relatos)
     corpo = ('<article class="folha alem-pagina projeto-pagina mural-pagina">' + cabeca(g, A, prefixo, f'<a href="{prefixo}conte/">Compartilhe sua experiência</a> · <a href="{prefixo}o-projeto/">O projeto</a>')
              + f'<p class="ext mural-chamada"><a class="botao" href="{prefixo}conte/">Compartilhar a minha experiência</a></p>'
-             + (secao_html(g, sec["leitura"], prefixo) if "leitura" in sec else "") + "<!--mural-->" + lista + posicoes + "<!--/mural-->"
+             + (secao_html(g, sec["leitura"], prefixo) if "leitura" in sec else "") + trecho
              + g.saidas_html([("Compartilhe sua experiência", f"{prefixo}conte/"), ("A sua empresa foi citada aqui?", f"{prefixo}manifestacao/"), ("Como reclamar", f"{prefixo}como-reclamar/")]) + "</article>")
     ld = jsonld(g, A, "mural/", "CollectionPage")
     escrever(g, "mural/", PAGINAS["mural"][1], PAGINAS["mural"][2], corpo, ld)

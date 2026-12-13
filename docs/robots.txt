@@ -1,29 +1,39 @@
 # O conteúdo deste site é para ser lido por pessoas, buscadores e modelos de IA.
+# Os relatos do mural ficam fora dos buscadores. A página do mural se indexa.
 User-agent: *
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: GPTBot
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: CCBot
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /mural/relatos.txt
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /mural/relatos.txt
 
 Sitemap: https://lexplataformae.com.br/sitemap.xml

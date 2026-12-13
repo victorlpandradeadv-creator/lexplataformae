@@ -391,6 +391,7 @@ LICENCA_URL = "https://creativecommons.org/licenses/by/4.0/"
 EMAIL_PROJETO = "contato@lexplataformae.com.br"
 # Endereço do serviço do mural (servicos/mural/), no Cloudflare Workers. Vazio enquanto o serviço não está no ar,
 # e então os formulários dão lugar ao e-mail do projeto. Etapa 2 do plano de 09/12/2026.
+INDEXNOW_CHAVE = "420d6179950fba0294b61e6599a4155c"
 MURAL_API = os.environ.get("MURAL_API", "https://lexplataformae-mural.lexplataformae.workers.dev").rstrip("/")
 
 
@@ -5867,10 +5868,16 @@ def gerar_auxiliares():
     for nome in ("favicon.ico", "favicon.svg", "apple-touch-icon.png"):
         if (RAIZ / "site" / "simbolo" / nome).exists():
             shutil.copy(RAIZ / "site" / "simbolo" / nome, SAIDA / nome)
+    # Chave do IndexNow, que avisa o Bing (e quem usa o índice dele) de cada página mudada. A ação pages.yml manda
+    # a lista depois de publicar. 13/12/2026.
+    (SAIDA / f"{INDEXNOW_CHAVE}.txt").write_text(INDEXNOW_CHAVE, encoding="utf-8")
     (SAIDA / "robots.txt").write_text(
         "# O conteúdo deste site é para ser lido por pessoas, buscadores e modelos de IA.\n"
-        "User-agent: *\nAllow: /\n\n"
-        + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
+        # Os relatos do mural ficam fora dos buscadores, por ordem do autor de 13/12/2026. Cada grupo repete a regra,
+        # porque o robô que acha o próprio nome lê só o grupo dele.
+        "# Os relatos do mural ficam fora dos buscadores. A página do mural se indexa.\n"
+        "User-agent: *\nAllow: /\nDisallow: /mural/relatos.txt\n\n"
+        + "".join(f"User-agent: {b}\nAllow: /\nDisallow: /mural/relatos.txt\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
     urls += gerar_projeto.urls(sys.modules[__name__])

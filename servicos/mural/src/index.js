@@ -23,7 +23,9 @@ export default {
     const cors = corsDe(req);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     try {
-      if (url.pathname === "/publicados.json" && req.method === "GET") return json(await publicados(env), 200, { ...cors, "Cache-Control": "public, max-age=300" });
+      // Nada do serviço vai aos buscadores. Os relatos ficam fora deles, por ordem do autor de 13/12/2026.
+      if (url.pathname === "/robots.txt") return new Response("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+      if (url.pathname === "/publicados.json" && req.method === "GET") return json(await publicados(env), 200, { ...cors, "Cache-Control": "public, max-age=300", "X-Robots-Tag": "noindex, nofollow" });
       if (url.pathname === "/relato" && req.method === "POST") return await receberRelato(req, env, cors);
       if (url.pathname === "/relato/desfecho" && req.method === "POST") return await atualizarDesfecho(req, env, cors);
       if (url.pathname === "/relato/retirar" && req.method === "POST") return await retirar(req, env, cors);

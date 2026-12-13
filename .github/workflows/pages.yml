@@ -38,3 +38,35 @@ jobs:
           path: docs
       - id: deploy
         uses: actions/deploy-pages@v4
+      # Avisa o Bing, pelo IndexNow, das páginas que mudaram neste envio. O Bing repassa aos outros buscadores
+      # do protocolo. Os relatos do mural nunca entram, por ordem do autor de 13/12/2026. Falha aqui não derruba a publicação.
+      - name: Avisar os buscadores
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANTES: ${{ github.event.before }}
+          DEPOIS: ${{ github.sha }}
+        run: |
+          CHAVE=420d6179950fba0294b61e6599a4155c
+          gh api "repos/${GITHUB_REPOSITORY}/compare/${ANTES}...${DEPOIS}" --paginate --jq '.files[] | select(.status != "removed") | .filename' > mudou.txt || exit 0
+          python3 - "$CHAVE" <<'PY'
+          import json, sys, urllib.request
+          chave = sys.argv[1]
+          urls = []
+          for f in open("mudou.txt").read().split():
+              if not f.startswith("docs/") or not f.endswith("index.html"):
+                  continue
+              c = f[len("docs/"):-len("index.html")]
+              if c.startswith(("mural/relatos", "conte/meu")) or c == "404.html":
+                  continue
+              urls.append("https://lexplataformae.com.br/" + c)
+          urls = sorted(set(urls))[:10000]
+          print(len(urls), "páginas")
+          if urls:
+              corpo = json.dumps({"host": "lexplataformae.com.br", "key": chave,
+                                  "keyLocation": f"https://lexplataformae.com.br/{chave}.txt", "urlList": urls}).encode()
+              r = urllib.request.urlopen(urllib.request.Request("https://api.indexnow.org/indexnow", corpo,
+                                         {"Content-Type": "application/json; charset=utf-8"}), timeout=30)
+              print("IndexNow", r.status)
+          PY
