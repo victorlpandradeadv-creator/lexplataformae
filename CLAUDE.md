@@ -268,6 +268,8 @@ As partes do site, dentro dessas camadas.
 
 - 13/12/2026. ORCID na versão inglesa, por ordem do autor, que o quer destacado junto do Lattes. O botão ORCID entra entre Lattes CV e LinkedIn no fim da página About (`en/author/`), e o iD entra no sameAs dos dados estruturados dela (`ORCID_URL`, em `sobre_com_dedication`, `ferramentas/en/gerar_en.py`). O iD (0000-0001-6789-7172) é o que a Biblioteca Virtual da FAPESP liga ao perfil do autor. A página portuguesa e a hispânica continuam com os dois botões da ordem de 25/11/2026.
 
+- 13/12/2026. Conceitos derivados no Vocabulário, por ordem do autor, que não achou o cativeiro identitário ali. As páginas dos oito derivados com página própria existiam desde 28/10/2026, mas o Vocabulário (`conceitos/`) só levava aos nove e às ampliações, e os derivados só se achavam por `instrumentos/`, pelo Caminho e por links entre eles. A seção Os nomes que nascem dos nove (`derivados_vocabulario`, em `gerar_site.py`) entra em todos os modos, entre os nove e as ampliações, com um cartão por derivado, a pergunta de `conteudo/perguntas-termos.json` e o nome. Recomposição funcional e correção de regime ficam de fora, porque apontam para a ficha da recomposição. Tradução em `traducao/saida/derivados-1312.jsonl` e `traducao/es/saida/derivados-1312.jsonl`.
+
 ## Arquivos
 
 - `ferramentas/extrair_banco.py` tira do banco de notas e referências as passagens integrais para `estrutura/acervo/trechos-banco.json` (`python3 ferramentas/extrair_banco.py <banco.pdf>`), e `ferramentas/conferir_trechos.py` confere as citações diretas da tese contra elas. Banco novo de outro capítulo entra pelo mesmo caminho, num arquivo de saída próprio, a juntar em `trechos_banco`. Feito em 10/12/2026.

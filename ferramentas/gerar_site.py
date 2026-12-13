@@ -3301,6 +3301,7 @@ def gerar_inicio():
       <ul class="grade-conceitos" data-arq="conceitos independentes · sem ordem nem hierarquia">{cartoes_c}<li class="cartao-mais"><a class="cartao cartao-ideia" href="{pre}instrumentos/"><span class="cartao-frase">As palavras que o caminho toma emprestadas da economia, da semiótica e de outros campos.</span><b>Conceitos que vêm de outros campos</b></a></li></ul>
       {fontes_c}
     </section>
+    {derivados_vocabulario(pre)}
     {ampliacoes_vocabulario(pre)}
 
     <section class="secao leituras ciencia" aria-labelledby="leituras-titulo">
@@ -3324,6 +3325,17 @@ def gerar_inicio():
         pagina("Vocabulário para contestar o consumo digital · Lex Plataformae",
                "Os nove nomes que respondem, cada um, por uma parte do que acontece com o que se compra no mundo digital.",
                corpo_v, pre, "conceitos/", {}, camada="mista"), encoding="utf-8")
+
+
+def derivados_vocabulario(pre):
+    """Os conceitos derivados no Vocabulário, em todos os modos, abaixo dos nove. Antes só se chegava a eles por instrumentos/,
+    pelo Caminho e por links entre eles. Ordem do autor de 13/12/2026, que não achou o cativeiro identitário no Vocabulário."""
+    nomes = sorted(n for n in DERIVADOS if n not in FICHA_DERIVADO)
+    lis = "".join(f'<li><a class="cartao cartao-ideia" href="{pre}{caminho_derivado(n)}"><span class="cartao-frase">{esc(PERGUNTA_TERMO.get(n, ""))}</span><b>{esc(n)}</b></a></li>'
+                  for n in nomes)
+    return (f'<section class="secao derivados-vocabulario" id="derivados" aria-labelledby="derivados-titulo" '
+            f'data-arq="conceitos derivados · ao lado dos nove"><h2 id="derivados-titulo">Os nomes que nascem dos nove</h2>'
+            f'<ul class="grade-conceitos">{lis}</ul></section>')
 
 
 def ampliacoes_vocabulario(pre):
