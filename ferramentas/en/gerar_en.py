@@ -559,6 +559,10 @@ def pagina_dedication():
     saida.write_text(str(sopa), encoding="utf-8")
 
 
+ORCID_URL = "https://orcid.org/0000-0001-6789-7172"
+ORCID_LATTES = "https://lattes.cnpq.br/3172009565979544"
+
+
 def sobre_com_dedication():
     """Na página About da versão inglesa, uma linha que leva à dedicatória, logo antes dos botões do fim. 07/12/2026."""
     arq = EN / en_rel("autor/index.html")
@@ -566,11 +570,20 @@ def sobre_com_dedication():
         return
     sopa = BeautifulSoup(arq.read_text(encoding="utf-8"), "lxml")
     texto = sopa.select_one("main .folha-texto")
-    if not texto or sopa.select_one(".linha-dedicatoria"):
+    if not texto:
         return
-    p = BeautifulSoup('<p class="linha-dedicatoria">This English version has a <a href="../dedication/">dedication</a>.</p>', "html.parser")
-    acoes = texto.select("p.acoes")
-    (acoes[-1].insert_before(p) if acoes else texto.append(p))
+    # O ORCID ao lado do Lattes, só na versão inglesa, por ordem do autor de 13/12/2026. O iD é o que a
+    # Biblioteca Virtual da FAPESP liga ao perfil do autor. Entra também no sameAs dos dados estruturados.
+    lattes = sopa.select_one(f'main a.botao[href="{ORCID_LATTES}"]')
+    if lattes and not sopa.select_one(f'main a[href="{ORCID_URL}"]'):
+        lattes.insert_after(BeautifulSoup(f' <a class="botao" href="{ORCID_URL}" rel="me noopener">ORCID</a>', "html.parser"))
+    for ld in sopa.select('script[type="application/ld+json"]'):
+        if ld.string and ORCID_LATTES in ld.string and ORCID_URL not in ld.string:
+            ld.string = ld.string.replace(f'"{ORCID_LATTES}"', f'"{ORCID_LATTES}", "{ORCID_URL}"', 1)
+    if not sopa.select_one(".linha-dedicatoria"):
+        p = BeautifulSoup('<p class="linha-dedicatoria">This English version has a <a href="../dedication/">dedication</a>.</p>', "html.parser")
+        acoes = texto.select("p.acoes")
+        (acoes[-1].insert_before(p) if acoes else texto.append(p))
     arq.write_text(str(sopa), encoding="utf-8")
 
 
