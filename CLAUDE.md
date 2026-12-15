@@ -92,7 +92,6 @@ As partes do site, dentro dessas camadas.
 - Guia para operar do Roteiro, em `conteudo/operar.md`. Rascunho do Claude de 27/10/2026, no ar para revisão.
 - Alinhamento das páginas de leitura, aberto em 17/11/2026. Centrar título e abertura sobre a moldura inteira, ou tirar a coluna lateral e centrar o texto numa coluna única com o índice recolhido no alto. Desde 03/12/2026, pela régua do texto, o título ocupa a moldura inteira, e as páginas sem lateral também. A escolha entre a coluna lateral e a coluna única continua aberta.
 - O repositório segue público, com este arquivo e os achados, apesar da decisão de 09/11/2026 de que o desenvolvimento não precisa ser público. O GitHub Pages em repositório privado pede plano pago, ou a separação entre o código e o site publicado.
-- Ano de Warat, 1995 numa seção e 1984 nas outras. A correção entra com marca, como a de Warren e Brandeis e a da dissertação do autor, quando o autor disser o ano certo.
 - Do plano das ilustrações e dos esquemas de 04/12/2026 (`estrutura/plano-ilustracoes-2026-12-04.md`), continuam com o autor a candidata parte-o-desejo, refeita em 07/12/2026 e guardada fora do site em `estrutura/rascunhos/gravuras-2026-12-07/`, o esquema d15 do caso do Grindr e os cartões de compartilhamento com a gravura da página. Também com ele a mulher de siga-pedido, que tem coque cacheado e brinco como a figura das portas, mas de óculos, mais velha e de outro corpo.
 - Licença do código do repositório. A do conteúdo foi decidida em 09/12/2026 (CC BY 4.0). Para o código segue a proposta MIT, à espera do autor.
 
@@ -272,6 +271,7 @@ As partes do site, dentro dessas camadas.
 
 ## Arquivos
 
+- 14/12/2026. Ano de Warat, por ordem do autor. O ano certo é 1984, o da lista de referências. As citações (Warat, 1995, p. 18, 68 e 110) passaram a 1984 com marca de correção, em `CORRECOES_TEXTO` e nas páginas já publicadas, nas três línguas, inclusive na Doutrina.
 - `ferramentas/extrair_banco.py` tira do banco de notas e referências as passagens integrais para `estrutura/acervo/trechos-banco.json` (`python3 ferramentas/extrair_banco.py <banco.pdf>`), e `ferramentas/conferir_trechos.py` confere as citações diretas da tese contra elas. Banco novo de outro capítulo entra pelo mesmo caminho, num arquivo de saída próprio, a juntar em `trechos_banco`. Feito em 10/12/2026.
 - `estrutura/plano-acao-2026-12-09.md` é o plano de ação vigente, em oito etapas, aprovado pelo autor em 09/12/2026, com o que cada etapa entrega e o que ficou de achado para as seguintes. A sessão que for tocar o site começa por ele. A Etapa 1 foi concluída em 09/12/2026, e as Etapas 2, 3, 4 e 5 também. A Etapa 6 foi concluída em 10/12/2026. O observatório e as colunas da Etapa 7 entraram em 10/12/2026, e o arquivo de decisões saiu do plano por ordem do autor.
 - `ferramentas/gerar_para_levar.py` gera os Instrumentos para levar da Etapa 5 do plano de 09/12/2026, em `para-levar/`. `INSTRUMENTOS` dá o endereço, o título, o resumo e o público de cada um. Nada de conteúdo é escrito ali. Feito em 09/12/2026.

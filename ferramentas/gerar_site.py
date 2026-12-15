@@ -100,6 +100,10 @@ CORRECOES_TEXTO = [
     ("A epígrafe abre o a seção", "abre o a seção", "abre a seção", "12/11/2026"),
     # Achado pela conferência das citações diretas contra o banco de notas e referências conferido pelo autor (Warat, 1984, p. 15).
     ("“production social dos sentidos”", "production", "produção", "10/12/2026"),
+    # Ano de Warat, 1984 pela lista de referências, confirmado pelo autor em 14/12/2026.
+    ("(Warat, 1995, p. 18)", "1995", "1984", "14/12/2026"),
+    ("(Warat, 1995, p. 68)", "1995", "1984", "14/12/2026"),
+    ("(Warat, 1995, p. 110)", "1995", "1984", "14/12/2026"),
 ]
 
 
