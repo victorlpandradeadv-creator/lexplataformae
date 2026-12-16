@@ -2020,6 +2020,12 @@ AMPLIACOES = [
      "paginas": ["problemas/loja-virtual/", "problemas/prova/", "problemas/muita-gente/", "doutrina/prova/",
                  "conceitos/vulnerabilidade-semiotica/", "conceitos/ilicito-de-arquitetura/", "conceitos/auditabilidade-aberta/",
                  "conceitos/equivalencia-de-valor-funcional/"]},
+    {"id": "caso-explicou-e-nao-orientou", "href": "casos/explicou-e-nao-orientou/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "As regras estão publicadas. Por que você ainda não sabe com quem joga?",
+     "nome": "Denúncia em exame, a transparência performática do pareamento",
+     "frase": "Regras publicadas em pedaços, em versões diferentes e sem o essencial, lidas pela transparência performática e pela auditabilidade aberta.",
+     "paginas": ["problemas/regras-escondidas/", "problemas/prova/", "doutrina/informacao/", "doutrina/auditabilidade/", "conceitos/transparencia-performatica/",
+                 "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/"]},
     {"id": "caso-partidas-com-robos", "href": "casos/partidas-com-robos/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "Quantos dos seus adversários são gente de verdade?",
      "nome": "Denúncia em exame, os robôs não declarados nas partidas",
@@ -2275,19 +2281,17 @@ VIDEO_DO_QUADRO = {"freefire": "DglaJIFB5yn", "mlbb": "Dg3ZMwMBQZy", "honor": "D
                    "royalkingdom": "Dgi41WVBFFK", "monopoly": "DgbJDH4hqGY", "brawl": "DgxfWMshFH-", "temu": "Dg2sb8mhsue",
                    "dramabox": "DgqiPZ9hrtU", "efootball": "Dg0ENTghR4Q", "ubermotor": "Dg8kykeB-w-", "99": "Dg02oUDB9Ne",
                    "ifoodentrega": "Dg-fmBfBIXn", "mercadolivre": "Dgp2f7fBP8O", "kwai": "DgyPEF8BmV6", "tiktok": "DgOW8dcBvPf",
-                   "wildrift": "Dgu6ezPxKUk"}
+                   "wildrift": "Dgu6ezPxKUk", "lol": "DhA6dxXh8j3"}
 
 
 def quadro_html(q, prefixo):
-    """O quadro citado, com autor, origem e a ressalva da licença. Sem rosto e sem nome de terceiro."""
+    """O quadro citado, com o link do vídeo. O autor e a ressalva da licença ficam uma vez só, no aviso do alto da página. Sem rosto e sem nome de terceiro."""
     arquivo, video, legenda = q
     from PIL import Image
     with Image.open(RAIZ / "site" / "quadros" / f"{arquivo}.webp") as im:
         larg, alt = im.size
-    quem = next(i for i in INVESTIGA["investigadores"] if any(v[0] == VIDEO_DO_QUADRO[video] for v in i["videos"]))
     return (f'<figure class="quadro-citado"><img src="{prefixo}assets/quadros/{arquivo}.webp" alt="{esc(legenda)}" width="{larg}" height="{alt}" loading="lazy" decoding="async">'
-            f'<figcaption>{esc(legenda)} <span class="quadro-credito">Quadro de vídeo de {esc(quem["nome"])}, <a href="https://www.instagram.com/reel/{VIDEO_DO_QUADRO[video]}/" rel="noopener">{esc(quem["arroba"])}, no Instagram</a>. '
-            'Citação para comentário, fora da licença CC BY 4.0 deste site.</span></figcaption></figure>')
+            f'<figcaption>{esc(legenda)} <a class="quadro-credito" href="https://www.instagram.com/reel/{VIDEO_DO_QUADRO[video]}/" rel="noopener">Ver o vídeo</a></figcaption></figure>')
 
 
 CASOS_CAPA = carregar_caso(RAIZ / "conteudo" / "casos-comentados.md")
@@ -2343,7 +2347,8 @@ def _aviso_denuncia(c, prefixo):
         return ""
     i = INVESTIGADORES[c["meta"]["investigador"]]
     return (f'<section class="ext denuncia-estado"><p><b>Denúncia em exame.</b> Esta página parte do que publicou <a href="{prefixo}quem-investiga/{i["slug"]}/">{esc(i["nome"])}, {esc(i["arroba"])}</a>. '
-            'O que vem só dele é hipótese. O que outra fonte confirma aparece à parte.</p></section>')
+            'O que vem só dele é hipótese, porque ninguém mais repetiu a análise. O que outra fonte confirma aparece à parte. '
+            'Os quadros são dos vídeos dele, citados para comentário e fora da licença CC BY 4.0 deste site.</p></section>')
 
 
 def _lista_casos(casos, prefixo, rotulo):
@@ -2419,7 +2424,7 @@ def gerar_casos():
                                   for s in (x.strip() for x in c["meta"].get("problemas", "programa-no-aparelho, servico-piorou").split(","))
                                   if s in PROBLEMAS]
                                + [("Todos os problemas", f"{prefixo}problemas/")])
-                 + saidas_html(outros, "Outros casos")
+                 + f'<div class="casos-so-celular">{saidas_html(outros, "Outros casos")}</div>'
                  + "</article>")
         desc = c["meta"].get("resumo") or c["abertura"][0]
         desc = desc if len(desc) <= 158 else desc[:155].rsplit(" ", 1)[0] + "..."
@@ -4943,8 +4948,90 @@ LEI_USOS = {}
 PAGINA_ATUAL = [None]
 
 
+# Nos casos comentados, desde 16/12/2026, por ordem do autor, que achou as referências repetidas demais. Cada artigo aparece uma vez
+# no rodapé, com o caput e só os incisos e parágrafos que a página cita, do texto em vigor, e a chamada numerada vem só na primeira menção.
+# A citação composta (arts. 6º, III, e 31 do CDC) também conta.
+_ITEM_LEI = rf"{_NUM}{_DET}"
+PADRAO_LEI_CASO = re.compile(rf"\b(?:arts?\.|artigos?)\s*(?P<itens>{_ITEM_LEI}(?:\s*(?:,\s*e|,|e)\s+{_ITEM_LEI})*)\s*,?\s*d[oa]s?\s+{_DIPLOMA.replace('(?P<dip>', '(?P<dip>LGPD|')}")
+
+
+def _linhas_do_artigo(linhas, dets):
+    """O caput e as linhas dos incisos e parágrafos citados. Sem detalhe em alguma menção, o artigo inteiro."""
+    if not all(dets):
+        return linhas
+    quer = {0}
+    for det in dets:
+        paragrafo = 0
+        for parte in re.split(r"\s*,\s*|\s+e\s+", det):
+            m = re.match(r"§\s*(\d+)", parte)
+            if m or parte == "parágrafo único":
+                padrao = rf"§\s*{m.group(1)}\s*[º°o.]" if m else r"Parágrafo único"
+                paragrafo = next((i for i, l in enumerate(linhas) if re.match(padrao, l)), 0)
+                quer.add(paragrafo)
+            m = re.match(r"(?:incisos?\s+)?([IVXLC]+)$", parte)
+            if m:
+                quer |= {i for i in [next((i for i, l in enumerate(linhas) if i > paragrafo and re.match(rf"{m.group(1)}\s*[-–]", l)), None)] if i is not None}
+    return [linhas[i] for i in sorted(quer)]
+
+
+def com_lei_caso(corpo, prefixo):
+    pedacos, fora, artigos = re.split(r"(<[^>]+>)", corpo), 0, {}
+    salta = ("script", "style", "a", "sup", "title", "h1", "h2", "h3", "figcaption", "blockquote")
+
+    def linhas_de(curto, n):
+        d = LEIS_PLANALTO["leis"].get(curto, {}).get("arts", {}).get(n)
+        if d:
+            return d
+        e = LEIS_EXTRAS.get((curto, int(n) if n.isdigit() else n))
+        return list(e["texto"]) if e else None
+
+    for i, pedaco in enumerate(pedacos):
+        if pedaco.startswith("<"):
+            m = re.match(r"<(/?)([a-zA-Z0-9]+)", pedaco)
+            if m and m.group(2).lower() in salta and not pedaco.endswith("/>"):
+                fora = max(0, fora + (-1 if m.group(1) else 1))
+            continue
+        if fora or "art" not in pedaco:
+            continue
+
+        def troca(m):
+            curto = "Lei nº 13.709/2018" if m.group("dip") == "LGPD" else _diploma(m.group("dip"))[0]
+            novos = []
+            for it in re.finditer(rf"(?<![\d§])(?<!§ )({_NUM})({_DET})", m.group("itens")):
+                n = re.match(r"\d+(?:-[A-Z])?", it.group(1)).group()
+                linhas = linhas_de(curto, n)
+                if not linhas:
+                    print("AVISO  lei sem texto em", PAGINA_ATUAL[0] and PAGINA_ATUAL[0][0], curto, n)
+                    continue
+                det = re.sub(r"\s+", " ", re.sub(r"§\s*", "§ ", it.group(2))).strip(" ,")
+                if (curto, n) not in artigos:
+                    artigos[(curto, n)] = {"k": len(artigos) + 1, "dets": [], "linhas": linhas}
+                    novos.append(artigos[(curto, n)]["k"])
+                artigos[(curto, n)]["dets"].append(det)
+                if PAGINA_ATUAL[0]:
+                    caminho_atual, titulo_atual, camada_atual = PAGINA_ATUAL[0]
+                    LEI_USOS.setdefault((curto, int(n) if n.isdigit() else n), {}).setdefault(caminho_atual, (titulo_atual, camada_atual))
+            return m.group(0) + "".join(f'<sup class="lei-ref interno"><a href="#lei-{k}" id="lei-r-{k}">{k}</a></sup>' for k in novos)
+        pedacos[i] = PADRAO_LEI_CASO.sub(troca, pedaco)
+    if not artigos:
+        return corpo
+    lis = ""
+    for (curto, n), a in artigos.items():
+        nome = f"art. {n}{'º' if n.isdigit() and int(n) < 10 else ''} " + ("da " if re.match("Lei|Const", curto) else "do ") + ("LGPD" if curto == "Lei nº 13.709/2018" else curto)
+        texto = "".join(f"<p>{esc(l)}</p>" for l in _linhas_do_artigo(a["linhas"], a["dets"]))
+        lis += (f'<li id="lei-{a["k"]}"><p class="lei-rotulo">{esc(nome)} <a class="volta" href="#lei-r-{a["k"]}" aria-label="Voltar ao texto">↩</a></p>'
+                f'<blockquote class="lei-texto planalto">{texto}</blockquote></li>')
+    rodape = ('<section class="leis-pagina interno" aria-labelledby="leis-titulo"><h2 id="leis-titulo">A lei citada nesta página</h2>'
+              f'<ol>{lis}</ol><p class="lei-fonte">Texto em vigor no site do Planalto. O artigo inteiro está na <a href="{prefixo}legislacao/">Legislação</a>.</p></section>')
+    novo = "".join(pedacos)
+    corte = novo.rfind("</article>")
+    return novo[:corte] + rodape + novo[corte:] if corte >= 0 else novo + rodape
+
+
 def com_lei(corpo, prefixo):
     """Acrescenta a nota de lei a cada artigo citado com o nome da lei na mesma frase, fora de links e scripts."""
+    if PAGINA_ATUAL[0] and PAGINA_ATUAL[0][0].startswith("casos/"):
+        return com_lei_caso(corpo, prefixo)
     registro = _Leis(prefixo)
     pedacos = re.split(r"(<[^>]+>)", corpo)
     fora = 0

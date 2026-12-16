@@ -25,13 +25,13 @@ Aqui a denúncia que circula tem apoio em páginas oficiais. Duas empresas expli
 
 ### denuncia 0,1,2 O que os vídeos dizem ter encontrado?
 
-No eFootball, o criador mostra mensagens de erro que falam em banimento permanente e em banimento temporário por reembolso, além de um aviso de moeda confiscada.
+No eFootball, o vídeo mostra mensagens de erro que falam em banimento permanente e em banimento temporário por reembolso, além de um aviso de moeda confiscada.
 
-quadro: efootball-banido | efootball | As mensagens que o vídeo atribui ao eFootball. A tela traz o banimento permanente e o temporário, e a fala só menciona o permanente.
+quadro: efootball-banido | efootball | eFootball. A tela traz o banimento permanente e o temporário, e a fala só menciona o permanente.
 
-No Brawl Stars, ele mostra uma tabela que diz quantas gemas saem da conta em cada reembolso. O passe de cerca de 9 dólares tiraria 2.800 gemas, que na loja custariam perto de 140 dólares pelas contas dele.
+No Brawl Stars, aparece uma tabela que diz quantas gemas saem da conta em cada reembolso. O passe de cerca de 9 dólares tiraria 2.800 gemas, que na loja, pelo cálculo do criador, custariam perto de 140 dólares.
 
-quadro: brawl-reembolso | brawl | A tabela que o vídeo atribui ao Brawl Stars, com as gemas retiradas em cada tipo de compra reembolsada.
+quadro: brawl-reembolso | brawl | Brawl Stars. As gemas retiradas em cada tipo de compra reembolsada.
 
 fonte: @euteseu, vídeo sobre o eFootball, no Instagram (2026) | https://www.instagram.com/reel/Dg0ENTghR4Q/
 fonte: @euteseu, vídeo sobre o Brawl Stars, no Instagram (2026) | https://www.instagram.com/reel/DgxfWMshFH-/
@@ -50,15 +50,15 @@ fonte: Supercell, Refunds, ajuda do Clash Royale | https://support.clashroyale.c
 
 ### hipotese 0,1,2 O que ainda falta provar?
 
-O banimento por reembolso no eFootball. A mensagem existir no aplicativo não mostra quando ela é usada. Pode valer só para fraude com cartão, que é um problema real para as empresas, ou alcançar quem pediu o dinheiro de volta de boa-fé.
+Falta provar o banimento por reembolso no eFootball. A existência da mensagem no aplicativo não mostra quando ela é usada. Ela pode valer só para fraude com cartão, que é um problema real para as empresas, ou alcançar quem pediu o dinheiro de volta de boa-fé.
 
-A página da Konami fala em recursos restritos, e não em banimento. Enquanto ninguém mostrar um caso concreto ou a regra escrita, o banimento fica como hipótese.
+A página da Konami só fala em recursos restritos. Enquanto ninguém mostrar um caso concreto ou a regra escrita, o banimento fica como hipótese.
 
 ### justo 0,1,2 Tirar as moedas de volta é errado?
 
-Não por si. Quem recebe o dinheiro devolve o que comprou, e isso vale para uma camisa e vale para um pacote de moedas. Se a pessoa já gastou as moedas, a conta precisa fechar de algum jeito.
+Em princípio, não. Quem recebe o dinheiro de volta devolve o que comprou, seja uma camisa, seja um pacote de moedas. Se a pessoa já gastou as moedas, a conta precisa fechar de algum jeito.
 
-A pergunta é outra. O que acontece quando a empresa tira mais do que entregou, ou quando o desconto vira uma dívida que só se paga comprando de novo?
+A dúvida aparece em outro ponto. O que acontece quando a empresa tira mais do que entregou, ou quando o desconto vira uma dívida que só se paga comprando de novo?
 
 ### importa 0 Por que isso importa para quem joga?
 
@@ -74,15 +74,15 @@ Se a conta foi bloqueada, peça o motivo, a data e o caminho para contestar. Com
 
 ### qualificacao 1 Até onde vai a restituição legítima?
 
-Desfeito o negócio, as partes voltam ao estado anterior. A retirada do que foi entregue é efeito da restituição, e não sanção. O excesso sobre o que foi entregue já não restitui nada e precisa de outro fundamento.
+Desfeito o negócio, as partes voltam ao estado anterior. A retirada do que foi entregue é efeito da restituição. O que passa disso já não restitui nada e precisa de outro fundamento.
 
-A regra do passe evidencia o ponto. A dedução ocorre ainda que as recompensas não tenham sido alcançadas, segundo a própria empresa. Nessa parte ela funciona como cláusula penal, sujeita ao controle da desvantagem exagerada, pelo art. 51, IV, do CDC, e da vantagem manifestamente excessiva, pelo art. 39, V, do CDC.
+A regra do passe evidencia o ponto. A dedução ocorre ainda que as recompensas não tenham sido alcançadas, segundo a própria empresa. Nessa parte ela funciona como cláusula penal, sujeita ao controle da vantagem manifestamente excessiva e da desvantagem exagerada, pelos arts. 39, V, e 51, IV, do CDC.
 
-Há uma defesa razoável. O passe permite resgatar recompensas em sequência, e uma dedução fixa evita o resgate seguido de reembolso. Ela explica a retirada do que foi usado, mas não a de quem nada resgatou, porque o fornecedor sabe exatamente o que saiu.
+Há uma defesa razoável. O passe permite resgatar recompensas em sequência, e uma dedução fixa evita o resgate seguido de reembolso. Ela explica a retirada do que foi usado. Para quem nada resgatou, deixa de servir, porque o fornecedor sabe exatamente o que saiu.
 
 ### arrependimento 1 O arrependimento alcança a compra digital?
 
-O art. 49 do CDC assegura sete dias para desistir da contratação feita fora do estabelecimento. A extensão a conteúdo digital já usado é discutida. Para a compra ainda não fruída, a razão da norma se aplica por inteiro, porque a decisão foi tomada à distância e sob o desenho do fornecedor.
+O art. 49 do CDC assegura sete dias para desistir da contratação feita fora do estabelecimento. Discute-se se o direito alcança o conteúdo digital já usado. Para a compra ainda não fruída, a razão da norma se aplica por inteiro, porque a decisão foi tomada à distância e sob o desenho do fornecedor.
 
 Onde o direito existir, penalizar o exercício dele é retirá-lo por via indireta. A limitação a um único reembolso por conta não pode alcançar o arrependimento nem o vício do serviço, porque o art. 51, I e II, do CDC invalida a cláusula que exonera o fornecedor ou subtrai o reembolso previsto em lei.
 

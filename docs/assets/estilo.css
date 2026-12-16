@@ -2439,6 +2439,11 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .investiga-lista p { margin: 0; }
 .investiga-lista .investiga-caso { font-size: .95rem; margin-top: .2rem; }
 
+/* Casos comentados, 16/12/2026. No computador a lateral já traz os outros casos, e a lista do fim fica só no celular. */
+@media (min-width: 900px) { .casos-so-celular { display: none; } }
+.quadro-citado figcaption a.quadro-credito { white-space: nowrap; }
+.lei-ref + .lei-ref::before { content: ", "; }
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

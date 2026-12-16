@@ -25,7 +25,7 @@ Em dezembro de 2026, um vídeo no Instagram disse ter aberto o código do aplica
 
 ### denuncia 0,1,2 O que o vídeo diz ter encontrado?
 
-O vídeo é de Victor Hugo, que publica como @euteseu e diz ter feito a engenharia reversa do aplicativo. Segundo ele, há no código uma lista de 54 tipos de partida aquecida, preenchida com robôs, e um desses tipos teria nove robôs numa partida de dez, de modo que o único humano seria você.
+O criador diz ter feito a engenharia reversa do aplicativo. Segundo ele, há no código uma lista de 54 tipos de partida aquecida, preenchida com robôs, e um desses tipos teria nove robôs numa partida de dez, de modo que o único humano seria você.
 
 Ele diz também que existem tipos para a partida ranqueada, inclusive nas ligas mais altas, e que um modelo calcularia a chance de pôr você numa partida com robôs, que ele chama de aquecida, e quantos robôs ela teria. A vitória fácil depois de uma sequência ruim já estaria na conta.
 
@@ -33,15 +33,13 @@ Os robôs, segundo o vídeo, ganham conta, histórico de ranqueada e até horár
 
 Por fim, o vídeo diz que, quando a partida acaba, sai um pedido de desconto por cenário, com o campeão que você usou, os seus abates, as suas mortes e a sua sequência de vitórias, e que a conta guarda um valor de impulso. A oferta chegaria na hora da empolgação.
 
-quadro: wildrift-tipos | wildrift | A lista de partidas aquecidas que o vídeo atribui ao Wild Rift.
+quadro: wildrift-tipos | wildrift | Wild Rift. A lista de partidas aquecidas.
 
 fonte: @euteseu, vídeo sobre o Wild Rift, no Instagram (2026) | https://www.instagram.com/reel/Dgu6ezPxKUk/
 
 ### hipotese 0,1,2 Isso já está provado?
 
-Não. O que o vídeo descreve é uma denúncia, e não um fato confirmado. O vídeo mostra trechos do código na tela, mas o material completo não foi publicado, e nenhuma fonte independente repetiu a análise até a data desta página.
-
-Por isso, aqui tudo o que vem do vídeo é hipótese que precisa de teste. Quem tiver como repetir a análise, inclusive o próprio autor do vídeo, pode publicar o que achar, e a página muda com a data da novidade.
+Ainda não. O vídeo mostra trechos do código na tela, mas o material completo não foi publicado. Quem tiver como repetir a análise, inclusive o próprio autor do vídeo, pode publicar o que achar, e a página muda com a data da novidade.
 
 Os nomes que o vídeo dá às estruturas do código também não foram conferidos. Uma estrutura com um nome sugestivo pode servir a outra coisa, pode ser resto de teste ou pode nunca ser usada, e só a análise repetida responde a isso.
 
@@ -51,7 +49,7 @@ A promessa existe e está escrita. Na página do jogo na loja de aplicativos, a 
 
 O faturamento também se confirma. Segundo empresas de análise de mercado, o jogo passou de um bilhão de dólares em gastos dos jogadores, com a maior parte vinda da China.
 
-Partidas com robôs na ranqueada são assunto antigo entre os jogadores. Enciclopédias feitas pela comunidade registram que uma sequência de derrotas leva a partidas contra robôs mesmo em ligas altas, o que mostra o fenômeno, mas não a engrenagem que o vídeo diz ter achado.
+Partidas com robôs na ranqueada são assunto antigo entre os jogadores. Enciclopédias feitas pela comunidade registram que uma sequência de derrotas leva a partidas contra robôs mesmo em ligas altas, o que mostra o fenômeno e deixa em aberto a engrenagem que o vídeo diz ter achado.
 
 fonte: Riot Games, League of Legends: Wild Rift, página na App Store | https://apps.apple.com/us/app/id1480616990
 fonte: PocketGamer.biz, League of Legends: Wild Rift reaches lofty $1 billion across 111 million downloads (2023) | https://www.pocketgamer.biz/news/82530/league-of-legends-wild-rift-reaches-lofty-1-billion-across-111-million-downloads/
@@ -59,11 +57,11 @@ fonte: NamuWiki, League of Legends: Wild Rift, Ranked Games | https://en.namu.wi
 
 ### industria 0,1,2 Uma partida montada para você continuar jogando é coisa de outro mundo?
 
-Não é. Em 2017, pesquisadores ligados à Electronic Arts publicaram um modelo de partidas que não busca o jogo mais justo, e sim o que mantém o jogador engajado, e o próprio artigo admite trocar essa meta por tempo de jogo, permanência ou gasto.
+A ideia é conhecida. Em 2017, pesquisadores ligados à Electronic Arts publicaram um modelo que escolhe a partida capaz de manter o jogador engajado, em vez da mais justa, e o próprio artigo admite trocar essa meta por tempo de jogo, permanência ou gasto.
 
 No mesmo ano, a Activision obteve nos Estados Unidos uma patente de partidas montadas para estimular compras dentro do jogo. A empresa disse que a patente era exploratória e que o sistema nunca foi usado.
 
-Nada disso prova que o Wild Rift faça o mesmo. Mostra só que a ideia é tecnicamente pensada, foi publicada e tem valor para quem vende dentro do jogo.
+Nada disso prova que o Wild Rift faça o mesmo. Mostra só que a ideia foi estudada, foi publicada e tem valor para quem vende dentro do jogo.
 
 fonte: Chen e outros, EOMM, an Engagement Optimized Matchmaking Framework, WWW 2017 (2017) | https://arxiv.org/abs/1702.06820
 fonte: PC Gamer, Activision wins patent that uses matchmaking to make you want to buy stuff (2017) | https://www.pcgamer.com/activision-wins-patent-that-uses-matchmaking-to-make-you-want-to-buy-stuff/
@@ -92,7 +90,7 @@ A partida ranqueada integra a fruição do objeto imaterial de consumo, porque a
 
 A ligação entre pareamento e monetização não é hipótese estranha ao regime. A atividade do usuário é convertida em dado que refina a monetização, calibra recompensas e modula o pareamento, de modo que a partida e a oferta podem ser engrenagens do mesmo programa.
 
->! Trata-se de mais do que medição, porque essa atividade é convertida em dado e em métrica, processada por telemetria e por modelos de aprendizado de máquina que refinam estratégias de monetização, calibram probabilidades de recompensa e modulam algoritmos de pareamento e de recomendação, ajustando a própria arquitetura funcional do Objeto Imaterial de Consumo. (p. 217)
+> Trata-se de mais do que medição, porque essa atividade é convertida em dado e em métrica, processada por telemetria e por modelos de aprendizado de máquina que refinam estratégias de monetização, calibram probabilidades de recompensa e modulam algoritmos de pareamento e de recomendação, ajustando a própria arquitetura funcional do Objeto Imaterial de Consumo. (p. 217)
 
 A ranqueada, por isso, não é campo neutro de mérito. Se a hipótese se confirmar, a vitória concedida por partida aquecida é um signo produzido pelo fornecedor e apresentado como conquista, e a vulnerabilidade relevante é semiótica, porque o jogador perde a capacidade de verificar o sentido daquilo que recebe.
 
@@ -100,14 +98,14 @@ A ranqueada, por isso, não é campo neutro de mérito. Se a hipótese se confir
 
 ### oferta 1 A promessa da loja vincula?
 
-Vincula. A oferta suficientemente precisa integra o contrato, pelo art. 30 do CDC, e partidas equilibradas pela habilidade é promessa precisa, verificável em princípio e central para quem compra dentro de um jogo competitivo. Partidas montadas com robôs que se apresentam como gente contrariariam a promessa no ponto em que ela organiza a confiança.
+A oferta suficientemente precisa integra o contrato, pelo art. 30 do CDC, e a promessa de partidas equilibradas pela habilidade é precisa, verificável em princípio e central para quem compra dentro de um jogo competitivo. Partidas montadas com robôs que se apresentam como gente contrariariam a promessa no ponto em que ela organiza a confiança.
 
-A enganosidade não depende de frase falsa. Basta que a arquitetura da comunicação administre o que o consumidor entende, e o robô com conta, histórico e horário de trabalho, se existir, é exatamente sinal produzido para ser lido como pessoa. A separação entre saber que é robô e mostrar que é robô seria a própria decisão de não informar.
+A enganosidade não depende de frase falsa. Basta que a arquitetura da comunicação administre o que o consumidor entende, e o robô com conta, histórico e horário de trabalho, se existir, é sinal produzido para ser lido como pessoa. A separação entre saber que é robô e mostrar que é robô seria a própria decisão de não informar.
 
 >! Em termos mais simples, a comunicação não precisa mentir para enganar. Basta que ela administre o enquadramento interpretativo de forma suficientemente assimétrica. (p. 626)
 > O fornecedor não responde apenas pelo que promete em frases isoladas. Responde pelo regime de sentido que produz quando anuncia. (p. 629)
 
-Daí a publicidade enganosa por omissão do art. 37, § 3º, do CDC, que alcança o dado essencial sobre o serviço, e o dever de informação clara do art. 6º, III, do CDC. Quem joga contra máquinas tem o direito de saber que joga contra máquinas.
+Daí a publicidade enganosa por omissão de dado essencial e a falta de informação clara, pelos arts. 6º, III, e 37, § 3º, do CDC. Quem joga contra máquinas tem o direito de saber que joga contra máquinas.
 
 ### impulso 1 A oferta calibrada pela empolgação é prática abusiva?
 
@@ -119,11 +117,11 @@ O ambiente mobile do jogo já é notório por facilitar decisões por impulso, p
 
 > A título ilustrativo, toma-se por referência a versão mobile do laboratório empírico estudado. Se, no computador, a moeda intermediária já desloca o preço para dentro do feudo e obriga o consumidor a fazer conversões para entender quanto custa o que foi comprado, no League of Legends: Wild Rift essa mesma lógica se reorganiza para um ambiente de atenção compartimentada e notório por facilitar decisões por impulso. (p. 396)
 
-O enquadramento é o do art. 39, IV, do CDC, que veda prevalecer-se da fraqueza do consumidor em vista de seu estado para impingir produto ou serviço. A teleologia abusiva dispensa provar intenção, porque o objeto do juízo é o programa arquitetural, e não o ânimo de quem o desenhou.
+O enquadramento é o do art. 39, IV, do CDC, que veda prevalecer-se da fraqueza do consumidor em vista de seu estado para impingir produto ou serviço. A teleologia abusiva dispensa provar intenção, porque o objeto do juízo é o programa arquitetural.
 
->! A categoria não depende de imputar intenção psicológica subjetiva nem de localizar um único ato como causa suficiente, porque seu objeto é o programa arquitetural enquanto conjunto de escolhas reiteradas que organiza possibilidades, introduz fricções, administra visibilidades, distribui sanções e estabiliza dependências na execução do vínculo. (p. 448)
+> A categoria não depende de imputar intenção psicológica subjetiva nem de localizar um único ato como causa suficiente, porque seu objeto é o programa arquitetural enquanto conjunto de escolhas reiteradas que organiza possibilidades, introduz fricções, administra visibilidades, distribui sanções e estabiliza dependências na execução do vínculo. (p. 448)
 
-Onde o jogo for de acesso provável por crianças e adolescentes, a Lei nº 15.211/2025, o Estatuto Digital, reforça o cuidado com a monetização. A oferta personalizada não é caixa de recompensa, e a ligação com a vedação do art. 20 dessa lei se faz pela finalidade comum de proteger quem decide em estado vulnerável, e não por enquadramento direto.
+Onde o jogo for de acesso provável por crianças e adolescentes, a Lei nº 15.211/2025, o Estatuto Digital, reforça o cuidado com a monetização. A oferta personalizada não é caixa de recompensa, e a ligação com a vedação do art. 20 dessa lei se faz só pela finalidade comum de proteger quem decide em estado vulnerável.
 
 fonte: Lei nº 15.211/2025, Estatuto Digital da Criança e do Adolescente, no site do Planalto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
 
@@ -133,21 +131,21 @@ O tipo de partida e a oferta, na hipótese do vídeo, seriam decisões tomadas u
 
 A ressalva do segredo não fecha a porta. A auditabilidade aberta não exige abrir o código, mas exige tornar inteligível o que interfere de modo relevante na fruição, como a existência de partidas com robôs e o uso do desempenho para disparar ofertas.
 
->! Auditabilidade aberta designa o patamar mínimo de verificabilidade externa capaz de transformar modulações opacas em matéria suscetível de contraditório, prova e decisão. (p. 469)
+> Auditabilidade aberta designa o patamar mínimo de verificabilidade externa capaz de transformar modulações opacas em matéria suscetível de contraditório, prova e decisão. (p. 469)
 
 ### prova 1 Quem prova o quê?
 
 O jogador não tem como provar de fora a composição da partida nem o gatilho da oferta. Os registros estão com a plataforma, e a inversão do ônus da prova, pelo art. 6º, VIII, do CDC, é o caminho natural, com a exibição dos registros das partidas e das ofertas.
 
->! Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
+> Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
 
-A engenharia reversa feita de fora tem valor de indício, e não de prova plena. Serve para tornar verossímil a alegação, para orientar o pedido de exibição e para pautar a perícia, que deve partir do aplicativo oficial, com versão e data registradas.
+A engenharia reversa feita de fora tem valor de indício. Serve para tornar verossímil a alegação, para orientar o pedido de exibição e para pautar a perícia, que deve partir do aplicativo oficial, com versão e data registradas.
 
 > Auditabilidade aberta é o patamar que desloca a discussão do “acredite em mim” para a reconstrução verificável do que foi modulado, preparando a aplicação de um segundo operador que julga equivalência e orienta recomposição. (p. 473)
 
 ### coletiva 1 Por que a resposta tende a ser coletiva?
 
-O desenho, se existir, é o mesmo para todos os jogadores e se repete a cada partida. A fonte lesiva é unitária e está no funcionamento ordinário do serviço, o que faz da tutela coletiva a via adequada, com os legitimados do art. 82 do CDC e a tutela específica do art. 84 do CDC para impor a informação e corrigir o desenho.
+O desenho, se existir, é o mesmo para todos os jogadores e se repete a cada partida. A fonte lesiva é unitária e está no funcionamento ordinário do serviço, o que faz da tutela coletiva a via adequada, com a legitimação e a tutela específica dos arts. 82 e 84 do CDC, para impor a informação e corrigir o desenho.
 
 >! A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
 
@@ -157,7 +155,7 @@ fonte: Federal Trade Commission, Level up your tips, FTC settlement with Genshin
 
 ### autometria 1 A promessa do fornecedor mede o dever dele?
 
-Mede. Pela autometria, a extensão dos deveres se lê nas escolhas do próprio fornecedor. Quem promete partidas sempre justas pela habilidade responde na medida dessa promessa, e o padrão de transparência sobre robôs e ofertas se mede por ela, e não pelo silêncio dos termos de uso.
+Pela autometria, a extensão dos deveres se lê nas escolhas do próprio fornecedor. Quem promete partidas sempre justas pela habilidade responde na medida dessa promessa, ainda que os termos de uso se calem sobre robôs e ofertas.
 
 ### metodo 2 O que este caso testa, e o que não testa?
 

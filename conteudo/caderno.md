@@ -151,13 +151,13 @@ O quarto caso comentado, o primeiro histórico. A janela de troca entra como esc
 aberto:
 As fontes documentam o golpe na comunidade e as regras do fórum europeu, e não um caso de vítima. Não se sabe se a operadora brasileira exigia a mesma prova, nem como a interface mostrava o nível na época.
 
-### 2026-12-16 | Quem abre os aplicativos por conta própria | quem-investiga/, casos/partidas-com-robos/, casos/dificuldade-calibrada/, casos/preco-por-perfil/, casos/reembolso-punido/, casos/direito-de-recusar/, casos/sinais-do-celular/
+### 2026-12-16 | Quem abre os aplicativos por conta própria | quem-investiga/, casos/partidas-com-robos/, casos/dificuldade-calibrada/, casos/preco-por-perfil/, casos/reembolso-punido/, casos/direito-de-recusar/, casos/sinais-do-celular/, casos/explicou-e-nao-orientou/
 
 problema:
 Criadores de conteúdo passaram a abrir aplicativos e a publicar o que acham, antes da imprensa e dos processos. O material interessa à pesquisa, mas mistura o que a tela mostra, o que a fala conclui e o que ninguém conferiu.
 
 acrescimo:
-A página de quem investiga e seis casos organizados pela prática denunciada, a partir de 28 vídeos de um criador. Cada caso separa a denúncia, a confirmação por outra fonte e o que falta testar, e os quadros entram como citação, com autor e origem.
+A página de quem investiga e sete casos organizados pela prática denunciada, a partir de 28 vídeos de um criador. Cada caso separa a denúncia, a confirmação por outra fonte e o que falta testar, e os quadros entram como citação, com autor e origem.
 
 aberto:
 Todas as denúncias vêm de uma pessoa só, e por isso a repetição entre empresas é indício, e não medida. Ninguém repetiu as análises, e as empresas citadas ainda não se manifestaram ao site.

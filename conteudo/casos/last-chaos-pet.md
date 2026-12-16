@@ -52,7 +52,7 @@ fonte: Clan Minas Tirith, Reglas de Last Chaos, cópia das regras do fórum ofic
 
 Quem compra numa janela de troca só conhece o item pelo que a janela mostra. No golpe, o item combinado e o entregue tinham a mesma aparência, e o que os separava era um número que a própria comunidade precisava lembrar de conferir.
 
-O golpe era conhecido a ponto de ganhar nome, e a janela continuou reabrindo sem avisar que a oferta tinha mudado. Quem desenha a janela decide o que você consegue ver antes de confirmar, e essa escolha é da empresa, não sua.
+O golpe era conhecido a ponto de ganhar nome, e a janela continuou reabrindo sem avisar que a oferta tinha mudado. Quem desenha a janela decide o que você consegue ver antes de confirmar, e essa escolha é da empresa.
 
 A prova também ficava longe de você. A empresa guardava o registro de cada troca, com quem trocou o quê e em que nível, e mesmo assim pedia à vítima um vídeo que quase ninguém grava antes de ser enganado.
 
@@ -74,19 +74,19 @@ Se a empresa responder que o problema é só entre você e o golpista, cabe recl
 
 ### qualificacao 1 Onde está a vulnerabilidade, se o comprador viu o item?
 
-O comprador viu o item, mas só pelos signos que a interface escolhia mostrar, e a aparência do combinado e a do entregue coincidiam. A vulnerabilidade relevante é semiótica, porque a assimetria está no controle do que é visível e verificável no momento da decisão, e não na atenção de quem confirmou.
+O comprador viu o item, mas só pelos signos que a interface escolhia mostrar, e a aparência do combinado e a do entregue coincidiam. A vulnerabilidade relevante é semiótica, porque a assimetria está no controle do que é visível e verificável no momento da decisão.
 
 >! A vulnerabilidade semiótica descreve, nesse plano, uma perda estrutural de capacidade de verificação, e não um defeito de atenção do consumidor. (p. 281)
 
-A confiança na janela de troca, por sua vez, não era confiança espontânea entre dois jogadores. Era a confiança que o fornecedor produzia ao oferecer uma funcionalidade oficial de circulação de valor e apresentá-la como o lugar seguro da troca.
+A confiança na janela de troca, por sua vez, vinha do próprio fornecedor, que a produzia ao oferecer uma funcionalidade oficial de circulação de valor e apresentá-la como o lugar seguro da troca.
 
 > Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
 
 ### arquitetura 1 O golpe era de um jogador ou do desenho?
 
-Era dos dois. O golpista responde pela fraude, mas o fornecedor que institucionaliza a troca, conhece o padrão do golpe e mantém a janela que o permite não pode tratar o consumidor como fiador das falhas do próprio sistema. O risco conhecido passa a integrar a atividade econômica de quem a organiza.
+O golpe era dos dois. O golpista responde pela fraude, mas o fornecedor que institucionaliza a troca, conhece o padrão do golpe e mantém a janela que o permite não pode tratar o consumidor como fiador das falhas do próprio sistema. O risco conhecido passa a integrar a atividade econômica de quem a organiza.
 
->! Se a própria plataforma institucionaliza determinada funcionalidade, conhece os riscos correlatos e permite que a circulação de valor se desenvolva em ambiente comunicacional objetivamente confuso, não pode tratar o consumidor como fiador universal das falhas do sistema. (p. 615)
+> Se a própria plataforma institucionaliza determinada funcionalidade, conhece os riscos correlatos e permite que a circulação de valor se desenvolva em ambiente comunicacional objetivamente confuso, não pode tratar o consumidor como fiador universal das falhas do sistema. (p. 615)
 > Quando o fornecedor já conhece a fragilidade do ecossistema transacional, não pode tratar seus efeitos como se fossem culpa residual do consumidor ou acidente totalmente exógeno à atividade. O risco passa a integrar o círculo profissional da própria operação econômica. (p. 611)
 
 A cláusula que declara a empresa alheia aos negócios entre usuários não desfaz essa responsabilidade, porque o negócio acontece dentro da funcionalidade que ela desenhou e governa. O enquadramento é o do serviço inadequado pela falha na governança do ambiente transacional, com o risco redistribuído ao consumidor.
@@ -100,25 +100,25 @@ A existência de alternativas de desenho reforça a leitura. Uma janela que zera
 
 A exigência de um vídeo integral da transação, com os trinta segundos seguintes, põe toda a prova sobre quem não controla os registros. O fornecedor guarda o histórico de cada troca, com as partes, os itens e o estado de cada um, e é ele quem pode reconstruir o que aconteceu.
 
->! Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
+> Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
 > Nesses cenários, exigir prova exaustiva da parte vulnerável como se as condições de produção do litígio fossem simétricas significa, na prática, premiar o controle privado da obscuridade. (p. 735)
 
 O caminho é a inversão do ônus da prova, pelo art. 6º, VIII, do CDC, com a exibição do registro da transação. A regra privada de prova do fornecedor não vincula o juízo e não pode servir para tornar inalcançável a responsabilização que a própria empresa diz perseguir.
 
 ### recomposicao 1 O que se recompõe?
 
-O que o comprador perdeu foi a função do item combinado, e não um ícone. A resposta adequada é a recomposição dessa função, com a entrega de um item de capacidades equivalentes, e a indenização em dinheiro entra quando essa recomposição não for possível.
+O comprador perdeu a função do item combinado. A resposta adequada é a recomposição dessa função, com a entrega de um item de capacidades equivalentes, e a indenização em dinheiro entra quando essa recomposição não for possível.
 
 >! Equivalência de valor funcional designa o critério de comparação e recomposição pelo qual se julga se a utilidade entregue, após modulações relevantes, preserva substancialmente o núcleo de utilidade fruída, inclusive quando parte do valor se estrutura por dimensões simbólicas socialmente verificáveis. (p. 469)
 
 Como a falha da janela alcança todos os que trocam, a fonte lesiva é unitária e a correção do desenho pede a via coletiva, com a tutela específica do art. 84 do CDC.
 
->! A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
+> A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
 
 ### metodo 2 O que este caso testa, e o que não testa?
 
 O caso é histórico e serve de demonstração de um arranjo geral, o da troca entre usuários num canal que a plataforma desenha e governa. Ele aplica a um episódio dos anos 2000 as peças que o texto defendido construiu sobre o caso dos presentes irregulares no ecossistema da Riot Games, em que a fraude entre usuários também correu por uma funcionalidade oficial de circulação de valor (6.2.4.3.1).
 
-As fontes documentam o golpe na comunidade e as regras do fórum europeu, e não um caso concreto de vítima. Não se sabe se a operadora brasileira seguia as mesmas regras de prova, nem como a interface exibia o nível na época, e por isso a leitura da janela parte do que a comunidade precisava ensinar a conferir.
+As fontes documentam o golpe na comunidade e as regras do fórum europeu. Nenhuma delas traz o relato de uma vítima concreta. Não se sabe se a operadora brasileira seguia as mesmas regras de prova, nem como a interface exibia o nível na época, e por isso a leitura da janela parte do que a comunidade precisava ensinar a conferir.
 
 Os fatos vêm da wiki da comunidade americana, de um blog de guilda brasileira, de um blog de clã espanhol e de um guia atual do Adopt Me, todos lidos e arquivados no Internet Archive em 11 de dezembro de 2026. A pesquisa para este comentário não incluiu decisões judiciais sobre o golpe.

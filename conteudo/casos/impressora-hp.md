@@ -81,12 +81,12 @@ fonte: HP, perguntas frequentes sobre o HP+ | https://www.hp.com/ca-en/printers/
 
 A HP diz que cartuchos de outras marcas podem levar vírus para a impressora e, por ela, para a rede. Especialistas ouvidos pela imprensa consideraram esse risco remoto para a grande maioria das pessoas.
 
-Segurança é um interesse legítimo, mas a palavra sozinha não encerra a conversa. Quem bloqueia em nome dela precisa mostrar o risco de um jeito que dê para conferir, e não apenas anunciar.
+Segurança é um interesse legítimo, mas a palavra sozinha não encerra a conversa. Quem bloqueia em nome dela precisa mostrar o risco de um jeito que dê para conferir.
 
 > O que está em jogo é a redefinição das fronteiras materiais de soberania do usuário sobre seu próprio equipamento. (p. 521)
 > Mas o discurso da segurança não neutraliza, por si só, a relevância jurídica da arquitetura adotada. (p. 522)
 
-Há ainda um detalhe que diz muito. Cartuchos de outras marcas que usam chip original da HP, por licença ou reaproveitamento, continuaram funcionando. O que a impressora separa, então, é o chip, e não a tinta.
+Há ainda um detalhe que diz muito. Cartuchos de outras marcas que usam chip original da HP, por licença ou reaproveitamento, continuaram funcionando. O que a impressora confere, então, é o chip.
 
 > Por isso, alegações de eficiência, otimização, equilíbrio do sistema, conveniência operacional ou necessidade de atualização não bastam, por si, para neutralizar o controle. (p. 733)
 
@@ -133,7 +133,7 @@ A impressora é bem corpóreo e não é objeto imaterial de consumo. O caso most
 
 >! A estrutura jurídica é a mesma em OICs: atualização, reequilíbrio ou mudança de regra não são ilegítimos por existirem, mas podem tornar-se ilícitos quando degradam substancialmente o núcleo funcional da aquisição sem justificativa verificável e sem recomposição adequada. (p. 655)
 
-O teste é o da equivalência de valor funcional. A pergunta não é se a impressora continua imprimindo, e sim se continua servindo, em patamar equivalente, ao fim que justificou a compra, que incluía imprimir com os cartuchos compatíveis do mercado.
+O teste é o da equivalência de valor funcional. Não basta que a impressora continue imprimindo. Ela precisa continuar servindo, em patamar equivalente, ao fim que justificou a compra, que incluía imprimir com os cartuchos compatíveis do mercado.
 
 > Em outras palavras, a pergunta juridicamente relevante não é se tudo permaneceu idêntico, mas se o objeto continua servindo, em patamar funcionalmente equivalente, aos fins que legitimamente justificaram a contratação e a manutenção da relação (p. 649)
 
@@ -141,15 +141,15 @@ Como lembra Bruno Miragem, a alteração unilateral já é sensível no regime d
 
 > A alteração unilateral já é, por si, juridicamente sensível no CDC; e essa sensibilidade se agrava quando a mudança não é neutra, mas resulta em diminuição ou comprometimento material do interesse do consumidor com a prestação (p. 651-652)
 
-A resposta passa pelo vício de qualidade que torna o produto inadequado ao fim a que se destina, no art. 18 do CDC, e pela nulidade da cláusula que autoriza a modificação unilateral do conteúdo ou da qualidade, no art. 51, XIII, do CDC. A omissão na oferta e na embalagem esbarra no dever de informação do art. 31 do CDC.
+A resposta passa pelo vício de qualidade, pela nulidade da cláusula que autoriza a modificação unilateral do conteúdo ou da qualidade e pelo dever de informar na oferta e na embalagem, pelos arts. 18, 31 e 51, XIII, do CDC.
 
 ### venda 1 Há venda casada sem obrigação declarada?
 
-A amarração não precisa de cláusula. Quando o desenho técnico deixa como única saída prática o suprimento licenciado pela marca, o condicionamento se faz pelo percurso, e não por obrigação escrita. É a venda casada funcional, que se aproxima da prática vedada pelo art. 39, I, do CDC.
+A amarração não precisa de cláusula. Quando o desenho técnico deixa como única saída prática o suprimento licenciado pela marca, o condicionamento se faz pelo percurso. É a venda casada funcional, que se aproxima da prática vedada pelo art. 39, I, do CDC.
 
 > A teleologia abusiva aparece com força quando se observa que o sistema não apenas interdita a compra direta do bem principal, mas converte a aquisição em venda casada funcional com um conjunto de itens e moedas internas que, na maior parte das trajetórias de consumo, não correspondem ao interesse do jogador. (p. 450)
 
-O ponto não é proibir a preferência pela tinta original, e sim impedir que a escolha do consumidor seja trocada por um bloqueio. O fato de cartuchos de terceiros com chip original da HP seguirem funcionando indica que o critério da recusa é o controle do mercado de reposição, e não a qualidade da tinta.
+A marca pode preferir a própria tinta, mas não pode trocar a escolha do consumidor por um bloqueio. O fato de cartuchos de terceiros com chip original da HP seguirem funcionando indica que o critério da recusa é o controle do mercado de reposição.
 
 ### pi 1 A propriedade intelectual e a segurança autorizam o bloqueio?
 
@@ -165,7 +165,7 @@ O mesmo vale para a segurança. A alegação técnica precisa ser verificável. 
 
 ### remedio 1 Qual é a resposta adequada?
 
-Como o problema está no programa de funcionamento, e não num episódio, a resposta não se esgota na indenização de quem reclamou. Ela alcança a correção do regime, com a opção de recusar a atualização, a reversão do bloqueio e a informação na oferta, pela tutela específica do art. 84 do CDC.
+Como o problema está no programa de funcionamento, a resposta não se esgota na indenização de quem reclamou. Ela alcança a correção do regime, com a opção de recusar a atualização, a reversão do bloqueio e a informação na oferta, pela tutela específica do art. 84 do CDC.
 
 >! Se a abusividade está no programa, não basta tratar seus efeitos isolados. (p. 733)
 
@@ -173,7 +173,7 @@ O acordo americano aprovado em 2025 mostra o risco inverso. Corrigiu parte do re
 
 ### autometria 1 O modelo de negócio muda a medida dos deveres?
 
-Muda. Pela autometria, a extensão dos deveres se mede pelas escolhas do próprio fornecedor. A HP escolheu vender a impressora com prejuízo, segundo o seu presidente, recuperar a margem nos suprimentos e reter o controle remoto da compatibilidade.
+Pela autometria, a extensão dos deveres se mede pelas escolhas do próprio fornecedor. A HP escolheu vender a impressora com prejuízo, segundo o seu presidente, recuperar a margem nos suprimentos e reter o controle remoto da compatibilidade.
 
 Quem retém esse controle responde, na mesma medida, pela informação prévia, pela estabilidade da função vendida e pela recomposição quando a altera. Vender barato o aparelho e lucrar na reposição é escolha legítima, e a contrapartida dela se lê nas condições que o próprio fornecedor criou.
 

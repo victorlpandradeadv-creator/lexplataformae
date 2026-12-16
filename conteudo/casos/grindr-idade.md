@@ -27,13 +27,13 @@ O Grindr se declara um serviço para maiores de 18 anos e diz remover as contas 
 
 Quem informa uma data de menos de 18 anos tem o aparelho impedido de criar conta até completar a idade. A empresa diz ainda que moderadores revisam perfis e mensagens, que ferramentas automáticas procuram contas de menores e que as denúncias sobre isso têm prioridade.
 
-Segundo a empresa, toda foto de perfil passa pela moderação antes de aparecer, e fotos de menores não são aceitas, nem em retrato de família.
+Toda foto de perfil, diz ela, passa pela moderação antes de aparecer, e fotos de menores não são aceitas, nem em retrato de família.
 
 No Brasil, a conferência por selfie em vídeo começou em 20 de fevereiro de 2026, para contas novas e antigas, e o uso fica bloqueado até ela terminar. A mudança tinha sido anunciada para março, mês que a página de ajuda da empresa registra.
 
-A tecnologia é da empresa FaceTec. Segundo a empresa, ela confere se há uma pessoa real diante da câmera e usa o rosto para estimar se a pessoa tem pelo menos 18 anos. Quando a estimativa não basta, pode ser pedido um documento.
+A tecnologia é da empresa FaceTec. Pela descrição do Grindr, ela confere se há uma pessoa real diante da câmera e usa o rosto para estimar se a pessoa tem pelo menos 18 anos. Quando a estimativa não basta, pode ser pedido um documento.
 
-A empresa avisa que a estimativa pode errar, que não usa reconhecimento facial nem comparação biométrica e que não guarda a selfie nem o vídeo. A conferência pode ser pedida também quando denúncias ou sistemas de segurança indicam sinais de uso por menor.
+O Grindr avisa que a estimativa pode errar, que não usa reconhecimento facial nem comparação biométrica e que não guarda a selfie nem o vídeo. A conferência pode ser pedida também quando denúncias ou sistemas de segurança indicam sinais de uso por menor.
 
 fonte: Grindr, Age Assurance on Grindr, página de ajuda | https://help.grindr.com/hc/en-us/articles/47133656615827-Age-Assurance-on-Grindr
 fonte: Grindr, Keeping Minors Off Grindr | https://www.grindr.com/blog/keeping-minors-off-grindr
@@ -96,7 +96,7 @@ fonte: ANPD, Denúncias do ECA Digital | https://www.gov.br/anpd/pt-br/assuntos/
 
 ### qualificacao 1 Como o caso se qualifica?
 
-O aplicativo de encontros fornece um ambiente governado de visibilidade e contato, e não apenas um programa. A promessa de que o ambiente é restrito a adultos integra a utilidade legitimamente esperada, porque organiza a confiança com que o usuário se expõe e se relaciona, e a regra de idade, a conferência e a moderação anunciadas são sinais produzidos e administrados pelo próprio fornecedor.
+O aplicativo de encontros fornece mais do que um programa. Fornece um ambiente governado de visibilidade e contato. A promessa de que o ambiente é restrito a adultos integra a utilidade legitimamente esperada, porque organiza a confiança com que o usuário se expõe e se relaciona, e a regra de idade, a conferência e a moderação anunciadas são sinais produzidos e administrados pelo próprio fornecedor.
 
 >! Em plataformas, a confiança não é subproduto espontâneo da boa execução do serviço. Frequentemente, ela é produzida, calibrada e mantida por desenho. (p. 781)
 
@@ -109,11 +109,11 @@ A vulnerabilidade relevante é semiótica. O usuário não tem como verificar, d
 
 > A vulnerabilidade semiótica descreve, nesse plano, uma perda estrutural de capacidade de verificação, e não um defeito de atenção do consumidor. (p. 281)
 
-A resposta passa pelo defeito do serviço. Pelo art. 14 do CDC, é defeituoso o serviço que não fornece a segurança que dele se pode esperar, consideradas as circunstâncias, entre elas o modo de fornecimento e os riscos que razoavelmente se esperam, e o art. 17 do CDC equipara ao consumidor todas as vítimas do evento.
+A resposta passa pelo defeito do serviço. É defeituoso o serviço que não dá a segurança que dele se pode esperar, conforme o modo de fornecimento e os riscos razoáveis, e todas as vítimas do evento se equiparam ao consumidor, pelos arts. 14 e 17 do CDC.
 
 > A distinção é importante porque o CDC já separa, em sua arquitetura, a tutela da segurança e a tutela da adequação. Se o núcleo do problema estiver na fruição rebaixada, a lente principal será a do vício. Se estiver na produção de risco ou dano intolerável em dimensão pessoal, a hipótese se desloca para a lógica do defeito. (p. 676)
 
-A alegação de culpa exclusiva de terceiro, do art. 14, § 3º, II, do CDC, encontra aqui o seu limite. Quando a conferência existe justamente para conter a declaração falsa de idade, essa declaração não é fato estranho ao serviço, e sim o risco que ele se propôs a administrar.
+A alegação de culpa exclusiva de terceiro encontra aqui o seu limite. Quando a conferência existe justamente para conter a declaração falsa de idade, essa declaração é o próprio risco que o serviço se propôs a administrar.
 
 >! Se a própria plataforma institucionaliza determinada funcionalidade, conhece os riscos correlatos e permite que a circulação de valor se desenvolva em ambiente comunicacional objetivamente confuso, não pode tratar o consumidor como fiador universal das falhas do sistema. (p. 615)
 > Quando o fornecedor já conhece a fragilidade do ecossistema transacional, não pode tratar seus efeitos como se fossem culpa residual do consumidor ou acidente totalmente exógeno à atividade. O risco passa a integrar o círculo profissional da própria operação econômica. (p. 611)
@@ -124,7 +124,7 @@ A estrutura é a do caso dos presentes irregulares. Ali, a plataforma institucio
 
 > Em vez de tratar a fraude como problema estrutural de seu próprio ambiente transacional, a Riot redistribuiu o risco para uma massa indistinta de consumidores, suprimiu ativos, interrompeu funcionalidade oficial de circulação de conteúdo e operou sanções fundadas em presunções amplas de corresponsabilidade, inclusive sobre usuários que não participaram conscientemente da fraude. (p. 610)
 
-Aqui, a plataforma institucionaliza uma porta de entrada restrita a adultos, conhece o risco de que menores a atravessem e escolhe a forma e a frequência da conferência. A lição se transporta inteira, porque a confiança produzida pela funcionalidade oficial é protegida e o usuário não pode absorver sozinho a falha que o próprio ambiente produz.
+Aqui, a plataforma institucionaliza uma porta de entrada restrita a adultos, conhece o risco de que menores a atravessem e escolhe a forma e a frequência da conferência. A lição se aplica, porque a confiança produzida pela funcionalidade oficial é protegida e o usuário não pode absorver sozinho a falha que o próprio ambiente produz.
 
 > O consumidor passa a funcionar como amortecedor da falha sistêmica do ambiente. (p. 613)
 
@@ -134,7 +134,7 @@ Daí a primeira alegação que o caso permite, a de serviço inadequado por falh
 
 ### frequencia 1 A conferência única basta?
 
-A frequência da conferência é escolha de arquitetura do fornecedor, e não detalhe técnico neutro. A segurança devida não se esgota no ingresso, porque a adequação do serviço inclui segurança ao longo do tempo, e a conferência única atesta a pessoa diante da câmera num instante, e não quem opera a conta depois.
+A frequência da conferência é escolha de arquitetura do fornecedor. A segurança devida não se esgota no ingresso, porque a adequação do serviço inclui segurança ao longo do tempo, e a conferência única só atesta quem estava diante da câmera naquele instante.
 
 > A adequação não se resume ao desempenho imediato, como sabor, conservação ou aparência; inclui segurança e qualidade ao longo do tempo, de modo que o produto não cause danos à integridade física, psíquica ou patrimonial do consumidor. (p. 140)
 > Do mesmo modo, segurança não deve ser lida como mera prudência individual, mas como autoproteção em ambiente no qual a assimetria informacional é regra e no qual a própria plataforma define o padrão do que conta como conduta segura, risco aceitável e resposta a incidentes. Em termos jurídicos, isso desloca o centro do problema para a configuração do risco pelo fornecedor, por desenho de fluxos, políticas internas, padrões de autenticação e rotinas de verificação e contestação. (p. 384)
@@ -155,10 +155,10 @@ O ônus de justificar a escolha é do fornecedor. A auditabilidade aberta não e
 
 Os registros que reconstroem o caso estão com a plataforma, como o histórico da conta, os resultados da conferência, as denúncias recebidas e o que a moderação fez com elas. A inversão do ônus da prova, no art. 6º, VIII, do CDC, é o caminho natural, e a exibição de documentos pode ser requerida.
 
->! Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
+> Quem controla logs, históricos, critérios decisórios, versões relevantes, registros de interface, fluxos de moderação, parâmetros de alteração e vestígios de sanção controla, em larga medida, as condições de reconstrução jurídica do que ocorreu. (p. 734)
 > Quando houver risco maior sem informação suficientemente ostensiva, defeito informacional ou mutação relevante cuja inteligibilidade dependa de dados controlados pela empresa, incumbirá a ela demonstrar a inexistência do vício ou da desconformidade, e não ao consumidor provar no escuro o que se passou dentro do ambiente que ele não controla (Miragem, 2020, p. 488). (p. 660)
 
-Um dado pesa na prova. Segundo a página de ajuda da empresa, o relatório de dados que o usuário pode baixar traz só as mensagens e imagens que ele enviou, e não as que recebeu, de modo que a conversa inteira depende do que a plataforma guarda.
+Um dado pesa na prova. Como o relatório que o usuário pode baixar só traz o que ele mesmo enviou, a conversa inteira depende do que a plataforma guarda.
 
 > Nesses cenários, exigir prova exaustiva da parte vulnerável como se as condições de produção do litígio fossem simétricas significa, na prática, premiar o controle privado da obscuridade. (p. 735)
 
@@ -166,11 +166,11 @@ fonte: Grindr, Accessing your personal data, página de ajuda | https://help.gri
 
 ### coletiva 1 Por que a resposta tende a ser coletiva?
 
-A conferência é a mesma para todos os usuários, e a sua falha se repete a cada conta que passa pela porta. O problema está no desenho, e não no episódio, o que faz da tutela coletiva a via adequada, com os legitimados do art. 82 do CDC e a tutela específica do art. 84 do CDC para corrigir o desenho.
+A conferência é a mesma para todos os usuários, e a sua falha se repete a cada conta que passa pela porta. O problema está no desenho, o que faz da tutela coletiva a via adequada, com a legitimação e a tutela específica dos arts. 82 e 84 do CDC.
 
->! A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
+> A tutela coletiva se justifica quando a fonte lesiva permanece unitária, reiterável e incorporada ao funcionamento ordinário da plataforma. (p. 774)
 
-A criança que atravessa a porta e a família dela podem ser vítimas do evento, equiparadas ao consumidor pelo art. 17 do CDC. A equiparação não dispensa demonstrar o defeito e o nexo com o dano.
+A criança que atravessa a porta e a família dela podem ser vítimas do evento, equiparadas ao consumidor. A equiparação não dispensa demonstrar o defeito e o nexo com o dano.
 
 A via administrativa corre ao lado. A ANPD fiscaliza o Estatuto Digital e recebe denúncias sobre conferência de idade ausente ou deficiente, e os deveres dos arts. 6º, 14 e 15 da Lei nº 15.211/2025 entram na conta. O Ministério Público pode ser provocado por representação.
 
@@ -180,7 +180,7 @@ fonte: ANPD, Denúncias do ECA Digital | https://www.gov.br/anpd/pt-br/assuntos/
 
 ### autometria 1 A promessa do fornecedor mede o dever dele?
 
-Mede. Pela autometria, a extensão dos deveres se lê nas escolhas do próprio fornecedor. Quem vende um ambiente restrito a adultos e anuncia conferir a idade de quem entra responde na medida dessa promessa, que ele mesmo escolheu fazer.
+Pela autometria, a extensão dos deveres se lê nas escolhas do próprio fornecedor. Quem vende um ambiente restrito a adultos e anuncia conferir a idade de quem entra responde na medida dessa promessa, que ele mesmo escolheu fazer.
 
 ### metodo 2 O que este caso testa, e o que não testa?
 

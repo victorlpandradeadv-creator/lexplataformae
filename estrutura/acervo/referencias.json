@@ -2871,5 +2871,49 @@
   "natureza": "protegida",
   "arquivo": "20261216222108",
   "distancia_dias": 0
+ },
+ {
+  "url": "https://support.riotgames.com/pt-br/league-of-legends/gameplay/mmr-rank-and-lp",
+  "acesso": "2026-12-16",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/explicou-e-nao-orientou.md",
+  "natureza": "oficial",
+  "arquivo": "20261216230810",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://support.riotgames.com/pt-br/league-of-legends/gameplay/matchmaking-and-autofill",
+  "acesso": "2026-12-16",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/explicou-e-nao-orientou.md",
+  "natureza": "oficial",
+  "arquivo": "20261216230843",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-ranked-2026/",
+  "acesso": "2026-12-16",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/explicou-e-nao-orientou.md",
+  "natureza": "oficial",
+  "arquivo": "20261216230921",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-15-notes/",
+  "acesso": "2026-12-16",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/explicou-e-nao-orientou.md",
+  "natureza": "oficial",
+  "arquivo": "20261216231004",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://www.instagram.com/reel/DhA6dxXh8j3/",
+  "acesso": "2026-12-16",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/explicou-e-nao-orientou.md",
+  "natureza": "protegida",
+  "situacao": "O Internet Archive recusa arquivar o Instagram, conferido em 16/12/2026. O vídeo está no acervo privado do autor."
  }
 ]

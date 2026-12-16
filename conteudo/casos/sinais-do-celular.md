@@ -21,23 +21,23 @@ O que o aplicativo fica sabendo sobre o resto do seu celular?
 
 Para vender, entregar ou mostrar vídeos, um aplicativo precisa de algumas informações suas. Saber quais outros aplicativos você tem, se está numa ligação ou se está deitado é outra conversa.
 
-Um criador de conteúdo diz ter achado essa coleta em aplicativos muito usados no Brasil. A lista do que você tem instalado é tratada como dado sensível pela própria loja do Google, e isso ajuda a saber o que cobrar.
+Um criador de conteúdo diz ter achado essa coleta em aplicativos muito usados no Brasil. A lista do que você tem instalado é tratada como dado sensível pela própria loja do Google, e isso ajuda a saber o que exigir.
 
 ### denuncia 0,1,2 O que os vídeos dizem ter encontrado?
 
 No Mercado Livre, um módulo listaria os aplicativos do celular e mandaria ao servidor quantos há em cada categoria. Outro conferiria a cada segundo se há uma chamada em andamento, sem escutar a conversa.
 
-quadro: ml-aplicativos | mercadolivre | O módulo que o vídeo atribui ao Mercado Livre, com a leitura dos aplicativos instalados e o envio por categoria.
+quadro: ml-aplicativos | mercadolivre | Mercado Livre. A leitura dos aplicativos instalados e o envio por categoria.
 
-No Kwai, a lista de aplicativos procurados incluiria programas de benefício social, bancos e casas de aposta. O aplicativo também esconderia a tela de bloqueio das contas usadas pelo Google para fiscalizar.
+No Kwai, a lista de aplicativos procurados incluiria programas de benefício social, bancos e casas de aposta. O aplicativo também deixaria de mostrar a sua tela de bloqueio às contas que o Google usa para fiscalizar.
 
-quadro: kwai-lista | kwai | O trecho que o vídeo atribui ao Kwai, com a montagem da lista de aplicativos do aparelho.
+quadro: kwai-lista | kwai | Kwai. A montagem da lista de aplicativos do aparelho.
 
 No TikTok, sensores do aparelho serviriam para estimar se a pessoa está parada, andando, deitada ou no carro. Na Uber, a bateria iria junto com o pedido da corrida. O próprio vídeo registra que a empresa nega usá-la no preço.
 
-quadro: tiktok-deitado | tiktok | Os campos que o vídeo atribui ao TikTok, com a estimativa de a pessoa estar parada, andando, deitada ou no carro.
+quadro: tiktok-deitado | tiktok | TikTok. Os campos que estimam se a pessoa está parada, andando, deitada ou no carro.
 
-Aparecem ainda o Duolingo, que calcularia todo dia a chance de você voltar amanhã, e o Tinder, que daria uma nota a cada foto.
+Outros dois vídeos dizem que o Duolingo calcula todo dia a chance de você voltar amanhã e que o Tinder dá uma nota a cada foto.
 
 fonte: @euteseu, vídeo sobre o Mercado Livre, no Instagram (2026) | https://www.instagram.com/reel/Dgp2f7fBP8O/
 fonte: @euteseu, vídeo sobre o Kwai, no Instagram (2026) | https://www.instagram.com/reel/DgyPEF8BmV6/
@@ -59,17 +59,13 @@ fonte: Tinder, What's Photo Selector? | https://www.help.tinder.com/hc/en-us/art
 
 ### hipotese 0,1,2 O que ainda falta provar?
 
-Os vídeos descrevem o que o criador diz ter achado ao abrir os aplicativos. Nenhuma fonte independente repetiu a análise até a data desta página, e por isso o que vem só deles fica aqui como hipótese.
-
 Ler um dado e usar um dado são coisas diferentes. Saber se há uma ligação em andamento pode servir para evitar golpe por telefone, que é comum no Brasil. Um vídeo que mostra a leitura não mostra o motivo, e só a empresa pode dizer qual é.
 
 O teste sobre as fotos do Tinder usou imagens criadas pelo próprio autor do vídeo. Ele diz que o modelo dá nota menor a peles mais escuras. É uma alegação grave, que pede repetição com método publicado antes de ser tratada como fato.
 
-As telas trazem o nome do arquivo e, em vários casos, a versão do aplicativo e a ferramenta usada. Isso torna a análise repetível, mas não a torna repetida. Os quadros são montagens do criador sobre o material que ele extraiu, e o perfil dele informa que a investigação usa inteligência artificial.
-
 ### importa 0 Por que isso importa para você?
 
-Os aplicativos que você tem contam se recebe benefício, onde tem conta, se aposta, se procura par e se cuida de alguma doença. Ninguém precisou perguntar nada disso para você.
+Pelos seus aplicativos dá para saber se você recebe benefício, em que banco tem conta, se aposta, se procura um par e se trata alguma doença. Ninguém precisou perguntar.
 
 Quem conhece o seu momento escolhe melhor a hora de oferecer. Você vê uma coincidência, e a empresa vê um dado.
 
@@ -81,13 +77,13 @@ Confira as permissões nas configurações do celular e desligue o que não faz 
 
 ### qualificacao 1 O que a lei exige de quem coleta?
 
-Finalidade, necessidade e transparência, pelo art. 6º da LGPD. O dado precisa servir a um propósito legítimo e informado e limitar-se ao mínimo para ele. A lista de aplicativos pode revelar saúde, religião e vida sexual, e essa inferência aproxima o tratamento do regime dos dados sensíveis.
+O art. 6º da LGPD exige finalidade, necessidade e transparência. O dado precisa servir a um propósito legítimo e informado e limitar-se ao mínimo para ele. A lista de aplicativos pode revelar saúde, religião e vida sexual, e essa inferência aproxima o tratamento do regime dos dados sensíveis.
 
 No plano do consumo, a coleta que a pessoa não conhece é característica do serviço que o fornecedor deixou de informar, pelos arts. 6º, III, e 31 do CDC. A menção genérica a informações do dispositivo, perdida nos termos, não cumpre o dever quando o dado é inesperado para aquele serviço.
 
 ### perfil 1 Por que o dado do aparelho interessa ao consumo?
 
-Porque a plataforma deixa de conhecer só o que a pessoa comprou e passa a conhecer o estado em que ela está. O conhecimento da circunstância permite escolher a hora, a forma e o preço da oferta.
+Com ele, a plataforma conhece o que a pessoa comprou e também o estado em que ela está. O conhecimento da circunstância permite escolher a hora, a forma e o preço da oferta.
 
 >! O ponto merece especial cuidado porque, nesse cenário, a plataforma deixa de conhecer o consumidor apenas como titular de conta, adquirente de conteúdos ou destinatário de publicidade segmentada. Passa a conhecê-lo como padrão. Como previsibilidade. Como suscetibilidade. (p. 798-799)
 
@@ -105,7 +101,7 @@ Confirmada, a conduta agravaria a responsabilidade e esvaziaria a defesa fundada
 
 ### prova 1 Como se verifica uma coleta?
 
-De fora, melhor do que nos outros casos. O tráfego entre o aparelho e o servidor pode ser observado num celular de teste, com a versão registrada, e a perícia confronta o que saiu com o que a política de privacidade declara. A finalidade continua com a empresa, que tem o dever de prestar contas, pelo art. 6º, X, da LGPD.
+A coleta se verifica de fora, com mais facilidade do que a regra de uma partida. O tráfego entre o aparelho e o servidor pode ser observado num celular de teste, com a versão registrada, e a perícia confronta o que saiu com o que a política de privacidade declara. A finalidade continua com a empresa, que tem o dever de prestar contas, pelo art. 6º, X, da LGPD.
 
 ### metodo 2 O que este caso testa, e o que não testa?
 
