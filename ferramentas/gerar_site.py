@@ -5187,7 +5187,7 @@ def copia_arquivada(url):
     ts = x["arquivo"]
     import datetime as _dt
     hora = _dt.datetime.strptime(ts[:14].ljust(14, "0"), "%Y%m%d%H%M%S") - _dt.timedelta(hours=3)  # o arquivo data em UTC, o site em Brasília
-    return f'https://web.archive.org/web/{ts}/{x.get("endereco_atual") or x["url"]}', hora.strftime("%d/%m/%Y")
+    return f'https://web.archive.org/web/{ts}/{x.get("endereco_copia") or x.get("endereco_atual") or x["url"]}', hora.strftime("%d/%m/%Y")
 
 
 def link_copia(url, classe="copia-arquivada"):

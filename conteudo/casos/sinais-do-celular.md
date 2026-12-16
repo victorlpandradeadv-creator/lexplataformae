@@ -55,7 +55,6 @@ A mesma regra diz que a lista não pode ser vendida nem compartilhada para anál
 No Tinder, o recurso que escolhe fotos é público. A empresa diz que ele funciona no próprio aparelho e que não recolhe as fotos da galeria nem a biometria. O vídeo concorda com a primeira parte e diz que uma nota de cada foto do perfil sai do celular, o que a página do recurso não esclarece.
 
 fonte: Google Play, Use of the broad package (App) visibility permission | https://support.google.com/googleplay/android-developer/answer/10158779?hl=en
-fonte: Google Play, Permissions and APIs that access sensitive information | https://support.google.com/googleplay/android-developer/answer/10446026?hl=en
 fonte: Tinder, What's Photo Selector? | https://www.help.tinder.com/hc/en-us/articles/21276850679693-Photo-Selector
 
 ### hipotese 0,1,2 O que ainda falta provar?
