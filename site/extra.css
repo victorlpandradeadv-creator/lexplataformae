@@ -2209,3 +2209,14 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
   .mapa-no a, .mapa-centro, .mapa-linha { transition: none; animation: none; }
   .mapa-no a:hover, .mapa-no a:focus-visible, a.mapa-centro:hover { transform: none; }
 }
+
+/* Quem investiga e quadros citados, 16/12/2026. */
+.quadro-citado { margin: 1.4rem 0; }
+.quadro-citado img { display: block; width: 100%; height: auto; background: #0a0c12; border: 1px solid var(--linha, #cfc8bb); }
+.quadro-citado figcaption { margin-top: .55rem; font-size: .95rem; }
+.quadro-citado .quadro-credito { display: block; margin-top: .25rem; font-size: .85rem; color: var(--tinta-2); }
+.denuncia-estado p { border: 1px solid var(--rubrica); padding: .8rem 1rem; margin: 0; }
+.investiga-lista { list-style: none; padding: 0; margin: 0; }
+.investiga-lista li { padding: .7rem 0; border-top: 1px solid var(--linha, #cfc8bb); }
+.investiga-lista p { margin: 0; }
+.investiga-lista .investiga-caso { font-size: .95rem; margin-top: .2rem; }

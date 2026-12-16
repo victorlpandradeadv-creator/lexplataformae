@@ -2020,6 +2020,36 @@ AMPLIACOES = [
      "paginas": ["problemas/loja-virtual/", "problemas/prova/", "problemas/muita-gente/", "doutrina/prova/",
                  "conceitos/vulnerabilidade-semiotica/", "conceitos/ilicito-de-arquitetura/", "conceitos/auditabilidade-aberta/",
                  "conceitos/equivalencia-de-valor-funcional/"]},
+    {"id": "caso-partidas-com-robos", "href": "casos/partidas-com-robos/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "Quantos dos seus adversários são gente de verdade?",
+     "nome": "Denúncia em exame, os robôs não declarados nas partidas",
+     "frase": "Denúncias sobre sete jogos tratadas como hipótese, lidas pelo pareamento opaco e pela publicidade enganosa por arquitetura.",
+     "paginas": ["problemas/promessa/", "problemas/prova/", "problemas/muita-gente/", "doutrina/informacao/", "doutrina/auditabilidade/", "conceitos/vulnerabilidade-semiotica/"]},
+    {"id": "caso-dificuldade-calibrada", "href": "casos/dificuldade-calibrada/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "A fase ficou difícil, ou ficou difícil para você?",
+     "nome": "Denúncia em exame, a dificuldade ajustada ao jogador",
+     "frase": "O ajuste dinâmico de dificuldade lido pela finalidade a que serve e pela teleologia abusiva.",
+     "paginas": ["problemas/pressa/", "problemas/sorteio/", "doutrina/ilicito/", "conceitos/teleologia-abusiva/"]},
+    {"id": "caso-preco-por-perfil", "href": "casos/preco-por-perfil/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "O preço que aparece para você é o mesmo que aparece para os outros?",
+     "nome": "Denúncia em exame, a oferta que muda conforme a conta",
+     "frase": "Oferta personalizada, desconto para quem desiste e compra recusada, com o que já se confirma e o que falta comparar.",
+     "paginas": ["problemas/pressa/", "problemas/moeda/", "problemas/loja-virtual/", "conceitos/antecipacao-hipercuratorial/", "conceitos/autometria/"]},
+    {"id": "caso-reembolso-punido", "href": "casos/reembolso-punido/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "Pediu o dinheiro de volta. A conta pode ser punida por isso?",
+     "nome": "Denúncia em exame, a conta punida pelo reembolso",
+     "frase": "A dedução maior que a entrega e o bloqueio da conta, a partir de regras publicadas pelas próprias empresas.",
+     "paginas": ["problemas/conta-bloqueada/", "problemas/moeda/", "problemas/crianca/", "doutrina/remedios/"]},
+    {"id": "caso-direito-de-recusar", "href": "casos/direito-de-recusar/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "Quem trabalha por aplicativo pode mesmo dizer não?",
+     "nome": "Denúncia em exame, a recusa no trabalho por aplicativo",
+     "frase": "A recusa que tem consequência oculta, a gorjeta fora da oferta e a ferramenta que informa, lidas como regime de fornecimento.",
+     "paginas": ["problemas/trabalho-por-app/", "problemas/prova/", "plataformas/produtividade-gig-economy/", "alem-do-consumo/"]},
+    {"id": "caso-sinais-do-celular", "href": "casos/sinais-do-celular/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
+     "leigo": "O que o aplicativo fica sabendo sobre o resto do seu celular?",
+     "nome": "Denúncia em exame, os sinais que o aparelho entrega",
+     "frase": "A coleta inesperada lida pela informação devida, pela finalidade e pelo uso do perfil para governar a decisão.",
+     "paginas": ["problemas/regras-escondidas/", "problemas/rede-social/", "doutrina/auditabilidade/", "conceitos/auditabilidade-aberta/"]},
 ]
 
 
@@ -2227,10 +2257,37 @@ def carregar_caso(arq):
             elif linha.startswith("fonte:"):
                 t, _, u = linha[6:].partition("|")
                 atual["fontes"].append((t.strip(), u.strip()))
+            elif linha.startswith("quadro:"):
+                # Quadro de vídeo de terceiro, a título de citação, desde 16/12/2026. `quadro: arquivo | vídeo | legenda`.
+                atual["ordem"].append(("quadro", [v.strip() for v in linha[7:].split("|", 2)]))
             else:
                 atual["paragrafos"].append(linha.strip())
                 atual["ordem"].append(("p", linha.strip()))
     return dados
+
+
+# Quem investiga, desde 16/12/2026, por ordem do autor. Pessoas que publicam denúncias sobre aplicativos, com os vídeos de cada uma
+# e o caso em que cada vídeo foi examinado. Texto e lista em conteudo/investigadores.json.
+INVESTIGA = json.loads((RAIZ / "conteudo" / "investigadores.json").read_text(encoding="utf-8"))
+INVESTIGADORES = {i["slug"]: i for i in INVESTIGA["investigadores"]}
+# O vídeo de que sai cada quadro, pelo nome curto que os casos usam.
+VIDEO_DO_QUADRO = {"freefire": "DglaJIFB5yn", "mlbb": "Dg3ZMwMBQZy", "honor": "Dg_GUnWhVUC", "clash": "Dg5Nf1jhO94", "candy": "DgQ02TYB_AL",
+                   "royalkingdom": "Dgi41WVBFFK", "monopoly": "DgbJDH4hqGY", "brawl": "DgxfWMshFH-", "temu": "Dg2sb8mhsue",
+                   "dramabox": "DgqiPZ9hrtU", "efootball": "Dg0ENTghR4Q", "ubermotor": "Dg8kykeB-w-", "99": "Dg02oUDB9Ne",
+                   "ifoodentrega": "Dg-fmBfBIXn", "mercadolivre": "Dgp2f7fBP8O", "kwai": "DgyPEF8BmV6", "tiktok": "DgOW8dcBvPf",
+                   "wildrift": "Dgu6ezPxKUk"}
+
+
+def quadro_html(q, prefixo):
+    """O quadro citado, com autor, origem e a ressalva da licença. Sem rosto e sem nome de terceiro."""
+    arquivo, video, legenda = q
+    from PIL import Image
+    with Image.open(RAIZ / "site" / "quadros" / f"{arquivo}.webp") as im:
+        larg, alt = im.size
+    quem = next(i for i in INVESTIGA["investigadores"] if any(v[0] == VIDEO_DO_QUADRO[video] for v in i["videos"]))
+    return (f'<figure class="quadro-citado"><img src="{prefixo}assets/quadros/{arquivo}.webp" alt="{esc(legenda)}" width="{larg}" height="{alt}" loading="lazy" decoding="async">'
+            f'<figcaption>{esc(legenda)} <span class="quadro-credito">Quadro de vídeo de {esc(quem["nome"])}, <a href="https://www.instagram.com/reel/{VIDEO_DO_QUADRO[video]}/" rel="noopener">{esc(quem["arroba"])}, no Instagram</a>. '
+            'Citação para comentário, fora da licença CC BY 4.0 deste site.</span></figcaption></figure>')
 
 
 CASOS_CAPA = carregar_caso(RAIZ / "conteudo" / "casos-comentados.md")
@@ -2266,6 +2323,8 @@ def _secao_caso(x, prefixo):
         solta()
         if tipo == "p":
             corpo.append(f"<p>{esc(v)}</p>")
+        elif tipo == "quadro":
+            corpo.append(quadro_html(v, prefixo))
         else:
             corpo.append(f'<aside class="caixa-citacao"><blockquote class="citacao impacto"><p>{esc(v["texto"])}{pg(v["ref"], prefixo, v["texto"])}</p></blockquote></aside>')
     solta()
@@ -2276,6 +2335,67 @@ def _secao_caso(x, prefixo):
             f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a>{(" · " + link_copia(u)) if link_copia(u) else ""}</li>' for t, u in x["fontes"]) + "</ul></details>")
     return (f'<section class="ext em-modo {modos} caso-{x["campo"]}"><h2 class="pergunta-secao" id="{x["campo"]}">{esc(x["pergunta"])}</h2>'
             + "".join(corpo) + fontes + "</section>")
+
+
+def _aviso_denuncia(c, prefixo):
+    """O estado do caso que nasce de denúncia, à vista antes do texto."""
+    if c["meta"].get("tipo") != "denuncia":
+        return ""
+    i = INVESTIGADORES[c["meta"]["investigador"]]
+    return (f'<section class="ext denuncia-estado"><p><b>Denúncia em exame.</b> Esta página parte do que publicou <a href="{prefixo}quem-investiga/{i["slug"]}/">{esc(i["nome"])}, {esc(i["arroba"])}</a>. '
+            'O que vem só dele é hipótese. O que outra fonte confirma aparece à parte.</p></section>')
+
+
+def _lista_casos(casos, prefixo, rotulo):
+    return (f'<nav class="ext casos-lista" aria-label="{esc(rotulo)}"><ul class="partes problemas-lista">' + "".join(
+        f'<li><a href="{prefixo}casos/{c["meta"]["slug"]}/"><span class="parte-titulo">{esc(c["titulo"])}</span>'
+        f'<span class="parte-resumo">{esc(c["meta"].get("resumo", ""))}</span></a>'
+        f'<p class="cartao-marca">{marca_acrescimo(_data_curta(c["meta"]["data"]), "Caso comentado em " + _data_longa(c["meta"]["data"]) + ".")}</p></li>'
+        for c in casos) + "</ul></nav>")
+
+
+def gerar_investiga():
+    """quem-investiga/ e uma página por investigador. Acréscimo posterior de 16/12/2026."""
+    A, titulos = INVESTIGA, {c["meta"]["slug"]: c["titulo"] for c in CASOS}
+    ps = lambda l: "".join(f"<p>{esc(t)}</p>" for t in l)
+
+    def escreve(caminho, titulo_aba, desc, corpo, prefixo, ld):
+        destino = SAIDA / caminho
+        destino.mkdir(parents=True, exist_ok=True)
+        (destino / "index.html").write_text(pagina(titulo_aba, desc, corpo, prefixo, caminho, ld, camada="mista", imagem="casos", lei=False), encoding="utf-8")
+
+    prefixo = "../"
+    lis = "".join(f'<li><a href="{prefixo}quem-investiga/{i["slug"]}/"><span class="parte-titulo">{esc(i["nome"])}, {esc(i["arroba"])}</span>'
+                  f'<span class="parte-resumo">{esc(i["resumo"])}</span></a></li>' for i in A["investigadores"])
+    corpo = (f'<article class="folha alem-pagina investiga-pagina"><p class="sobrelinha-ext"><a href="{prefixo}casos/">{esc(CASOS_CAPA["titulo"])}</a> · '
+             + marca_acrescimo("16/12/2026", "Página acrescentada em 16 de dezembro de 2026.") + "</p>"
+             f'<header class="folha-cabeca ext-cabeca"><h1>{esc(A["titulo"])}</h1></header><section class="ext abertura-problema">{ps(A["abertura"])}</section>'
+             f'<nav class="ext casos-lista" aria-label="Quem investiga"><ul class="partes problemas-lista">{lis}</ul></nav>'
+             f'<section class="ext"><h2 class="pergunta-secao" id="regras">O que quer dizer estar aqui?</h2>{ps(A["regras"])}</section>'
+             + saidas_html([(CASOS_CAPA["titulo"], f"{prefixo}casos/"), ("Manifestação das plataformas", f"{prefixo}manifestacao/")]) + "</article>")
+    escreve("quem-investiga/", "Quem investiga · denúncias sobre aplicativos examinadas pelo direito · Lex Plataformae",
+            "Pessoas que abrem aplicativos e publicam o que acham, com a lista do que denunciaram e o caso em que cada denúncia foi examinada.",
+            corpo, prefixo, {"@context": "https://schema.org", "@type": "CollectionPage", "name": A["titulo"], "inLanguage": "pt-BR", "url": f"{BASE}/quem-investiga/", "dateModified": "2026-12-16"})
+    prefixo = "../../"
+    for i in A["investigadores"]:
+        linhas = ""
+        for vid, app, tema, casos in i["videos"]:
+            onde = ", ".join(f'<a href="{prefixo}casos/{s}/">{esc(titulos[s])}</a>' for s in casos) or "Ainda sem caso"
+            linhas += (f'<li><p class="investiga-video"><a href="https://www.instagram.com/reel/{vid}/" rel="noopener"><b>{esc(app)}</b></a>. {esc(tema)}.</p>'
+                       f'<p class="investiga-caso">{onde}</p></li>')
+        meus = [c for c in CASOS if c["meta"].get("investigador") == i["slug"]]
+        corpo = (f'<article class="folha alem-pagina investiga-pagina"><p class="sobrelinha-ext"><a href="{prefixo}quem-investiga/">{esc(A["titulo"])}</a> · '
+                 + marca_acrescimo(_data_curta(i["desde"]), f'Página acrescentada em {_data_longa(i["desde"])}.') + "</p>"
+                 f'<header class="folha-cabeca ext-cabeca"><h1>{esc(i["nome"])}, {esc(i["arroba"])}</h1></header>'
+                 f'<section class="ext abertura-problema"><p>{esc(i["resumo"])}</p><p><a href="{i["perfil"]}" rel="noopener">Ver o perfil no Instagram</a></p></section>'
+                 + "".join(f'<section class="ext"><h2 class="pergunta-secao" id="parte-{n}">{esc(t)}</h2><p>{esc(x)}</p></section>' for n, (t, x) in enumerate(i["texto"], 1))
+                 + f'<section class="ext"><h2 class="pergunta-secao" id="casos">Que casos saíram daqui?</h2></section>' + _lista_casos(meus, prefixo, "Casos")
+                 + f'<section class="ext"><h2 class="pergunta-secao" id="videos">Os vídeos, um por um</h2><ul class="investiga-lista">{linhas}</ul></section>'
+                 + f'<section class="ext"><h2 class="pergunta-secao" id="correcao">Alguma coisa aqui está errada?</h2><p>{esc(A["regras"][1])}</p></section>'
+                 + saidas_html([(A["titulo"], f"{prefixo}quem-investiga/"), (CASOS_CAPA["titulo"], f"{prefixo}casos/"), ("Manifestação das plataformas", f"{prefixo}manifestacao/")]) + "</article>")
+        escreve(f'quem-investiga/{i["slug"]}/', f'{i["nome"]}, {i["arroba"]} · Quem investiga · Lex Plataformae', i["resumo"][:158], corpo, prefixo,
+                {"@context": "https://schema.org", "@type": "CollectionPage", "name": f'{i["nome"]}, {i["arroba"]}', "inLanguage": "pt-BR",
+                 "url": f'{BASE}/quem-investiga/{i["slug"]}/', "dateModified": i["desde"]})
 
 
 def gerar_casos():
@@ -2291,6 +2411,7 @@ def gerar_casos():
                  + marca_acrescimo(_data_curta(iso), f"Caso comentado em {_data_longa(iso)}.") + '</p>'
                  f'<header class="folha-cabeca ext-cabeca"><h1>{esc(c["titulo"])}</h1></header>'
                  f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in c["abertura"]) + '</section>'
+                 + _aviso_denuncia(c, prefixo)
                  + "".join(_secao_caso(x, prefixo) for x in c["secoes"])
                  # Os problemas do mesmo assunto vêm do campo problemas do bloco meta de cada caso, desde 02/12/2026.
                  + saidas_html([(COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")]
@@ -2315,18 +2436,21 @@ def gerar_casos():
     # A capa da seção
     prefixo = "../"
     A = CASOS_CAPA
-    lista = ('<nav class="ext casos-lista" aria-label="Casos"><ul class="partes problemas-lista">' + "".join(
-        f'<li><a href="{prefixo}casos/{c["meta"]["slug"]}/"><span class="parte-titulo">{esc(c["titulo"])}</span>'
-        f'<span class="parte-resumo">{esc(c["meta"].get("resumo", ""))}</span></a>'
-        f'<p class="cartao-marca">{marca_acrescimo(_data_curta(c["meta"]["data"]), "Caso comentado em " + _data_longa(c["meta"]["data"]) + ".")}</p></li>'
-        for c in CASOS) + "</ul></nav>") if CASOS else ""
+    fatos = [c for c in CASOS if c["meta"].get("tipo") != "denuncia"]
+    denuncias = [c for c in CASOS if c["meta"].get("tipo") == "denuncia"]
+    lista = _lista_casos(fatos, prefixo, "Casos") if fatos else ""
+    if denuncias:
+        lista += ('<section class="ext"><h2 class="pergunta-secao" id="em-exame">Denúncias em exame</h2>'
+                  '<p>Casos que partem de quem investiga aplicativos por conta própria. Cada página diz o que já se confirma e o que ainda é hipótese.</p></section>'
+                  + _lista_casos(denuncias, prefixo, "Denúncias em exame")
+                  + f'<p class="ext"><a class="ver-direitos" href="{prefixo}quem-investiga/">Ver quem investiga</a></p>')
     corpo = (f'<article class="folha alem-pagina casos-indice">'
              f'<p class="sobrelinha-ext">' + marca_acrescimo("25/11/2026", "Seção acrescentada em 25 de novembro de 2026.") + '</p>'
              f'<header class="folha-cabeca ext-cabeca"><h1>{esc(A["titulo"])}</h1></header>'
              f'<section class="ext abertura-problema">' + "".join(f"<p>{esc(t)}</p>" for t in A["abertura"]) + '</section>'
              + lista + (f'<p class="ext"><a class="ver-direitos" href="{prefixo}observatorio/">Ver todos os casos juntos, no observatório</a></p><p class="ext"><a class="ver-direitos" href="{prefixo}colunas/">Ler as colunas do autor no Jornal RS Connect</a></p>' if CASOS else "")
              + "".join(_secao_caso(x, prefixo) for x in A["secoes"])
-             + saidas_html([("Todos os problemas", f"{prefixo}problemas/"), (COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")])
+             + saidas_html([(INVESTIGA["titulo"], f"{prefixo}quem-investiga/"), ("Todos os problemas", f"{prefixo}problemas/"), (COMO_RECLAMAR["titulo"] if COMO_RECLAMAR else "Como reclamar", f"{prefixo}como-reclamar/")])
              + "</article>")
     jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "headline": A["titulo"], "inLanguage": "pt-BR", "url": f"{BASE}/casos/",
               "dateModified": max([c["meta"]["data"] for c in CASOS] or ["2026-11-25"]),
@@ -5860,6 +5984,9 @@ img { max-width: 100%; }
     for arq in (RAIZ / "ferramentas" / "fontes").iterdir():
         shutil.copy(arq, assets / "fontes" / arq.name)
     shutil.copy(RAIZ / "site" / "atlas.js", assets / "atlas.js")
+    (assets / "quadros").mkdir(parents=True, exist_ok=True)
+    for q in sorted((RAIZ / "site" / "quadros").glob("*.webp")):
+        shutil.copy(q, assets / "quadros" / q.name)
     if ILUSTRACOES_DIR.exists():
         (assets / "ilustracoes").mkdir(exist_ok=True)
         for arq in ILUSTRACOES_DIR.iterdir():
@@ -5896,6 +6023,7 @@ def gerar_auxiliares():
         + "".join(f"User-agent: {b}\nAllow: /\nDisallow: /mural/relatos.txt\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
+    urls += [BASE + "/quem-investiga/"] + [f"{BASE}/quem-investiga/{i}/" for i in INVESTIGADORES]
     urls += gerar_projeto.urls(sys.modules[__name__])
     urls += gerar_ciencia.urls(sys.modules[__name__])
     urls += gerar_para_levar.urls(sys.modules[__name__])
@@ -5953,6 +6081,7 @@ def gerar_auxiliares():
     if CASOS_CAPA:
         linhas.append(f"- [Casos comentados]({BASE}/casos/): notícias sobre plataformas e aparelhos conectados, com o fato confirmado separado da versão que circula e a leitura pelo direito brasileiro. Seção de 25/11/2026.")
         linhas += [f"  - [{c['titulo']}]({BASE}/casos/{c['meta']['slug']}/): {c['meta'].get('resumo', '')} Caso de {_data_curta(c['meta']['data'])}." for c in CASOS]
+        linhas.append(f"- [{INVESTIGA['titulo']}]({BASE}/quem-investiga/): pessoas que publicam denúncias sobre aplicativos e o caso em que cada denúncia foi examinada, sempre como hipótese até confirmação. Acréscimo de 16/12/2026.")
     if COMO_RECLAMAR:
         linhas.append(f"- [{COMO_RECLAMAR['titulo']}]({BASE}/como-reclamar/): Procon, consumidor.gov.br, Juizado e prazos, com o texto das leis. Acréscimo de 08/11/2026.")
     if SIGA:
@@ -6279,6 +6408,7 @@ def main():
     gerar_autometria()
     gerar_aviso()
     gerar_casos()
+    gerar_investiga()
     gerar_projeto.gerar(sys.modules[__name__])
     # Etapa 4 do plano de 09/12/2026, Ciência em movimento. Caderno de pesquisa, objeções e limites e atlas.
     gerar_ciencia.gerar(sys.modules[__name__])

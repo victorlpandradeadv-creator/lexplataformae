@@ -44,11 +44,15 @@ A meta é pelo menos um caso novo por mês. Cada caso traz a data em que foi esc
 
 Pode, mas não sozinho. O relato mostra onde procurar. Para virar caso comentado, a história precisa de fontes que se conferem fora do relato, como notícias, termos de uso, decisões ou documentos da própria empresa.
 
+A denúncia de quem investiga aplicativos em público segue regra parecida. Ela entra com a marca de denúncia em exame, e só quando existe ao menos uma fonte independente sobre a prática.
+
 Quem relatou nunca aparece no caso sem ter escolhido aparecer. Se publicou anonimamente, o caso também não traz o nome.
 
 ### relatos 1,2 Relatos e manifestações como indício
 
 O relato do mural entra no observatório como indício, e não como prova. Ele aponta a conduta a investigar. O caso só é escrito quando a conduta se confirma por fonte independente do relato.
+
+A denúncia pública de investigador identificado pode virar caso antes da confirmação integral, com a marca de denúncia em exame, desde que fonte independente trate da prática e que o comentário separe hipótese e fato.
 
 A resposta de uma plataforma no mural também é dado. O jeito de responder, o que a empresa explica e o que ela deixa sem explicar dizem alguma coisa sobre o seu modo de governar.
 

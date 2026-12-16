@@ -6,6 +6,8 @@ Terceiro caso comentado, de 09/12/2026, por ordem do autor, que deu liberdade pa
 
 data: 2026-12-09
 slug: wild-rift-partidas
+tipo: denuncia
+investigador: euteseu
 resumo: Um vídeo diz ter achado no código do Wild Rift partidas com robôs e ofertas calibradas pela empolgação. O que se confirma, o que é hipótese e o que a lei diria.
 problemas: promessa, pressa, prova
 
@@ -23,7 +25,7 @@ Em dezembro de 2026, um vídeo no Instagram disse ter aberto o código do aplica
 
 ### denuncia 0,1,2 O que o vídeo diz ter encontrado?
 
-O autor do vídeo diz ter feito a engenharia reversa do aplicativo. Segundo ele, há no código uma lista de 54 tipos de partida aquecida, preenchida com robôs, e um desses tipos teria nove robôs numa partida de dez, de modo que o único humano seria você.
+O vídeo é de Victor Hugo, que publica como @euteseu e diz ter feito a engenharia reversa do aplicativo. Segundo ele, há no código uma lista de 54 tipos de partida aquecida, preenchida com robôs, e um desses tipos teria nove robôs numa partida de dez, de modo que o único humano seria você.
 
 Ele diz também que existem tipos para a partida ranqueada, inclusive nas ligas mais altas, e que um modelo calcularia a chance de pôr você numa partida com robôs, que ele chama de aquecida, e quantos robôs ela teria. A vitória fácil depois de uma sequência ruim já estaria na conta.
 
@@ -31,11 +33,13 @@ Os robôs, segundo o vídeo, ganham conta, histórico de ranqueada e até horár
 
 Por fim, o vídeo diz que, quando a partida acaba, sai um pedido de desconto por cenário, com o campeão que você usou, os seus abates, as suas mortes e a sua sequência de vitórias, e que a conta guarda um valor de impulso. A oferta chegaria na hora da empolgação.
 
-fonte: Vídeo publicado no Instagram, com a denúncia comentada nesta página (2026) | https://www.instagram.com/reel/Dgu6ezPxKUk/
+quadro: wildrift-tipos | wildrift | A lista de partidas aquecidas que o vídeo atribui ao Wild Rift.
+
+fonte: @euteseu, vídeo sobre o Wild Rift, no Instagram (2026) | https://www.instagram.com/reel/Dgu6ezPxKUk/
 
 ### hipotese 0,1,2 Isso já está provado?
 
-Não. O que o vídeo descreve é uma denúncia, e não um fato confirmado. O código não foi publicado com o vídeo, e nenhuma fonte independente repetiu a análise até a data desta página.
+Não. O que o vídeo descreve é uma denúncia, e não um fato confirmado. O vídeo mostra trechos do código na tela, mas o material completo não foi publicado, e nenhuma fonte independente repetiu a análise até a data desta página.
 
 Por isso, aqui tudo o que vem do vídeo é hipótese que precisa de teste. Quem tiver como repetir a análise, inclusive o próprio autor do vídeo, pode publicar o que achar, e a página muda com a data da novidade.
 
