@@ -52,7 +52,7 @@ fonte: The Register, HP's CEO spells it out (2024) | https://www.theregister.com
 
 A multa que a Índia aplicou à HP em julho de 2026 não foi pelo bloqueio de cartuchos. A autoridade de concorrência indiana puniu a HP India por coordenar, com revendedores, propostas combinadas em licitações públicas de computadores e suprimentos de impressão.
 
-Os dois processos indianos começaram porque a própria HP India revelou o cartel em troca de uma multa menor. É um caso sério, mas de outra natureza, e não diz nada sobre o cartucho na sua impressora.
+Os dois processos indianos começaram porque a própria HP India revelou o cartel em troca de uma multa menor. É um caso sério, de outra natureza, que não diz nada sobre o cartucho na sua impressora.
 
 Os cartuchos da assinatura Instant Ink param de funcionar quando você cancela, mesmo com tinta dentro. Mas nesse plano você paga pelas páginas impressas, e os cartuchos vêm para ser devolvidos. O ponto sensível ali é se isso foi dito com clareza antes da adesão.
 
@@ -159,7 +159,7 @@ O presidente da HP justificou o bloqueio como proteção da propriedade intelect
 
 > A proteção da propriedade intelectual permanece íntegra em seu plano próprio, mas isso não autoriza que sua invocação funcione como cláusula geral de imunização contra controle de adequação, transparência, lealdade, equivalência funcional e tutela da fruição. (p. 737)
 
-O mesmo vale para a segurança. A alegação técnica precisa ser verificável. A auditabilidade aberta não exige que a HP revele o código, mas exige inteligibilidade mínima sobre o que interfere na fruição, inclusive o critério que separa o cartucho perigoso do cartucho apenas não licenciado.
+O mesmo vale para a segurança. A alegação técnica precisa ser verificável. A auditabilidade aberta deixa o código com a HP e cobra dela inteligibilidade mínima sobre o que interfere na fruição, inclusive o critério que separa o cartucho perigoso do cartucho apenas não licenciado.
 
 > A auditabilidade aberta é plenamente compatível com a propriedade intelectual porque não exige revelação integral de segredos empresariais ou exposição total da arquitetura tecnológica, mas apenas inteligibilidade institucional mínima sobre aquilo que interfere de modo juridicamente relevante na fruição. (p. 738)
 
@@ -173,7 +173,7 @@ O acordo americano aprovado em 2025 mostra o risco inverso. Corrigiu parte do re
 
 ### autometria 1 O modelo de negócio muda a medida dos deveres?
 
-Pela autometria, a extensão dos deveres se mede pelas escolhas do próprio fornecedor. A HP escolheu vender a impressora com prejuízo, segundo o seu presidente, recuperar a margem nos suprimentos e reter o controle remoto da compatibilidade.
+A autometria olha para as escolhas da própria HP. Segundo o seu presidente, a empresa escolheu vender a impressora com prejuízo, recuperar a margem nos suprimentos e reter o controle remoto da compatibilidade, e os deveres dela se medem por esse desenho.
 
 Quem retém esse controle responde, na mesma medida, pela informação prévia, pela estabilidade da função vendida e pela recomposição quando a altera. Vender barato o aparelho e lucrar na reposição é escolha legítima, e a contrapartida dela se lê nas condições que o próprio fornecedor criou.
 

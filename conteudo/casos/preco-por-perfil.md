@@ -95,7 +95,7 @@ A lei também proíbe recusar a venda a quem se dispõe a pagar, no art. 39, IX,
 
 ### autometria 1 O que a mudança na Europa diz sobre o Brasil?
 
-Pela autometria, a medida do dever se lê nas escolhas do próprio fornecedor. Quem já opera sem mensagem de pressão num mercado demonstra que a transparência é viável, e fica sem o argumento da impossibilidade técnica para negá-la aqui.
+A autometria tira o argumento técnico de quem já fez diferente. A empresa que opera sem mensagem de pressão num mercado demonstra que a transparência é viável e não pode alegar impossibilidade técnica para negá-la aqui.
 
 Não se trata de aplicar aqui o direito europeu. O fundamento continua sendo o CDC, e o compromisso assumido lá funciona como prova de viabilidade.
 

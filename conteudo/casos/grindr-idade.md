@@ -147,7 +147,7 @@ Onde o serviço se enquadrar no art. 9º da Lei nº 15.211/2025, o Estatuto Digi
 
 A privacidade entra na mesma balança. Os dados da conferência só podem servir a ela, pelo art. 13 da Lei nº 15.211/2025, e a conferência mais frequente pede desenho que minimize dados, mas a proteção de dados não serve de razão para conferir menos do que o risco exige.
 
-O ônus de justificar a escolha é do fornecedor. A auditabilidade aberta não exige abrir os sistemas, mas exige tornar inteligível o que a conferência confere, com que frequência e com que margem de erro.
+O ônus de justificar a escolha é do fornecedor. Pela auditabilidade aberta, os sistemas podem continuar fechados, desde que a empresa torne inteligível o que a conferência confere, com que frequência e com que margem de erro.
 
 >! Segurança alegada não substitui segurança juridicamente demonstrada. (p. 533)
 
@@ -180,7 +180,7 @@ fonte: ANPD, Denúncias do ECA Digital | https://www.gov.br/anpd/pt-br/assuntos/
 
 ### autometria 1 A promessa do fornecedor mede o dever dele?
 
-Pela autometria, a extensão dos deveres se lê nas escolhas do próprio fornecedor. Quem vende um ambiente restrito a adultos e anuncia conferir a idade de quem entra responde na medida dessa promessa, que ele mesmo escolheu fazer.
+A autometria mede o dever pela promessa que o próprio fornecedor escolheu fazer. Quem vende um ambiente restrito a adultos e anuncia conferir a idade de quem entra responde na medida do que anunciou.
 
 ### metodo 2 O que este caso testa, e o que não testa?
 

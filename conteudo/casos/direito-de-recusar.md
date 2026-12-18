@@ -103,7 +103,7 @@ A gorjeta oculta no momento da oferta agrava o quadro, porque o valor é do trab
 
 Aplicativo com acesso à tela traz risco real de segurança e de privacidade, e a plataforma pode se proteger. A medida se justifica na extensão do risco. Se ela também impede a pessoa de calcular o próprio ganho, cabe à plataforma entregar a mesma informação por meio seguro.
 
-O bloqueio sem alternativa converte a segurança em controle da inteligibilidade, e é por isso que a questão interessa também à concorrência. O exame concorrencial está em curso no Cade e não se antecipa aqui.
+O bloqueio sem alternativa converte a segurança em controle da inteligibilidade, e por isso a questão interessa também à concorrência. O exame concorrencial está em curso no Cade e não se antecipa aqui.
 
 ### prova 1 O que precisa ser reconstruído?
 

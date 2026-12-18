@@ -96,7 +96,7 @@ A plataforma que governa a fruição aprende também a ler quem frui, e a person
 >! O ponto merece especial cuidado porque, nesse cenário, a plataforma deixa de conhecer o consumidor apenas como titular de conta, adquirente de conteúdos ou destinatário de publicidade segmentada. Passa a conhecê-lo como padrão. Como previsibilidade. Como suscetibilidade. (p. 798-799)
 > A exploração econômica deixa, assim, de incidir apenas sobre o que o consumidor compra ou usa e passa a tocar, de maneira cada vez mais sofisticada, o modo como ele se constitui como sujeito legível perante a própria plataforma. (p. 799)
 
-A retrospectiva devolve essa leitura ao próprio lido, no vocabulário de quem leu. Quem fixa o sentido do ano do jogador é a empresa, e é isso que a vulnerabilidade semiótica descreve.
+A retrospectiva devolve essa leitura ao próprio lido, no vocabulário de quem leu. A empresa fixa o sentido do ano do jogador, posição que a vulnerabilidade semiótica descreve.
 
 O retrato devolvido também prende. Títulos, rankings e recordes são sinais de distinção produzidos dentro do ambiente, que o jogador compartilha por vontade própria e que pesam quando ele pensa em sair.
 

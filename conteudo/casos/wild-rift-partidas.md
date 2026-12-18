@@ -68,7 +68,7 @@ fonte: PC Gamer, Activision wins patent that uses matchmaking to make you want t
 
 ### importa 0 Por que isso importa para quem joga?
 
-Quem entra numa partida ranqueada acredita que vai enfrentar gente do mesmo nível. É isso que dá sentido à vitória, à derrota e à posição que você conquista, e é isso que a loja promete.
+Quem entra numa partida ranqueada acredita que vai enfrentar gente do mesmo nível. Essa expectativa dá sentido à vitória, à derrota e à posição que você conquista, e a loja a promete.
 
 Se parte das partidas for montada com robôs que fingem ser gente, a vitória deixa de dizer o que parece dizer. E se a oferta chega calibrada pelo momento em que você está mais empolgado, você decide comprar sem saber que esse momento foi medido.
 
@@ -129,7 +129,7 @@ fonte: Lei nº 15.211/2025, Estatuto Digital da Criança e do Adolescente, no si
 
 O tipo de partida e a oferta, na hipótese do vídeo, seriam decisões tomadas unicamente por tratamento automatizado de dados pessoais, que afetam os interesses do titular e definem aspectos do seu perfil de consumo. O art. 20 da LGPD dá ao titular o direito de pedir a revisão dessas decisões e de receber informação clara sobre os critérios usados, ressalvado o segredo comercial.
 
-A ressalva do segredo não fecha a porta. A auditabilidade aberta não exige abrir o código, mas exige tornar inteligível o que interfere de modo relevante na fruição, como a existência de partidas com robôs e o uso do desempenho para disparar ofertas.
+A ressalva do segredo não fecha a porta. Pela auditabilidade aberta, o código pode continuar fechado, desde que a empresa torne inteligível o que interfere de modo relevante na fruição, como a existência de partidas com robôs e o uso do desempenho para disparar ofertas.
 
 > Auditabilidade aberta designa o patamar mínimo de verificabilidade externa capaz de transformar modulações opacas em matéria suscetível de contraditório, prova e decisão. (p. 469)
 
