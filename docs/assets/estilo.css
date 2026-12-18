@@ -2444,6 +2444,9 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 .quadro-citado figcaption a.quadro-credito { white-space: nowrap; }
 .lei-ref + .lei-ref::before { content: ", "; }
 
+/* Leituras ligadas a cada caso, 18/12/2026. O tipo da página fica pequeno antes do nome. */
+.caso-leituras .leitura-tipo { display: inline-block; font-size: .72em; letter-spacing: .06em; text-transform: uppercase; opacity: .7; margin-right: .35em; }
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {

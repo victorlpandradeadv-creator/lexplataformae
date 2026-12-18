@@ -1996,73 +1996,62 @@ AMPLIACOES = [
      "leigo": "Comprei a impressora. Quem decide que cartucho ela aceita?",
      "nome": "Caso comentado, a impressora da HP",
      "frase": "O bloqueio de cartuchos por atualização, lido pela equivalência de valor funcional e pela venda casada funcional.",
-     "paginas": ["problemas/programa-no-aparelho/", "problemas/servico-piorou/", "problemas/regras-escondidas/", "doutrina/equivalencia/",
-                 "doutrina/ilicito/", "conceitos/equivalencia-de-valor-funcional/", "conceitos/teleologia-abusiva/",
-                 "conceitos/ilicito-de-arquitetura/", "doutrina/propriedade-intelectual/"]},
+     "paginas": ["problemas/programa-no-aparelho/", "problemas/servico-piorou/", "problemas/regras-escondidas/", "doutrina/equivalencia/", "doutrina/ilicito/", "conceitos/equivalencia-de-valor-funcional/", "conceitos/teleologia-abusiva/", "conceitos/ilicito-de-arquitetura/", "doutrina/propriedade-intelectual/", "conceitos/oic/", "conceitos/feixe-de-fruicao-governada/", "conceitos/dano-arquitetura/", "conceitos/funcao-social-da-pi/", "conceitos/recomposicao-funcional/", "conceitos/autometria/", "conceitos/auditabilidade-aberta/", "doutrina/objeto/", "doutrina/remedios/", "plataformas/concorrencia/", "direitos/a/", "direitos/f/", "direitos/j/", "roteiro/a/", "roteiro/f/", "roteiro/j/"]},
     {"id": "caso-grindr-idade", "href": "casos/grindr-idade/", "ancora": "", "data": "02/12/2026", "explica": "Caso comentado em 2 de dezembro de 2026.",
      "leigo": "O aplicativo diz que só entra adulto. Quem confere a idade de quem está lá?",
      "nome": "Caso comentado, a conferência de idade no aplicativo de encontros",
      "frase": "A confiança produzida pelo desenho, a frequência da conferência como escolha de arquitetura e o risco que o fornecedor organiza.",
-     "paginas": ["problemas/perfil-falso/", "problemas/servico-adulto/", "problemas/crianca/", "problemas/loja-virtual/",
-                 "plataformas/administracao-de-confianca/", "plataformas/infraestrutura-e-intermediacao/", "doutrina/vulnerabilidade/",
-                 "doutrina/prova/", "doutrina/remedios/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "siga/selo/"]},
+     "paginas": ["problemas/perfil-falso/", "problemas/servico-adulto/", "problemas/crianca/", "problemas/loja-virtual/", "plataformas/administracao-de-confianca/", "plataformas/infraestrutura-e-intermediacao/", "doutrina/vulnerabilidade/", "doutrina/prova/", "doutrina/remedios/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "siga/selo/", "conceitos/integridade-pessoal/", "conceitos/transparencia-performatica/", "conceitos/autometria/", "doutrina/bens-protegidos/", "direitos/b/", "direitos/i/", "roteiro/b/", "roteiro/i/"]},
     {"id": "caso-wild-rift-partidas", "href": "casos/wild-rift-partidas/", "ancora": "", "data": "09/12/2026", "explica": "Caso comentado em 9 de dezembro de 2026.",
      "leigo": "A vitória fácil depois de uma sequência ruim. Você ganhou, ou deixaram você ganhar?",
      "nome": "Caso comentado, as partidas e as ofertas do Wild Rift",
      "frase": "Uma denúncia tratada como hipótese, lida pelo pareamento opaco, pela publicidade enganosa por arquitetura e pela oferta que escolhe a hora.",
-     "paginas": ["problemas/promessa/", "problemas/pressa/", "problemas/prova/", "problemas/sorteio/", "doutrina/informacao/",
-                 "doutrina/auditabilidade/", "doutrina/prova/", "conceitos/antecipacao-hipercuratorial/", "conceitos/vulnerabilidade-semiotica/",
-                 "conceitos/auditabilidade-aberta/", "conceitos/teleologia-abusiva/", "conceitos/publicidade-enganosa-por-arquitetura/"]},
+     "paginas": ["problemas/promessa/", "problemas/pressa/", "problemas/prova/", "problemas/sorteio/", "doutrina/informacao/", "doutrina/auditabilidade/", "doutrina/prova/", "conceitos/antecipacao-hipercuratorial/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "conceitos/teleologia-abusiva/", "conceitos/publicidade-enganosa-por-arquitetura/", "conceitos/oic/", "conceitos/ilicito-de-arquitetura/", "conceitos/teleologia-arquitetural/", "conceitos/dano-arquitetura/", "conceitos/cativeiro-identitario/", "conceitos/recomposicao-funcional/", "conceitos/autometria/", "plataformas/funcionalidade-cognitiva/", "doutrina/economia/", "direitos/b/", "direitos/d/", "direitos/i/", "roteiro/b/", "roteiro/d/", "roteiro/i/"]},
     {"id": "caso-last-chaos-pet", "href": "casos/last-chaos-pet/", "ancora": "", "data": "11/12/2026", "explica": "Caso comentado em 11 de dezembro de 2026.",
      "leigo": "Quem desenha a janela de troca responde pelo golpe que acontece nela?",
      "nome": "Caso comentado, a janela de troca entre usuários",
      "frase": "O golpe entre usuários lido pelo canal de troca que a plataforma desenha, pela prova que ela guarda e pela função que se recompõe, a partir de um caso antigo de jogo.",
-     "paginas": ["problemas/loja-virtual/", "problemas/prova/", "problemas/muita-gente/", "doutrina/prova/",
-                 "conceitos/vulnerabilidade-semiotica/", "conceitos/ilicito-de-arquitetura/", "conceitos/auditabilidade-aberta/",
-                 "conceitos/equivalencia-de-valor-funcional/"]},
+     "paginas": ["problemas/loja-virtual/", "problemas/prova/", "problemas/muita-gente/", "doutrina/prova/", "conceitos/vulnerabilidade-semiotica/", "conceitos/ilicito-de-arquitetura/", "conceitos/auditabilidade-aberta/", "conceitos/equivalencia-de-valor-funcional/", "conceitos/oic/", "conceitos/feixe-de-fruicao-governada/", "conceitos/continuidade-biografica/", "conceitos/recomposicao-funcional/", "conceitos/dano-arquitetura/", "plataformas/administracao-de-confianca/", "plataformas/consumidor-equiparado/", "plataformas/infraestrutura-e-intermediacao/", "doutrina/remedios/", "direitos/h/", "direitos/i/", "roteiro/h/", "roteiro/i/"]},
     {"id": "caso-retrospectiva-lol", "href": "casos/retrospectiva-lol/", "ancora": "", "data": "18/12/2026", "explica": "Caso comentado em 18 de dezembro de 2026.",
      "leigo": "A retrospectiva do ano parece um presente. O que você autorizou para recebê-la?",
      "nome": "Caso comentado, a retrospectiva anual do League of Legends",
      "frase": "A autorização de propaganda que parece a chave do próprio histórico, lida pelo consentimento viciado por sentido e pela plataforma que aprende a ler quem frui.",
-     "paginas": ["problemas/regras-escondidas/", "problemas/promessa/", "problemas/prova/", "doutrina/vulnerabilidade/", "doutrina/informacao/",
-                 "conceitos/consentimento-viciado-por-sentido/", "conceitos/vulnerabilidade-semiotica/", "conceitos/cativeiro-identitario/",
-                 "conceitos/auditabilidade-aberta/"]},
+     "paginas": ["problemas/regras-escondidas/", "problemas/promessa/", "problemas/prova/", "doutrina/vulnerabilidade/", "doutrina/informacao/", "conceitos/consentimento-viciado-por-sentido/", "conceitos/vulnerabilidade-semiotica/", "conceitos/cativeiro-identitario/", "conceitos/auditabilidade-aberta/", "conceitos/integridade-pessoal/", "conceitos/continuidade-biografica/", "conceitos/transparencia-performatica/", "conceitos/antecipacao-hipercuratorial/", "conceitos/lex-plataformae/", "plataformas/consumidor-equiparado/", "doutrina/bens-protegidos/", "direitos/b/", "direitos/c/", "roteiro/b/", "roteiro/c/"]},
     {"id": "caso-explicou-e-nao-orientou", "href": "casos/explicou-e-nao-orientou/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "As regras estão publicadas. Por que você ainda não sabe com quem joga?",
      "nome": "Denúncia em exame, a transparência performática do pareamento",
      "frase": "Regras publicadas em pedaços, em versões diferentes e sem o essencial, lidas pela transparência performática e pela auditabilidade aberta.",
-     "paginas": ["problemas/regras-escondidas/", "problemas/prova/", "doutrina/informacao/", "doutrina/auditabilidade/", "conceitos/transparencia-performatica/",
-                 "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/"]},
+     "paginas": ["problemas/regras-escondidas/", "problemas/prova/", "doutrina/informacao/", "doutrina/auditabilidade/", "conceitos/transparencia-performatica/", "conceitos/vulnerabilidade-semiotica/", "conceitos/auditabilidade-aberta/", "conceitos/lex-plataformae/", "conceitos/teleologia-arquitetural/", "plataformas/funcionalidade-cognitiva/", "direitos/c/", "direitos/e/", "direitos/i/", "roteiro/c/", "roteiro/e/", "roteiro/i/"]},
     {"id": "caso-partidas-com-robos", "href": "casos/partidas-com-robos/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "Quantos dos seus adversários são gente de verdade?",
      "nome": "Denúncia em exame, os robôs não declarados nas partidas",
      "frase": "Denúncias sobre sete jogos tratadas como hipótese, lidas pelo pareamento opaco e pela publicidade enganosa por arquitetura.",
-     "paginas": ["problemas/promessa/", "problemas/prova/", "problemas/muita-gente/", "doutrina/informacao/", "doutrina/auditabilidade/", "conceitos/vulnerabilidade-semiotica/"]},
+     "paginas": ["problemas/promessa/", "problemas/prova/", "problemas/muita-gente/", "doutrina/informacao/", "doutrina/auditabilidade/", "conceitos/vulnerabilidade-semiotica/", "conceitos/oic/", "conceitos/publicidade-enganosa-por-arquitetura/", "conceitos/teleologia-arquitetural/", "conceitos/antecipacao-hipercuratorial/", "conceitos/cativeiro-identitario/", "conceitos/auditabilidade-aberta/", "direitos/d/", "direitos/i/", "roteiro/d/", "roteiro/i/"]},
     {"id": "caso-dificuldade-calibrada", "href": "casos/dificuldade-calibrada/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "A fase ficou difícil, ou ficou difícil para você?",
      "nome": "Denúncia em exame, a dificuldade ajustada ao jogador",
      "frase": "O ajuste dinâmico de dificuldade lido pela finalidade a que serve e pela teleologia abusiva.",
-     "paginas": ["problemas/pressa/", "problemas/sorteio/", "doutrina/ilicito/", "conceitos/teleologia-abusiva/"]},
+     "paginas": ["problemas/pressa/", "problemas/sorteio/", "doutrina/ilicito/", "conceitos/teleologia-abusiva/", "conceitos/antecipacao-hipercuratorial/", "conceitos/vulnerabilidade-semiotica/", "conceitos/publicidade-enganosa-por-arquitetura/", "conceitos/teleologia-arquitetural/", "conceitos/auditabilidade-aberta/", "conceitos/cativeiro-identitario/", "doutrina/informacao/", "doutrina/economia/", "direitos/b/", "direitos/h/", "roteiro/b/", "roteiro/h/"]},
     {"id": "caso-preco-por-perfil", "href": "casos/preco-por-perfil/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "O preço que aparece para você é o mesmo que aparece para os outros?",
      "nome": "Denúncia em exame, a oferta que muda conforme a conta",
      "frase": "Oferta personalizada, desconto para quem desiste e compra recusada, com o que já se confirma e o que falta comparar.",
-     "paginas": ["problemas/pressa/", "problemas/moeda/", "problemas/loja-virtual/", "conceitos/antecipacao-hipercuratorial/", "conceitos/autometria/"]},
+     "paginas": ["problemas/pressa/", "problemas/moeda/", "problemas/loja-virtual/", "conceitos/antecipacao-hipercuratorial/", "conceitos/autometria/", "conceitos/vulnerabilidade-semiotica/", "conceitos/ilicito-de-arquitetura/", "conceitos/teleologia-abusiva/", "conceitos/auditabilidade-aberta/", "doutrina/informacao/", "doutrina/economia/", "plataformas/infraestrutura-e-intermediacao/", "direitos/b/", "direitos/d/", "roteiro/b/", "roteiro/d/"]},
     {"id": "caso-reembolso-punido", "href": "casos/reembolso-punido/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "Pediu o dinheiro de volta. A conta pode ser punida por isso?",
      "nome": "Denúncia em exame, a conta punida pelo reembolso",
      "frase": "A dedução maior que a entrega e o bloqueio da conta, a partir de regras publicadas pelas próprias empresas.",
-     "paginas": ["problemas/conta-bloqueada/", "problemas/moeda/", "problemas/crianca/", "doutrina/remedios/"]},
+     "paginas": ["problemas/conta-bloqueada/", "problemas/moeda/", "problemas/crianca/", "doutrina/remedios/", "conceitos/oic/", "conceitos/feixe-de-fruicao-governada/", "conceitos/equivalencia-de-valor-funcional/", "conceitos/teleologia-abusiva/", "conceitos/continuidade-biografica/", "conceitos/recomposicao-funcional/", "conceitos/lex-plataformae/", "doutrina/objeto/", "direitos/g/", "direitos/k/", "roteiro/g/", "roteiro/k/"]},
     {"id": "caso-direito-de-recusar", "href": "casos/direito-de-recusar/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "Quem trabalha por aplicativo pode mesmo dizer não?",
      "nome": "Denúncia em exame, a recusa no trabalho por aplicativo",
      "frase": "A recusa que tem consequência oculta, a gorjeta fora da oferta e a ferramenta que informa, lidas como regime de fornecimento.",
-     "paginas": ["problemas/trabalho-por-app/", "problemas/prova/", "plataformas/produtividade-gig-economy/", "alem-do-consumo/"]},
+     "paginas": ["problemas/trabalho-por-app/", "problemas/prova/", "plataformas/produtividade-gig-economy/", "alem-do-consumo/", "conceitos/auditabilidade-aberta/", "conceitos/ilicito-de-arquitetura/", "conceitos/teleologia-abusiva/", "conceitos/autometria/", "conceitos/transparencia-performatica/", "conceitos/lex-plataformae/", "doutrina/lei-da-plataforma/", "plataformas/consumidor-equiparado/", "direitos/c/", "direitos/g/", "roteiro/c/", "roteiro/g/"]},
     {"id": "caso-sinais-do-celular", "href": "casos/sinais-do-celular/", "ancora": "", "data": "16/12/2026", "explica": "Caso comentado em 16 de dezembro de 2026.",
      "leigo": "O que o aplicativo fica sabendo sobre o resto do seu celular?",
      "nome": "Denúncia em exame, os sinais que o aparelho entrega",
      "frase": "A coleta inesperada lida pela informação devida, pela finalidade e pelo uso do perfil para governar a decisão.",
-     "paginas": ["problemas/regras-escondidas/", "problemas/rede-social/", "doutrina/auditabilidade/", "conceitos/auditabilidade-aberta/"]},
+     "paginas": ["problemas/regras-escondidas/", "problemas/rede-social/", "doutrina/auditabilidade/", "conceitos/auditabilidade-aberta/", "conceitos/integridade-pessoal/", "conceitos/antecipacao-hipercuratorial/", "conceitos/transparencia-performatica/", "conceitos/vulnerabilidade-semiotica/", "doutrina/bens-protegidos/", "doutrina/informacao/", "direitos/b/", "direitos/c/", "roteiro/b/", "roteiro/c/"]},
 ]
 
 
@@ -6484,6 +6473,83 @@ def gerar_redirecionamentos():
                             f'<body><p>Esta página mudou para <a href="{destino}">{BASE}{destino}</a>.</p></body></html>', encoding="utf-8")
 
 
+# Revisão expansiva dos casos, de 18/12/2026, por ordem do autor. Cada caso leva aos conceitos, à doutrina, às situações,
+# às famílias de plataforma e aos direitos que o explicam, pela mesma lista `paginas` de AMPLIACOES que põe o caso nessas páginas.
+# A relação entre caso e conceito é leitura contemporânea à tese e não depende de página que a afirme.
+TIPO_LEITURA = [("conceitos/", "Conceito", "modo-0 modo-1 modo-2"), ("direitos/", "Seu direito", "modo-0"), ("roteiro/", "Situação", "modo-1 modo-2"),
+                ("doutrina/", "Doutrina", "modo-1 modo-2"), ("plataformas/", "Plataformas", "modo-1 modo-2")]
+NOME_NA_PROSA = {"oic": r"\bOIC\b", "recomposicao-funcional": r"recomposição funcional", "funcao-social-da-pi": r"função social da propriedade intelectual"}
+
+
+def _rotulo_destino(caminho):
+    from bs4 import BeautifulSoup
+    m = re.fullmatch(r"conceitos/([a-z0-9-]+)/", caminho)
+    if m and m.group(1) in POR_ID:
+        return POR_ID[m.group(1)]["nome"]
+    arq = SAIDA / caminho / "index.html"
+    if not arq.exists():
+        return None
+    h1 = BeautifulSoup(arq.read_text(encoding="utf-8"), "html.parser").find("h1")
+    if h1 is None:
+        return None
+    modo = "modo-0" if caminho.startswith("plataformas/") else "modo-1"
+    alvo = next((x for x in h1.find_all(["span", "a"]) if modo in (x.get("class") or [])), None)
+    return " ".join((alvo or h1).get_text(" ").split())
+
+
+def ligar_casos():
+    from bs4 import BeautifulSoup
+    for c in CASOS:
+        slug = c["meta"]["slug"]
+        reg = next((a for a in AMPLIACOES if a["href"] == f"casos/{slug}/"), None)
+        arq = SAIDA / "casos" / slug / "index.html"
+        if not reg or not arq.exists():
+            continue
+        prefixo = "../../"
+        itens, nomes = [], {}
+        for raiz, tipo, modos in TIPO_LEITURA:
+            for destino in reg["paginas"]:
+                if not destino.startswith(raiz):
+                    continue
+                rotulo = _rotulo_destino(destino)
+                if not rotulo:
+                    continue
+                if raiz == "conceitos/":
+                    nomes[destino] = rotulo
+                itens.append(f'<li class="em-modo {modos}"><a href="{prefixo}{destino}"><span class="leitura-tipo">{tipo}</span> {esc(rotulo)}</a></li>')
+        html = arq.read_text(encoding="utf-8")
+        if itens:
+            bloco = ('<aside class="ext caso-leituras" aria-label="Para entender este caso" data-arq="acréscimo posterior · leituras ligadas ao caso">'
+                     '<p class="rotulo-ext">Para entender este caso</p><ul class="partes-curtas">' + "".join(itens) + "</ul></aside>")
+            html = html.replace('<nav class="ext saidas"', bloco + '<nav class="ext saidas"', 1)
+        # Na Doutrina e na Ciência, a primeira menção de cada conceito na prosa leva à página dele.
+        sopa = BeautifulSoup(html, "html.parser")
+        feitos = set()
+        for sec in sopa.select("article.caso-pagina section.em-modo"):
+            if "modo-0" in sec.get("class", []):
+                continue
+            for p in sec.find_all("p", recursive=False):
+                for no in list(p.find_all(string=True)):
+                    if no.find_parent("a"):
+                        continue
+                    for destino, rotulo in nomes.items():
+                        if destino in feitos:
+                            continue
+                        cid = destino.split("/")[1]
+                        padrao = NOME_NA_PROSA.get(cid, re.escape(rotulo.split(" (")[0]))
+                        m = re.search(padrao, str(no), re.I)
+                        if not m:
+                            continue
+                        t = str(no)
+                        a = sopa.new_tag("a", href=prefixo + destino)
+                        a["class"] = "conceito-na-prosa"
+                        a.string = t[m.start():m.end()]
+                        no.replace_with(t[:m.start()], a, t[m.end():])
+                        feitos.add(destino)
+                        break
+        arq.write_text(str(sopa), encoding="utf-8")
+
+
 def main():
     if SAIDA.exists():
         shutil.rmtree(SAIDA)
@@ -6536,6 +6602,7 @@ def main():
     gerar_feed_casos()
     gerar_auxiliares()
     gerar_redirecionamentos()
+    ligar_casos()
     paginas = len(list(SAIDA.rglob("*.html")))
     print(f"{paginas} páginas geradas em docs/")
     prontas = sum(1 for i in ILUSTRACOES if arquivo_ilustracao(i))
