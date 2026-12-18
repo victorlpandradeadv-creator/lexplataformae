@@ -2915,5 +2915,94 @@
   "referencia": "conteudo/casos/explicou-e-nao-orientou.md",
   "natureza": "protegida",
   "situacao": "O Internet Archive recusa arquivar o Instagram, conferido em 16/12/2026. O vídeo está no acervo privado do autor."
+ },
+ {
+  "url": "https://www.leagueoflegends.com/en-us/news/",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "oficial",
+  "arquivo": "20261218005727",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://x.com/LeagueOfLegends/status/2127853678149427438",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "oficial",
+  "situacao": "O Internet Archive não guardou a publicação no X, conferido em 18/12/2026."
+ },
+ {
+  "url": "https://esports.gg/guides/league-of-legends/2026-recap/",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "protegida",
+  "arquivo": "20261218193340",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://www.dexerto.com/league-of-legends/how-to-get-league-of-legends-year-in-review-stats-1750473/",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "protegida",
+  "arquivo": "20261218193343",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://www.hotspawn.com/league-of-legends/guide/how-to-get-2025-league-of-legends-recap",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "protegida",
+  "arquivo": "20260417034305",
+  "distancia_dias": -245
+ },
+ {
+  "url": "https://www.gamegrin.com/news/league-of-legends-collaborates-with-third-party-website-for-year-rewind/",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "protegida",
+  "arquivo": "20251227081556",
+  "distancia_dias": -356
+ },
+ {
+  "url": "https://endgametools.com/en/league-of-legends/news/lol-year-in-review-2026",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "protegida",
+  "arquivo": "20261218193342",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://riftdaily.com/lol-year-in-review-2026/",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "protegida",
+  "arquivo": "20261218193344",
+  "distancia_dias": 0
+ },
+ {
+  "url": "https://yearin.lol/",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "oficial",
+  "arquivo": "20261217191925",
+  "distancia_dias": -1
+ },
+ {
+  "url": "https://eune.leagueoflegends.com/legal/privacy",
+  "acesso": "2026-12-18",
+  "origem": "acrescimo",
+  "referencia": "conteudo/casos/retrospectiva-lol.md",
+  "natureza": "termos",
+  "arquivo": "20170928213718",
+  "distancia_dias": -3368
  }
 ]

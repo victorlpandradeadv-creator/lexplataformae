@@ -161,3 +161,16 @@ A página de quem investiga e sete casos organizados pela prática denunciada, a
 
 aberto:
 Todas as denúncias vêm de uma pessoa só, e por isso a repetição entre empresas é indício, e não medida. Ninguém repetiu as análises, e as empresas citadas ainda não se manifestaram ao site.
+
+### 2026-12-18 | O retrato que a plataforma devolve | casos/retrospectiva-lol/
+
+problema:
+O texto defendido fecha com a inquietação de que a plataforma aprende a decifrar o sujeito que frui, e deixa o tema para desenvolvimento futuro. Faltava um caso em que essa leitura aparecesse num documento da própria empresa.
+
+> O desafio que se anuncia ao Direito do Consumidor, portanto, não é apenas o de limitar mutações abusivas da fruição, mas o de enfrentar, em desenvolvimento futuro, a possibilidade de que o consumo contínuo em plataforma se converta em técnica privada de produção de legibilidade subjetiva intensiva, com consequências ainda insuficientemente tematizadas para a autonomia, para a liberdade prática e para a própria integridade da personalidade em ambientes digitalmente governados. (p. 800)
+
+acrescimo:
+O quinto caso comentado, o caso da Conclusão. A autorização de propaganda entra como consentimento viciado por sentido, o parceiro independente como cadeia que a Riot organiza e a persona do e-mail como retrato de disposições escrito a partir do jogo.
+
+aberto:
+Não se conhece o contrato entre a Riot e o parceiro, nem se a persona usa outros dados além dos de jogo. A extensão do exterior incorporado à equipe do parceiro fica como hipótese.
