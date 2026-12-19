@@ -239,11 +239,74 @@ AMPLIACOES = [
 ]
 
 
+DATA_REVISAO = "19/12/2026"
+# Revisão de escrita das obras anteriores, autorizada pelo autor em 18/12/2026, e correção dos pontos de conteúdo,
+# autorizada em 19/12/2026. A edição exposta no site é ampliada, revista e atualizada nessa data.
+# Cada item é (obra, contexto, errado, certo). O contexto localiza o trecho no HTML do corpus. Dentro do parêntese da
+# citação a correção entra sem marca ("sem marca"), para o balão achar a entrada, que já mostra a referência certa.
+REVISOES = [
+    ("dissertacao", "circunstâncias nas quais nas quais", "nas quais nas quais", "nas quais"),
+    ("dissertacao", "produtos de melhoramento genérico", "genérico", "genético"),
+    ("dissertacao", "como propõe a autora Amartya Sen", "a autora", "o autor"),
+    ("dissertacao", "Karin Grau-Kuntz, autor que", "autor que", "autora que"),
+    ("dissertacao", "jurisprudência do Superior Tribunal Federal", "Superior Tribunal Federal", "Supremo Tribunal Federal"),
+    ("dissertacao", "promovido pelo Supremo Tribunal de Justiça", "Supremo Tribunal de Justiça", "Supremo Tribunal Federal"),
+    ("dissertacao", "cumprisse realizada a promessa realizada", "cumprisse realizada a promessa", "cumprisse a promessa"),
+    ("dissertacao", "Hasencleveer", "Hasencleveer", "Hasenclever", "sem marca"),
+    ("dissertacao", "LUNARDI; DIMITRI", "DIMITRI", "DIMOULIS", "sem marca"),
+    ("dissertacao", "BRASIIL", "BRASIIL", "BRASIL", "sem marca"),
+    ("dissertacao", "Ação Direta de Constitucionalidade", "Ação Direta de Constitucionalidade", "Ação Direta de Inconstitucionalidade"),
+    ("dissertacao", "Norvartis", "Norvartis", "Novartis"),
+    ("dissertacao", "José Elias Muramad", "Muramad", "Murad"),
+    ("dissertacao", "Neilton Friedrich", "Neilton", "Nelton"),
+    ("dissertacao", "torna o reconhecimento das patentes cria", "torna o reconhecimento das patentes cria", "faz com que o reconhecimento das patentes crie"),
+    ("dissertacao", "na segunda deste trabalho", "na segunda deste", "na segunda seção deste"),
+    ("dissertacao", "longa e ardilosa luta", "ardilosa", "árdua"),
+    ("dissertacao", "Convenções de Berna (1883) e de Paris (1886)", "Berna (1883) e de Paris (1886)", "Berna (1886) e de Paris (1883)"),
+    # Pontos de conteúdo, corrigidos por ordem do autor de 19/12/2026.
+    ("dissertacao", "Constituição dos Estados Unidos da América, promulgada em 4 de julho de 1776", "promulgada em 4 de julho de 1776", "assinada em 17 de setembro de 1787"),
+    ("dissertacao", "Masson de Puitneuf C. Musard, de 1936", "1936", "1836"),
+    ("dissertacao", "a Lei nº 11.529, de 30 de novembro de 2011", "11.529", "12.529"),
+    ("dissertacao", "o Poder Executivo emite um Decreto Legislativo", "o Poder Executivo emite", "o Congresso Nacional edita"),
+    ("dissertacao", "discurso de Marta Martinez", "Marta", "Mara"),
+    ("dissertacao", "Estado americano, George Schultz", "Schultz", "Shultz"),
+    ("dissertacao", "Contudo, Schultz não", "Schultz", "Shultz"),
+    ("dissertacao", "constituinte Onofre Correia", "Correia", "Corrêa"),
+    ("dissertacao", "os vinte e dois discursos individuais", "vinte e dois", "vinte e um"),
+]
+# Notas sem conteúdo no original (o marcador de rascunho da 117 e a 131, vazia no próprio PDF). A chamada e a nota saem.
+NOTAS_SUPRIMIDAS = {"dissertacao": {"117", "131"}}
+
+
+def _revisar(h, itens):
+    for ctx, errado, certo, *op in itens:
+        if not errado or ctx not in h:
+            continue
+        if op and op[0] == "sem marca":
+            h = h.replace(ctx, ctx.replace(errado, certo, 1))
+            continue
+        marca = (f'<ins class="correcao" title="Revisão de {DATA_REVISAO}. O texto original registra {html.escape(errado, quote=True)}">'
+                 f'{certo}</ins>')
+        h = h.replace(ctx, ctx.replace(errado, marca, 1))
+    return h
+
+
 def carregar(g, nome):
     arq = g.RAIZ / "dados" / f"corpus-{nome}.json"
     if not arq.exists():
         return None
-    return json.loads(arq.read_text(encoding="utf-8"))
+    c = json.loads(arq.read_text(encoding="utf-8"))
+    itens = [r[1:] for r in REVISOES if r[0] == nome]
+    fora = NOTAS_SUPRIMIDAS.get(nome, set())
+    for s in c["secoes"]:
+        if s["slug"] == "referencias":
+            continue
+        for b in s["blocos"]:
+            b["html"] = _revisar(b["html"], itens)
+            for n in fora:
+                b["html"] = re.sub(r'<sup class="nota-ref"[^>]*>(?:(?!</sup>).)*?>' + n + r'<(?:(?!</sup>).)*</sup>', "", b["html"])
+        s["notas"] = [dict(n, html=_revisar(n["html"], itens)) for n in s.get("notas", []) if n["n"] not in fora]
+    return c
 
 
 def plano(h):
@@ -349,13 +412,13 @@ def _gerar_obra(g, nome, corpus):
     livro = f'<p>{obra["livro"]}</p>' if obra.get("livro") else ""
     corpo = (
         '<article class="folha leitura">'
-        f'<header class="folha-cabeca"><p class="sobrelinha"><a href="../obras/">Obras</a> · {obra["rotulo"]} de {obra["ano"]} {marca}</p>'
+        f'<header class="folha-cabeca"><p class="edicao-obra">Edição ampliada, revista e atualizada em {DATA_REVISAO}</p><p class="sobrelinha"><a href="../obras/">Obras</a> · {obra["rotulo"]} de {obra["ano"]} {marca}</p>'
         f'<h1>{g.esc(obra["titulo"])}</h1>'
         f'<p class="abertura-pagina">{g.esc(obra["lead"])}</p>'
         f'<p><a class="botao" href="{obra["handle"]}">Baixar o texto integral no repositório da UNESP</a></p></header>'
         f'{bloco_resumo}'
         '<section class="bloco"><h2>Como ler aqui</h2><p>O texto de cada seção é o do original, extraído do PDF depositado na UNESP e '
-        f'conferido por script, sem atualização. Os dados e as normas citados são os de {obra["ano"]}. Em Ciência, cada página impressa aparece marcada '
+        f'conferido por script. Esta é a edição ampliada, revista e atualizada em {DATA_REVISAO}. As correções de escrita e de dados aparecem marcadas, com o texto original ao passar o mouse. Os dados e as normas citados são os de {obra["ano"]}. Em Ciência, cada página impressa aparece marcada '
         'no ponto em que começa. As notas de rodapé vêm ao fim de cada seção. Ao pé de cada seção estão as páginas do site que conversam com ela.</p>'
         + livro +
         ('<p>Os anexos com os regulamentos de uso e os documentos do Comitê de Ética em Pesquisa são imagens e estão no PDF do repositório.</p>' if nome == "monografia" else "")
@@ -421,7 +484,7 @@ def _gerar_obra(g, nome, corpus):
         if sec["n"]:
             titulo = f'<span class="num-secao">{g.esc(sec["n"])} </span>' + g.esc(rotulo(sec)[len(sec["n"]) + 1:])
         corpo = (f'<article class="folha leitura texto-integral"><nav class="trilha" aria-label="Você está em">{" › ".join(trilha)}</nav>'
-                 f'<header class="folha-cabeca"><p class="sobrelinha ciencia">{obra["rotulo"]} de {obra["ano"]} · {faixa}</p>'
+                 f'<header class="folha-cabeca"><p class="edicao-obra">Edição ampliada, revista e atualizada em {DATA_REVISAO}</p><p class="sobrelinha ciencia">{obra["rotulo"]} de {obra["ano"]} · {faixa}</p>'
                  f'<h1>{titulo}</h1>'
                  f'<p class="ler-pdf"><a href="{obra["handle"]}">Ver a obra no repositório da UNESP</a></p></header>'
                  f'<div class="texto">{"".join(partes)}</div>{notas}{dialogo}{viz}</article>')

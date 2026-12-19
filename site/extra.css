@@ -2228,3 +2228,6 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 
 /* Leituras ligadas a cada caso, 18/12/2026. O tipo da página fica pequeno antes do nome. */
 .caso-leituras .leitura-tipo { display: inline-block; font-size: .72em; letter-spacing: .06em; text-transform: uppercase; opacity: .7; margin-right: .35em; }
+
+/* Edição das obras anteriores, revista em 19/12/2026, por ordem do autor. Linha pequena no topo. */
+.edicao-obra{font-size:.75rem;letter-spacing:.02em;color:var(--tinta);opacity:.7;margin:0 0 .4rem}

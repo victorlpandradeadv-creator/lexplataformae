@@ -5364,7 +5364,9 @@ def _montar_refs(ref, _REFS):
         m = re.match(r"^([A-Za-zÁÉÍÓÚÂÊÔÃÕÇÜáéíóúâêôãõçü'\-\. ]+?), (?=[A-ZÁÉÍÓÚ][a-zà-ú]|[A-Z]\.)", t)
         pessoa = bool(m) and not t.startswith(("BRASIL", "RIOT GAMES", "LEAGUE OF LEGENDS"))
         primeira_parte = re.match(r"^([^,.]+)", t).group(1)
-        titulo_na_frente = not pessoa and primeira_parte != primeira_parte.upper()
+        # Título inteiro em maiúsculas, como COMO COMPRAR RP BARATO..., também é entrada pelo título e se cita pela primeira
+        # palavra (Como…, 2024a). Antes ela não era achada, e a citação abria outra entrada. Auditoria dos balões de 19/12/2026.
+        titulo_na_frente = not pessoa and (primeira_parte != primeira_parte.upper() or len(primeira_parte.split()) > 5)
         e["chave"] = _chave_nome(m.group(1)) if pessoa else (_chave_titulo(primeira_parte) if titulo_na_frente else _chave_nome(primeira_parte))
         e["pessoa"] = pessoa
         e["anos"] = ({a + l for a, l in re.findall(r"\[?(\d{4}\??|\d{3}-\?)\]?([a-z]?)(?![\w])", t)} | {a + l for a, l in re.findall(r"\[?(\d{4}|\d{3}-\?)\]?([a-z]?)\b", t)}
@@ -5401,7 +5403,7 @@ def _montar_refs(ref, _REFS):
         else:
             e["nomes"] = []
             primeira, _, resto = t.partition(". ")
-            entidade = primeira == primeira.upper()
+            entidade = primeira == primeira.upper() and len(primeira_parte.split()) <= 5
             e["titulo"] = (resto.split(". ")[0] if entidade and resto else primeira).strip(" .")
             e["area"] = "direito" if t.startswith("BRASIL") else "laboratorio"
             e["entidade"] = ENTIDADES.get(e["chave"], primeira.strip(" .")) if entidade else ""
@@ -5455,8 +5457,19 @@ def _entrada_para(chave, ano, autores=None):
             if iguais:
                 return iguais[0]
         return do_ano[0]
+    # Entrada única do autor, mas de outro ano. Antes ela entrava no balão com título, e o balão mostrava obra que a
+    # citação não indica (Martins, 2014 abria Flávio Martins, 2021), e o sobrenome nem sempre é da mesma pessoa.
+    # Nas obras anteriores a citação fica sem balão. Na tese a entrada única continua, porque a lista foi conferida pelo autor
+    # e a diferença é de edição (Unger, 2004 e a entrada de 2001). Auditoria dos balões de 19/12/2026.
     if len(candidatas) == 1:
+        if REF_OBRA[0] and re.fullmatch(r"\d{4}[a-z]?", ano_limpo) and candidatas[0]["anos"]:
+            return None
         return candidatas[0]
+    # Ano simples sem nenhuma entrada do autor naquele ano. O balão ficaria com outra pessoa do mesmo sobrenome
+    # (Silva, 2014 abria José Afonso da Silva). A citação fica sem balão. Auditoria dos balões de 19/12/2026.
+    m_ano = re.fullmatch(r"(\d{4})[a-z]?", ano_limpo)
+    if REF_OBRA[0] and m_ano and not any(x.startswith(m_ano.group(1)) for e in candidatas for x in e["anos"]):
+        return None
     # A lista da tese às vezes não traz a letra que a citação usa, como em [202-?]h. O balão fica com a fonte, sem arriscar o título.
     base = candidatas[0]
     return {**base, "titulo": "", "id": base["id"], "incerta": True}
