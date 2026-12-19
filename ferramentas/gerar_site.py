@@ -385,7 +385,7 @@ MENU = [
     ("Vocabulário", "conceitos/", (0, 1)), ("Plataformas", "plataformas/", (0, 1)), ("Legislação", "legislacao/", (1,)),
     ("Casos", "casos/", (0, 1)),
     ("Método", "metodo/", (2,)), ("Fundamentos", "fundamentos/", (2,)), ("Dogmática", "dogmatica/", (2,)),
-    ("Objeto e instrumentos", "objeto-e-instrumentos/", (2,)), ("Autores", "autores/", (2,)), ("Referências", "referencias/", (2,)),
+    ("Objeto e instrumentos", "objeto-e-instrumentos/", (2,)), ("Autores", "autores/", (2,)), ("Referências", "referencias/", (2,)), ("Obras", "obras/", (2,)),
 ]
 # Menu unificado, decisão do autor de 10/11/2026. Desde 13/11/2026, por decisão do autor, a Doutrina tem nomes próprios, Situações e Doutrina.
 MENU_SEGUNDA = [("Do fato ao pedido", "do-fato-ao-pedido/"), ("Situações", "roteiro/"), ("Doutrina", "doutrina/"), ("Vocabulário", "conceitos/"),
@@ -557,7 +557,7 @@ def citacao_uma_vez(corpo):
             for k, ident, onde in vistos:
                 if (chave == k or chave in k) and modos <= onde:
                     pgs = "".join(re.findall(r'<a class="pg".*?</a>|<span class="pg".*?</span>', miolo, re.S))
-                    return (f'<p class="ja-citado{extra}"><a href="#{ident}">Trecho já citado acima</a>{pgs}</p>')
+                    return ""  # Por ordem do autor de 19/12/2026, a repetição some inteira, sem aviso de já citado.
         contador[0] += 1
         ident = f"cit-{contador[0]}"
         vistos.append((chave, ident, modos))
@@ -818,7 +818,7 @@ def pagina(titulo, descricao, corpo, prefixo, caminho, jsonld=None, camada="inte
   <header class="topo">
     <a class="topo-marca" href="{inicio}"><span class="topo-projeto">Projeto</span><span class="topo-nome">Lex Plataformae</span></a>
     {menu_html(prefixo, caminho)}
-    <a class="integral ciencia" href="{prefixo}tese/">Texto integral</a>
+    <a class="integral ciencia" href="{prefixo}{_integral_de(caminho)}">Texto integral</a>
     <button type="button" class="tema" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
     <a class="busca-link" href="{prefixo}busca/" aria-label="Buscar no site" title="Buscar no site"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12.6 12.6l4.6 4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
   </header>
@@ -2070,16 +2070,39 @@ for _a in AMPLIACOES:
 OBRAS_URLS = []
 
 def ampliacoes_da_pagina(caminho, prefixo):
+    """Leia também separado por tipo, com uma marca de acréscimo por grupo e não por item. Ordem do autor de 19/12/2026."""
     itens = [a for a in AMPLIACOES if caminho in a["paginas"] and (a["id"] != "oifg" or ALEM) and (a["id"] != "autometria" or SAIDA_RESP) and (a["id"] != "aviso" or AVISO)
              and (not a["id"].startswith("caso-") or any(a["href"] == f'casos/{c["meta"]["slug"]}/' for c in CASOS))]
     if not itens:
         return ""
-    lis = "".join(
-        f'<li><a href="{prefixo}{a["href"]}"><span class="em-modo modo-0">{esc(a["leigo"])}</span>'
-        f'<span class="em-modo modo-1 modo-2"><b>{esc(a["nome"])}</b>. {esc(a["frase"])}</span></a>'
-        f'<p class="cartao-marca">{marca_acrescimo(a["data"], a["explica"])}</p></li>' for a in itens)
-    return (f'<aside class="ext ampliacoes-ligadas" aria-label="Leia também" data-arq="acréscimo posterior · fora do texto da tese de 2026">'
-            f'<p class="rotulo-ext">Leia também</p><ul class="partes-curtas">{lis}</ul></aside>')
+    def grupo(a):
+        if a["id"].startswith("caso-"):
+            return 0
+        if a["id"].startswith(("obra-", "conceito-")):
+            return 1
+        return 2
+    rotulos = ("Casos que mostram isso", "Das obras anteriores", "Leia também")
+    explica = ("Casos comentados depois da tese.", "Obras anteriores à tese e conceitos que nasceram nelas, ligados ao site depois da tese.", "Acréscimos posteriores à tese.")
+    def li(a):
+        obra = a["href"].split("/")[0] if a["href"].split("/")[0] in gerar_obras.OBRAS else next((x["obra"] for x in gerar_obras.FICHAS if a["href"] == f'conceitos/{x["id"]}/'), None)
+        sel = (" " + gerar_obras.selo(obra)) if obra and a["href"].startswith("conceitos/") else ""
+        return (f'<li><a href="{prefixo}{a["href"]}"><span class="em-modo modo-0">{esc(a["leigo"])}</span>'
+                f'<span class="em-modo modo-1 modo-2"><b>{esc(a["nome"])}</b>. {esc(a["frase"])}</span>{sel}</a></li>')
+    blocos = []
+    for k in range(3):
+        g_ = [a for a in itens if grupo(a) == k]
+        if not g_:
+            continue
+        data = max((a["data"] for a in g_), key=lambda d: d.split("/")[::-1])
+        blocos.append(f'<aside class="ext ampliacoes-ligadas grupo-{k}" aria-label="{rotulos[k]}" data-arq="acréscimo posterior · fora do texto da tese de 2026">'
+                      f'<p class="rotulo-ext">{rotulos[k]} {marca_acrescimo(data, explica[k])}</p><ul class="partes-curtas">{"".join(li(a) for a in g_)}</ul></aside>')
+    return "".join(blocos)
+
+
+def _integral_de(caminho):
+    """Nas obras anteriores, o Texto integral leva à própria obra, e não à tese. Ordem do autor de 19/12/2026."""
+    raiz = (caminho or "").split("/")[0]
+    return f"{raiz}/" if raiz in ("monografia", "dissertacao") else "tese/"
 
 
 def marca_acrescimo(data_curta, texto):
@@ -6244,6 +6267,11 @@ def gerar_auxiliares():
         linhas.append(f"- [{COMO_RECLAMAR['titulo']}]({BASE}/como-reclamar/): Procon, consumidor.gov.br, Juizado e prazos, com o texto das leis. Acréscimo de 08/11/2026.")
     if SIGA:
         linhas.append(f"- [Qual destas é a sua história?]({BASE}/siga/): caminhos por objeto de cada família de plataforma, com casos documentados depois da tese. Acréscimo de 17/11/2026, com o caminho do selo de verificado acrescentado em 03/12/2026.")
+    linhas += ["", "## Obras anteriores à tese", "", "Integradas na íntegra em 18/12/2026, em edição revista de 19/12/2026, ligadas à tese e aos casos.",
+               f"- [As três obras]({BASE}/obras/): a genealogia entre a monografia, a dissertação e a tese.",
+               f"- [Indicações de procedência]({BASE}/monografia/): monografia de graduação, UNESP, 2018. Origem da titularidade líquida e da microrregulação privada.",
+               f"- [A constitucionalização da P.I.]({BASE}/dissertacao/): dissertação de mestrado, UNESP, 2021, sobre o art. 5º, XXIX, da Constituição. Origem da cláusula finalística e da garantia institucional."]
+    linhas += [f"- [{x['nome']}]({BASE}/conceitos/{x['id']}/): conceito de {gerar_obras.OBRAS[x['obra']]['curto']}." for x in gerar_obras.FICHAS]
     linhas += ["", "## Conceitos complementares e instrumentais", "", f"- [Conceitos por área]({BASE}/instrumentos/): índice dos termos do percurso, com links para as explicações em contexto. Instrumentos e categorias jurídicas por área, derivados e vocabulário do objeto em grupos próprios."]
     linhas += ["", "## Conceitos derivados", "", "Dez conceitos que a tese nomeia ao lado dos nove, cada um com página própria na voz do site. Os trechos literais que os sustentam ficam à vista no modo Ciência."]
     linhas += [f"- [{t}]({BASE}/{caminho_derivado(t)})" for t in sorted(DERIVADOS)]
@@ -6591,7 +6619,9 @@ def ligar_casos():
                     continue
                 if raiz == "conceitos/":
                     nomes[destino] = rotulo
-                itens.append(f'<li class="em-modo {modos}"><a href="{prefixo}{destino}"><span class="leitura-tipo">{tipo}</span> {esc(rotulo)}</a></li>')
+                obra = next((x["obra"] for x in gerar_obras.FICHAS if destino == f'conceitos/{x["id"]}/'), None)
+                etiqueta = gerar_obras.selo(obra, tipo).replace('class="selo-obra', 'class="leitura-tipo selo-obra') if obra else f'<span class="leitura-tipo">{tipo}</span>'
+                itens.append(f'<li class="em-modo {modos}"><a href="{prefixo}{destino}">{etiqueta} {esc(rotulo)}</a></li>')
         html = arq.read_text(encoding="utf-8")
         if itens:
             bloco = ('<aside class="ext caso-leituras" aria-label="Para entender este caso" data-arq="acréscimo posterior · leituras ligadas ao caso">'

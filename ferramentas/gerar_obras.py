@@ -16,6 +16,7 @@ OBRAS = {
     "monografia": {
         "rotulo": "Monografia",
         "ano": "2018",
+        "curto": "Indicações de procedência",
         "titulo": "Indicações de procedência contemporâneas: o paradigma brasileiro frente à gestão privada de direitos coletivos de propriedade intelectual",
         "tipo": "Trabalho de conclusão de curso (graduação em Direito)",
         "handle": "https://hdl.handle.net/11449/349037",
@@ -32,6 +33,7 @@ OBRAS = {
     "dissertacao": {
         "rotulo": "Dissertação",
         "ano": "2021",
+        "curto": "A constitucionalização da P.I.",
         "titulo": "A constitucionalização da propriedade industrial: tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do Brasil",
         "tipo": "Dissertação (mestrado em Direito)",
         "handle": "http://hdl.handle.net/11449/216223",
@@ -59,6 +61,13 @@ COLUNAS_FRANCA = [
 ]
 
 # Fichas dos conceitos que nascem nas obras anteriores. Cada definição é literal e vem do corpus, pela frase que abre e pela que fecha.
+def selo(nome, texto=None):
+    """Selo da obra anterior. O nome curto à vista, com a cor da obra, e o tipo e o ano só no title.
+    Por ordem do autor de 19/12/2026, o site deixa de repetir Monografia de 2018 e Dissertação de 2021."""
+    o = OBRAS[nome]
+    return f'<span class="selo-obra selo-{nome}" title="{o["rotulo"]} de {o["ano"]}">{texto or o["curto"]}</span>'
+
+
 FICHAS = [
     {
         "id": "titularidade-liquida",
@@ -191,6 +200,15 @@ DIALOGOS = {
     },
 }
 
+def tipo_dialogo(href):
+    """Rótulo de tipo de cada ligação do Esta seção conversa com, no molde das leituras dos casos. Ordem do autor de 19/12/2026."""
+    raiz = href.split("/")[0]
+    if raiz in OBRAS:
+        return selo(raiz, "Obra")
+    rot = {"conceitos": "Conceito", "tese": "Tese", "siga": "Caso", "casos": "Caso", "plataformas": "Plataformas", "colunas": "Coluna"}.get(raiz, "Leia")
+    return f'<span class="leitura-tipo">{rot}</span>'
+
+
 # Casos comentados que ganham as fichas das obras anteriores nas leituras do caso (ligar_casos, em gerar_site.py).
 CASOS_FICHAS = {
     "impressora-hp": ["conceitos/titularidade-liquida/", "conceitos/microrregulacao-privada/", "conceitos/clausula-finalistica/"],
@@ -203,7 +221,7 @@ CASOS_FICHAS = {
 AMPLIACOES = [
     {"id": "obra-dissertacao", "href": "dissertacao/", "ancora": "", "data": DATA, "explica": f"Obra anterior à tese, integrada ao site em {DATA_LONGA}.",
      "leigo": "Por que a Constituição condiciona a propriedade intelectual?",
-     "nome": "A dissertação de 2021, sobre o art. 5º, XXIX",
+     "nome": "A constitucionalização da P.I.",
      "frase": "A obra que a tese cita no 6.5, seção por seção, com a leitura da Constituinte e do Supremo Tribunal Federal.",
      "paginas": ["tese/6-5/", "tese/6-5-1/", "tese/6-5-2/", "tese/6-5-3/", "tese/7-1-1-9/", "tese/6-1-1/", "tese/3-2-4/", "conceitos/funcao-social-da-pi/",
                  "doutrina/propriedade-intelectual/", "doutrina/ordem-constitucional/", "roteiro/j/", "legislacao/"]},
@@ -228,13 +246,13 @@ AMPLIACOES = [
                  "tese/4-2-4/", "doutrina/lei-da-plataforma/", "doutrina/auditabilidade/"] + [c[1] for c in COLUNAS_FRANCA]},
     {"id": "obra-monografia", "href": "monografia/", "ancora": "", "data": DATA, "explica": f"Obra anterior à tese, integrada ao site em {DATA_LONGA}.",
      "leigo": "A quem pertence o nome de uma cidade famosa pelo que produz?",
-     "nome": "A monografia de 2018, sobre as indicações de procedência",
+     "nome": "Indicações de procedência",
      "frase": "Franca, Pelotas, Porto Digital, Vale do Sinos e Vale dos Vinhedos, e as entidades que passaram a administrar um direito coletivo.",
      "paginas": [c[1] for c in COLUNAS_FRANCA] + ["siga/selo/"]},
     {"id": "obras", "href": "obras/", "ancora": "", "data": DATA, "explica": f"Página das obras, criada em {DATA_LONGA}.",
      "leigo": "De onde vem esta pesquisa?",
      "nome": "Três obras, um mesmo problema",
-     "frase": "A monografia de 2018, a dissertação de 2021 e a tese de 2026, na íntegra e ligadas entre si.",
+     "frase": "As três obras, na íntegra e ligadas entre si.",
      "paginas": ["autor/", "tese/"]},
 ]
 
@@ -412,7 +430,7 @@ def _gerar_obra(g, nome, corpus):
     livro = f'<p>{obra["livro"]}</p>' if obra.get("livro") else ""
     corpo = (
         '<article class="folha leitura">'
-        f'<header class="folha-cabeca"><p class="edicao-obra">Edição ampliada, revista e atualizada em {DATA_REVISAO}</p><p class="sobrelinha"><a href="../obras/">Obras</a> · {obra["rotulo"]} de {obra["ano"]} {marca}</p>'
+        f'<header class="folha-cabeca"><p class="edicao-obra">Edição ampliada, revista e atualizada em {DATA_REVISAO}</p><p class="sobrelinha"><a href="../obras/">Obras</a> · {selo(nome)} {marca}</p>'
         f'<h1>{g.esc(obra["titulo"])}</h1>'
         f'<p class="abertura-pagina">{g.esc(obra["lead"])}</p>'
         f'<p><a class="botao" href="{obra["handle"]}">Baixar o texto integral no repositório da UNESP</a></p></header>'
@@ -430,7 +448,7 @@ def _gerar_obra(g, nome, corpus):
               "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}, "datePublished": obra["ano"], "inLanguage": "pt-BR",
               "url": f"{g.BASE}/{nome}/", "sameAs": obra["handle"], "abstract": (resumo or {}).get("texto")}
     (pasta / "index.html").write_text(
-        g.pagina(f'{obra["rotulo"]} de {obra["ano"]} · {obra["titulo"].split(":")[0]} · Lex Plataformae', obra["lead"], corpo, "../", f"{nome}/", jsonld, camada="interna", lei=False),
+        g.pagina(f'{obra["titulo"].split(":")[0]} · Lex Plataformae', obra["lead"], corpo, "../", f"{nome}/", jsonld, camada="interna", lei=False),
         encoding="utf-8")
 
     por_n = {s["n"]: s for s in secoes if s["n"]}
@@ -438,7 +456,7 @@ def _gerar_obra(g, nome, corpus):
         prefixo = "../../"
         partes_n = sec["n"].split(".") if sec["n"] else []
         anc = [por_n[".".join(partes_n[:k])] for k in range(1, len(partes_n)) if ".".join(partes_n[:k]) in por_n]
-        trilha = [f'<a href="../../obras/">Obras</a>', f'<a href="../">{obra["rotulo"]} de {obra["ano"]}</a>'] + [f'<a href="../{a["slug"]}/">{g.esc(rotulo(a))}</a>' for a in anc]
+        trilha = [f'<a href="../../obras/">Obras</a>', f'<a href="../">{obra["curto"]}</a>'] + [f'<a href="../{a["slug"]}/">{g.esc(rotulo(a))}</a>' for a in anc]
         faixa = f'p. {sec["pagina_inicio"]}' + (f' a {sec["pagina_fim"]}' if sec["pagina_fim"] != sec["pagina_inicio"] else "")
         partes = []
         if sec["slug"] == "referencias":
@@ -474,7 +492,7 @@ def _gerar_obra(g, nome, corpus):
         if lig:
             dialogo = (f'<aside class="conceitos-aqui" data-arq="acréscimo posterior · diálogos desta seção com o site">'
                        f'<p class="sobrelinha">Esta seção conversa com {g.marca_acrescimo(DATA, "Ligações feitas em " + DATA_LONGA + ", fora do texto original.")}</p><ul>'
-                       + "".join(f'<li><a href="{prefixo}{href}">{g.esc(t)}</a></li>' for t, href in lig) + "</ul></aside>")
+                       + "".join(f'<li><a href="{prefixo}{href}">{tipo_dialogo(href)} {g.esc(t)}</a></li>' for t, href in lig) + "</ul></aside>")
         ant = secoes[i - 1] if i > 0 else None
         prox = secoes[i + 1] if i + 1 < len(secoes) else None
         viz = ('<nav class="vizinhos" aria-label="Seções vizinhas">'
@@ -484,7 +502,7 @@ def _gerar_obra(g, nome, corpus):
         if sec["n"]:
             titulo = f'<span class="num-secao">{g.esc(sec["n"])} </span>' + g.esc(rotulo(sec)[len(sec["n"]) + 1:])
         corpo = (f'<article class="folha leitura texto-integral"><nav class="trilha" aria-label="Você está em">{" › ".join(trilha)}</nav>'
-                 f'<header class="folha-cabeca"><p class="edicao-obra">Edição ampliada, revista e atualizada em {DATA_REVISAO}</p><p class="sobrelinha ciencia">{obra["rotulo"]} de {obra["ano"]} · {faixa}</p>'
+                 f'<header class="folha-cabeca"><p class="edicao-obra">Edição ampliada, revista e atualizada em {DATA_REVISAO}</p><p class="sobrelinha ciencia">{faixa}</p>'
                  f'<h1>{titulo}</h1>'
                  f'<p class="ler-pdf"><a href="{obra["handle"]}">Ver a obra no repositório da UNESP</a></p></header>'
                  f'<div class="texto">{"".join(partes)}</div>{notas}{dialogo}{viz}</article>')
@@ -498,7 +516,7 @@ def _gerar_obra(g, nome, corpus):
         destino = pasta / sec["slug"]
         destino.mkdir(parents=True, exist_ok=True)
         (destino / "index.html").write_text(
-            g.pagina(f'{rotulo(sec)} · {obra["rotulo"]} de {obra["ano"]} · Lex Plataformae', g.resumir_texto(texto_puro), corpo, prefixo, f'{nome}/{sec["slug"]}/', jsonld,
+            g.pagina(f'{rotulo(sec)} · {obra["curto"]} · Lex Plataformae', g.resumir_texto(texto_puro), corpo, prefixo, f'{nome}/{sec["slug"]}/', jsonld,
                      camada="interna", lei=False,
                      irmas=("Neste capítulo" if cap else "A obra", [(g.esc(rotulo(x)), f'../{x["slug"]}/', x is sec) for x in irmas])),
             encoding="utf-8")
@@ -513,19 +531,19 @@ def gerar_fichas(g, corpora):
         for slug, comeco, fim in f["trechos"]:
             texto, pag, sec = trecho(corpora[f["obra"]], slug, comeco, fim)
             literais += (f'<blockquote class="citacao-longa" data-ref="p. {pag}" data-alvo="{prefixo}{f["obra"]}/{slug}/#p{pag}"><p>{g.esc(texto)}</p>'
-                         f'<p class="fonte-trecho"><a href="{prefixo}{f["obra"]}/{slug}/#p{pag}">{obra["rotulo"]} de {obra["ano"]}, {g.esc(rotulo(sec))}, p. {pag}</a></p></blockquote>')
+                         f'<p class="fonte-trecho"><a href="{prefixo}{f["obra"]}/{slug}/#p{pag}">{obra["curto"]}, {g.esc(rotulo(sec))}, p. {pag}</a></p></blockquote>')
         rel = []
         for cid in f["relacionados"]:
             existe = (g.SAIDA / "conceitos" / cid).exists() or cid in nomes
             if existe:
                 titulo = nomes.get(cid) or _titulo_conceito(g, cid)
                 rel.append(f'<li><a href="{prefixo}conceitos/{cid}/">{g.esc(titulo)}</a></li>')
-        ler = "".join(f'<li><a href="{prefixo}{o}/{s}/">{OBRAS[o]["rotulo"]} de {OBRAS[o]["ano"]}, {g.esc(rotulo(next(x for x in corpora[o]["secoes"] if x["slug"] == s)))}</a></li>' for o, s in f["ler"])
+        ler = "".join(f'<li><a href="{prefixo}{o}/{s}/">{selo(o)} {g.esc(rotulo(next(x for x in corpora[o]["secoes"] if x["slug"] == s)))}</a></li>' for o, s in f["ler"])
         marca = g.marca_acrescimo(DATA, f"Ficha criada em {DATA_LONGA}. O conceito vem da {obra['rotulo'].lower()} de {obra['ano']}, anterior à tese.")
         marca_ponte = g.marca_acrescimo(DATA, f"Relação com as plataformas escrita em {DATA_LONGA}, depois da tese de 2026.")
         corpo = (
             f'<article class="folha leitura derivado-pagina ficha-obra">'
-            f'<header class="folha-cabeca"><p class="sobrelinha">Conceito da {obra["rotulo"].lower()} de {obra["ano"]} {marca}</p>'
+            f'<header class="folha-cabeca"><p class="sobrelinha">Conceito de {selo(f["obra"])} {marca}</p>'
             f'<h1><span class="em-modo modo-0">{g.esc(f["pergunta"])}</span><span class="em-modo modo-1 modo-2">{g.esc(f["nome"])}</span></h1></header>'
             '<section class="bloco"><h2 class="em-modo modo-0">Em palavras simples</h2><h2 class="em-modo modo-1 modo-2">O conceito</h2>'
             + "".join(f"<p>{g.esc(p)}</p>" for p in f["simples"]) + '</section>'
@@ -565,8 +583,8 @@ def anexar_ao_indice_de_conceitos(g):
     h = arq.read_text(encoding="utf-8")
     marca = g.marca_acrescimo(DATA, f"Conceitos das obras anteriores à tese, integrados em {DATA_LONGA}.")
     bloco = (f'<section class="bloco conceitos-obras" id="obras-anteriores"><h2>Das obras anteriores</h2><p class="sobrelinha">{marca}</p>'
-             '<p>Conceitos que nasceram na monografia de 2018 e na dissertação de 2021, antes da tese, e que hoje ajudam a ler as plataformas.</p><ul class="secoes-lista">'
-             + "".join(f'<li><a href="{x["id"]}/">{g.esc(x["nome"])}</a> <span class="vezes">{OBRAS[x["obra"]]["rotulo"]} de {OBRAS[x["obra"]]["ano"]}</span></li>' for x in FICHAS)
+             '<p>Conceitos que nasceram antes da tese, nas obras sobre as indicações de procedência e sobre a constitucionalização da propriedade industrial, e que hoje ajudam a ler as plataformas.</p><ul class="secoes-lista">'
+             + "".join(f'<li><a href="{x["id"]}/">{g.esc(x["nome"])}</a> {selo(x["obra"])}</li>' for x in FICHAS)
              + "</ul></section>")
     i = h.rfind("</article>")
     if i < 0:
@@ -664,12 +682,12 @@ def bloco_autor(g, corpora, prefixo, chave, padrao):
         achados = _citacoes(corpus, padrao)
         o = OBRAS[nome]
         secs = "".join(f'<li><a href="{prefixo}{nome}/{s["slug"]}/">{g.esc(rotulo(s))}</a></li>' for s, n in achados)
-        partes += (f'<h3>{o["rotulo"]} de {o["ano"]}</h3><ul class="secoes-lista obras-refs">' + "".join(f"<li>{g.esc(e)}</li>" for e in ents) + "</ul>"
+        partes += (f'<h3>{selo(nome)}</h3><ul class="secoes-lista obras-refs">' + "".join(f"<li>{g.esc(e)}</li>" for e in ents) + "</ul>"
                    + (f'<p class="pequeno">Seções que citam a obra</p><ul class="secoes-lista">{secs}</ul>' if secs else ""))
     if not partes:
         return ""
     marca = g.marca_acrescimo(DATA, f"Citações das obras anteriores à tese, integradas em {DATA_LONGA}.")
-    return f'<section class="bloco autor-obras" id="nas-obras-anteriores"><h2>Nas obras anteriores</h2><p class="sobrelinha">{marca}</p>{partes}</section>'
+    return f'<section class="bloco autor-obras"><h2>Nas obras anteriores</h2><p class="sobrelinha">{marca}</p>{partes}</section>'
 
 
 def gerar_autores_obras(g, corpora):
@@ -691,7 +709,7 @@ def gerar_autores_obras(g, corpora):
         novos.append((slug, nome))
         corpo = ('<article class="folha leitura autor-pagina">'
                  f'<header class="folha-cabeca"><p class="sobrelinha"><a href="../">Autores</a> · obras anteriores à tese</p><h1>{g.esc(nome)}</h1>'
-                 '<p class="abertura-pagina">Autor citado na monografia de 2018 ou na dissertação de 2021, obras anteriores à tese.</p></header>'
+                 '<p class="abertura-pagina">Autor citado nas obras anteriores à tese.</p></header>'
                  + bloco + g.saidas_html([("Todos os autores", "../"), ("As três obras", "../../obras/")]) + "</article>")
         destino.mkdir(parents=True, exist_ok=True)
         jsonld = {"@context": "https://schema.org", "@type": "Person", "name": nome, "url": f"{g.BASE}/autores/{slug}/"}
@@ -702,7 +720,7 @@ def gerar_autores_obras(g, corpora):
         h = idx.read_text(encoding="utf-8")
         marca = g.marca_acrescimo(DATA, f"Autores das obras anteriores à tese, integrados em {DATA_LONGA}.")
         bloco = (f'<section class="bloco" id="autores-obras-anteriores"><h2>Das obras anteriores</h2><p class="sobrelinha">{marca}</p>'
-                 '<p>Autores que a monografia de 2018 e a dissertação de 2021 citam e que a tese não cita.</p><ul class="partes-curtas">'
+                 '<p>Autores que as obras anteriores citam e que a tese não cita.</p><ul class="partes-curtas">'
                  + "".join(f'<li><a href="{s}/">{g.esc(n)}</a></li>' for s, n in novos) + "</ul></section>")
         i = h.rfind("</article>")
         i = i if i >= 0 else h.rfind("</main>")

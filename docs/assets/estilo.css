@@ -2450,6 +2450,21 @@ a.selo-autor:focus-visible, .sinal-fim a:focus-visible, .emblema-autor:focus-vis
 /* Edição das obras anteriores, revista em 19/12/2026, por ordem do autor. Linha pequena no topo. */
 .edicao-obra{font-size:.75rem;letter-spacing:.02em;color:var(--tinta);opacity:.7;margin:0 0 .4rem}
 
+/* Selo das obras anteriores. Nome curto com a cor da obra, tipo e ano no title. Ordem do autor de 19/12/2026. */
+.selo-obra { display: inline-block; font-size: 0.72rem; letter-spacing: 0.02em; line-height: 1.3; padding: 0.08rem 0.45rem; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; vertical-align: 0.1em; }
+.selo-monografia { color: #8a5a1f; background: rgba(176, 122, 50, 0.10); }
+.selo-dissertacao { color: #2f5d7c; background: rgba(60, 120, 160, 0.10); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .selo-monografia { color: #e0b47a; } :root:not([data-theme="light"]) .selo-dissertacao { color: #8ec0e0; } }
+:root[data-theme="dark"] .selo-monografia { color: #e0b47a; }
+:root[data-theme="dark"] .selo-dissertacao { color: #8ec0e0; }
+.leitura-tipo.selo-obra { border-radius: 3px; }
+.ampliacoes-ligadas + .ampliacoes-ligadas { margin-top: 0.8rem; }
+.ampliacoes-ligadas li > .selo-obra { margin-left: 0.4rem; }
+.ampliacoes-ligadas a .selo-obra { margin-left: 0.5rem; }
+.conceitos-aqui .leitura-tipo { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-suave, #6b6b6b); margin-right: 0.35rem; text-decoration: none; display: inline-block; }
+.conceitos-aqui .leitura-tipo.selo-obra { text-transform: none; letter-spacing: 0.02em; }
+.conceitos-aqui li { margin-bottom: 0.35rem; }
+
 /* Gerado por ferramentas/cores/gerar_css.py a partir de estrutura/cores.json. Não editar à mão. */
 /* Tokens globais e o modo Informação, que é o padrão. */
 :root {
