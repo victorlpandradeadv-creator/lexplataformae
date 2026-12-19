@@ -2058,6 +2058,10 @@ AMPLIACOES = [
 
 # Obras anteriores à tese, integradas em 18/12/2026 por ordem do autor (ferramentas/gerar_obras.py).
 AMPLIACOES += gerar_obras.AMPLIACOES
+for _a in AMPLIACOES:
+    _slug = _a["href"][len("casos/"):-1] if _a["href"].startswith("casos/") else None
+    if _slug in gerar_obras.CASOS_FICHAS:
+        _a["paginas"] = _a["paginas"] + [x for x in gerar_obras.CASOS_FICHAS[_slug] if x not in _a["paginas"]]
 OBRAS_URLS = []
 
 def ampliacoes_da_pagina(caminho, prefixo):

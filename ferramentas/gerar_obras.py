@@ -188,6 +188,14 @@ DIALOGOS = {
     },
 }
 
+# Casos comentados que ganham as fichas das obras anteriores nas leituras do caso (ligar_casos, em gerar_site.py).
+CASOS_FICHAS = {
+    "impressora-hp": ["conceitos/titularidade-liquida/", "conceitos/microrregulacao-privada/", "conceitos/clausula-finalistica/"],
+    "explicou-e-nao-orientou": ["conceitos/microrregulacao-privada/"],
+    "direito-de-recusar": ["conceitos/titularidade-liquida/", "conceitos/microrregulacao-privada/"],
+    "reembolso-punido": ["conceitos/titularidade-liquida/"],
+}
+
 # As páginas atuais do site que ganham o Leia também das obras anteriores, pelo mecanismo das ampliações ligadas.
 AMPLIACOES = [
     {"id": "obra-dissertacao", "href": "dissertacao/", "ancora": "", "data": DATA, "explica": f"Obra anterior à tese, integrada ao site em {DATA_LONGA}.",
@@ -295,6 +303,7 @@ def gerar(g):
         gerar_obra(g, nome, corpus)
     gerar_fichas(g, corpora)
     gerar_pagina_obras(g, corpora)
+    gerar_autores_obras(g, corpora)
     return True
 
 
@@ -517,3 +526,95 @@ def gerar_pagina_obras(g, corpora):
     (destino / "index.html").write_text(
         g.pagina("As obras · Monografia, dissertação e tese · Lex Plataformae", "A monografia de 2018, a dissertação de 2021 e a tese de 2026, na íntegra e ligadas entre si.",
                  corpo, prefixo, "obras/", jsonld, camada="externa", lei=False), encoding="utf-8")
+
+
+# Autores das obras anteriores. Página nova para os que a tese não cita, e o bloco Nas obras anteriores nos que já têm página.
+# A contagem é mecânica, pelo sobrenome seguido de um ano a até 60 caracteres, no corpo e nas notas, e só nas obras em
+# cuja lista de referências o autor aparece.
+AUTORES_OBRAS = [
+    ("liliana-locatelli", "Liliana Locatelli", "LOCATELLI, Liliana", r"\bLocatelli\b"),
+    ("camila-biral-vieira-da-cunha-martins", "Camila Biral Vieira da Cunha Martins", "MARTINS, Camila", r"\bMartins\b"),
+    ("hulda-oliveira-giesbrecht", "Hulda Oliveira Giesbrecht", "GIESBRECHT, Hulda", r"\bGiesbrecht\b"),
+    ("eliane-yachouh-abrao", "Eliane Yachouh Abrão", "ABRÃO, Eliane", r"\bAbrão\b"),
+    ("pontes-de-miranda", "Pontes de Miranda", "MIRANDA,", r"\bMiranda\b"),
+    ("alberto-francisco-ribeiro-de-almeida", "Alberto Francisco Ribeiro de Almeida", "ALMEIDA, Alberto Francisco", r"\bAlmeida\b"),
+    ("maristela-basso", "Maristela Basso", "BASSO, Maristela", r"\bBasso\b"),
+    ("paulo-bonavides", "Paulo Bonavides", "BONAVIDES, Paulo", r"\bBonavides\b"),
+    ("paulo-gustavo-gonet-branco", "Paulo Gustavo Gonet Branco", "BRANCO, Paulo Gustavo", r"\bBranco\b"),
+    ("maria-sylvia-zanella-di-pietro", "Maria Sylvia Zanella Di Pietro", "DI PIETRO,", r"\bDi Pietro\b"),
+    ("valerio-de-oliveira-mazzuoli", "Valerio de Oliveira Mazzuoli", "MAZZUOLI, Valerio", r"\bMazzuoli\b"),
+    ("denis-borges-barbosa", "Denis Borges Barbosa", "BARBOSA, Denis", r"\bBarbosa\b(?!, P\.)"),
+    ("jose-de-oliveira-ascensao", "José de Oliveira Ascensão", "ASCENSÃO, José", r"\bAscensão\b"),
+    ("jose-afonso-da-silva", "José Afonso da Silva", "SILVA, José Afonso", r"\bSilva\b(?=[^.;]{0,20}\b(?:2005|2009)\b)"),
+]
+
+
+def _entradas(corpus):
+    sec = next(s for s in corpus["secoes"] if s["slug"] == "referencias")
+    return [plano(b["html"]) for b in sec["blocos"] if b["tipo"] == "p"]
+
+
+def _citacoes(corpus, padrao):
+    achados = []
+    for s in corpus["secoes"]:
+        if s["slug"] == "referencias":
+            continue
+        t = plano(" ".join(b["html"] for b in s["blocos"]) + " " + " ".join(n["html"] for n in s["notas"]))
+        n = len(re.findall(padrao + r"[^.;]{0,60}?\b(?:1[89]\d\d|20\d\d)\b", t, re.I))
+        if n:
+            achados.append((s, n))
+    return achados
+
+
+def bloco_autor(g, corpora, prefixo, chave, padrao):
+    partes = ""
+    for nome, corpus in corpora.items():
+        ents = [e for e in _entradas(corpus) if e.upper().startswith(chave.upper())]
+        if not ents:
+            continue
+        achados = _citacoes(corpus, padrao)
+        o = OBRAS[nome]
+        secs = "".join(f'<li><a href="{prefixo}{nome}/{s["slug"]}/">{g.esc(rotulo(s))}</a></li>' for s, n in achados)
+        partes += (f'<h3>{o["rotulo"]} de {o["ano"]}</h3><ul class="secoes-lista obras-refs">' + "".join(f"<li>{g.esc(e)}</li>" for e in ents) + "</ul>"
+                   + (f'<p class="pequeno">Seções que citam a obra</p><ul class="secoes-lista">{secs}</ul>' if secs else ""))
+    if not partes:
+        return ""
+    marca = g.marca_acrescimo(DATA, f"Citações das obras anteriores à tese, integradas em {DATA_LONGA}.")
+    return f'<section class="bloco autor-obras" id="nas-obras-anteriores"><h2>Nas obras anteriores</h2><p class="sobrelinha">{marca}</p>{partes}</section>'
+
+
+def gerar_autores_obras(g, corpora):
+    novos = []
+    for slug, nome, chave, padrao in AUTORES_OBRAS:
+        destino = g.SAIDA / "autores" / slug
+        arq = destino / "index.html"
+        if arq.exists():
+            h = arq.read_text(encoding="utf-8")
+            bloco = bloco_autor(g, corpora, "../../", chave, padrao)
+            if bloco and "nas-obras-anteriores" not in h:
+                i = h.find('<nav class="ext saidas"')
+                i = i if i >= 0 else h.rfind("</article>")
+                arq.write_text(h[:i] + bloco + h[i:], encoding="utf-8")
+            continue
+        bloco = bloco_autor(g, corpora, "../../", chave, padrao)
+        if not bloco:
+            continue
+        novos.append((slug, nome))
+        corpo = ('<article class="folha leitura autor-pagina">'
+                 f'<header class="folha-cabeca"><p class="sobrelinha"><a href="../">Autores</a> · obras anteriores à tese</p><h1>{g.esc(nome)}</h1>'
+                 '<p class="abertura-pagina">Autor citado na monografia de 2018 ou na dissertação de 2021, obras anteriores à tese.</p></header>'
+                 + bloco + g.saidas_html([("Todos os autores", "../"), ("As três obras", "../../obras/")]) + "</article>")
+        destino.mkdir(parents=True, exist_ok=True)
+        jsonld = {"@context": "https://schema.org", "@type": "Person", "name": nome, "url": f"{g.BASE}/autores/{slug}/"}
+        arq.write_text(g.pagina(f"{nome} · Autores · Lex Plataformae", f"{nome}, autor citado nas obras anteriores à tese.", corpo, "../../", f"autores/{slug}/", jsonld, camada="interna", lei=False), encoding="utf-8")
+        g.OBRAS_URLS.append(f"{g.BASE}/autores/{slug}/")
+    idx = g.SAIDA / "autores" / "index.html"
+    if novos and idx.exists():
+        h = idx.read_text(encoding="utf-8")
+        marca = g.marca_acrescimo(DATA, f"Autores das obras anteriores à tese, integrados em {DATA_LONGA}.")
+        bloco = (f'<section class="bloco" id="autores-obras-anteriores"><h2>Das obras anteriores</h2><p class="sobrelinha">{marca}</p>'
+                 '<p>Autores que a monografia de 2018 e a dissertação de 2021 citam e que a tese não cita.</p><ul class="partes-curtas">'
+                 + "".join(f'<li><a href="{s}/">{g.esc(n)}</a></li>' for s, n in novos) + "</ul></section>")
+        i = h.rfind("</article>")
+        i = i if i >= 0 else h.rfind("</main>")
+        idx.write_text(h[:i] + bloco + h[i:], encoding="utf-8")
