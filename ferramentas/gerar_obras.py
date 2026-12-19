@@ -49,6 +49,9 @@ OBRAS = {
     },
 }
 
+# Começos de letras de canção citadas nas obras, que o site não reproduz.
+LETRAS_FORA = ["Deu um arrocho no peito"]
+
 COLUNAS_FRANCA = [
     ("A quem pertence o nome Franca?", "colunas/a-quem-pertence-o-nome-franca/"),
     ("Quando Franca entra no mapa", "colunas/quando-franca-entra-no-mapa/"),
@@ -369,7 +372,10 @@ def gerar_obra(g, nome, corpus):
         for b, (ini, fim) in zip(sec["blocos"], paginas_dos_blocos(sec)):
             ref = f"p. {ini}" if ini == fim else f"p. {ini}-{fim}"
             attrs = f' data-ref="{ref}" data-alvo="{prefixo}{nome}/{sec["slug"]}/#p{ini}"'
-            if b["tipo"] == "citacao":
+            if b["tipo"] == "citacao" and any(t in b["html"] for t in LETRAS_FORA):
+                # Letra de canção não é reproduzida no site, como as epígrafes da tese.
+                partes.append(f'<p class="marca-solta">A letra da canção não é reproduzida aqui. Ela está no <a href="{obra["handle"]}">texto integral do repositório</a>, p. {ini}.</p>')
+            elif b["tipo"] == "citacao":
                 partes.append(f'<blockquote class="citacao-longa"{attrs}>{b["html"]}</blockquote>')
             elif b["tipo"] == "tabela":
                 partes.append(f'<div class="tabela-tese">{b["html"]}</div>')
@@ -401,7 +407,7 @@ def gerar_obra(g, nome, corpus):
                  f'<h1>{titulo}</h1>'
                  f'<p class="ler-pdf"><a href="{obra["handle"]}">Ver a obra no repositório da UNESP</a></p></header>'
                  f'<div class="texto">{"".join(partes)}</div>{notas}{dialogo}{viz}</article>')
-        texto_puro = plano(" ".join(b["html"] for b in sec["blocos"][:3]))
+        texto_puro = plano(" ".join(b["html"] for b in sec["blocos"] if not any(t in b["html"] for t in LETRAS_FORA))[:2000])
         jsonld = {"@context": "https://schema.org", "@type": "Chapter", "name": rotulo(sec), "inLanguage": "pt-BR",
                   "pageStart": sec["pagina_inicio"], "pageEnd": sec["pagina_fim"], "url": f'{g.BASE}/{nome}/{sec["slug"]}/',
                   "isPartOf": {"@type": "Thesis", "@id": f"{g.BASE}/{nome}/#obra", "name": obra["titulo"]},
