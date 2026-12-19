@@ -27,6 +27,7 @@ import gerar_para_levar
 import gerar_demonstracao
 import gerar_observatorio
 import gerar_colunas
+import gerar_obras
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "docs"
@@ -2054,6 +2055,10 @@ AMPLIACOES = [
      "paginas": ["problemas/regras-escondidas/", "problemas/rede-social/", "doutrina/auditabilidade/", "conceitos/auditabilidade-aberta/", "conceitos/integridade-pessoal/", "conceitos/antecipacao-hipercuratorial/", "conceitos/transparencia-performatica/", "conceitos/vulnerabilidade-semiotica/", "doutrina/bens-protegidos/", "doutrina/informacao/", "direitos/b/", "direitos/c/", "roteiro/b/", "roteiro/c/"]},
 ]
 
+
+# Obras anteriores à tese, integradas em 18/12/2026 por ordem do autor (ferramentas/gerar_obras.py).
+AMPLIACOES += gerar_obras.AMPLIACOES
+OBRAS_URLS = []
 
 def ampliacoes_da_pagina(caminho, prefixo):
     itens = [a for a in AMPLIACOES if caminho in a["paginas"] and (a["id"] != "oifg" or ALEM) and (a["id"] != "autometria" or SAIDA_RESP) and (a["id"] != "aviso" or AVISO)
@@ -5509,12 +5514,37 @@ def _trechos_para(e, pagina):
             for t in lista if ps & set(t["paginas"])]
 
 
+_PAG_DISSERTACAO = None
+
+
+def _secao_dissertacao(pagina):
+    """A seção e a âncora da dissertação para uma página citada, como p. 61-66."""
+    global _PAG_DISSERTACAO
+    if _PAG_DISSERTACAO is None:
+        _PAG_DISSERTACAO = {}
+        arq = RAIZ / "dados" / "corpus-dissertacao.json"
+        if arq.exists():
+            for sec in json.loads(arq.read_text(encoding="utf-8"))["secoes"]:
+                for p_ in sec.get("paginas", []):
+                    _PAG_DISSERTACAO.setdefault(p_, sec["slug"])
+                # A página em que uma seção começa leva a essa seção, que é a que a citação costuma apontar.
+                if sec.get("n"):
+                    _PAG_DISSERTACAO[sec["pagina_inicio"]] = sec["slug"]
+    m = re.search(r"\d+", pagina or "")
+    if not m or int(m.group(0)) not in _PAG_DISSERTACAO:
+        return None
+    return f"{_PAG_DISSERTACAO[int(m.group(0))]}/#p{m.group(0)}"
+
+
 def _dados_cita(achados, prefixo):
     itens = []
     for a in achados:
         e = a["entrada"]
         autor = autores_pessoas().get(e["chave"]) if e["pessoa"] else None
-        if autor and autor.get("proprio"):
+        if autor and autor.get("proprio") and "constitucionalização da propriedade industrial" in (e.get("titulo") or "").lower() and _secao_dissertacao(a["pagina"]):
+            # A dissertação de 2021 está no site desde 18/12/2026. A citação leva ao trecho exato.
+            url = f"{prefixo}dissertacao/{_secao_dissertacao(a['pagina'])}"
+        elif autor and autor.get("proprio"):
             url = f"{prefixo}autor/"
         elif autor:
             url = f'{prefixo}autores/{autor["slug"]}/'
@@ -6105,7 +6135,7 @@ def gerar_auxiliares():
         "User-agent: *\nAllow: /\nDisallow: /mural/relatos.txt\n\n"
         + "".join(f"User-agent: {b}\nAllow: /\nDisallow: /mural/relatos.txt\n\n" for b in ("GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "Google-Extended", "CCBot", "PerplexityBot", "Applebot-Extended"))
         + f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]]
+    urls = [BASE + "/conceitos/", BASE + "/doutrina/"] + [f'{BASE}/doutrina/{c["slug"]}/' for c in CURSO] + [BASE + "/instrumentos/", BASE + "/", BASE + "/caminho/", BASE + "/direitos/", BASE + "/problemas/", BASE + "/do-fato-ao-pedido/", BASE + "/epigrafes/"] + ([BASE + "/como-reclamar/"] if COMO_RECLAMAR else []) + ([BASE + "/alem-do-consumo/"] if ALEM else []) + ([BASE + "/saida-responsavel/", BASE + "/conceitos/autometria/"] if SAIDA_RESP else []) + [BASE + "/regime/"] + ([BASE + "/aviso/"] if AVISO else []) + ([BASE + "/casos/"] + [f'{BASE}/casos/{c["meta"]["slug"]}/' for c in CASOS] if CASOS_CAPA else []) + ([BASE + "/siga/"] + [f"{BASE}/siga/{x}/" for x in SIGA] if SIGA else []) + ([BASE + "/linguagem-geometrica/"] if (SAIDA / "linguagem-geometrica").exists() else []) + [f"{BASE}/problemas/{s}/" for s in PROBLEMAS] + [f'{BASE}/caminho/{parte["slug"]}/' for parte in PERCURSO] + [url_conceito(c["id"]) for c in D["conceitos"]] + [BASE + "/tese/"] + [f'{BASE}/tese/{x["slug"]}/' for x in SECOES] + [f"{BASE}/direitos/{l}/" for l in LETRAS_DIREITOS] + [f"{BASE}/doutrina/{x}/2/" for x in CURSO_EM_DUAS] + [f"{BASE}/roteiro/{l}/" for l in "abcdefghijk" if (SAIDA / "roteiro" / l).exists()] + [BASE + "/roteiro/", BASE + "/roteiro/parametros/", BASE + "/roteiro/diretrizes/", BASE + "/roteiro/limites/", BASE + "/plataformas/", BASE + "/fundamentos/", BASE + "/metodo/", BASE + "/dogmatica/", BASE + "/legislacao/", BASE + "/autores/", BASE + "/referencias/", BASE + "/objeto-e-instrumentos/", BASE + "/autor/"] + [f'{BASE}/autores/{a["slug"]}/' for a in autores_pessoas().values() if not a.get("proprio")] + [f"{BASE}/plataformas/{slug}/" for _, slug in FAMILIAS + DESDOBRAMENTOS] + [f"{BASE}/{c}" for c in paginas_derivadas() if f"{BASE}/{c}" not in [url_conceito(x["id"]) for x in D["conceitos"]]] + OBRAS_URLS
     urls += [BASE + "/quem-investiga/"] + [f"{BASE}/quem-investiga/{i}/" for i in INVESTIGADORES]
     urls += gerar_projeto.urls(sys.modules[__name__])
     urls += gerar_ciencia.urls(sys.modules[__name__])
@@ -6596,6 +6626,7 @@ def main():
     gerar_objeto_instrumentos()
     gerar_instrumentos()
     gerar_derivados()
+    gerar_obras.gerar(sys.modules[__name__])
     gerar_autor()
     gerar_legislacao()
     gerar_busca()

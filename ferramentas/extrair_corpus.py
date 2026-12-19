@@ -356,6 +356,18 @@ def main():
 
     for nota in notas.values():
         nota["html"] = nota["html"].strip()
+    # Duas chamadas de nota coladas pelo PDF, como 108109 na monografia, viram duas chamadas. 18/12/2026.
+    def separar(m):
+        n = m.group(1)
+        if n in notas:
+            return m.group(0)
+        for k in range(1, len(n)):
+            if n[:k] in notas and n[k:] in notas:
+                return "".join(f'<sup class="nota-ref"><a href="#n{x}" id="r{x}">{x}</a></sup>' for x in (n[:k], n[k:]))
+        return m.group(0)
+    for s in secoes:
+        for b in s["blocos"]:
+            b["html"] = re.sub(r'<sup class="nota-ref"><a href="#n(\d+)" id="r\d+">\d+</a></sup>', separar, b["html"])
     # Cada seção recebe as notas que chama.
     for s in secoes:
         chamadas = re.findall(r'id="r(\d+)"', s.get("titulo_html", ""))
