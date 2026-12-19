@@ -5292,11 +5292,31 @@ def link_copia(url, classe="copia-arquivada"):
     return atual + f'<a class="{classe}" href="{esc(c[0])}" rel="noopener">Cópia arquivada em {c[1]}</a>'
 
 
+# Nas páginas da monografia e da dissertação, a citação se resolve na lista da própria obra, e não na da tese. 18/12/2026.
+REF_OBRA = [None]
+_REFS_OBRA = {}
+
+
 def referencias():
-    """As entradas da lista de referências da tese, na ordem e na forma da tese, separadas também quando a virada de página as colou."""
+    """As entradas da lista de referências da tese, na ordem e na forma da tese, separadas também quando a virada de página as colou.
+    Com REF_OBRA ligado, as da monografia ou da dissertação."""
+    if REF_OBRA[0]:
+        return referencias_obra(REF_OBRA[0])
     if _REFS:
         return _REFS
-    ref = POR_SLUG.get("referencias")
+    return _montar_refs(POR_SLUG.get("referencias"), _REFS)
+
+
+def referencias_obra(nome):
+    if nome not in _REFS_OBRA:
+        corpus = json.loads((RAIZ / "dados" / f"corpus-{nome}.json").read_text(encoding="utf-8"))
+        sec = next((x for x in corpus["secoes"] if x["slug"] == "referencias"), None)
+        _REFS_OBRA[nome] = []
+        _montar_refs(sec, _REFS_OBRA[nome])
+    return _REFS_OBRA[nome]
+
+
+def _montar_refs(ref, _REFS):
     if not ref:
         return _REFS
     inv = json.loads((RAIZ / "estrutura" / "inventario-autores.json").read_text(encoding="utf-8"))["autores"]
@@ -5544,8 +5564,11 @@ def _dados_cita(achados, prefixo):
     itens = []
     for a in achados:
         e = a["entrada"]
-        autor = autores_pessoas().get(e["chave"]) if e["pessoa"] else None
-        if autor and autor.get("proprio") and "constitucionalização da propriedade industrial" in (e.get("titulo") or "").lower() and _secao_dissertacao(a["pagina"]):
+        autor = autores_pessoas().get(e["chave"]) if e["pessoa"] and not REF_OBRA[0] else None
+        if REF_OBRA[0]:
+            # Na obra anterior, o balão leva à entrada da lista da própria obra.
+            url = f'{prefixo}{REF_OBRA[0]}/referencias/#{e["id"]}'
+        elif autor and autor.get("proprio") and "constitucionalização da propriedade industrial" in (e.get("titulo") or "").lower() and _secao_dissertacao(a["pagina"]):
             # A dissertação de 2021 está no site desde 18/12/2026. A citação leva ao trecho exato.
             url = f"{prefixo}dissertacao/{_secao_dissertacao(a['pagina'])}"
         elif autor and autor.get("proprio"):
@@ -5557,7 +5580,7 @@ def _dados_cita(achados, prefixo):
         obra = ", ".join(x for x in (e["autoria"], e["titulo"]) if x)
         # As passagens não entram no data-cita, para não mudar as chaves da memória de tradução. Vão a dados/trechos.json,
         # pela obra e pela página, e o script as põe no balão. 10/12/2026.
-        trechos = _trechos_para(e, a["pagina"])
+        trechos = [] if REF_OBRA[0] else _trechos_para(e, a["pagina"])
         if trechos:
             TRECHOS_USADOS[f'{obra}|{a["pagina"]}'] = trechos
         itens.append({"autoria": e["autoria"], "obra": obra, "pagina": a["pagina"], "url": url, "area": e["area"], "pessoa": bool(e["pessoa"])})

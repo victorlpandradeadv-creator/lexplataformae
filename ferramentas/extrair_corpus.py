@@ -202,6 +202,7 @@ def main():
     marca_pendente = None
     notas = {}
     ultima_nota = None
+    nota_x = -999  # recuo da linha que abre a nota, para achar a continuação na página das obras (18/12/2026)
     titulo_em_curso = None
     epigrafe_pendente = []
 
@@ -280,10 +281,12 @@ def main():
                 resto = spans[spans.index(primeiro) + 1:]
                 notas[n] = {"n": n, "html": html_spans(resto, 0).lstrip(), "pagina": impressa}
                 ultima_nota = n
+                nota_x = x
                 continue
             # Continuação de nota, nesta página ou vinda da anterior. A linha sem número na posição do número
             # também continua a nota, como o segundo parágrafo da nota 277 (p. 256, 22/11/2026).
-            if visiveis and abs(primeiro["size"] - 10.1) < 0.3 and (abs(x - margem) < 4 or (em_notas and ultima_nota and -17 < x - margem < -11)):
+            if visiveis and abs(primeiro["size"] - 10.1) < 0.3 and (abs(x - margem) < 4 or (em_notas and ultima_nota and -17 < x - margem < -11)
+                                                                  or (em_notas and ultima_nota and 3 < x - nota_x < 11)):
                 if ultima_nota:
                     notas[ultima_nota]["html"] = juntar(notas[ultima_nota]["html"], html_spans(spans, 0).lstrip())
                 em_notas = True

@@ -279,6 +279,8 @@ As partes do site, dentro dessas camadas.
 
 ## Arquivos
 
+- `estrutura/plano-obras-2026-12-18.md` é o planejamento vigente das obras anteriores, com o feito em 18/12/2026 (leitura de continuidade das traduções, notas recuperadas, balões que se resolvem na lista da própria obra) e os próximos passos por ordem, entre eles a revisão de escrita autorizada pelo autor (Revisão de 18/12/2026) e a revisão das referências no site todo. A sessão que for tocar as obras começa por ele.
+
 - 14/12/2026. Ano de Warat, por ordem do autor. O ano certo é 1984, o da lista de referências. As citações (Warat, 1995, p. 18, 68 e 110) passaram a 1984 com marca de correção, em `CORRECOES_TEXTO` e nas páginas já publicadas, nas três línguas, inclusive na Doutrina.
 - `ferramentas/extrair_banco.py` tira do banco de notas e referências as passagens integrais para `estrutura/acervo/trechos-banco.json` (`python3 ferramentas/extrair_banco.py <banco.pdf>`), e `ferramentas/conferir_trechos.py` confere as citações diretas da tese contra elas. Banco novo de outro capítulo entra pelo mesmo caminho, num arquivo de saída próprio, a juntar em `trechos_banco`. Feito em 10/12/2026.
 - `estrutura/plano-acao-2026-12-09.md` é o plano de ação vigente, em oito etapas, aprovado pelo autor em 09/12/2026, com o que cada etapa entrega e o que ficou de achado para as seguintes. A sessão que for tocar o site começa por ele. A Etapa 1 foi concluída em 09/12/2026, e as Etapas 2, 3, 4 e 5 também. A Etapa 6 foi concluída em 10/12/2026. O observatório e as colunas da Etapa 7 entraram em 10/12/2026, e o arquivo de decisões saiu do plano por ordem do autor.

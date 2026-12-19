@@ -317,6 +317,15 @@ def referencia_html(g, obra):
 
 
 def gerar_obra(g, nome, corpus):
+    # As citações da obra se resolvem na lista de referências da própria obra (18/12/2026).
+    g.REF_OBRA[0] = nome
+    try:
+        _gerar_obra(g, nome, corpus)
+    finally:
+        g.REF_OBRA[0] = None
+
+
+def _gerar_obra(g, nome, corpus):
     obra = OBRAS[nome]
     pasta = g.SAIDA / nome
     pasta.mkdir(exist_ok=True)
@@ -369,7 +378,16 @@ def gerar_obra(g, nome, corpus):
         trilha = [f'<a href="../../obras/">Obras</a>', f'<a href="../">{obra["rotulo"]} de {obra["ano"]}</a>'] + [f'<a href="../{a["slug"]}/">{g.esc(rotulo(a))}</a>' for a in anc]
         faixa = f'p. {sec["pagina_inicio"]}' + (f' a {sec["pagina_fim"]}' if sec["pagina_fim"] != sec["pagina_inicio"] else "")
         partes = []
-        for b, (ini, fim) in zip(sec["blocos"], paginas_dos_blocos(sec)):
+        if sec["slug"] == "referencias":
+            # Cada entrada da lista tem endereço próprio, para o balão da citação levar a ela.
+            ultima = None
+            for e in g.referencias_obra(nome):
+                vistas = set(re.findall(r'id="p(\d+)"', "".join(partes)))
+                if e["pagina"] != ultima and str(e["pagina"]) not in vistas:
+                    partes.append(f'<p class="marca-solta"><span class="pg-marca" id="p{e["pagina"]}">p. {e["pagina"]}</span></p>')
+                    ultima = e["pagina"]
+                partes.append(f'<p id="{e["id"]}" data-ref="p. {e["pagina"]}" data-alvo="{prefixo}{nome}/referencias/#p{e["pagina"]}">{e["html"]}</p>')
+        for b, (ini, fim) in ([] if sec["slug"] == "referencias" else zip(sec["blocos"], paginas_dos_blocos(sec))):
             ref = f"p. {ini}" if ini == fim else f"p. {ini}-{fim}"
             attrs = f' data-ref="{ref}" data-alvo="{prefixo}{nome}/{sec["slug"]}/#p{ini}"'
             if b["tipo"] == "citacao" and any(t in b["html"] for t in LETRAS_FORA):
@@ -461,10 +479,12 @@ def gerar_fichas(g, corpora):
                   "author": {"@type": "Person", "name": "Victor Luiz Pereira de Andrade"}}
         destino = g.SAIDA / "conceitos" / f["id"]
         destino.mkdir(parents=True, exist_ok=True)
+        g.REF_OBRA[0] = f["obra"]
         (destino / "index.html").write_text(
             g.pagina(f'{f["nome"]} · Conceitos · Lex Plataformae', f["simples"][0], corpo, prefixo, f'conceitos/{f["id"]}/', jsonld, camada="mista",
                      irmas=("Das obras anteriores", [(g.esc(x["nome"]), f'{prefixo}conceitos/{x["id"]}/', x is f) for x in FICHAS])),
             encoding="utf-8")
+        g.REF_OBRA[0] = None
     anexar_ao_indice_de_conceitos(g)
 
 
